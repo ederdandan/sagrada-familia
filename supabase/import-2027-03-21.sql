@@ -1,7 +1,7 @@
 -- Repertório 2027-03-21 — Domingo de Ramos da Paixão do Senhor (vermelha) — 18 músicas
 -- Gerado de repertorio-2027/marco/2027-03-21.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('9f38da32-bcfa-5382-bdf2-3d516c09669d', '2027-03-21', '19:00', 'Domingo de Ramos da Paixão do Senhor', 'vermelha', '1ª Leitura: Is 50,4-7 · Salmo: Sl 21 — refrão: Meu Deus, meu Deus, por que me abandonastes? · 2ª Leitura: Fl 2,6-11 · Evangelho (Paixão): Mc 14,1–15,47 · Procissão: Mc 11,1-10') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('9f38da32-bcfa-5382-bdf2-3d516c09669d', '2027-03-21', '19:00', 'Domingo de Ramos da Paixão do Senhor', 'vermelho', '1ª Leitura: Is 50,4-7 · Salmo: Sl 21 — refrão: Meu Deus, meu Deus, por que me abandonastes? · 2ª Leitura: Fl 2,6-11 · Evangelho (Paixão): Mc 14,1–15,47 · Procissão: Mc 11,1-10') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('c19bf6ed-7607-5e26-b2af-99a58623a6a2', 'Hosana ao Filho de Davi', 'José Alves', 'E', 'Tom: E
 
 [Intro] E  C7M  A5  F7M

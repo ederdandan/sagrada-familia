@@ -1,7 +1,7 @@
 -- Repertório 2027-03-28 — Domingo da Páscoa na Ressurreição do Senhor (branca) — 19 músicas
 -- Gerado de repertorio-2027/marco/2027-03-28.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('a62c699f-59e3-55b0-bdf2-74e91a2b3929', '2027-03-28', '19:00', 'Domingo da Páscoa na Ressurreição do Senhor', 'branca', '1ª Leitura: At 10,34.37-43 · Salmo: Sl 117(118) — refrão: Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos! · 2ª Leitura: Cl 3,1-4 · Evangelho: Jo 20,1-9') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('a62c699f-59e3-55b0-bdf2-74e91a2b3929', '2027-03-28', '19:00', 'Domingo da Páscoa na Ressurreição do Senhor', 'branco', '1ª Leitura: At 10,34.37-43 · Salmo: Sl 117(118) — refrão: Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos! · 2ª Leitura: Cl 3,1-4 · Evangelho: Jo 20,1-9') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a4379b1f-1b37-5839-ae98-c2406f49dcb7', 'Cristo Ressuscitou', 'Mirna Lopez', 'Dm', 'Tom: Dm
 
 [Intro] Dm/A  Dm  Dm/A

@@ -1,7 +1,7 @@
 -- Repertório 2027-04-11 — 3º Domingo da Páscoa (branca) — 19 músicas
 -- Gerado de repertorio-2027/abril/2027-04-11.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('c8740fc0-825b-5a53-b4db-290ee82f63f5', '2027-04-11', '19:00', '3º Domingo da Páscoa', 'branca', '1ª Leitura: At 3,13-15.17-19 · Salmo: Sl 4 — refrão: Sobre nós fazei brilhar o esplendor de vossa face! · 2ª Leitura: 1Jo 2,1-5a · Evangelho: Lc 24,35-48') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('c8740fc0-825b-5a53-b4db-290ee82f63f5', '2027-04-11', '19:00', '3º Domingo da Páscoa', 'branco', '1ª Leitura: At 3,13-15.17-19 · Salmo: Sl 4 — refrão: Sobre nós fazei brilhar o esplendor de vossa face! · 2ª Leitura: 1Jo 2,1-5a · Evangelho: Lc 24,35-48') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('c033e8a9-501c-5b23-b3f4-b406f55d2d8a', 'Aclamai a Deus', 'Marcelo Oliveira', 'G', 'Tom: G
 
 [Refrão]

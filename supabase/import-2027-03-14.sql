@@ -1,7 +1,7 @@
 -- Repertório 2027-03-14 — 5º Domingo da Quaresma (roxa) — 18 músicas
 -- Gerado de repertorio-2027/marco/2027-03-14.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('6bef3327-3a88-5745-9fa8-4a0d09ade655', '2027-03-14', '19:00', '5º Domingo da Quaresma', 'roxa', '1ª Leitura: Jr 31,31-34 · Salmo: Sl 50 — refrão: Criai em mim um coração que seja puro! · 2ª Leitura: Hb 5,7-9 · Evangelho: Jo 12,20-33') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('6bef3327-3a88-5745-9fa8-4a0d09ade655', '2027-03-14', '19:00', '5º Domingo da Quaresma', 'roxo', '1ª Leitura: Jr 31,31-34 · Salmo: Sl 50 — refrão: Criai em mim um coração que seja puro! · 2ª Leitura: Hb 5,7-9 · Evangelho: Jo 12,20-33') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('0d2a7852-93b2-509f-a385-20d0cb718969', 'Eis o Tempo de Conversão', 'Pe. José Weber', 'D', 'Tom: D
 [Intro] D  G  A7  D
         Bm  Em7  A7  D

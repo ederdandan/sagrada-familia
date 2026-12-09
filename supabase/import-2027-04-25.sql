@@ -1,7 +1,7 @@
 -- Repertório 2027-04-25 — 5º Domingo da Páscoa (branca) — 19 músicas
 -- Gerado de repertorio-2027/abril/2027-04-25.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('66266d8a-8b4f-5af3-99e2-a9cf520ad20b', '2027-04-25', '19:00', '5º Domingo da Páscoa', 'branca', '1ª Leitura: At 9,26-31 · Salmo: Sl 21 — refrão: Senhor, sois meu louvor em meio à grande assembleia! · 2ª Leitura: 1Jo 3,18-24 · Evangelho: Jo 15,1-8') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('66266d8a-8b4f-5af3-99e2-a9cf520ad20b', '2027-04-25', '19:00', '5º Domingo da Páscoa', 'branco', '1ª Leitura: At 9,26-31 · Salmo: Sl 21 — refrão: Senhor, sois meu louvor em meio à grande assembleia! · 2ª Leitura: 1Jo 3,18-24 · Evangelho: Jo 15,1-8') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a4379b1f-1b37-5839-ae98-c2406f49dcb7', 'Cristo Ressuscitou', 'Mirna Lopez', 'Dm', 'Tom: Dm
 
 [Intro] Dm/A  Dm  Dm/A

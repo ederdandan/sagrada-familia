@@ -1,7 +1,7 @@
 -- Repertório 2027-04-18 — 4º Domingo da Páscoa (branca) — 19 músicas
 -- Gerado de repertorio-2027/abril/2027-04-18.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('054f458c-fcc3-53fb-9708-ae8d53a6b7c8', '2027-04-18', '19:00', '4º Domingo da Páscoa', 'branca', '1ª Leitura: At 4,8-12 · Salmo: Sl 117 — refrão: A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. · 2ª Leitura: 1Jo 3,1-2 · Evangelho: Jo 10,11-18') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('054f458c-fcc3-53fb-9708-ae8d53a6b7c8', '2027-04-18', '19:00', '4º Domingo da Páscoa', 'branco', '1ª Leitura: At 4,8-12 · Salmo: Sl 117 — refrão: A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. · 2ª Leitura: 1Jo 3,1-2 · Evangelho: Jo 10,11-18') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a4379b1f-1b37-5839-ae98-c2406f49dcb7', 'Cristo Ressuscitou', 'Mirna Lopez', 'Dm', 'Tom: Dm
 
 [Intro] Dm/A  Dm  Dm/A

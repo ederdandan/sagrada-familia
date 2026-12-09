@@ -1,7 +1,7 @@
 -- Repertório 2027-01-03 — Epifania do Senhor (Branco) — 19 músicas
 -- Gerado de repertorio-2027/janeiro/2027-01-03.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('db0e9c5b-f94b-5147-9be4-7bb672c45900', '2027-01-03', '19:00', 'Epifania do Senhor', 'Branco', '1ª Leitura: Is 60,1-6 · Salmo: Sl 71 — refrão: As nações de toda a terra hão de adorar-vos, ó Senhor! · 2ª Leitura: Ef 3,2-3a.5-6 · Evangelho: Mt 2,1-12') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('db0e9c5b-f94b-5147-9be4-7bb672c45900', '2027-01-03', '19:00', 'Epifania do Senhor', 'branco', '1ª Leitura: Is 60,1-6 · Salmo: Sl 71 — refrão: As nações de toda a terra hão de adorar-vos, ó Senhor! · 2ª Leitura: Ef 3,2-3a.5-6 · Evangelho: Mt 2,1-12') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('e689f200-d866-5fd6-94b2-9da672aab33e', 'Levanta-te, Jerusalém!', 'Fr. José Moacyr Cadenassi (letra) / Pe. Ney Brasil (música)', 'D', 'Tom: D
 
 [Refrão]

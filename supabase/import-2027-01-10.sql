@@ -1,7 +1,7 @@
 -- Repertório 2027-01-10 — Batismo do Senhor (Branco) — 19 músicas
 -- Gerado de repertorio-2027/janeiro/2027-01-10.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('15b5b03b-94ff-5534-af6c-0acb62202d4e', '2027-01-10', '19:00', 'Batismo do Senhor', 'Branco', '1ª Leitura: Is 42,1-4.6-7 · Salmo: Sl 28 — refrão: Que o Senhor abençoe, com a paz, o seu povo! · 2ª Leitura: At 10,34-38 · Evangelho: Mc 1,7-11') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('15b5b03b-94ff-5534-af6c-0acb62202d4e', '2027-01-10', '19:00', 'Batismo do Senhor', 'branco', '1ª Leitura: Is 42,1-4.6-7 · Salmo: Sl 28 — refrão: Que o Senhor abençoe, com a paz, o seu povo! · 2ª Leitura: At 10,34-38 · Evangelho: Mc 1,7-11') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('703515a9-c870-59da-9941-ce69eab76c18', 'O Espírito do Senhor Repousa Sobre Mim', 'Pe. José Weber', 'D', 'Tom: D
 
 [Refrão]

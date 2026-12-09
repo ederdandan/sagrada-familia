@@ -1,7 +1,7 @@
 -- Repertório 2027-04-04 — 2º Domingo da Páscoa (branca) — 19 músicas
 -- Gerado de repertorio-2027/abril/2027-04-04.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('14c62bb3-664e-5829-9e90-7e0fe1fc7435', '2027-04-04', '19:00', '2º Domingo da Páscoa', 'branca', '1ª Leitura: At 4,32-35 · Salmo: Sl 117 — refrão: Dai graças ao Senhor, porque ele é bom; “eterna é a sua misericórdia!” · 2ª Leitura: 1Jo 5,1-6 · Evangelho: Jo 20,19-31') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('14c62bb3-664e-5829-9e90-7e0fe1fc7435', '2027-04-04', '19:00', '2º Domingo da Páscoa', 'branco', '1ª Leitura: At 4,32-35 · Salmo: Sl 117 — refrão: Dai graças ao Senhor, porque ele é bom; “eterna é a sua misericórdia!” · 2ª Leitura: 1Jo 5,1-6 · Evangelho: Jo 20,19-31') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f42e18db-02f9-5c5d-8bc5-957edab95038', 'O Senhor Ressurgiu', 'Pe. Ney Brasil', 'Eb', 'Tom: Eb
 
 [Intro] Eb  Gm  Ab  Gm  Fm  Bb  Eb4  Eb
