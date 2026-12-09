@@ -1,13 +1,17 @@
 // Service Worker — offline-first para usar dentro da igreja sem sinal.
-// • Casca do app: pré-cache na instalação.
+// • Casca do app: pré-cache na instalação. Navegação e sub-recursos
+//   (js/*.js, css, ícones, mosaicos das solenidades) são REDE PRIMEIRO
+//   com fallback para a cópia guardada: com internet, uma atualização
+//   publicada vale já na primeira abertura; sem internet, o app abre
+//   com a cópia guardada, como antes.
 // • Bibliotecas de CDN (versões fixas) e fontes: cache-first.
+// • Imagens dos santos: cache-first em cache próprio, só a do dia.
 // • Leituras (API de liturgia): rede primeiro, cópia em cache se falhar.
 // • Supabase: não passa pelo cache (o app guarda as cópias dos dados no aparelho).
-// • Sub-recursos da casca: devolve a cópia guardada e atualiza em segundo
-//   plano. Por isso o index.html novo pode chegar com um js/app.js antigo:
-//   nunca deixe a inicialização quebrar por um botão que mudou de versão
-//   (use ?. nos botões do topo).
-const VERSAO = 'sf-v1.9.14';
+// Transição: quem já está com um service worker antigo só recebe o
+// service worker novo numa abertura e o código novo na seguinte —
+// isso vale para ESTA atualização; a correção vale para as próximas.
+const VERSAO = 'sf-v1.9.15';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 // Santos do dia: NUNCA pré-carregados; só a imagem do dia entra em cache,
@@ -110,7 +114,10 @@ self.addEventListener('fetch', (e) => {
     if (req.mode === 'navigate') {
       e.respondWith(redePrimeiro(req, CASCA, 'index.html'));
     } else {
-      e.respondWith(cacheAtualiza(req, CASCA));
+      // Sub-recursos da casca (js, css, ícones, mosaicos): rede primeiro
+      // com fallback para a cópia guardada. Antes era stale-while-
+      // revalidate e a atualização só aparecia na 2ª abertura.
+      e.respondWith(redePrimeiroRecurso(req, CASCA));
     }
     return;
   }
@@ -132,11 +139,22 @@ async function cachePrimeiro(req, nome) {
   return resp;
 }
 
-async function cacheAtualiza(req, nome) {
+// Rede primeiro, com fallback para a cópia guardada do MESMO recurso.
+// Usado pelos sub-recursos da casca (js/css/ícones/mosaicos): com
+// internet, a versão publicada vale já na primeira abertura; sem
+// internet (ou se a rede devolver erro), abre a cópia guardada.
+// O `cache: 'no-cache'` força a revalidação e evita que o cache HTTP
+// do navegador sirva um arquivo de antes da publicação.
+async function redePrimeiroRecurso(req, nome) {
   const c = await caches.open(nome);
-  const hit = await c.match(req, { ignoreSearch: true });
-  const rede = fetch(req).then((resp) => { if (resp.ok) c.put(req, resp.clone()); return resp; }).catch(() => null);
-  return hit || (await rede) || new Response('', { status: 504 });
+  try {
+    const resp = await fetch(req, { cache: 'no-cache' });
+    if (resp.ok) {
+      c.put(req, resp.clone());
+      return resp;
+    }
+  } catch { /* sem rede: cai para a cópia guardada abaixo */ }
+  return (await c.match(req, { ignoreSearch: true })) || new Response('', { status: 504 });
 }
 
 async function redePrimeiro(req, nome, reserva) {
