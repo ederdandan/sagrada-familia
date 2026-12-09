@@ -7,6 +7,7 @@ import { voicings, diagramSVG, playVoicing, INSTRUMENTOS } from './instruments.j
 import { store, auth, podeEditar, eAdmin, modo } from './store.js';
 import { CONFIG } from './config.js';
 import { montarRosacea } from './fx.js';
+import { suportePush, eIOS, eInstalado, estadoPush, ativarLembretes, desativarLembretes } from './push.js';
 
 const view = $('#view');
 let cleanup = [];
@@ -1206,6 +1207,14 @@ async function telaConta() {
         <select id="inst">${Object.values(INSTRUMENTOS).map((i) => `<option value="${i.id}" ${prefs.get('instrumento') === i.id ? 'selected' : ''}>${i.nome}${i.afinacao ? ' — ' + i.afinacao : ''}</option>`).join('')}</select></label>
     </section>
     <section class="bloco">
+      <h2>Lembretes das missas</h2>
+      <p id="push-estado" class="dica">Verificando…</p>
+      <div class="row gap wrap">
+        <button class="btn ghost" id="push-btn" disabled>Avisar das próximas missas</button>
+      </div>
+      <p class="dica">Você recebe um aviso na véspera às 18h e 2h antes de cada missa, com o repertório. O aviso chega neste aparelho, mesmo com o app fechado.</p>
+    </section>
+    <section class="bloco">
       <h2>Aplicativo</h2>
       <div class="row gap wrap">
         <button class="btn ghost" id="instalar">${icon('install')} Instalar no celular</button>
@@ -1221,6 +1230,30 @@ async function telaConta() {
     catch (err) { toast(erroMsg(err), 'erro'); }
   });
   $$('[data-tema-btn]').forEach((b) => b.addEventListener('click', () => { prefs.set('tema', b.dataset.temaBtn); aplicarTema(b.dataset.temaBtn); }));
+  // Lembretes push das missas.
+  const pushEstado = $('#push-estado'), pushBtn = $('#push-btn');
+  const pintarPush = async () => {
+    if (!pushEstado || !pushBtn) return;
+    try {
+      if (modo === 'demo') { pushEstado.textContent = 'Disponível quando o Supabase estiver configurado.'; pushBtn.disabled = true; return; }
+      if (!suportePush()) { pushEstado.textContent = 'Este aparelho ou navegador não aceita notificações push.'; pushBtn.disabled = true; return; }
+      if (eIOS() && !eInstalado()) { pushEstado.textContent = 'No iPhone, instale o app na tela de início para receber os lembretes.'; }
+      const est = await estadoPush();
+      if (est.permissao === 'denied') { pushEstado.textContent = 'Você bloqueou as notificações deste site. Libere nas configurações do navegador para ativar.'; pushBtn.disabled = true; return; }
+      if (est.inscrito) { pushEstado.textContent = 'Lembretes ativados neste aparelho.'; pushBtn.textContent = 'Desativar lembretes'; pushBtn.disabled = false; }
+      else { if (!pushEstado.textContent.includes('iPhone')) pushEstado.textContent = auth.user ? 'Lembretes desativados neste aparelho.' : 'Entre com sua conta Google para ativar os lembretes.'; pushBtn.textContent = 'Avisar das próximas missas'; pushBtn.disabled = false; }
+    } catch (e) { pushEstado.textContent = 'Não consegui verificar os lembretes: ' + erroMsg(e); }
+  };
+  pushBtn?.addEventListener('click', async () => {
+    pushBtn.disabled = true;
+    try {
+      const est = await estadoPush();
+      if (est.inscrito) { await desativarLembretes(); toast('Lembretes desativados neste aparelho'); }
+      else { await ativarLembretes(); toast('Lembretes ativados — você será avisado das próximas missas'); }
+    } catch (e) { toast(erroMsg(e), 'erro'); }
+    await pintarPush();
+  });
+  pintarPush();
   $('#inst').addEventListener('change', (e) => prefs.set('instrumento', e.target.value));
   $('#instalar').addEventListener('click', async () => {
     if (instalarEvt) {

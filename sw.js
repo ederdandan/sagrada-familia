@@ -7,7 +7,7 @@
 //   plano. Por isso o index.html novo pode chegar com um js/app.js antigo:
 //   nunca deixe a inicialização quebrar por um botão que mudou de versão
 //   (use ?. nos botões do topo).
-const VERSAO = 'sf-v1.9.3';
+const VERSAO = 'sf-v1.9.4';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 // Leituras guardadas no aparelho, versionadas para não crescer sem fim.
@@ -62,6 +62,32 @@ self.addEventListener('activate', (e) => {
     const nomes = await caches.keys();
     await Promise.all(nomes.filter((n) => (n.startsWith('sf-casca-') && n !== CASCA) || (n.startsWith('sf-dados-') && n !== DADOS)).map((n) => caches.delete(n)));
     await self.clients.claim();
+  })());
+});
+
+// Lembretes push das missas (enviados pela Edge Function `lembrete-missa`).
+self.addEventListener('push', (e) => {
+  let dados = {};
+  try { dados = e.data ? e.data.json() : {}; } catch { /* ignora */ }
+  const titulo = dados.title || 'Sagrada Família';
+  const corpo = dados.body || 'Você tem uma missa chegando.';
+  const url = dados.url || '/';
+  e.waitUntil(self.registration.showNotification(titulo, {
+    body: corpo,
+    icon: 'assets/icons/icon-192.png',
+    badge: 'assets/icons/icon-192.png',
+    data: { url },
+  }));
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = (e.notification.data && e.notification.data.url) || '/';
+  e.waitUntil((async () => {
+    const todas = await clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const aberta = todas.find((c) => 'focus' in c);
+    if (aberta) { await aberta.focus(); if (url !== '/') aberta.navigate(url); return; }
+    await clients.openWindow(url);
   })());
 });
 
