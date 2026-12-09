@@ -301,13 +301,13 @@ const local = {
       ...(db().perfis || []),
     ];
   },
-  async definirPapel(id, papel) { const d = db(); const p = (d.perfis || []).find((x) => x.id === id); if (p) p.papel = papel; save(d); },
+  async definirPapel(id, papel) { const d = db(); const p = (d.perfis || []).find((x) => x.id === id); if (!p) throw new Error('Músico não encontrado'); p.papel = papel; save(d); },
   assinarMissa(id, cb) {
     const h = (e) => { if (e.data?.t === 'missa' && e.data.id === id) cb(); };
     bc().addEventListener('message', h);
     return () => bc().removeEventListener('message', h);
   },
-  palco(missaId, { onEstado, onPresenca }) {
+  palco(missaId, { onEstado, onPresenca, onPedidoEstado }) {
     const ch = new BroadcastChannel('sf-palco-' + missaId);
     const me = uid().slice(0, 8);
     const peers = new Map([[me, { nome: auth.perfil?.nome || 'Visitante', regente: false }]]);
@@ -315,6 +315,7 @@ const local = {
     ch.onmessage = (e) => {
       const m = e.data;
       if (m.t === 'estado') onEstado(m.p);
+      if (m.t === 'pedido-estado') onPedidoEstado?.();
       if (m.t === 'ola') { peers.set(m.id, m.meta); ch.postMessage({ t: 'aqui', id: me, meta: peers.get(me) }); sync(); }
       if (m.t === 'aqui') { peers.set(m.id, m.meta); sync(); }
       if (m.t === 'tchau') { peers.delete(m.id); sync(); }
@@ -324,6 +325,7 @@ const local = {
     return {
       async enviar(p) { ch.postMessage({ t: 'estado', p }); },
       async anunciar(meta) { peers.set(me, meta); ch.postMessage({ t: 'aqui', id: me, meta }); sync(); },
+      async pedirEstado() { ch.postMessage({ t: 'pedido-estado' }); },
       sair() { ch.postMessage({ t: 'tchau', id: me }); ch.close(); },
     };
   },

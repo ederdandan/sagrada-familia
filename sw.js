@@ -7,10 +7,11 @@
 //   plano. Por isso o index.html novo pode chegar com um js/app.js antigo:
 //   nunca deixe a inicialização quebrar por um botão que mudou de versão
 //   (use ?. nos botões do topo).
-const VERSAO = 'sf-v1.8.2';
+const VERSAO = 'sf-v1.9.0';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
-const DADOS = 'sf-dados-v1';
+// Leituras guardadas no aparelho, versionadas para não crescer sem fim.
+const DADOS = `sf-dados-${VERSAO}`;
 
 const ARQUIVOS = [
   './',
@@ -37,7 +38,8 @@ const HOSTS_DADOS = ['liturgia.up.railway.app'];
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const c = await caches.open(CASCA);
-    await c.addAll(ARQUIVOS);
+    // Um arquivo só não pode travar a instalação da casca inteira.
+    await Promise.all(ARQUIVOS.map((u) => c.add(u).catch((err) => console.warn('Casca: não guardou', u, err))));
     const l = await caches.open(LIBS);
     await Promise.all(LIBS_ESSENCIAIS.map((u) => l.add(new Request(u, { mode: 'cors' })).catch(() => {})));
     self.skipWaiting();
@@ -47,7 +49,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     const nomes = await caches.keys();
-    await Promise.all(nomes.filter((n) => n.startsWith('sf-casca-') && n !== CASCA).map((n) => caches.delete(n)));
+    await Promise.all(nomes.filter((n) => (n.startsWith('sf-casca-') && n !== CASCA) || (n.startsWith('sf-dados-') && n !== DADOS)).map((n) => caches.delete(n)));
     await self.clients.claim();
   })());
 });

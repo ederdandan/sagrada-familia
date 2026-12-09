@@ -17,7 +17,7 @@ let litAtual = 'verde';
 const THEME_COLOR = { pergaminho: '#FAF6EE', presbiterio: '#000000', contraste: '#000000' };
 function aplicarTema(tema) {
   document.documentElement.dataset.tema = tema;
-  $('meta[name="theme-color"]').setAttribute('content', THEME_COLOR[tema]);
+  $('meta[name="theme-color"]')?.setAttribute('content', THEME_COLOR[tema]);
   rosa?.definirCor(litAtual, tema);
   $$('[data-tema-btn]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.temaBtn === tema)));
 }
@@ -37,7 +37,9 @@ function aplicarCor(cor) {
 // ou diminui junto. A cifra usa px, por isso não soma duas vezes.
 const FONTE_MIN = 0.85, FONTE_MAX = 1.3;
 function aplicarFonte() {
-  document.documentElement.style.setProperty('--escala', prefs.get('fonte'));
+  // Clamp aqui também: a cifra já gravou valores até 1.8 no passado.
+  const f = Math.min(FONTE_MAX, Math.max(FONTE_MIN, prefs.get('fonte') || 1));
+  document.documentElement.style.setProperty('--escala', f);
 }
 function mudarFonte(v) {
   const nv = Math.min(FONTE_MAX, Math.max(FONTE_MIN, +Number(v).toFixed(2)));
@@ -88,7 +90,9 @@ const rotas = [
   [/^#\/admin$/, telaAdmin],
 ];
 
+let geracaoRota = 0;
 async function rotear() {
+  const minha = ++geracaoRota;
   cleanup.forEach((f) => { try { f(); } catch { /* ignora */ } });
   cleanup = [];
   keepAwake(false);
@@ -103,9 +107,11 @@ async function rotear() {
       try {
         await fn(...m.slice(1).map(decodeURIComponent));
       } catch (e) {
+        if (minha !== geracaoRota) return; // outra navegação já assumiu a tela
         console.error(e);
         view.innerHTML = `<section class="vazio"><h1>Não foi possível abrir esta página</h1><p>${esc(e.message)}</p><a class="btn primary" href="#/">Voltar às missas</a></section>`;
       }
+      if (minha !== geracaoRota) return;
       if (!reducedMotion() && window.gsap) window.gsap.fromTo(view, { opacity: 0 }, { opacity: 1, duration: 0.22, ease: 'none' });
       view.focus({ preventScroll: true });
       return;
@@ -255,9 +261,9 @@ async function abrirDia(iso, missas) {
   s.el.querySelector('[data-nova]')?.addEventListener('click', () => { s.close(); editarMissa({ data: iso }); });
   s.el.querySelector('details').addEventListener('toggle', async (e) => {
     if (!e.target.open || e.target.dataset.ok) return;
-    e.target.dataset.ok = 1;
     try {
       const api = await buscarLiturgia(iso);
+      e.target.dataset.ok = 1;
       if (api.titulo) s.el.querySelector('#dia-tit').textContent = api.titulo;
       s.el.querySelector('#dia-leit').innerHTML = htmlLeituras(api, true);
     } catch {
@@ -315,6 +321,18 @@ async function telaMissa(id) {
           </div>
         </li>`;
       }).join('')}
+      ${(() => {
+        // Itens cuja categoria foi excluída: sem estação na lista, ficavam
+        // invisíveis — mostra numa seção própria para poder removê-los.
+        const conhecidos = new Set(momentos.map(([id]) => id));
+        const orfaos = m.itens.filter((x) => x.musica && !conhecidos.has(x.momento));
+        if (!orfaos.length) return '';
+        return `<li class="estacao com"><span class="num" aria-hidden="true">!</span><div class="est-corpo">
+          <h3>Momento removido</h3>
+          <p class="rubrica atencao">Estas músicas estavam numa categoria que foi excluída. Remova-as da missa ou recadastre a categoria com o mesmo nome.</p>
+          ${orfaos.map((it) => linhaItem(m, it, ed, 0, false)).join('')}
+        </div></li>`;
+      })()}
     </ol>
     ${ed ? `<p><button class="btn ghost" data-act="novo-momento">${icon('plus')} Novo momento (categoria)</button></p>` : ''}
     <section id="aba-leit" class="leituras" hidden><p class="carregando">Carregando leituras…</p></section>
@@ -328,10 +346,13 @@ async function telaMissa(id) {
       const item = m.itens.find((i) => i.id === t.dataset.principal);
       const oficial = m.itens.filter((i) => i.momento === item?.momento && i.musica).sort((a, b) => a.posicao - b.posicao)[0];
       if (item && oficial && item.id !== oficial.id) {
-        await store.salvarItem({ ...oficial, posicao: item.posicao });
-        await store.salvarItem({ ...item, posicao: oficial.posicao });
-        toast(`“${item.musica.titulo}” agora é a oficial`);
-        rotear();
+        t.disabled = true;
+        try {
+          await store.salvarItem({ ...oficial, posicao: item.posicao });
+          await store.salvarItem({ ...item, posicao: oficial.posicao });
+          toast(`“${item.musica.titulo}” agora é a oficial`);
+          rotear();
+        } catch (err) { t.disabled = false; toast(erroMsg(err), 'erro'); }
       }
       return;
     }
@@ -345,9 +366,11 @@ async function telaMissa(id) {
     if (t.dataset.add) return adicionarCanto(m, t.dataset.add);
     if (t.dataset.delItem) {
       if (await confirmar('Remover este canto da missa? A música continua no acervo.', { ok: 'Remover', perigo: true })) {
-        await store.excluirItem(t.dataset.delItem);
-        toast('Canto removido');
-        rotear();
+        try {
+          await store.excluirItem(t.dataset.delItem);
+          toast('Canto removido');
+          rotear();
+        } catch (err) { toast(erroMsg(err), 'erro'); }
       }
       return;
     }
@@ -357,16 +380,18 @@ async function telaMissa(id) {
     if (act === 'editar') return editarMissa(m);
     if (act === 'padroes') {
       try {
-        const n = await incluirPadroes(m, { soFaltantes: true });
-        toast(n ? `${n} música(s) padrão(ões) adicionada(s)` : 'As músicas padrões já estão nesta missa');
+        const { n, falhas } = await incluirPadroes(m, { soFaltantes: true });
+        toast(n ? `${n} música(s) padrão(ões) adicionada(s)${falhas ? ` — ${falhas} falharam (sem internet?)` : ''}` : 'As músicas padrões já estão nesta missa ou não foram encontradas no acervo');
         return rotear();
       } catch (err) { return toast(erroMsg(err), 'erro'); }
     }
     if (act === 'clonar') return clonarDialogo(m);
     if (act === 'excluir' && (await confirmar('Excluir esta missa e o repertório dela? As músicas continuam no acervo.', { ok: 'Excluir', perigo: true }))) {
-      await store.excluirMissa(m.id);
-      toast('Missa excluída');
-      location.hash = '#/';
+      try {
+        await store.excluirMissa(m.id);
+        toast('Missa excluída');
+        location.hash = '#/';
+      } catch (err) { toast(erroMsg(err), 'erro'); }
     }
   });
 
@@ -377,9 +402,11 @@ async function telaMissa(id) {
     const box = $('#aba-leit');
     try {
       const api = await buscarLiturgia(m.data);
+      if (!document.contains(box)) return;
       box.innerHTML = htmlLeituras(api);
     } catch {
       leitOk = false;
+      if (!document.contains(box)) return;
       box.innerHTML = '<p class="aviso">Sem conexão com o serviço de leituras. Abra esta aba uma vez com internet antes da missa: depois elas ficam guardadas no aparelho.</p>';
     }
   }
@@ -393,12 +420,12 @@ async function telaMissa(id) {
   cleanup.push(off);
 }
 
-function linhaItem(m, it, ed, indiceNoMomento = 0) {
+function linhaItem(m, it, ed, indiceNoMomento = 0, mostrarSelo = true) {
   const s = it.musica;
   if (!s) return `<div class="canto orfao">Música removida do acervo ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover">${icon('trash')}</button>` : ''}</div>`;
   const tom = it.tom || s.tom || detectKey(s.conteudo) || '';
   // A primeira música de cada momento é a oficial; as demais são opcionais.
-  const selo = indiceNoMomento === 0
+  const selo = !mostrarSelo ? '' : indiceNoMomento === 0
     ? '<span class="etiqueta oficial">Oficial</span>'
     : '<span class="etiqueta opcional">Opcional</span>';
   return `<div class="canto">
@@ -406,7 +433,7 @@ function linhaItem(m, it, ed, indiceNoMomento = 0) {
     ${selo}
     ${s.youtube_url ? `<a class="ouvir" href="${esc(s.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}
     ${ed && indiceNoMomento > 0 ? `<button class="icon-btn" data-principal="${it.id}" title="Tornar principal (oficial)">${icon('star')}</button>` : ''}
-    <span class="tom" title="Tom da banda">${esc(tom)}${it.capo ? `<small>capo ${it.capo}</small>` : ''}</span>
+    ${tom ? `<span class="tom" title="Tom da banda">${esc(tom)}${it.capo ? `<small>capo ${it.capo}</small>` : ''}</span>` : ''}
     ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover ${esc(s.titulo)} da missa">${icon('trash')}</button>` : ''}
   </div>`;
 }
@@ -424,17 +451,19 @@ const PADROES = [
 async function incluirPadroes(missa, { soFaltantes = false } = {}) {
   const lit = diaLiturgico(missa.data);
   let pos = Math.max(-1, ...missa.itens.map((i) => i.posicao)) + 1;
-  let n = 0;
+  let n = 0, falhas = 0;
   for (const p of PADROES) {
     if (p.momento === 'gloria' && !lit.gloria) continue;
     if (soFaltantes && missa.itens.some((i) => i.momento === p.momento && i.musica)) continue;
     const achadas = await store.musicas(p.titulo).catch(() => []);
     const musica = achadas.find((x) => (x.autor || '').includes(p.autor)) || achadas[0];
     if (!musica) continue;
-    await store.salvarItem({ missa_id: missa.id, momento: p.momento, posicao: pos++, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '' });
-    n++;
+    try {
+      await store.salvarItem({ missa_id: missa.id, momento: p.momento, posicao: pos++, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '' });
+      n++;
+    } catch { falhas++; }
   }
-  return n;
+  return { n, falhas };
 }
 
 function htmlLeituras(api, compacto = false) {
@@ -463,12 +492,14 @@ function editarMissa(m) {
     </form>`, { title: m.id ? 'Editar missa' : 'Marcar missa' });
   s.el.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault();
+    const btn = e.submitter || e.target.querySelector('.btn.primary');
+    if (btn) btn.disabled = true;
     const f = Object.fromEntries(new FormData(e.target));
     try {
       const salvo = await store.salvarMissa({ ...(m.id ? { id: m.id } : {}), data: f.data, horario: f.horario || null, titulo: f.titulo.trim() || null, cor: f.cor || null, observacoes: f.observacoes.trim() || null });
       s.close();
       if (!m.id && f.padroes) {
-        const n = await incluirPadroes({ ...salvo, itens: [] });
+        const { n } = await incluirPadroes({ ...salvo, itens: [] });
         toast(n ? `Missa marcada com ${n} música(s) padrão(ões)` : 'Missa marcada (músicas padrões não encontradas no acervo)');
       } else {
         toast(m.id ? 'Missa salva' : 'Missa marcada');
@@ -476,6 +507,7 @@ function editarMissa(m) {
       location.hash = '#/missa/' + salvo.id;
       if (m.id) rotear();
     } catch (err) { toast(erroMsg(err), 'erro'); }
+    finally { if (btn) btn.disabled = false; }
   });
 }
 
@@ -487,12 +519,18 @@ function clonarDialogo(m) {
     <button class="btn primary full">${icon('copy')} Clonar repertório</button></form>`, { title: 'Clonar repertório' });
   s.el.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault();
+    const btn = e.submitter || e.target.querySelector('.btn.primary');
+    if (btn) btn.disabled = true;
     try {
-      const nova = await store.clonarMissa(m.id, new FormData(e.target).get('data'));
+      const data = new FormData(e.target).get('data');
+      const existentes = await store.missas(data, data).catch(() => []);
+      if (existentes.length && !(await confirmar(`Já existe uma missa em ${fmt.short(data)}. Clonar o repertório mesmo assim?`, { ok: 'Clonar mesmo assim' }))) return;
+      const nova = await store.clonarMissa(m.id, data);
       s.close();
       toast('Repertório clonado');
       location.hash = '#/missa/' + nova.id;
     } catch (err) { toast(erroMsg(err), 'erro'); }
+    finally { if (btn) btn.disabled = false; }
   });
 }
 
@@ -507,15 +545,17 @@ async function adicionarCanto(m, momento) {
     </div>`, { title: nomeMomento(momento, extras) });
   const res = s.el.querySelector('#res');
   const buscar = async (q) => {
-    const lista = await store.musicas(q).catch(() => []);
-    res.innerHTML = lista.length ? lista.map((x) => `<li><button data-id="${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small><span class="tom">${esc(x.tom || '')}</span></button></li>`).join('') : '<li class="nada">Nada encontrado. Cadastre uma nova música.</li>';
+    let lista, erroBusca = false;
+    try { lista = await store.musicas(q); } catch { lista = []; erroBusca = true; }
+    res.innerHTML = erroBusca ? '<li class="nada">Não foi possível buscar — verifique a conexão.</li>' : lista.length ? lista.map((x) => `<li><button data-id="${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</button></li>`).join('') : '<li class="nada">Nada encontrado. Cadastre uma nova música.</li>';
   };
   let tmr;
   s.el.querySelector('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
   buscar('');
   res.addEventListener('click', async (e) => {
     const b = e.target.closest('[data-id]');
-    if (!b) return;
+    if (!b || b.disabled) return;
+    b.disabled = true;
     const musica = await store.musica(b.dataset.id);
     const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
     try {
@@ -523,7 +563,7 @@ async function adicionarCanto(m, momento) {
       s.close();
       toast(`“${musica.titulo}” adicionada`);
       rotear();
-    } catch (err) { toast(erroMsg(err), 'erro'); }
+    } catch (err) { b.disabled = false; toast(erroMsg(err), 'erro'); }
   });
 }
 
@@ -537,19 +577,22 @@ async function dialogoNovoMomento() {
     <form id="f-mom" class="form">
       <label>Nome da categoria <input name="nome" required maxlength="60" placeholder="Ex.: Entrada da Bíblia"></label>
       <label>Aparece depois de
-        <select name="apos_momento">${MOMENTOS.map(([id, nome]) => `<option value="${id}" ${id === 'entrada' ? 'selected' : ''}>${esc(nome)}</option>`).join('')}</select>
+        <select name="apos_momento">${[...MOMENTOS, ...extras.map((x) => [x.slug, x.nome])].map(([id, nome]) => `<option value="${id}" ${id === 'entrada' ? 'selected' : ''}>${esc(nome)}</option>`).join('')}</select>
       </label>
       <p class="aviso">A categoria passa a aparecer em todas as missas, logo depois do momento escolhido. As músicas dela são cadastradas como as outras, pelo botão “Adicionar música”.</p>
       <div class="row gap"><button class="btn primary" type="submit">Cadastrar categoria</button></div>
     </form>`, { title: 'Nova categoria de canto' });
   s.el.querySelector('#f-mom').addEventListener('submit', async (e) => {
     e.preventDefault();
+    const btn = e.submitter || e.target.querySelector('.btn.primary');
+    if (btn) btn.disabled = true;
     const f = Object.fromEntries(new FormData(e.target).entries());
     const nome = String(f.nome || '').trim();
     const slug = slugify(nome);
-    if (!nome) return;
+    if (!nome) { if (btn) btn.disabled = false; return; }
     if (MOMENTOS.some(([id]) => id === slug) || extras.some((x) => x.slug === slug)) {
       toast('Já existe uma categoria com esse nome', 'erro');
+      if (btn) btn.disabled = false;
       return;
     }
     try {
@@ -559,6 +602,7 @@ async function dialogoNovoMomento() {
       toast(`Categoria “${nome}” criada`);
       rotear();
     } catch (err) { toast(erroMsg(err), 'erro'); }
+    finally { if (btn) btn.disabled = false; }
   });
 }
 
@@ -581,12 +625,16 @@ async function telaMomentos() {
   view.querySelector('article').addEventListener('click', async (e) => {
     const b = e.target.closest('[data-del-mom]');
     if (!b) return;
-    const emUso = await store.usosDoMomento(b.dataset.slug).catch(() => 0);
+    let emUso;
+    try { emUso = await store.usosDoMomento(b.dataset.slug); }
+    catch { return toast('Não consegui verificar se a categoria está em uso — tente de novo com internet', 'erro'); }
     if (emUso > 0) return toast('Esta categoria já tem músicas em missas — remova-as antes de excluir', 'erro');
     if (await confirmar(`Excluir a categoria “${b.closest('li').querySelector('b').textContent}”?`, { ok: 'Excluir', perigo: true })) {
-      await store.excluirMomento(b.dataset.delMom);
-      toast('Categoria excluída');
-      rotear();
+      try {
+        await store.excluirMomento(b.dataset.delMom);
+        toast('Categoria excluída');
+        rotear();
+      } catch (err) { toast(erroMsg(err), 'erro'); }
     }
   });
 }
@@ -649,7 +697,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
         <input type="range" id="vel" min="1" max="10" value="${st.vel}" aria-label="Velocidade da rolagem">
       </div>
       ${ed && missa ? '<button class="btn primary salvar-tom" id="salvar-tom" hidden>Salvar tom para a banda</button>' : ''}
-      ${ed && !missa ? `<a class="btn ghost" href="#/musica/${musica.id}/editar">${icon('edit')} Editar</a>` : ''}
+      ${ed ? `<a class="btn ghost" href="#/musica/${musica.id}/editar">${icon('edit')} Editar</a>` : ''}
     </div>
     <p class="tom-info" id="tom-info"></p>
     <div class="acordes-faixa" id="faixa" aria-label="Acordes desta música"></div>
@@ -666,6 +714,8 @@ async function telaCanto({ missaId, itemId, musicaId }) {
     return { total, soa, formasSemis, formas, flat: prefersFlat(formas) };
   };
   const desenhar = () => {
+    // A fonte pode ter mudado no menu Ajustes enquanto a cifra estava aberta.
+    st.fonte = Math.min(FONTE_MAX, Math.max(FONTE_MIN, prefs.get('fonte') || 1));
     const c = calc();
     $('#tom-out').innerHTML = `<b>${esc(c.soa)}</b>`;
     $('#tom-info').innerHTML = [
@@ -696,7 +746,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
       try { localStorage.setItem(chaveLocal, String(st.offset)); } catch { /* ignora */ }
     }
     if (t.dataset.inst) { st.inst = t.dataset.inst; prefs.set('instrumento', st.inst); }
-    if (t.dataset.f) { st.fonte = Math.min(1.8, Math.max(0.7, +(st.fonte + Number(t.dataset.f) * 0.1).toFixed(2))); prefs.set('fonte', st.fonte); }
+    if (t.dataset.f) { st.fonte = Math.min(FONTE_MAX, Math.max(FONTE_MIN, +(st.fonte + Number(t.dataset.f) * 0.1).toFixed(2))); prefs.set('fonte', st.fonte); aplicarFonte(); }
     if (t.id === 'rolar') { st.rolando = !st.rolando; t.innerHTML = icon(st.rolando ? 'pause' : 'play'); if (st.rolando) rolar(); }
     if (t.id === 'salvar-tom') {
       const c = calc();
@@ -714,13 +764,14 @@ async function telaCanto({ missaId, itemId, musicaId }) {
 
   let raf = 0, last = 0, acc = 0;
   function rolar() {
+    cancelAnimationFrame(raf);
     last = performance.now();
     const step = (now) => {
       if (!st.rolando) return;
       acc += ((now - last) / 1000) * (6 + st.vel * 7);
       last = now;
       if (acc >= 1) { window.scrollBy(0, Math.floor(acc)); acc -= Math.floor(acc); }
-      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) { st.rolando = false; $('#rolar').innerHTML = icon('play'); return; }
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) { st.rolando = false; const br = $('#rolar'); if (br) br.innerHTML = icon('play'); return; }
       raf = requestAnimationFrame(step);
     };
     raf = requestAnimationFrame(step);
@@ -731,7 +782,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
     store.usosDaMusica(musica.id).then((usos) => {
       const box = $('#usos');
       if (!box || !usos.length) return;
-      usos.sort((a, b) => b.missa.data.localeCompare(a.missa.data));
+      usos.filter((u) => u.missa).sort((a, b) => b.missa.data.localeCompare(a.missa.data));
       box.innerHTML = `<h2>Tocada em</h2><ul>${usos.slice(0, 12).map((u) => `<li><a href="#/missa/${u.missa.id}">${fmt.short(u.missa.data)} — ${esc(nomeMomento(u.momento, extras))}${u.tom ? ` (${esc(u.tom)})` : ''}</a></li>`).join('')}</ul>`;
     }).catch(() => {});
   }
@@ -766,6 +817,7 @@ function mostrarAcorde(nome, instId) {
     if (b.dataset.v) k += Number(b.dataset.v);
     if (b.dataset.inst) { inst = b.dataset.inst; k = 0; }
     vs = draw();
+    if (b.hasAttribute('data-play') && !vs.length) return toast('Sem digitação para ouvir neste instrumento', 'erro');
     playVoicing(vs[k], inst);
   });
 }
@@ -793,7 +845,7 @@ async function telaEditorMusica(id) {
         <label>Tom original<input name="tom" list="tons" size="5" value="${esc(musica.tom || '')}" placeholder="auto"></label>
         <datalist id="tons">${ALL_KEYS.flatMap((k) => [k, k + 'm']).map((k) => `<option value="${k}">`).join('')}</datalist>
       </div>
-      <div class="row gap">
+      <div class="row gap wrap">
         <label class="grow">Ouvir no YouTube (link)<input name="youtube_url" type="url" value="${esc(musica.youtube_url || '')}" placeholder="https://www.youtube.com/watch?v=…"></label>
         <label>Origem <small>(tag)</small><select name="origem">
           <option value="manual" ${musica.origem === 'manual' ? 'selected' : ''}>Manual — digitada na mão</option>
@@ -817,7 +869,7 @@ async function telaEditorMusica(id) {
     </form>
   </article>`;
   const ta = $('#conteudo');
-  const prev = () => { $('#prev').innerHTML = renderSheet(ta.value); };
+  const prev = () => { const p = $('#prev'); p.style.setProperty('--fs', prefs.get('fonte')); p.innerHTML = renderSheet(ta.value); };
   ta.addEventListener('input', prev);
   prev();
 
@@ -839,29 +891,44 @@ async function telaEditorMusica(id) {
       set(r.usouOCR ? 'Pronto (com OCR). Confira os acordes.' : 'Pronto. Confira o alinhamento.', 1);
     } catch (err) {
       set('Não consegui ler este PDF: ' + err.message, 0);
+    } finally {
+      e.target.value = ''; // permite escolher o mesmo arquivo de novo
     }
   });
-  if (q.get('pdf')) setTimeout(() => $('#pdf').click(), 300);
+  if (q.get('pdf')) {
+    const timerPdf = setTimeout(() => $('#pdf')?.click(), 300);
+    cleanup.push(() => clearTimeout(timerPdf));
+  }
 
   $('#f-mus').addEventListener('submit', async (e) => {
     e.preventDefault();
+    const btn = e.submitter || e.target.querySelector('.btn.primary');
+    if (btn) btn.disabled = true;
     const f = Object.fromEntries(new FormData(e.target));
     try {
       const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo, youtube_url: (f.youtube_url || '').trim() || null, fonte: (f.fonte || '').trim() || null, fonte_url: (f.fonte_url || '').trim() || null, origem: f.origem || null });
-      toast('Música salva');
       if (q.get('missa')) {
-        const m = await store.missa(q.get('missa'));
-        const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
-        await store.salvarItem({ missa_id: m.id, momento: q.get('momento'), posicao: pos, musica_id: salvo.id, tom: salvo.tom, capo: 0, observacao: '' });
-        location.hash = '#/missa/' + m.id;
-      } else location.hash = '#/musica/' + salvo.id;
+        try {
+          const m = await store.missa(q.get('missa'));
+          const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
+          await store.salvarItem({ missa_id: m.id, momento: q.get('momento'), posicao: pos, musica_id: salvo.id, tom: salvo.tom, capo: 0, observacao: '' });
+          toast('Música salva e adicionada à missa');
+          location.hash = '#/missa/' + m.id;
+        } catch (err) {
+          toast('Música salva no acervo, mas não entrou na missa: ' + erroMsg(err), 'erro');
+          location.hash = '#/musica/' + salvo.id;
+        }
+      } else { toast('Música salva'); location.hash = '#/musica/' + salvo.id; }
     } catch (err) { toast(erroMsg(err), 'erro'); }
+    finally { if (btn) btn.disabled = false; }
   });
   $('#excluir')?.addEventListener('click', async () => {
     if (await confirmar('Excluir esta música do acervo? Ela some também das missas em que foi usada.', { ok: 'Excluir', perigo: true })) {
-      await store.excluirMusica(id);
-      toast('Música excluída');
-      location.hash = '#/acervo';
+      try {
+        await store.excluirMusica(id);
+        toast('Música excluída');
+        location.hash = '#/acervo';
+      } catch (err) { toast(erroMsg(err), 'erro'); }
     }
   });
 }
@@ -876,7 +943,7 @@ async function telaAcervo() {
   view.innerHTML = `
   <article class="acervo">
     <header class="pag-head"><h1>Acervo</h1>
-      ${ed ? `<div class="row gap"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a><a class="btn ghost" href="#/momentos">Momentos</a></div>` : ''}
+      ${ed ? `<div class="row gap wrap"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a><a class="btn ghost" href="#/momentos">Momentos</a></div>` : ''}
     </header>
     <div class="busca">${icon('search')}<input type="search" id="q" placeholder="Buscar por título ou autor" aria-label="Buscar música"></div>
     <ul class="lista-acervo" id="lista"></ul>
@@ -888,8 +955,9 @@ async function telaAcervo() {
   </article>`;
   const lista = $('#lista');
   const buscar = async (q) => {
-    const ms = await store.musicas(q).catch(() => []);
-    lista.innerHTML = ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small><span class="tom">${esc(x.tom || '')}</span></a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
+    let ms, erroBusca = false;
+    try { ms = await store.musicas(q); } catch { ms = []; erroBusca = true; }
+    lista.innerHTML = erroBusca ? '<li class="nada">Não foi possível buscar — verifique a conexão e tente de novo.</li>' : ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
   };
   let tmr;
   $('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
@@ -917,7 +985,10 @@ async function telaPalco(id) {
   aplicarCor(m.cor || lit.cor);
   const extras = await store.momentosPersonalizados().catch(() => []);
   const lista = m.itens.filter((i) => i.musica).sort((a, b) => ordemMomento(a.momento, extras) - ordemMomento(b.momento, extras) || a.posicao - b.posicao);
-  if (!lista.length) throw new Error('Esta missa ainda não tem cantos no repertório.');
+  if (!lista.length) {
+    view.innerHTML = `<section class="vazio"><h1>Esta missa ainda não tem cantos</h1><p>Adicione músicas ao repertório antes de abrir o Modo Palco.</p><a class="btn primary" href="#/missa/${m.id}">Voltar à missa</a></section>`;
+    return;
+  }
   keepAwake(true);
   document.body.classList.add('em-palco');
   const temaAntes = prefs.get('tema');
@@ -989,11 +1060,12 @@ async function telaPalco(id) {
     onEstado: (p) => {
       if (p.regente) st.regente = p.regente;
       if (!st.seguindo || souRegente()) return;
+      if (typeof p.indice !== 'number' || p.indice < 0 || p.indice >= lista.length) return;
       const mudou = p.indice !== st.indice;
       const dir = Math.sign(p.indice - st.indice);
       st.indice = p.indice;
       st.ajustes = p.ajustes || {};
-      st.vel = p.vel;
+      st.vel = p.vel ?? st.vel;
       $('#p-vel').value = st.vel;
       if (p.rolando !== st.rolando) { st.rolando = p.rolando; $('#p-rolar').innerHTML = icon(st.rolando ? 'pause' : 'play'); if (st.rolando) rolar(); }
       render(mudou ? dir || 1 : 0);
@@ -1007,8 +1079,11 @@ async function telaPalco(id) {
       if (!reg && st.regente && !souRegente()) st.regente = null;
       atualizarRegencia();
     },
+    // Quem entra atrasado (ou volta a seguir) pede o estado atual ao regente.
+    onPedidoEstado: () => { if (souRegente()) publicar(); },
   });
   cleanup.push(() => canal.sair());
+  canal.pedirEstado().catch(() => {});
 
   const maxScroll = () => Math.max(1, document.body.scrollHeight - innerHeight);
   const publicar = () => {
@@ -1039,15 +1114,20 @@ async function telaPalco(id) {
     }
     if (t.dataset.i !== undefined) { const ni = Number(t.dataset.i); const dir = Math.sign(ni - st.indice); st.indice = ni; render(dir || 1); }
     if (t.dataset.nav) { const ni = Math.min(lista.length - 1, Math.max(0, st.indice + Number(t.dataset.nav))); if (ni !== st.indice) { st.indice = ni; render(Number(t.dataset.nav)); } }
-    if (t.dataset.t) { st.ajustes[st.indice] = (st.ajustes[st.indice] || 0) + Number(t.dataset.t); render(); }
+    if (t.dataset.t) { const v = (st.ajustes[st.indice] || 0) + Number(t.dataset.t); st.ajustes[st.indice] = (v > 11 || v < -11) ? 0 : v; render(); }
     if (t.id === 'p-rolar') { st.rolando = !st.rolando; t.innerHTML = icon(st.rolando ? 'pause' : 'play'); if (st.rolando) rolar(); }
     if (t.id === 'reger') {
-      if (souRegente()) { st.regente = null; canal.anunciar({ id: auth.user?.id || 'eu', nome: auth.perfil?.nome || 'Músico', regente: false }); }
-      else {
-        st.regente = { id: auth.user?.id || 'eu', nome: auth.perfil?.nome || 'Músico' };
-        st.seguindo = true;
-        canal.anunciar({ ...st.regente, regente: true });
-        toast('Agora os aparelhos da banda seguem você');
+      if (souRegente()) {
+        st.regente = null;
+        canal.anunciar({ id: auth.user?.id || 'eu', nome: auth.perfil?.nome || 'Músico', regente: false }).catch(() => {});
+      } else {
+        if (st.regente && !(await confirmar(`${st.regente.nome} já está regendo. Assumir a regência?`, { ok: 'Assumir' }))) return;
+        try {
+          await canal.anunciar({ id: auth.user?.id || 'eu', nome: auth.perfil?.nome || 'Músico', regente: true });
+          st.regente = { id: auth.user?.id || 'eu', nome: auth.perfil?.nome || 'Músico' };
+          st.seguindo = true;
+          toast('Agora os aparelhos da banda seguem você');
+        } catch (err) { toast(erroMsg(err), 'erro'); }
       }
       atualizarRegencia();
     }
@@ -1061,7 +1141,7 @@ async function telaPalco(id) {
     b.id = 'seguir';
     b.className = 'btn primary seguir';
     b.textContent = 'Seguir regência';
-    b.onclick = () => { st.seguindo = true; b.remove(); atualizarRegencia(); toast('Seguindo a regência'); };
+    b.onclick = () => { st.seguindo = true; b.remove(); atualizarRegencia(); canal.pedirEstado().catch(() => {}); toast('Seguindo a regência'); };
     view.querySelector('.palco').appendChild(b);
   }
 
@@ -1134,17 +1214,26 @@ async function telaConta() {
     </section>
   </article>`;
   $('#entrar')?.addEventListener('click', async () => { try { await store.entrar(); if (modo === 'demo') { toast('Entrou em modo demonstração como administrador'); rotear(); } } catch (e) { toast(erroMsg(e), 'erro'); } });
-  $('#sair')?.addEventListener('click', async () => { await store.sair(); toast('Você saiu'); rotear(); });
+  $('#sair')?.addEventListener('click', async () => {
+    if (!(await confirmar('Sair da conta neste aparelho?', { ok: 'Sair' }))) return;
+    try { await store.sair(); toast('Você saiu'); rotear(); }
+    catch (err) { toast(erroMsg(err), 'erro'); }
+  });
   $$('[data-tema-btn]').forEach((b) => b.addEventListener('click', () => { prefs.set('tema', b.dataset.temaBtn); aplicarTema(b.dataset.temaBtn); }));
   $('#inst').addEventListener('change', (e) => prefs.set('instrumento', e.target.value));
   $('#instalar').addEventListener('click', async () => {
-    if (instalarEvt) { instalarEvt.prompt(); instalarEvt = null; }
+    if (instalarEvt) {
+      const ev = instalarEvt;
+      ev.prompt();
+      try { const { outcome } = await ev.userChoice; if (outcome === 'accepted') instalarEvt = null; }
+      catch { /* ignora */ }
+    }
     else toast('No iPhone: toque em Compartilhar › Adicionar à Tela de Início. No Android: menu ⋮ › Instalar app.');
   });
   $('#limpar').addEventListener('click', async () => {
     if (!(await confirmar('Apagar as cópias offline de missas, cifras e leituras deste aparelho? Nada é apagado da banda.', { ok: 'Apagar cópias' }))) return;
-    Object.keys(localStorage).filter((k) => k.startsWith('sf:off:') || k.startsWith('sf:lit:')).forEach((k) => localStorage.removeItem(k));
-    if ('caches' in window) (await caches.keys()).filter((k) => k.startsWith('sf-dados')).forEach((k) => caches.delete(k));
+    Object.keys(localStorage).filter((k) => k.startsWith('sf:off:') || k.startsWith('sf:lit:') || k.startsWith('sf:tom-local:')).forEach((k) => localStorage.removeItem(k));
+    if ('caches' in window) await Promise.all((await caches.keys()).filter((k) => k.startsWith('sf-dados')).map((k) => caches.delete(k)));
     toast('Cópias apagadas');
   });
 }
@@ -1168,11 +1257,18 @@ async function telaAdmin() {
   view.querySelector('.membros').addEventListener('change', async (e) => {
     const sel = e.target.closest('select[data-id]');
     if (!sel) return;
+    const anterior = sel.closest('li').className;
+    const nome = sel.closest('li').querySelector('b')?.textContent || 'esta pessoa';
+    if (anterior === sel.value) return;
+    if ((sel.value === 'admin' || sel.value === 'pendente') && !(await confirmar(sel.value === 'admin' ? `Promover ${nome} a administrador?` : `Revogar o acesso de edição de ${nome}?`, { ok: 'Confirmar', perigo: sel.value === 'pendente' }))) {
+      sel.value = anterior;
+      return;
+    }
     try {
       await store.definirPapel(sel.dataset.id, sel.value);
       sel.closest('li').className = sel.value;
       toast(sel.value === 'pendente' ? 'Acesso de edição revogado' : 'Acesso atualizado');
-    } catch (err) { toast(erroMsg(err), 'erro'); }
+    } catch (err) { sel.value = anterior; toast(erroMsg(err), 'erro'); }
   });
 }
 
@@ -1231,13 +1327,14 @@ async function iniciar() {
   $('#menu-btn')?.addEventListener('click', dialogoAjustes);
   const atualizarConta = () => {
     const b = $('#conta-dock');
-    b.querySelector('span').textContent = auth.perfil ? (auth.perfil.nome || 'Conta').split(' ')[0] : 'Entrar';
+    b?.querySelector('span') && (b.querySelector('span').textContent = auth.perfil ? (auth.perfil.nome || 'Conta').split(' ')[0] : 'Entrar');
   };
   on('auth', atualizarConta);
-  on('offline', () => $('#offline').hidden = false);
-  addEventListener('online', () => { $('#offline').hidden = true; });
-  addEventListener('offline', () => { $('#offline').hidden = false; });
-  $('#offline').hidden = navigator.onLine;
+  on('offline', (v) => { const el = $('#offline'); if (el) el.hidden = !v; });
+  addEventListener('online', () => { const el = $('#offline'); if (el) el.hidden = true; });
+  addEventListener('offline', () => { const el = $('#offline'); if (el) el.hidden = false; });
+  const elOff = $('#offline');
+  if (elOff) elOff.hidden = navigator.onLine;
 
   try { await store.init(); } catch (e) { console.warn('Login indisponível', e); }
   atualizarConta();
