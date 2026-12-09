@@ -3,9 +3,11 @@
 // • Bibliotecas de CDN (versões fixas) e fontes: cache-first.
 // • Leituras (API de liturgia): rede primeiro, cópia em cache se falhar.
 // • Supabase: não passa pelo cache (o app guarda as cópias dos dados no aparelho).
-// Ao publicar mudanças, aumente VERSAO para os aparelhos baixarem a nova casca.
-
-const VERSAO = 'sf-v1.8.1';
+// • Sub-recursos da casca: devolve a cópia guardada e atualiza em segundo
+//   plano. Por isso o index.html novo pode chegar com um js/app.js antigo:
+//   nunca deixe a inicialização quebrar por um botão que mudou de versão
+//   (use ?. nos botões do topo).
+const VERSAO = 'sf-v1.8.2';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 const DADOS = 'sf-dados-v1';

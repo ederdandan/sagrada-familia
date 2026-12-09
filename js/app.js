@@ -1228,7 +1228,7 @@ async function iniciar() {
   aplicarTema(prefs.get('tema'));
   aplicarFonte();
   aplicarCor(diaLiturgico(isoDate()).cor);
-  $('#menu-btn').addEventListener('click', dialogoAjustes);
+  $('#menu-btn')?.addEventListener('click', dialogoAjustes);
   const atualizarConta = () => {
     const b = $('#conta-dock');
     b.querySelector('span').textContent = auth.perfil ? (auth.perfil.nome || 'Conta').split(' ')[0] : 'Entrar';
