@@ -283,8 +283,19 @@ async function telaMissa(id) {
 
   const art = view.querySelector('.missa');
   art.addEventListener('click', async (e) => {
-    const t = e.target.closest('[data-act],[data-add],[data-aba],[data-del-item]');
+    const t = e.target.closest('[data-act],[data-add],[data-aba],[data-del-item],[data-principal]');
     if (!t) return;
+    if (t.dataset.principal) {
+      const item = m.itens.find((i) => i.id === t.dataset.principal);
+      const oficial = m.itens.filter((i) => i.momento === item?.momento && i.musica).sort((a, b) => a.posicao - b.posicao)[0];
+      if (item && oficial && item.id !== oficial.id) {
+        await store.salvarItem({ ...oficial, posicao: item.posicao });
+        await store.salvarItem({ ...item, posicao: oficial.posicao });
+        toast(`“${item.musica.titulo}” agora é a oficial`);
+        rotear();
+      }
+      return;
+    }
     if (t.dataset.aba) {
       $$('[data-aba]', art).forEach((b) => b.setAttribute('aria-selected', String(b === t)));
       $('#aba-rep').hidden = t.dataset.aba !== 'rep';
@@ -348,12 +359,13 @@ function linhaItem(m, it, ed, indiceNoMomento = 0) {
   const tom = it.tom || s.tom || detectKey(s.conteudo) || '';
   // A primeira música de cada momento é a oficial; as demais são opcionais.
   const selo = indiceNoMomento === 0
-    ? '<span class="selo oficial">Oficial</span>'
-    : '<span class="selo opcional">Opcional</span>';
+    ? '<span class="etiqueta oficial">Oficial</span>'
+    : '<span class="etiqueta opcional">Opcional</span>';
   return `<div class="canto">
     <a href="#/missa/${m.id}/canto/${it.id}"><b>${esc(s.titulo)}</b>${s.autor ? `<small>${esc(s.autor)}</small>` : ''}</a>
     ${selo}
     ${s.youtube_url ? `<a class="ouvir" href="${esc(s.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}
+    ${ed && indiceNoMomento > 0 ? `<button class="icon-btn" data-principal="${it.id}" title="Tornar principal (oficial)">${icon('star')}</button>` : ''}
     <span class="tom" title="Tom da banda">${esc(tom)}${it.capo ? `<small>capo ${it.capo}</small>` : ''}</span>
     ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover ${esc(s.titulo)} da missa">${icon('trash')}</button>` : ''}
   </div>`;
@@ -506,7 +518,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
       ${missa ? `<a class="voltar" href="#/missa/${missa.id}">${icon('left')} ${esc(nomeMomento(item.momento))}</a>` : `<a class="voltar" href="#/acervo">${icon('left')} Acervo</a>`}
       <h1>${esc(musica.titulo)}</h1>
       ${musica.autor ? `<p class="autor">${esc(musica.autor)}</p>` : ''}
-      ${musica.origem ? `<p><span class="selo origem">${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[musica.origem] || musica.origem)}</span></p>` : ''}
+      ${musica.origem ? `<p><span class="etiqueta origem">${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[musica.origem] || musica.origem)}</span></p>` : ''}
       ${(musica.youtube_url || musica.fonte_url) ? `<p class="links-canto">
         ${musica.youtube_url ? `<a class="btn ghost" href="${esc(musica.youtube_url)}" target="_blank" rel="noopener">${icon('play')} Ouvir no YouTube</a>` : ''}
         ${musica.fonte_url ? `<a href="${esc(musica.fonte_url)}" target="_blank" rel="noopener">Fonte da cifra: ${esc(musica.fonte || 'ver fonte')}</a>` : (musica.fonte ? `<span>Fonte da cifra: ${esc(musica.fonte)}</span>` : '')}
@@ -830,6 +842,21 @@ async function telaPalco(id) {
   </article>`;
 
   const area = $('#palco-canto');
+  // Sem rolagem horizontal no palco: a letra da cifra encolhe até caber na
+  // largura da tela (o músico não pode ficar arrastando para o lado tocando).
+  const ajustarPalco = () => {
+    const c = area.querySelector('.palco-cifra');
+    if (!c) return;
+    let fs = prefs.get('fonte') * 1.12;
+    c.style.setProperty('--fs', fs);
+    let tent = 0;
+    while (c.scrollWidth > c.clientWidth + 1 && fs > 0.5 && tent++ < 24) {
+      fs = +(fs - 0.05).toFixed(2);
+      c.style.setProperty('--fs', fs);
+    }
+  };
+  window.addEventListener('resize', ajustarPalco);
+  cleanup.push(() => window.removeEventListener('resize', ajustarPalco));
   const render = (anima = 0) => {
     const it = lista[st.indice];
     const s = it.musica;
@@ -846,8 +873,8 @@ async function telaPalco(id) {
     $('#setlist button[aria-current="true"]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' });
     const g = window.gsap;
     if (anima && g && !reducedMotion()) {
-      g.to(area, { x: -40 * anima, opacity: 0, duration: 0.16, ease: 'power2.in', onComplete: () => { area.innerHTML = html; window.scrollTo(0, 0); g.fromTo(area, { x: 40 * anima, opacity: 0 }, { x: 0, opacity: 1, duration: 0.28, ease: 'power3.out' }); } });
-    } else { area.innerHTML = html; if (anima) window.scrollTo(0, 0); }
+      g.to(area, { x: -40 * anima, opacity: 0, duration: 0.16, ease: 'power2.in', onComplete: () => { area.innerHTML = html; ajustarPalco(); window.scrollTo(0, 0); g.fromTo(area, { x: 40 * anima, opacity: 0 }, { x: 0, opacity: 1, duration: 0.28, ease: 'power3.out' }); } });
+    } else { area.innerHTML = html; ajustarPalco(); if (anima) window.scrollTo(0, 0); }
   };
   render();
 
