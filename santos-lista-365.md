@@ -119,9 +119,9 @@ Fonte: API de liturgia https://liturgia.up.railway.app/v2/ varrida para todos os
 | abril | 2 | publicado (sf-v1.9.20) |
 | maio | 4 | 3 publicados (sf-v1.9.20); Mãe da Igreja (25/05) é festa móvel — imagem gerada, fora do mapa fixo |
 | junho | 6 | 5 publicados (sf-v1.9.20); Imaculado Coração de Maria (13/06) é festa móvel — imagem gerada, fora do mapa fixo |
-| julho | 11 | pendente |
-| agosto | 14 | pendente |
-| setembro | 8 | pendente |
+| julho | 11 | publicado (sf-v1.9.21) |
+| agosto | 14 | publicado (sf-v1.9.21); 29/08 reutiliza joao-batista da solenidade |
+| setembro | 8 | publicado (sf-v1.9.21) |
 | outubro | 9 | pendente |
 | novembro | 9 | pendente |
 | dezembro | 8 | 6 prontos; faltam 13/12 Santa Luzia e 27/12 São João Apóstolo |
