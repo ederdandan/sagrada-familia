@@ -229,16 +229,21 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
   border: 10px solid #6b4423; opacity: .9;
 }
 .hero-celeb { font-family: var(--f-read); font-style: italic; font-size: 1.35rem; color: var(--lit); margin: 0 0 2px; }
-/* Hero com santo/solenidade (mockup v6): imagem grande e redonda no
-   lugar da rosácea, sozinha, sem selo/logo por cima. O nome fica logo
-   abaixo, com um espaço pequeno e claro (14px) — sem encostar e sem
-   cortar. As cores são as de antes: .hero-celeb roxo itálico, .lema
-   marrom sem itálico (nenhuma cor nova aqui). */
+/* Hero com santo/solenidade (mockup v6, espaçamento do mockup v8):
+   imagem grande e redonda no lugar da rosácea, sozinha, sem
+   selo/logo por cima. Medido no v8 (900px de largura): a borda da
+   imagem termina em y=678 e o nome começa em y=703 — vão de 24px,
+   com o círculo de ~640px, ou seja, ~3,75% do diâmetro. O clamp
+   abaixo reproduz essa proporção em qualquer largura de tela
+   (no celular fica ~12px, no desktop ~16px) — nome bem perto da
+   imagem, sem encostar e sem cortar. As cores são as de antes:
+   .hero-celeb roxo itálico, .lema marrom sem itálico (nenhuma cor
+   nova aqui). */
 .hero-santo-img { box-sizing: border-box; width: min(84vw, 430px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 10px solid #6b4423; }
 .hero-santo-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 [data-tema="pergaminho"] .hero-santo-img { filter: drop-shadow(0 22px 34px rgba(80, 45, 15, .22)); }
 [data-tema="presbiterio"] .hero-santo-img { filter: drop-shadow(0 0 60px color-mix(in srgb, var(--lit) 35%, transparent)); }
-.hero-santo .hero-celeb { margin-top: 14px; }
+.hero-santo .hero-celeb { margin-top: clamp(11px, 3.2vw, 16px); }
 .selo {
   position: absolute; left: 50%; bottom: -46px; transform: translateX(-50%);
   width: 104px; height: 104px; border-radius: 50%;

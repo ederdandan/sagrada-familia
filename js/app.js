@@ -140,7 +140,8 @@ async function telaInicio() {
   // Layout aprovado (mockup v6): com santo/solenidade, a imagem grande
   // e redonda substitui a rosácea, sozinha, sem selo/logo por cima; o
   // nome da celebração fica logo abaixo dela, com um espaço pequeno e
-  // claro (14px, .hero-santo .hero-celeb) — sem encostar e sem cortar.
+  // claro (clamp no CSS, proporção do mockup v8) — sem encostar e sem
+  // cortar.
   // Sem santo/solenidade, tudo como antes: rosácea + selo do logo.
   const NOMES_TEMPO = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Páscoa', comum: 'Tempo Comum' };
   const diaPrev = new URLSearchParams(location.search).get('dia');
