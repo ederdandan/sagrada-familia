@@ -260,6 +260,9 @@ create policy "push_subscriptions_select_proprio" on public.push_subscriptions
 drop policy if exists "push_subscriptions_delete_proprio" on public.push_subscriptions;
 create policy "push_subscriptions_delete_proprio" on public.push_subscriptions
   for delete to authenticated using (auth.uid() = user_id);
+drop policy if exists "push_subscriptions_update_proprio" on public.push_subscriptions;
+create policy "push_subscriptions_update_proprio" on public.push_subscriptions
+  for update to authenticated using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
 -- Configuração interna (ex.: par de chaves VAPID). RLS ligado SEM políticas:
 -- só a service_role (Edge Function) lê e escreve.
