@@ -6,8 +6,8 @@
 // tudo fica salvo só neste aparelho e o login é simulado.
 
 export const CONFIG = {
-  supabaseUrl: 'https://SEU-PROJETO.supabase.co',
-  supabaseAnonKey: 'SUA-CHAVE-ANON-PUBLICA',
+  supabaseUrl: 'https://dserlvoczufaiiapixst.supabase.co',
+  supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRzZXJsdm9jenVmYWlpYXBpeHN0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4MjU0MTUsImV4cCI6MjExMjQwMTQxNX0.ZSDA-yE-LpEraQjwNgvWY5FWXSpQHlKxYz54lqdVFdE',
 
   // Mesma fonte de leituras usada em ederdandan.github.io/liturgia-do-dia
   liturgiaApi: 'https://liturgia.up.railway.app/v2/',
