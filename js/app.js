@@ -141,7 +141,8 @@ async function telaInicio() {
   // e redonda substitui a rosácea, sozinha, sem selo/logo por cima; o
   // nome da celebração fica logo abaixo dela, com um espaço pequeno e
   // claro (clamp no CSS, proporção do mockup v8) — sem encostar e sem
-  // cortar.
+  // cortar. Entre a imagem e o nome vai o selo "SANTO DO DIA" /
+  // "SOLENIDADE DO DIA" (mockup v9), pílula dourada.
   // Sem santo/solenidade, tudo como antes: rosácea + selo do logo.
   const NOMES_TEMPO = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Páscoa', comum: 'Tempo Comum' };
   const diaPrev = new URLSearchParams(location.search).get('dia');
@@ -155,6 +156,10 @@ async function telaInicio() {
       ? { src: `assets/santos/web/${santoHero.slug}.jpg`, nome: santoHero.nome }
       : null;
   const heroCeleb = heroImg ? `${heroImg.nome} · ${NOMES_TEMPO[litHero.tempo] || ''}`.replace(/ · $/, '') : '';
+  // Selo "SANTO DO DIA" / "SOLENIDADE DO DIA" (mockup v9): pílula
+  // dourada entre a imagem redonda e o nome da celebração. Só existe
+  // quando há santo/solenidade no hero.
+  const heroSelo = soleneHero ? 'SOLENIDADE DO DIA' : santoHero ? 'SANTO DO DIA' : '';
   const heroTop = heroImg ? `
     <div class="hero-santo-img"><img class="hero-santo-foto" src="${esc(heroImg.src)}" alt="${esc(heroImg.nome)}"></div>` : `
     <div class="rosa-wrap" data-cor="${lit.cor}">
@@ -167,6 +172,7 @@ async function telaInicio() {
   <section class="hero${heroImg ? ' hero-santo' : ''}">
     ${heroTop}
     <div class="hero-txt">
+      ${heroSelo ? `<p class="hero-selo-dia">${esc(heroSelo)}</p>` : ''}
       ${heroCeleb ? `<p class="hero-celeb">${esc(heroCeleb)}</p>` : ''}
       <p class="assina">Ministério de Música</p>
       <h1 class="marca">Sagrada Família</h1>
@@ -224,6 +230,7 @@ async function telaInicio() {
       hero.classList.remove('hero-santo');
       hero.querySelector('.hero-santo-img').outerHTML = `<div class="rosa-wrap" data-cor="${lit.cor}"><canvas id="rosa" aria-hidden="true"></canvas><div class="selo" aria-hidden="true"><span class="emblema"></span></div></div>`;
       view.querySelector('.hero-celeb')?.remove();
+      view.querySelector('.hero-selo-dia')?.remove();
       const c2 = $('#rosa');
       if (c2) {
         montarRosacea(c2, { cor: litAtual, tema: prefs.get('tema') }).then((r) => {
