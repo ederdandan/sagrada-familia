@@ -1,0 +1,221 @@
+{
+  "data": "2029-12-30",
+  "titulo": "Sagrada Família de Jesus, Maria e José",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Eclo 3,3-7.14-17a · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: Cl 3,12-21 · Evangelho: Lc 2,22-40 (Apresentação no Templo)",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Eclo 3,3-7.14-17a",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "texto": "Deus honra o pai nos filhos e confirma, sobre eles, a autoridade da mãe. 4Quem honra o seu pai, alcança o perdão dos pecados; evita cometê-los e será ouvido na oração quotidiana. 5Quem respeita a sua mãe é como alguém que ajunta tesouros. 6Quem honra o seu pai, terá alegria com seus próprios filhos; e, no dia em que orar, será atendido. 7Quem respeita o seu pai, terá vida longa, e quem obedece ao pai é o consolo da sua mãe. 14Meu filho, ampara o teu pai na velhice e não lhe causes desgosto enquanto ele vive. 15Mesmo que ele esteja perdendo a lucidez, procura ser compreensivo para com ele; não o humilhes, em nenhum dos dias de sua vida: a caridade feita ao teu pai não será esquecida, 16mas servirá para reparar os teus pecados 17ae, na justiça, será para tua edificação."
+    },
+    "salmo": {
+      "referencia": "Sl 127(128)",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "texto": "— Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\n— A tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\n— Será assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida."
+    },
+    "segunda_leitura": {
+      "referencia": "Cl 3,12-21",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "texto": "Irmãos: 12Vós sois amados por Deus, sois os seus santos eleitos. Por isso, revesti-vos de sincera misericórdia, bondade, humildade, mansidão e paciência, 13suportando-vos uns aos outros e perdoando-vos mutuamente, se um tiver queixa contra o outro. Como o Senhor vos perdoou, assim perdoai vós também. 14Mas, sobretudo, amai-vos uns aos outros, pois o amor é o vínculo da perfeição. 15Que a paz de Cristo reine em vossos corações, à qual fostes chamados como membros de um só corpo. E sede agradecidos. 16Que a palavra de Cristo, com toda a sua riqueza, habite em vós. Ensinai e admoestai-vos uns aos outros com toda a sabedoria. Do fundo dos vossos corações, cantai a Deus salmos, hinos e cânticos espirituais, em ação de graças. 17Tudo o que fizerdes, em palavras ou obras, seja feito em nome do Senhor Jesus Cristo. Por meio dele dai graças a Deus, o Pai. 18Esposas, sede solícitas para com vossos maridos, como convém, no Senhor. 19Maridos, amai vossas esposas e não sejais grosseiros com elas. 20Filhos, obedecei em tudo aos vossos pais, pois isso é bom e correto no Senhor. 21Pais, não intimideis os vossos filhos, para que eles não desanimem."
+    },
+    "evangelho": {
+      "referencia": "Lc 2, 22-40 (mais longo)",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+      "texto": "22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor. 23Conforme está escrito na lei do Senhor: “Todo primogênito do sexo masculino deve ser consagrado ao Senhor”.\n24Foram também oferecer o sacrifício — um par de rolas ou dois pombinhos — como está ordenado na Lei do Senhor. 25Em Jerusalém, havia um homem chamado Simeão, o qual era justo e piedoso, e esperava a consolação do povo de Israel. O Espírito Santo estava com ele 26e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor.\n27Movido pelo Espírito, Simeão veio ao Templo. Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, 28Simeão tomou o menino nos braços e bendisse a Deus: 29“Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; 30porque meus olhos viram a tua salvação, 31que preparaste diante de todos os povos: 32luz para iluminar as nações e glória do teu povo Israel”.\n33O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele. 34Simeão os abençoou e disse a Maria, a mãe de Jesus: “Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição. 35Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma”.\n36Havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido. 37Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações. 38Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém.\n39Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade. 40O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Família, Vive Tua Missão (Sagrada Família de Nazaré)",
+      "autor": "Dom Pedro Brito Guimarães",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=cacLzOPMssk",
+      "conteudo": "Tom: G\nIntro: C  D7  G  G7  C  D7  G\n\nG              D7\nSagrada Família de Nazaré,\nC         D7     G\nMaria, Jesus e José,\n              D7\nModelo perfeito de doação,\nC         D7     G  G7\nAjude as famílias em sua missão.\n\nG7             C          D7     G\n1. A minha missão é gerar nova vida,\nEm         Am      D7          G\nViver o perdão e amar sem medida,\nG7             C        D7      G\nPartilhar a vida e repartir o pão:\nEm         Am        D7     G\nUm par de alianças num só coração.\n\nG7             C          D7    G\n2. Do ventre materno por amor nasci,\nEm     Am         D7     G\nNos braços paternos andei e cresci,\nG7             C         D7        G\nNo beijo e abraço e no aperto de mão,\nEm         Am          D7     G\nRevivo a origem da minha missão.\n\nG7           C         D7       G\n3. Família é festa, comunhão e amor,\nEm      Am        D7      G\nImagem humana de Deus criador,\nG7             C          D7     G\nRecriando a vida e vivendo a paixão,\nEm          Am        D7      G\nUnidos pra sempre na mesma missão.\n\nG7             C       D7     G\n4. Há vidas morrendo antes de nascer!\nEm         Am        D7     G\nMulheres e homens precisam saber\nG7             C         D7        G\nBrincar de criança, de jovem e velho,\nEm     Am    D7               G\nServindo a vida, à luz do Evangelho.\n\nG7             C       D7     G\n5. Família é fonte da fraternidade,\nEm     Am       D7         G\nÉ porta aberta ao amor de verdade,\nG7             C         D7      G\nNo berço da vida se aprende a lição:\nEm          Am        D7      G\nAmores de todos na mesma missão.\n\nG7              C        D7      G\n6. Ao pai que a vida por amor me deu,\nEm           Am      D7       G\nÀ mãe que em dores já me concebeu,\nG7               C     D7       G\nAo filho que trago no meu coração,\nEm        Am       D7      G\nOferto contente a minha oração!",
+      "fonte": "Arquidiocese de Goiânia — Cifras do Folheto Comunhão e Participação (Sagrada Família, Ano B)",
+      "fonte_url": "https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/27-dez-2020-sagrada-familia-02132310.pdf"
+    },
+    {
+      "autor": "Marcelo Leite e Ana Cláudia Santos (intérprete: Bruna Marques)",
+      "conteudo": "Tom: E\n\nE                 B/D#\nOlhando a família de Nazaré\n    C#m7               G#m7\nTão grande exemplo de amor\n    A7M           E/G#\nNão há como não sonhar em ser\nD7M           B7(4/9)\nComo Maria e José\n\nE                 B/D#\nOlhando a família de Nazaré\n    C#m7               G#m7\nTão grande exemplo de amor\n    A7M           E/G#\nNão há como não sonhar em ser\nD7M           B7(4/9)\nComo Maria e José\n\n    E            B/D#\nBem-aventurada Maria gerou\n   C#m7               G#m7\nNo ventre Jesus nosso salvador\n   A7M                     E/G#\nSempre tão zelosa, exemplo de mulher\n  F#m7               B7(4/9)\nRainha do Céu, nossa mãe\n\n  E                   B/D#\nJosé, homem forte, trabalhador\n  C#m7              G#m7\nCuidou de Maria, educou Jesus\n  A7M                     E/G#\nFiel ao que o anjo lhe revelou\n      D7M                B7(4/9)\nFez segundo a vontade de Deus\n\n   E                 B/D#\nOlhando a família de Nazaré\n    C#m7               G#m7\nTão grande exemplo de amor\n    A7M           E/G#\nNão há como não sonhar em ser\n  F#m7              B7(4/9)\nComo Maria e José\n\n   E                 B/D#\nOlhando a família de Nazaré\n    C#m7               G#m7\nTão grande exemplo de amor\n    A7M           E/G#\nNão há como não sonhar em ser\n  F#m7              B7(4/9)\nComo Maria e José\n\n      F#m7          G#m7\nSer família, ser de Deus\n  C#m7   B/D#    A7M\nJesus, Maria e José\n        A7M\nNossa família\n     E/G#\nVossa é\n     D7M  B7(4/9)\nVossa é",
+      "fonte": "Cifra Club — Família de Nazaré, Bruna Marques",
+      "fonte_url": "https://www.cifraclub.com.br/bruna-marques/familia-de-nazare/",
+      "momento": "entrada",
+      "titulo": "Família de Nazaré",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=KLs1YKiktXM"
+    },
+    {
+      "autor": "Rodrigo Ferreira e Daniel Stavarengo (Banda Louvor e Glória)",
+      "conteudo": "Tom: D\n\n[Intro] D  A/G  G  Em7  A4  A\n\n    D9                                        A   G           Em\nDos presentes que o Senhor já te deu, tua família é, um dos mais\n               G                A                  F#m7\nImportantes tesouros, plano do amor de Deus, e por mais que difícil\n                    Bm7  A  G       Em7               C\nEstiver, nem penses em desistir, não abandones, a tua família precisa de\nA/C# ( A4 A )\nTi\n\nEm7           G           A4   A Em7                  G\nCrê na força do amor, que tudo pode mudar,   ama tua família, o amor\n   A4             Em7                G                 A4    A Em7\nVencerá,          como foi feliz, a santa família de Nazaré,    a tua\n         G              A F#\nTambém será se tiveres fé\n\nF#             Bm7        G      D/A  F#/A#                 Bm7\nJesus, Maria e José, minha família vossa é! Jesus, Maria e José, minha\n  G       A   F#\nFamília vossa é!\n\n  G             F#      Bm7     A           G      D/A          A\nAbençoai a minha casa, cuidai bem dela pra mim, vou amar minha família\n    D9   A   G   ( D/F# )     G            F#       Bm7     A     E\nAté o fim                Abençoai a minha casa, cuidai bem dela pra mim\n   D/A     A       D\nVou amar minha família até o fim\n\n[Solo] G  F#  Bm7  A  G  D/A  A  D\n\nEm7           G           A4   A Em7      G\nCrê na força do amor, que tudo pode mudar,   ama tua família, o amor\n   A4 A/C#     D   Em7             G           A4    A Em7\nVencerá,          como foi feliz, a santa família de Nazaré,    a tua\n    G         A\nTambém será se tiveres fé\n\n[Refrão 2x]\nF#         Bm7        G      D/A  F#/A#        Bm7\nJesus, Maria e José, minha família vossa é! Jesus, Maria e José, minha\n  G       A\nFamília vossa é!\n\n  G         F#      Bm7     A   G      D/A    A\nAbençoai a minha casa, cuidai bem dela pra mim, vou amar minha família\n    D9   A   G   ( D/F# )     G        F#       Bm7     A  G\nAté o fim                Abençoai a minha casa, cuidai bem dela pra mim\n   D/A     A       C9   D\nVou amar minha família até o fim",
+      "fonte": "Cifra Club — Sagrada Família, Banda Louvor e Glória",
+      "fonte_url": "https://www.cifraclub.com.br/banda-louvor-gloria/sagrada-familia/",
+      "momento": "entrada",
+      "titulo": "Sagrada Família",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=U8DLKOtzpAQ"
+    },
+    {
+      "autor": "Carlos Tocco e Thiago Tomé (Ministério Amor e Adoração)",
+      "conteudo": "Tom: A\nIntro: D9  C#m7  Bm7\n\n[Primeira Parte]\nA9             E/G#          F#m7\nPão e vinho Te apresentamos nesse altar\n     C#m7        D9            C#m7\nComo sinal que Tu recolhes nossa oferta\n          Bm7      Bm7/A   E\nTudo o que somos deixamos aqui\n\nA9             E/G#          F#m7\nPão e vinho Te apresentamos nesse altar\n     C#m7        D9            C#m7\nComo sinal que Tu recolhes nossa oferta\n          Bm7                  E\nTudo o que somos deixamos aqui\n\n[Refrão]\nA/C#       D9          A/C#\nÉ um milagre que se dá\n          D9       F°       F#m7\nO pão e o vinho em corpo e sangue\n        Bm         E\nVão se transformar\nA/C#        D9           A/C#\nNão há limites para o amor\n          D9                 F#m7\nVem transformar também minha vida\n      Bm7    E                  A4  A9\nOh Senhor, é Teu esse milagre de amor\n\n[Segunda Parte]\nD9             A             Bm7\nPão e vinho Te apresentamos nesse altar\n     F#m7        G9            F#m7\nComo sinal que Tu recolhes nossa oferta\n          Em7                  A\nTudo o que somos deixamos aqui\n\nD9             A             Bm7\nPão e vinho Te apresentamos nesse altar\n     F#m7        G9            F#m7\nComo sinal que Tu recolhes nossa oferta\n          Em7                  A\nTudo o que somos deixamos aqui\n\n[Refrão]\nD/F#       G9          F#m7\nÉ um milagre que se dá\n          G9                 Bm7\nO pão e o vinho em corpo e sangue\n        Em7       A\nVão se transformar\nD/F#        G9           F#m7\nNão há limites para o amor\n          G9                 Bm7\nVem transformar também minha vida\n      Em7    A                  D9  Bm7  Em7\nOh Senhor, é Teu esse milagre de amor\n\n[Final]\nA                         D9  Bm7  Em7\nÉ Teu esse milagre de amor\nA                         D9\nÉ Teu esse milagre de amor",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/08/pao-e-vinho-ministerio-amor-e-adoracao.html",
+      "momento": "oferendas",
+      "titulo": "Pão e Vinho",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=m_piMLNVbVE"
+    },
+    {
+      "autor": "D. Carlos Alberto Navarro (Clamor Celeste)",
+      "conteudo": "Tom: F\n\n[Primeira Parte]\n          F       Ab°     Gm7\nEm procissão vão o pão e o vinho\n       C7(9)               F\nAcompanhados de nossa devoção\n           F7      F7(13-)      Bb\nPois simbolizam aquilo que ofertamos\n       F        C7        F\nNossa vida e o nosso coração\n\n[Refrão]\n         F   D7          Bb   Gm\nAo celebrar    nossa páscoa\n               C7       F/F7\nE ao vos trazer nossa oferta\n          Bbm             F   C/E   Dm\nFazei de nós, ó Deus de amor\n      Gm7       C7    F\nImitadores do redentor!\n\n[Segunda Parte]\n          F             Ab°   Gm7\nA nossa igreja, que é mãe deseja\n             C7(9)                F\nQue a consciência do gesto de ofertar\n        F7      F7(13-)       Bb\nSe atualize durante toda a vida\n          F        C7             F\nComo o Cristo se imola sobre o altar\n\n[Terceira Parte]\n        F      Ab°   Gm7\nEucaristia é sacrifício, aquele\n  C7(9)                 F\nMesmo que Cristo ofereceu\n             F7                Bb\nO mundo e o homem serão reconduzidos\n        F       C7           F\nPara a nova aliança com seu Deus\n\n[Quarta Parte]\n           F       Ab°    Gm7\nO pão e o vinho serão em breve\n             C7(9)                F\nO corpo e o sangue de Cristo salvador\n        F7        F7(13-)   Bb\nTal alimento nos une num só corpo\n          F         C7              F\nPara a glória de Deus e o seu louvor!",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/04/em-procissao-vao-o-pao-e-o-vinho.html",
+      "momento": "oferendas",
+      "titulo": "Em Procissão Vão o Pão e o Vinho",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=T3ahHMn77NI"
+    },
+    {
+      "autor": "Pe. José Cândido da Silva",
+      "conteudo": "Tom: E\n\n[Estrofe 1]\nE             G#   C#m     F#m       B          E\nBendito seja Deus Pai, do universo criador\nB7    E              G#   C#m     F#m       B7        E   E7\nPelo pão que nós recebemos, foi de graça e com amor\nA   B7          G#m   C#m    F#m       B7        E\nO homem que trabalha faz a terra produzir\nA       B7          E       C#m       F#m       B7        E\nO trabalho multiplica os dons que nós vamos repartir\n\n[Estrofe 2]\nE             G#   C#m     F#m       B          E\nBendito seja Deus Pai, do universo criador\nB7    E              G#   C#m     F#m       B7        E   E7\nPelo vinho que nós recebemos, foi de graça e com amor\nA   B7          G#m   C#m    F#m       B7        E\nO homem que trabalha faz a terra produzir\nA       B7          E       C#m       F#m       B7        E\nO trabalho multiplica os dons que nós vamos repartir\n\n[Estrofe 3]\nE             G#   C#m     F#m       B          E\nE nós participamos da construção do mundo novo\nB7    E              G#   C#m     F#m       B7        E   E7\nCom Deus que jamais despreza nossa imensa pequenez\nA   B7          G#m   C#m    F#m       B7        E\nO homem que trabalha faz a terra produzir\nA       B7          E       C#m       F#m       B7        E\nO trabalho multiplica os dons que nós vamos repartir",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/09/bendito-sejas-deus-pai-catolicas.html",
+      "momento": "oferendas",
+      "titulo": "Bendito Seja Deus Pai",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=QPXjXRkyW6Y"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Quando Teu Pai Revelou o Segredo a Maria",
+      "autor": "Letra: Dom Carlos Alberto Navarro; Música: Waldeci Farias",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=VOrdCFstIN0",
+      "conteudo": "Tom: G\nIntro: G  Em  Am  D\n\nG                                    B7\n1. Quando Teu Pai revelou o segredo a Maria,\nC                                  G\nQue, pela força do Espírito, conceberia,\nAm               D7                  G     D/F#  Em\nA ti Jesus, ela não hesitou logo em responder:\nA7                                 D7\nFaça-se em mim, pobre serva o que a Deus aprouver!\n\nG                                      B7\nHoje imitando a Maria que é imagem da Igreja,\nC                                      G\nNossa família outra vez te recebe e deseja,\nAm                  D7\nCheia de fé, de esperança e de amor,\nG      D/F#  Em         A7         D7         G\nDizer sim a Deus. Eis aqui os teus servos, Senhor!\n\nRefrão:\nEm      B7              C         G\nQue a graça de Deus, cresça em nós sem cessar!\nC       B7             Em     D7        G\nE de ti nosso Pai, venha o Espírito Santo de amor,\nEm       D7            G\nPra gerar e formar Cristo em nós.\n\nG                                  B7\n2. Por um decreto do Pai ela foi escolhida,\nC                                        G\nPara gerar-te, ó Senhor que és origem da vida,\nAm                D7                  G     D/F#  Em\nCheia do Espírito Santo no corpo e no coração,\nA7                       D7\nFoi quem melhor cooperou com a tua missão.\n\nG                                B7\nNa comunhão recebemos o Espírito Santo,\nC                                   G\nE vem contigo Jesus o teu Pai sacrossanto,\nAm             D7                 G     D/F#  Em\nVamos agora ajudar-te no plano da salvação:\nA7          D7         G\nEis aqui os teus servos, Senhor!\n\nRefrão:\nEm      B7              C         G\nQue a graça de Deus, cresça em nós sem cessar!\nC       B7             Em     D7        G\nE de ti nosso Pai, venha o Espírito Santo de amor,\nEm       D7            G\nPra gerar e formar Cristo em nós.\n\nG                                    B7\n3. No coração de Maria, no olhar doce e terno,\nC                                 G\nSempre tiveste na vida um apoio materno,\nAm             D7                 G     D/F#  Em\nDesde Belém, Nazaré, só viveu para te servir,\nA7                                   D7\nQuando morrias na cruz tua mãe estava ali.\n\nG                                B7\nMãe amorosa da Igreja quer ser nosso auxílio,\nC                                       G\nReproduzir no cristão as feições de teu Filho,\nAm             D7                  G     D/F#  Em\nComo ela fez em Caná, nos convida a te obedecer:\nA7          D7         G\nEis aqui os teus servos, Senhor!\n\nRefrão:\nEm      B7              C         G\nQue a graça de Deus, cresça em nós sem cessar!\nC       B7             Em     D7        G\nE de ti nosso Pai, venha o Espírito Santo de amor,\nEm       D7            G\nPra gerar e formar Cristo em nós.",
+      "fonte": "Cifra Club — Quando Teu Pai Revelou (Músicas Católicas)",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/quando-teu-pai-revelou/"
+    },
+    {
+      "autor": "Marcus Vinícius Lima",
+      "conteudo": "Tom: D\n\n[Estrofe 1]\nD          Gm       D\nAntes de mim, Ele era\n          Gm     D\nDepois me precederá\n  F#m        Bm          F#m           Bm\nJoão dá testemunho que o Verbo se encarnou\n      G   Bm    A\nE habitou entre nós\n\n[Estrofe 2]\nGm    D\nEle não era o Cristo\n             Gm        D\nNem se proclamou um profeta\n        F#m      Bm\nMas sua voz no deserto\n   F#m      Bm    G  D    A\nPrepara o caminho do Senhor!\n\n[Refrão]\nG        D        A\nEis o Cordeiro de Deus\n    Bb°              Bm\nQue tira o pecado do mundo!\nG               Bb°\nCom seu corpo e sangue\nF#7       Bm  A  G\nVem alimentar a nós\n  A      D\nE nos salvar\n\n[Estrofe 3]\nGm     D            Gm      D\nO Espírito Santo desceu sobre Jesus\n       F#m       Bm\nPermaneceu sobre Ele\n     F#m       Bm\nJoão viu e atestou\n        G   Bm       A\nQue Ele é o Filho de Deus!\n     Gm         D\nÉ preciso que o Cristo\n         Gm     D\nCresça e eu diminua\n  F#m      Bm       F#m         Bm\nJoão nos ensina tão grande humildade\nG        D      A\nTudo nos vem do céu!\n\n[Refrão]\nG        D        A\nEis o Cordeiro de Deus\n    Bb°              Bm\nQue tira o pecado do mundo!\nG               Bb°\nCom seu corpo e sangue\nF#7       Bm  A  G\nVem alimentar a nós\n  A      D\nE nos salvar\n\n[Refrão]\nG        D        A\nEis o Cordeiro de Deus\n    Bb°              Bm\nQue tira o pecado do mundo!\nG               Bb°\nCom seu corpo e sangue\nF#7       Bm  A  G\nVem alimentar a nós\n  A      D\nE nos salvar\n\n[Estrofe 4]\nA      D\nE nos salvar",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/621-eis-o-cordeiro-de-deus",
+      "momento": "comunhao",
+      "titulo": "Eis o Cordeiro de Deus",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=yFLb-WgR3yg"
+    },
+    {
+      "autor": "Frei Wanderson Luiz Freitas, O. Carm.",
+      "conteudo": "Tom: G\n\n[Refrão]\n      G          D/F#     Em          C\nQuem come a minha carne e bebe o meu sangue\n     Am      Em        C        G\nPermanece em mim e eu permaneço Nele\n\n[Estrofe 1]\n           G          D/F#              Em  G\n1. Feliz o homem sem pecado em seu caminho\n      C                             D\nQue na lei do Senhor Deus vai progredindo\n          G         D/F#          Em     G\nFeliz o homem que observa seus preceitos\n      C                      D\nE de todo coração procura a Deus\n\n[Estrofe 2]\n         G         D/F#            Em     G\n2. Conservai no coração vossas palavras\n   C                              D\nA fim de que eu não peque contra vós\n     G            D/F#           Em    G\nLembrai-vos da promessa ao vosso servo\n       C                        D\nPela qual me cumulastes de esperança!\n\n[Estrofe 3]\n             G          D/F#          Em    G\n3. O que me anima na aflição é a certeza\n        C                         D\nVossa palavra me dá a vida, ó Senhor\n   G           D/F#       Em  G\nA lei de vossa boca, para mim\n       C                            D\nVale mais do que milhões em ouro e prata\n\n[Estrofe 4]\n           G           D/F#       Em     G\n4. Como é doce ao paladar vossa palavra\n           C                          D\nMuito mais doce do que o mel na minha boca\n         G           D/F#             Em     G\nVossa palavra é uma luz para os meus passos\n        C                        D\nÉ uma lâmpada luzente em meu caminho",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/quem-come-a-minha-carne-e-bebe-o-meu-sangue/",
+      "momento": "comunhao",
+      "titulo": "Quem Come a Minha Carne e Bebe o Meu Sangue",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=GRNUS1sxfeA"
+    },
+    {
+      "autor": "Pe. Zezinho",
+      "conteudo": "Tom: D\n\nD              G\nAgora, meu Senhor,\n     A7          D\nJá posso descansar,\n     G           D\nJá posso descansar.\n     D         G\nEu vi o teu amor\n     A7         D\nNa aurora despontar,\n     G          D\nNa aurora despontar.\n\n     D\nCumpriu-se a esperança\n         F#m        Bm\nQue meu povo alimentou.\n     A7\nMeus olhos contemplaram\n                    D\nTua luz que enfim brilhou.\n     A7\nE os povos sentirão\n                    D\nQue a história já mudou.\n     A7\nE os povos sentirão\n                    D\nQue a história já mudou.\n\n     D\nMeu povo alimentava\n         F#m        Bm\nUm sonho feito de oração\n     A7\nQue um dia nos darias\n                    D\nTeu ungido e nosso irmão\n     A7                          D\nPresente já se faz tua libertação.\n     A7                          D\nPresente já se faz tua libertação.",
+      "fonte": "O Canto na Missa — Blog do Jura (folhetosdecanto.com)",
+      "fonte_url": "https://www.folhetosdecanto.com/2019/12/cantico-de-simeao.html",
+      "momento": "pos-comunhao",
+      "titulo": "Cântico de Simeão",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=4HBFgi3lL9w"
+    },
+    {
+      "autor": "Pe. José Freitas Campos",
+      "conteudo": "Tom: G\n\n[Refrão]\nG                 Am\nMuito obrigado, Senhor\nD7                  G\nPelos bens da criação\nC          C#dim     G\nVimos com amor ofertar\nEm          Am    D7         G   G7\nOs dons partilhar, doar ao irmão\nC          C#dim     G\nVimos com amor ofertar\nEm          Am    D7         G   D7\nOs dons partilhar, doar ao irmão\n\n1.\nG                  Am\nSenhor, aqui ofertamos\nD7                  G\nVidas sofridas que temos\nC                   G\nFadiga, tempo e trabalho\nD7                 G   G7\nGraças de ti recebemos\nC                   G\nFadiga, tempo e trabalho\nD7                 G   D7\nGraças de ti recebemos\n\n2.\nG                  Am\nSenhor, aqui ofertamos\nD7                 G\nVinho unido ao pão\nC                  G\nSemente de esperança\nD7                 G   G7\nFruto de paz neste chão\nC                  G\nSemente de esperança\nD7                 G   G7\nFruto de paz neste chão\n\n3.\nG                  Am\nSenhor, aqui ofertamos\nD7                 G\nNosso clamor de justiça\nC                  G\nQueremos ser solidários\nD7                 G   G7\nLivres de toda cobiça\nC                  G\nQueremos ser solidários\nD7                 G   G7\nLivres de toda cobiça",
+      "fonte": "Universo Litúrgico — Muito Obrigado, Senhor (Coral Palestrina)",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/muito-obrigado-senhor-coral-palestrina.html",
+      "momento": "pos-comunhao",
+      "titulo": "Muito Obrigado, Senhor",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=Pkusy8f4cEg"
+    },
+    {
+      "autor": "Tradicional (Músicas Católicas)",
+      "conteudo": "Tom: Em\n\n[Intro] Em\n\nEm                      Am           Em\nGraças e louvores sejam dadas a todo momento\n   Am           B7          Em\nAo santíssimo e diviníssimo sacramento\nEm                      Am           Em\nGraças e louvores sejam dadas a todo momento\n   Am           B7          Em\nAo santíssimo e diviníssimo sacramento\nEm                      Am           Em\nGraças e louvores sejam dadas a todo momento\n   Am           B7          Em\nAo santíssimo e diviníssimo sacramento\n\nE7    Am            D\nAlma de Cristo, santificai-me\n          G          Em\nCorpo de Cristo, salvai-me\n           Am           B7\nSangue de Cristo, inebriai-me\n         Em               E7\nÁgua do lado de Cristo lavai-me\n          Am             D\nPaixão de Cristo, confortai-me\n        G        Em\nOh bom Jesus, ouvi-me\nAm               B7            Em\nDentro de vossas chagas, escondei-me\nE7       Am                      D\nNão permitai que eu me separe de vós\n                G          Em\nDo espírito maligno, defendei-me\n Am               B7      Em\nNa hora da minha morte, chamai-me\nE7  Am              D\nE mandai-me ir para vós\n      G                Em\nPara que com os vossos santos\n  Am               B7                       Em\nVos louve por todos os séculos dos séculos, amém",
+      "fonte": "Cifra Club — Graças e Louvores (Músicas Católicas)",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/gracas-e-louvores/",
+      "momento": "pos-comunhao",
+      "titulo": "Graças e Louvores",
+      "tom": "Em",
+      "youtube": ""
+    },
+    {
+      "momento": "final",
+      "titulo": "Oração pela Família",
+      "autor": "Pe. Zezinho",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=mr1qPTxi0k0",
+      "conteudo": "Tom: D\nIntro: D  A7  D\n\nD\nQue nenhuma família comece\n                    A7\nEm qualquer de repente,\nD\nQue nenhuma família termine\n                 A7\nPor falta de amor.\nD\nQue o casal seja um para o outro\n                  A7\nDe corpo e de mente,\nD\nE que nada no mundo separe\n                  A7\nUm casal sonhador.\n\nD\nQue nenhuma família\n                          A7\nSe abrigue debaixo da ponte,\nD\nQue ninguém interfira no lar\n                          A7\nE na vida dos dois.\nD\nQue ninguém os obrigue\n                           A7\nA viver sem nenhum horizonte,\nD\nQue eles vivam do ontem,\n                                A7\nDo hoje e em função de um depois.\n\nRefrão:\nD\nQue a família comece\n        D/F#              Em\nE termine sabendo onde vai,\n            A7                A/C#\nE que o homem carregue nos ombros\n                  D\nA graça de um pai.\n                                D/F#\nQue a mulher seja um céu de ternura,\n                  Em\nAconchego e calor,\n            D\nE que os filhos conheçam\n     A7                  D\nA força que brota do amor.\n\n                                   A7\nAbençoa, Senhor, as famílias! amém!\n       G       A7              D\nAbençoa, Senhor, a minha também.\n                                   A7\nAbençoa, Senhor, as famílias! amém!\n       G       A7              D\nAbençoa, Senhor, a minha também.\n\nD\nQue marido e mulher tenham força\n                  A7\nDe amar sem medida,\nD\nQue ninguém vá dormir sem pedir\n                  A7\nOu sem dar seu perdão.\nD\nQue as crianças aprendam no colo\n                  A7\nO sentido da vida,\nD\nQue a família celebre a partilha\n                  A7\nDo abraço e do pão.\n\nD\nQue marido e mulher não se traiam,\n                  A7\nNem traiam seus filhos,\nD\nQue o ciúme não mate\n                  A7\nA certeza do amor entre os dois.\nD\nQue no seu firmamento\n                  A7\nA estrela que tem maior brilho,\nD\nSeja a firme esperança\n                  A7\nDe um céu aqui mesmo e depois.\n\nRefrão:\nD\nQue a família comece\n        D/F#              Em\nE termine sabendo onde vai,\n            A7                A/C#\nE que o homem carregue nos ombros\n                  D\nA graça de um pai.\n                                D/F#\nQue a mulher seja um céu de ternura,\n                  Em\nAconchego e calor,\n            D\nE que os filhos conheçam\n     A7                  D\nA força que brota do amor.\n\n                                   A7\nAbençoa, Senhor, as famílias! amém!\n       G       A7              D\nAbençoa, Senhor, a minha também.\n                                   A7\nAbençoa, Senhor, as famílias! amém!\n       G       A7              D\nAbençoa, Senhor, a minha também.",
+      "fonte": "Cifra Club — Oração Pela Família, Padre Zezinho",
+      "fonte_url": "https://www.cifraclub.com.br/padre-zezinho/oracao-pela-familia/imprimir.html"
+    },
+    {
+      "autor": "Vera Lúcia",
+      "conteudo": "Tom: C\n\n  C        F   G          C   Am\nAbençoa senhor, a minha família\n           Dm       G         C\nQue minha casa seja o teu santuário\n\n           F         C        F          C\nQue eu tenha compreensão, e amor no coração\n         Dm       G          C         C7\nQue tua luz me oriente na tarefa de educar\n       F          C        F              C\nE te peço meu senhor tuas bênçãos em meu lar\n     Dm       G        Dm           G C\nPeço a sabedoria, a família em harmonia\n\n  C        F   G           C Am\nAbençoa senhor, a minha família\n           Dm       G          C\nQue minha casa seja o teu santuário\n\n      F          C\nQuero ser a boa mãe\n     F                 C\nE ESPOSA (MARIDO) exemplar\n        Dm       G          C         C7\nQue eu tenha paciência e ternura no olhar\n       F            C     F            C\nDemonstrar a minha fé o exemplo quero dar\n        Dm       G         Dm             G C\nNo caminho da verdade caminhar na honestidade\n\nAbençoa senhor    a minha família\nF         G          C      Am\n    Que irmão ame o outro irmão\nF             G              C\n    Que um ao outro sempre estendam as mãos\nF          G        C         Am       C   G\n    Que entendam a força e a riqueza desta união\nF             G              C    Am\n    Nos conduza senhor por tua mão\nF          G              C C7\n    Oriente em tua direção\nF               G      C\n   Acolhe minha família\n        Am        D        G\n   Em teu infinito coração",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/vera-lucia/abencoa-senhor-a-minha-familia/",
+      "momento": "final",
+      "titulo": "Abençoa, Senhor, a Minha Família",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=xciGDFN-JNE"
+    },
+    {
+      "autor": "Régis Danese",
+      "conteudo": "Tom: G\nIntro: G9  G/F  C/E  Eb7M (2x)\n\nVerso:\nG9                D/F#\nTe agradeço pela minha família\nG/F                 C/E\nE por Tua presença no meu lar\nAm7                   G/B\nTe agradeço pelo pão de cada dia\nC9                  D  D4  D\nQue o Senhor nunca deixou faltar\nG9                   D/F#\nTe agradeço pela nossa harmonia\nG/F                   C/E\nSó em Ti Senhor podemos confiar\nAm7                   G/B\nJá Te agradeço pelas Tuas maravilhas\nC9               C9/E     D4  D\nE os milagres que ainda há de operar\n\nRefrão:\nG9    G/B     C/E          D/F#\nA minha família é benção do Senhor\nD/C       G/B         C9         D4  D\nMe ensina a tratar minha família com amor\nEm7  G/B  C9            G/B\nEdifica minha casa para o teu louvor\nC9      G/D           C/D         G\nA minha família é um presente do Senhor\n\n( G/F  C/E  Eb7M )\n\nVerso:\nG9                D/F#\nTe agradeço pela minha família\nG/F                 C/E\nE por Tua presença no meu lar\nAm7                   G/B\nTe agradeço pelo pão de cada dia\nC9                  D  D4  D\nQue o Senhor nunca deixou faltar\nG9                   D/F#\nTe agradeço pela nossa harmonia\nG/F                   C/E\nSó em Ti Senhor podemos confiar\nAm7                   G/B\nJá Te agradeço pelas Tuas maravilhas\nC9               C9/E     D4  D\nE os milagres que ainda há de operar\n\nRefrão:\nG9    G/B     C/E          D/F#\nA minha família é benção do Senhor\nD/C       G/B         C9         D4  D\nMe ensina a tratar minha família com amor\nEm7  G/B  C9            G/B\nEdifica minha casa para o teu louvor\nC9      G/D           C/D         G\nA minha família é um presente do Senhor\n\nFinal: G/F  C/E  G",
+      "fonte": "Louvores Cifrados",
+      "fonte_url": "https://www.louvorescifrados.com.br/2026/11/cifra-familia-regis-danese",
+      "momento": "final",
+      "titulo": "Família",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=5vULIBk4Be0"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    }
+  ]
+}

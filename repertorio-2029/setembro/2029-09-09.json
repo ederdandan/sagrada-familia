@@ -1,0 +1,221 @@
+{
+  "data": "2029-09-09",
+  "titulo": "23º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Ez 33,7-9 · Salmo: Sl 94(95) — refrão: Não fecheis o coração; ouvi hoje a voz de Deus! · 2ª Leitura: Rm 13,8-10 · Evangelho: Mt 18,15-20",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Ez 33,7-9",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "texto": "Assim diz o Senhor: 7“Quanto a ti, filho do homem, eu te estabeleci como vigia para a casa de Israel. Logo que ouvires alguma palavra de minha boca, tu os deves advertir em meu nome. 8Se eu disser ao ímpio que ele vai morrer, e tu não lhe falares, advertindo-o a respeito de sua conduta, o ímpio vai morrer por própria culpa, mas eu te pedirei contas da sua morte. 9Mas, se advertires o ímpio a respeito de sua conduta, para que se arrependa, e ele não se arrepender, o ímpio morrerá por própria culpa, porém tu salvarás tua vida”."
+    },
+    "salmo": {
+      "referencia": "Sl 94(95)",
+      "refrao": "Não fecheis o coração; ouvi hoje a voz de Deus!",
+      "texto": "– Vinde, exultemos de alegria no Senhor, aclamemos o rochedo que nos salva! Ao seu encontro caminhemos com louvores e, com cantos de alegria, o celebremos!\n– Vinde, adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\n– Oxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”."
+    },
+    "segunda_leitura": {
+      "referencia": "Rm 13,8-10",
+      "titulo": "Leitura da carta de São Paulo aos Romanos",
+      "texto": "Irmãos, 8não fiqueis devendo nada a ninguém, a não ser o amor mútuo, pois quem ama o próximo está cumprindo a Lei. 9De fato, os mandamentos: “Não cometerás adultério”, “não matarás”, ”não roubarás”, “não cobiçarás” e qualquer outro mandamento se resumem neste: “Amarás ao teu próximo como a ti mesmo”. 10O amor não faz nenhum mal contra o próximo. Portanto, o amor é o cumprimento perfeito da Lei."
+    },
+    "evangelho": {
+      "referencia": "Mt 18,15-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "texto": "Naquele tempo, Jesus disse a seus discípulos: 15“Se o teu irmão pecar contra ti, vai corrigi-lo, mas em particular, a sós contigo! Se ele te ouvir, tu ganhaste o teu irmão. 16Se ele não te ouvir, toma contigo mais uma ou duas pessoas, para que toda a questão seja decidida sob a palavra de duas ou três testemunhas. 17Se ele não vos der ouvido, dize-o à Igreja. Se nem mesmo à Igreja ele ouvir, seja tratado como se fosse um pagão ou um pecador público. 18Em verdade vos digo, tudo o que ligardes na terra será ligado no céu, e tudo o que desligardes na terra será desligado no céu. 19De novo, eu vos digo: se dois de vós estiverem de acordo na terra sobre qualquer coisa que quiserem pedir, isso lhes será concedido por meu Pai que está nos céus. 20Pois, onde dois ou três estiverem reunidos em meu nome, eu estou aí, no meio deles”."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Reunidos Aqui",
+      "autor": "Católica Jovem",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=rjGUnw7Nruk",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolica-jovem/reunidos-aqui/",
+      "conteudo": "Tom: E\n\nE\nReunidos aqui\nA\nSó pra louvar ao Senhor!\nB7 E B7\nNovamente aqui, em união!\nE E7\nAlgo bom vai acontecer!\nA\nAlgo bom Deus tem para nós!\nB7\nReunidos aqui\nE A E\nSó pra louvar ao Senhor!\nB7 E\nReunidos aqui (reunidos aqui)\nA\nSó pra louvar ao Senhor!\n(Só pra louvar ao Senhor)\nB7\nNovamente aqui (novamente aqui)\nE B7\nEm união!\nE E7\nAlgo bom vai acontecer!\nA\nAlgo bom Deus tem para nós!\nB7\nReunidos aqui (reunidos aqui)\nE\nSó pra louvar ao Senhor!\nA E A E\n(Só pra louvar ao Senhor)"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Amai-vos",
+      "autor": "Marcos Pavan",
+      "tom": "G",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/marcos-pavan/amai-vos/imprimir.html",
+      "conteudo": "Tom: G\n\n[Intro] G  C  Am  D  G  C  Am  D\n\n[Refrão] (2x)\n  G                             C                  Am\nAmai-vos uns aos outros eis o novo mandamento  Amai-vos uns\n             D                  G                    C  Am\nAos outros sem ressentimento Amai-vos uns aos outros      e\n        D\nSejam felizes\n\n            C              D          G           Em\nQue seja assim no meio de vós amor comum sem intenção amar\n  C                Am                D              C\nAmar a quem te acompanha e te quer feliz  Também assim aqui e\n  D            G           Em        C               Am\nAgora abrir o coração perdoar amar amar a quem te magoa e ter\n        D\nQuer infeliz\n\n(Refrão)\n\n[Solo] C  D  G  Em  C  Am  D  G"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Cantai ao Senhor um Cântico Novo",
+      "autor": "Pe. Jonas Abib",
+      "tom": "Gm",
+      "youtube": "https://www.youtube.com/watch?v=R1_smH9qX7o",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://cantemosamissa.com/musica/1560-cantai-ao-senhor-um-cantico-novo-pe-jonas-abib",
+      "conteudo": "Tom: Gm\n[Intro] Gm  Dm  A7  Dm\n\n[Estrofe 1]\nDm             A7\nCantai ao Senhor um cântico novo\nDm\nCantai ao Senhor um cântico novo\nD7             Gm\nCantai ao Senhor um cântico novo\nDm             A7        Dm\nCantai ao Senhor! Cantai ao Senhor!\n\n[Estrofe 2]\nDm             A7\nPorque Ele fez, Ele faz maravilhas\nDm\nPorque Ele fez, Ele faz maravilhas\nD7             Gm\nPorque Ele fez, Ele faz maravilhas\nDm             A7        Dm\nCantai ao Senhor! Cantai ao Senhor!\n\n[Solo] Gm  Dm  A7  Dm\n\n[Estrofe 3]\nDm             A7\nÉ Ele quem dá o Espírito Santo!\nDm\nÉ Ele quem dá o Espírito Santo!\nD7             Gm\nÉ Ele quem dá o Espírito Santo!\nDm             A7        Dm\nCantai ao Senhor! Cantai ao Senhor!\n\n[Estrofe 4]\nDm             A7\nJesus é o Senhor! Amém Aleluia!\nDm\nJesus é o Senhor! Amém Aleluia!\nD7             Gm\nJesus é o Senhor! Amém Aleluia!\nDm             A7        Dm\nCantai ao Senhor! Cantai ao Senhor!\n\n[Solo] Gm  Dm  A7  Dm\n\n[Estrofe 5]\nDm             A7\nLouvai o Senhor! Amém Aleluia!\nDm\nLouvai o Senhor! Amém Aleluia!\nD7             Gm\nLouvai o Senhor! Amém Aleluia!\nDm             A7        Dm\nLouvai o Senhor! Louvai o Senhor!\nDm             A7        Dm        A7        Dm\nLouvai o Senhor! Louvai o Senhor!"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Um Coração para Amar",
+      "autor": "Pe. Zezinho",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=LadrZqwfq3A",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/157-um-coracao-para-amar",
+      "conteudo": "Tom: G\n\n[Estrofe 1]\nG              Am\nUm coração para amar,\nD7             C         G\nPra perdoar e sentir\nG7             C\nPara chorar e sorrir\nD              E\nAo me criar tu me destes\nEm             Am\nUm coração pra sonhar,\nD7             G\nInquieto e sempre a bater\nG7             C\nAnsioso por entender\nD              E\nAs coisas que tu me deste\n\n[Refrão]\nEm             Am\nEis o que eu venho te dar.\nD7             G\nEis o que eu ponho no altar\nG7             C\nToma Senhor que ele é teu\nD              E\nMeu coração não é meu (bis)\n\n[Estrofe 2]\nG              Am\nQuero que o meu coração,\nD7             C         G\nSeja tão cheio de paz\nG7             C\nQue não se sinta capaz,\nD              E\nDe sentir ódio ou rancor\nEm             Am\nQuero que a minha oração,\nD7             G\nPossa me amadurecer\nG7             C\nLeve-me a compreender\nD              E\nAs consequências do amor\n\n[Refrão]\nEm             Am\nEis o que eu venho te dar.\nD7             G\nEis o que eu ponho no altar\nG7             C\nToma Senhor que ele é teu\nD              E\nMeu coração não é meu (bis)"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Oferta de Amor",
+      "autor": "Willen Soares",
+      "tom": "G",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolica-jovem/oferta-de-amor-venho-senhor-minha-vida-oferecer/imprimir.html",
+      "conteudo": "Tom: G\n\n[Intro] G  D/F#  C  D4/7  D7\n\nG                    D/F#      Em  Em/D\nVenho, Senhor, minha vida oferecer\n C          G        Am7       D4/7  D7\nComo oferta de amor e sacrifício\nG            D/F#   Em       Em/D\nQuero, minha vida, a Ti entregar\n C          D             G   C  D7\nComo oferta viva em Teu altar\n\nG                    D/F#      Em  Em/D\nVenho, Senhor, minha vida oferecer\n C          G        Am7       D4/7  D7\nComo oferta de amor e sacrifício\nG            D/F#   Em       Em/D\nQuero, minha vida, a Ti entregar\n C          D             G   Dm7  G7\nComo oferta viva em Teu altar\n\n C      D/C      Bm     Em\nPois, pra Te adora____ar\nAm7    D         E  Em\nfoi que eu nasci___i\n Am                   C         G11/B\nCumpre em mim o Teu querer\nAm          D               G  Dm7  G7\nFaça o que está em Teu coração\nC            D/C\nE que, a cada dia\n    G      D/F#   Em\neu queira mais e mais\nAm7           D       G  Dm7  G7\nEstar ao Teu lado, Senhor\n\n C      D/C      Bm     Em\nPois, pra Te adora____ar\nAm7    D         E  Em\nfoi que eu nasci____i\n Am          Bm        C          G11/B\nCumpre em mim o Teu querer\nAm          D               G  Dm7  G7\nFaça o que está em Teu coração\nC            D/C\nE que, a cada dia\n    G      D/F#   Em\neu queira mais e mais\n   Am7       D      Am7        D\nEstar ao Teu lado, estar ao teu lado\nAm7         D7        G  C  G\nestar ao teu lado, Senhor"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Minha Oferta",
+      "autor": "Elisabete do Prado",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=xc4kY4ud97k",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/paulus/minha-oferta/imprimir.html",
+      "conteudo": "Tom: F\n\n F        Bb       C       F           Dm           Bb         C    F\nNo Teu altar, eu também farei, com o vinho e com o pão, minha oferta\n    F            Bb          C           F\nOfereço a minha vida, trago aqui meu coração\n        Dm            Bb               C      F\nO que penso, o que sinto, meu louvor e gratidão\n F            Bb          C           F\nOfereço meus amigos para que saibam ouvir\n    Dm            Bb               C      F\nA Palavra, a boa nova para amar e mais servir\n      F            Bb          C           F\nOs meus pais eu ofereço, neste altar com muito amor\n       Dm            Bb               C      F\nA família que me destes, com ternura, ó meu Senhor"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "É Bom Estarmos Juntos",
+      "autor": "Ir. Míria T. Kolling",
+      "tom": "Bb",
+      "youtube": "https://www.youtube.com/watch?v=aM1wWNKjt3Q",
+      "fonte": "Cifras.com.br",
+      "fonte_url": "https://www.cifras.com.br/cifra/irma-miria-t-kolling/e-bom-estarmos-juntos",
+      "conteudo": "Tom: Bb\n\nBb        A7    Dm      Eb   F        Bb\n1. É bom estarmos juntos à mesa do Senhor\n    C7          F      C7    C7/G    F\nE unidos na alegria, partir o Pão do Amor\n   F7    Bb           F         Bb  Gm\nNa vida caminha quem come deste pão\n   Cm F7   Bb Gm   Cm       F7    Bb\nNão anda sozinho quem vive em comunhão\n\n   Bb      A7     Dm        Eb    F     Bb\n2. Embora sendo muitos, é um o nosso Deus\n    C7           F         C7              F\nCom Ele, vamos juntos, seguindo os passos seus\n   F7    Bb           F         Bb  Gm\nNa vida caminha quem come deste pão\n   Cm F7   Bb Gm   Cm       F7    Bb\nNão anda sozinho quem vive em comunhão\n\n    Bb       A7 Dm       Eb    F      Bb\n3. Formamos a Igreja, o Corpo do Senhor\n       C7          F      C7          F\nQue em nós o mundo veja a luz do seu amor\n   F7    Bb           F         Bb  Gm\nNa vida caminha quem come deste pão\n   Cm F7   Bb Gm   Cm       F7    Bb\nNão anda sozinho quem vive em comunhão\n\n       Bb          A7  Dm       Eb      F       Bb\n4. Foi Deus quem deu outrora ao povo o pão do céu\n  C7          F    C7            F\nPorém, nos dá agora o próprio Filho seu\n   F7    Bb           F         Bb  Gm\nNa vida caminha quem come deste pão\n   Cm F7   Bb Gm   Cm       F7    Bb\nNão anda sozinho quem vive em comunhão\n\n    Bb       A7      Dm        Eb        F    Bb\n5. Será bem mais profundo o encontro: a comunhão\n    C7          F     C7            F\nSe formos para o mundo sinal de salvação\n   F7    Bb           F         Bb  Gm\nNa vida caminha quem come deste pão\n   Cm F7   Bb Gm   Cm       F7    Bb\nNão anda sozinho quem vive em comunhão\n\n     Bb       Am  Dm   Eb     F      Bb\n6. Nossa Eucaristia ajude a sustentar\n     C7           F     C7            F\nQuem quer no dia-a-dia o amor testemunhar\n   F7    Bb           F         Bb  Gm\nNa vida caminha quem come deste pão\n   Cm F7   Bb Gm   Cm       F7    Bb\nNão anda sozinho quem vive em comunhão"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Como o Pai Me Amou",
+      "autor": "José Miguel Cubeles",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cancioneiro MMaría (Yumpu)",
+      "fonte_url": "https://www.yumpu.com/pt/document/view/12723298/mmaria-musicas-maravilhas-missao-mariamusicasinfo/43",
+      "conteudo": "Tom: D\n\n[Refrão]\nC        Em       Am\nComo o Pai me amou,\nF        Dm       G\neu vos tenho amado.\nC        G        Am\nPermanecei no meu amor,\nF        G        C\npermanecei no meu amor.\n\n[Estrofe 1]\nAm       Em\nSe guardarem minhas palavras\nF        G        C\ne se amarem como irmãos,\nEm       Am\npartilharão com alegria\nF        Dm       G\no dom da fraternidade.\n\n[Estrofe 2]\nSe fizerem o que vos mando\ne se amarem a verdade,\nfrutos dareis em abundância,\nmeu amor manifestar-se-á.\n\n[Estrofe 3]\nNão vereis amor tão grande\ncomo aquele que vos dei.\nPor vós darei a minha vida,\namai-vos como Eu vos amei.\n\n[Estrofe 4]\nSe forem firmes no caminho,\nseguindo sempre a verdade,\npartilharão meu pleno gozo,\nde amar como o Pai me amou.\n\n[Refrão]\nC        Em       Am\nComo o Pai me amou,\nF        Dm       G\neu vos tenho amado.\nC        G        Am\nPermanecei no meu amor,\nF        G        C\npermanecei no meu amor."
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Quem Come a Minha Carne",
+      "autor": "Cristiane e Marcos da Matta",
+      "tom": "E",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/marcos-da-matta-e-cristiane-da-matta/quem-come-a-minha-carne/",
+      "conteudo": "Tom: E\n\n[Refrão]\n      E           F#m     B7          E\nQuem come a minha carne e bebe o meu sangue\nC#m         F#m   B7             E              F#m\nTem a vida eterna diz o Senhor: e Eu o ressuscitarei\n  B7             E      E7              A     B7       E\nE Eu o ressuscitarei, e Eu o ressuscitarei no último dia\n\n[Primeira Parte]\n    E           F#m      B7               E\nO Senhor é meu pastor,  nada pode me faltar\n   E   E7     A Am    E      B7       E\nEm verdes pastagens,  Ele me faz repousar\n\n[Segunda Parte]\n       E             F#m     B7                    E\nMe conduz às águas frescas, e minhas forças restaura\n    E     E7      A Am    E     B7         E\nMe guia a bons caminhos,  pelo amor de seu nome\n\n[Terceira Parte]\n     E              F#m   B7               E\nSe caminho em vale escuro, nada terei a temer\n        E      E7    A Am     E      B7           E\nPois estás sempre comigo,   tranquilizando o meu ser\n\n[Quarta Parte]\n      E            F#m   B7                  E\nUm banquete em tua mesa, preparas diante de mim\n     E      E7     A  Am E       B7          E\nE me unges com perfume,   a minha taça transborda\n\n[Quinta Parte]\n       E          F#m   B7                    E\nSua bondade e seu amor, sem fim vão me acompanhar\n     E   E7     A Am      E             B7       E\nE na casa do Senhor,     pra sempre eu irei habitar"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Amar como Jesus Amou",
+      "autor": "Pe. Zezinho",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=zqMeUnpV-9w",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/amar-como-jesus-amou/imprimir.html",
+      "conteudo": "Tom: D\n\n[Estrofe 1]\n    D                  A7\nUm dia uma criança me parou\n                              D\nOlhou-me nos meus olhos a sorrir\n                      A7\nCaneta e papel na sua mão\n                         D\nTarefa escolar para cumprir\n  D7                         G\nE perguntou no meio de um sorriso\n           A7                D\nO que é preciso para ser feliz?\n\n[Refrão]\n  D7               G\nAmar como Jesus amou\n   A7                  D\nSonhar como Jesus sonhou\n   Bm                  A7\nPensar como Jesus pensou\n                    D\nViver como Jesus viveu\n   D7                   G\nSentir o que Jesus sentia\n    A7               F#m\nSorrir como Jesus sorria\n Bm                    Em\nE ao chegar ao fim do dia\n                   A7             D\nEu sei que dormiria muito mais feliz\n   D7                  G\nSentir o que Jesus sentia\n     A7               F#m\nSorrir como Jesus sorria\n  Bm                    Em\nE ao chegar ao fim do dia\n                 A7               D\nEu sei que dormiria muito mais feliz\n\n[Estrofe 2]\n   D                             A7\nOuvindo o que eu falei ela me olhou\n                                  D\nE disse que era lindo o que eu falei\n                               A7\nPediu que eu repetisse, por favor\n                              D\nMas não dissesse tudo de uma vez\n   D7                         G\nE perguntou de novo num sorriso\n            A7                D\nO que é preciso para ser feliz?\n\n[Refrão]\n  D7               G\nAmar como Jesus amou\n   A7                 D\nSonhar como Jesus sonhou\n   Bm                 A7\nPensar como Jesus pensou\n                      D\nViver como Jesus viveu\n    D7                   G\nSentir o que Jesus sentia\n     A7                F#m\nSorrir como Jesus sorria\n  Bm                    Em\nE ao chegar ao fim do dia\n                  A7                 D\nEu sei que dormiria muito mais feliz\n    D7                   G\nSentir o que Jesus sentia\n     A7                F#m\nSorrir como Jesus sorria\n  Bm                    Em\nE ao chegar ao fim do dia\n                  A7               D\nEu sei que dormiria muito mais feliz\n\n[Estrofe 3]\n     D                         A7\nDepois que eu terminei de repetir\n                             D\nSeus olhos não saíram do papel\n                                A7\nToquei no seu rostinho e a sorrir\n                                D\nPedi que ao transmitir fosse fiel\n  D7                         G\nE ela deu-me um beijo demorado\n            A7                D\nE ao meu lado foi dizendo assim\n\n[Refrão]\n  D7               G\nAmar como Jesus amou\n     A7                 D\nSonhar como Jesus sonhou\n Bm                    A7\nPensar como Jesus pensou\n                      D\nViver como Jesus viveu\n     D7                  G\nSentir o que Jesus sentia\n     A7               F#m\nSorrir como Jesus sorria\n Bm                    Em\nE ao chegar ao fim do dia\n                  A7                D\nEu sei que dormiria muito mais feliz\n     D7                  G\nSentir o que Jesus sentia\n     A7               F#m\nSorrir como Jesus sorria\n Bm                     Em\nE ao chegar ao fim do dia\n                  A7                 D\nEu sei que dormiria muito mais feliz\n                  A7                 D\nEu sei que dormiria muito mais feliz"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Um Só Corpo",
+      "autor": "Comunidade Católica Shalom",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=VAcsyG2UsIk",
+      "fonte": "Música Católica",
+      "fonte_url": "https://www.musicacatolica.com.br/comunidadecatolicashalom/cifra/comunidade-catolica-shalom-um-so-corpo/",
+      "conteudo": "Tom: G\n\nIntro: G D/F#   Am Em   C D4 D   G C/G D/G C/G\n\n G    D/F# C       G/B      Am    G/B    D4 D\nFe...lizes os que vêm ao banquete do Senhor!\nG      D/F#  Am      Em    C            D4   D   G     C/G D/G C/G\nEm sua mesa somos irmãos. Um só corpo e co..ra..ção.\n G    D/F# C       G/B      Am    G/B    D4 D\nFe...lizes os que vêm ao banquete do Senhor!\nG      D/F#  Am      Em    C            D4   D   G     C/G G\nEm sua mesa somos irmãos. Um só corpo e co..ra..ção.\n\n       Em     D/F#  C/G   G\nO teu corpo é ali...men..to\n     Em       D       C\nRepartido no meio de nós.\nG/B  Am       G/B     D4   D\nO milagre que nos sustenta\n       Am     G/B    D4 D\nNos permite tocar o céu.\n\nFelizes os que vêm...\n\nO teu sangue nos traz a vi..da\nQue floresce no lenho da cruz.\nSacrifício que nos transforma,\nRealiza em nós a paz.\n\nFelizes os que vêm...\n\nTua Igreja exultante espe..ra\nO banquete que não findará.\nNo teu corpo e no teu sangue\nO mistério do Amor se dá.\n\n G    D/F# C       G/B      Am    G/B    D4 D\nFe...lizes os que vêm ao banquete do Senhor!\nG      D/F#  Am      Em    C            D4   D   G     C/G D/G C/G\nEm sua mesa somos irmãos. Um só corpo e co..ra..ção.\n G    D/F# C       G/B      Am    G/B    D4 D\nFe...lizes os que vêm ao banquete do Senhor!\nG      D/F#  Am      Em    C            D4   D   G   C/G G\nEm sua mesa somos irmãos. Um só corpo e co..ra..ção.\n\nInstrumental  G D/F# C G/B  Am G/B D  G D/F# Am Em\nC              D   G  C/G G\nUm só corpo e coração. (bis)"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Te Amarei, Senhor",
+      "autor": "Pe. Zezinho",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=R5qCVNHXqiQ",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/padre-zezinho/te-amarei-senhor/?instrument=guitar",
+      "conteudo": "Tom: G\n\n[Intro] G\n\n   G                  C              G\nMe chamaste para caminhar na vida contigo\n  G                    Em         A7       D   D7\nDecidi para sempre seguir-te, não voltar atrás\n   G                     C                   G    Em\nMe puseste uma brasa no peito, uma flecha na alma\n     Am         D                      G\nÉ difícil agora viver sem lembrar-me de ti\n\n    D                     G       Em\nTe amarei Senhor, Te amarei, Senhor\n         Am\nEu só encontro a paz e a\n     D                G\nAlegria bem perto de ti\n\n    G                    C                        G\nEu pensei muitas vezes calar e não dar nem resposta\n    G                    Em         A7       D   D7\nEu pensei na fuga esconder-me, ir longe de ti\n         G                   C                G   Em\nMas tua força venceu e ao final eu fiquei seduzido\n      Am              D                      G\nE é difícil agora viver sem saudade de ti\n\n     D                   G      Em\nTe amarei Senhor, Te amarei Senhor\n         Am\nEu só encontro a paz e a\n   D                  G\nAlegria bem perto de ti\n\n   G                   C                  G\nÓ Jesus não me deixe jamais caminhar solitário\n       G                 Em         A7     D   D7\nPois conheces a minha fraqueza e o meu coração\n      G                 C               G    Em\nVem ensina-me a viver a vida na tua presença\n   Am                   D                  G\nNo amor dos irmãos, na alegria, na paz, na união\n\n      D                   G      Em\nTe amarei Senhor, Te amarei Senhor\n           Am\n   Eu só encontro a paz e a\n   D                  G\nAlegria bem perto de ti"
+    },
+    {
+      "momento": "final",
+      "titulo": "Um Novo Caminho",
+      "autor": "Adair Bertoni",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=cCAByGND4Pg",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/1593-um-novo-caminho",
+      "conteudo": "Tom: A\n\nE              A         E         A\nHoje o mundo oferece caminhos demais\nE              A         C#m\nVocê chora, você ri.\nC              D         E         A         E\nNem sempre é feliz, é feliz\nE              A         E         A\nO mundo não te satisfaz\nE              A         C#m       C         D         E         A         E\nPois sua alma é grande demais. Só Deus pode enchê-la. Pode enchê-la.\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalah tirurirurirurirurah\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalalah tirurirurirurirurah\n\n[Estrofe 2]\nE              A         E         A\nPois Ele quer transformar sua vida\nE              A         C#m       C         D         E         A         E\nAlegria e paz encontrarás, quando nele se apoiar. Se apoiar.\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalalalah tirurirurirurirurah\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalalalah tirurirurirurirurah"
+    },
+    {
+      "momento": "final",
+      "titulo": "Envia-me, Senhor",
+      "autor": "Juventude Missionária",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/juventude-missionaria/envia-me-senhor/",
+      "conteudo": "Tom: D\n\n[Primeira Parte]\n        D        F#m    Bm          G        Em            A            D\nFoi meu Deus quem me chamou, me escolheu, me quis, me consagrou, para anunciar ao\n F#m        Bm   Bm/A          G   Em        A      A4       D       A4\nmundo o seu grande amor e respondi: Aqui eu estou, envia-me Senhor! (2x)\n\n[Segunda Parte]\n    D        F#m       Bm            G     Em       A       D       F#m        Bm\nO mundo precisa conhecer Jesus. O amor precisa ser amado. A minha alegria está em te\n  G          Em         A           D     A4\nservir. Te anunciar é o meu maior prazer.\n\n[Refrão]\n    D         F#m     Bm        G        Em          A        D        F#m\nA minha vocação é o amor, servir a Deus nas pequenas coisas. E se ao mundo o\nBm          G         Em                A          D    A4\nSenhor me enviar, não hesitarei, vou pra onde me mandar.\n\n[Refrão]\n        D        F#m    Bm          G        Em            A            D\nFoi meu Deus quem me chamou, me escolheu, me quis, me consagrou, para anunciar ao\n F#m        Bm   Bm/A          G   Em        A      A4       D       A4\nmundo o seu grande amor e respondi: Aqui eu estou, envia-me Senhor!\n\n[Final — um tom acima]\n      E         G#m    C#m          A        F#m           B            E\nFoi meu Deus quem me chamou, me escolheu, me quis, me consagrou para anunciar\n   G#m        C#m                 A  F#m        B            E\nao mundo o seu grande amor e respondi: Aqui eu estou, envia-me Senhor!\nF#m    B         E\nEnvia-me Senhor!"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ide por Todo o Mundo",
+      "autor": "Renato Caron",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/ide-por-todo-o-mundo/",
+      "conteudo": "Tom: C\n[Estrofe 1]\n   C                 Em        Am          G\n1. Ide por todo o universo meu Reino anunciar\nC                Em           Am          F\nDizei a todos os povos que eu vim pra salvar\nF                  G                 C\nQuero que todos conheçam a luz da verdade\nDm                   G7             C\nPossam trilhar os caminhos da felicidade\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G         C\nEstarei convosco e serei vossa luz na missão\n\n[Estrofe 2]\n    C                 Em        Am            G\n2. Vós sois os meus mensageiros e meus missionários\nC               Em        Am        F\nIde salvar o meu povo de tantos calvários\nF               G                  C\nMinha verdade liberta e a vida promove\nDm              G7                   C\nMeu Evangelho ilumina e as trevas remove\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G       C\nEstarei convosco e serei vossa luz na missão\n\n[Estrofe 3]\n      C             Em        Am         G\n3. Eu anunciei o meu Reino na cruz e no templo\nC                 Em        Am          F\nDei minha vida por todos, deixei meu exemplo\nF                    G                C    Am\nQuem por amor der a vida, será meu amigo\nDm              G7               C\nE na riqueza do Pai terá parte comigo\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G       C\nEstarei convosco e serei vossa luz na missão"
+    }
+  ]
+}

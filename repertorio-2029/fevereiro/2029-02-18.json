@@ -1,0 +1,211 @@
+{
+  "data": "2029-02-18",
+  "titulo": "1º Domingo da Quaresma",
+  "cor": "roxo",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Gn 2,7-9; 3,1-7 · Salmo: Sl 50(51) — refrão: Piedade, ó Senhor, tende piedade, pois pecamos contra vós. · 2ª Leitura: Rm 5,12-19 · Evangelho: Mt 4,1-11",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Gn 2,7-9; 3,1-7",
+      "titulo": "Leitura do Livro do Gênesis",
+      "texto": "7O Senhor Deus formou o homem do pó da terra, soprou-lhe nas narinas o sopro da vida e o homem tornou-se um ser vivente. 8Depois, o Senhor Deus plantou um jardim em Éden, ao oriente, e ali pôs o homem que havia formado. 9E o Senhor Deus fez brotar da terra toda sorte de árvores de aspecto atraente e de fruto saboroso ao paladar, a árvore da vida no meio do jardim e a árvore do conhecimento do bem e do mal. 3,1A serpente era o mais astuto de todos os animais dos campos que o Senhor Deus tinha feito. Ela disse à mulher: “É verdade que Deus vos disse: ‘Não comereis de nenhuma das árvores do jardim’?” 2E a mulher respondeu à serpente: “Do fruto das árvores do jardim nós podemos comer. 3Mas do fruto da árvore que está no meio do jardim, Deus nos disse: ‘Não comais dele nem sequer o toqueis, do contrário morrereis'”. 4A serpente disse à mulher: “Não, vós não morrereis. 5Mas Deus sabe que, no dia em que dele comerdes, vossos olhos se abrirão e vós sereis como Deus, conhecendo o bem e o mal”. 6A mulher viu que seria bom comer da árvore, pois era atraente para os olhos e desejável para se alcançar conhecimento. E colheu um fruto, comeu e deu também ao marido, que estava com ela, e ele comeu. 7Então, os olhos dos dois se abriram; e, vendo que estavam nus, teceram tangas para si com folhas de figueira."
+    },
+    "salmo": {
+      "referencia": "Sl 50(51)",
+      "refrao": "Piedade, ó Senhor, tende piedade, pois pecamos contra vós.",
+      "texto": "– Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado e apagai completamente a minha culpa!\n– Eu reconheço toda a minha iniquidade, o meu pecado está sempre à minha frente. Foi contra vós, só contra vós, que eu pequei, e pratiquei o que é mau aos vossos olhos!\n– Criai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face nem retireis de mim o vosso Santo Espírito!\n– Dai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Abri meus lábios, ó Senhor, para cantar, e minha boca anunciará vosso louvor!"
+    },
+    "segunda_leitura": {
+      "referencia": "Rm 5,12-19",
+      "titulo": "Leitura da carta de São Paulo aos Romanos",
+      "texto": "Irmãos, 12consideremos o seguinte: o pecado entrou no mundo por um só homem. Através do pecado, entrou a morte. E a morte passou para todos os homens, porque todos pecaram. 13Na realidade, antes de ser dada a Lei, já havia pecado no mundo. Mas o pecado não pode ser imputado quando não há lei. 14No entanto, a morte reinou, desde Adão até Moisés, mesmo sobre os que não pecaram como Adão – o qual era a figura provisória daquele que devia vir. 15Mas isso não quer dizer que o dom da graça de Deus seja comparável à falta de Adão! A transgressão de um só levou a multidão humana à morte, mas foi de modo bem superior que a graça de Deus, ou seja, o dom gratuito concedido através de um só homem, Jesus Cristo, se derramou em abundância sobre todos. 16Também, o dom é muito mais eficaz do que o pecado de um só. Pois a partir de um só pecado o julgamento resultou em condenação, mas o dom da graça frutifica em justificação a partir de inúmeras faltas. [17Por um só homem, pela falta de um só homem, a morte começou a reinar. Muito mais reinarão na vida, pela mediação de um só, Jesus Cristo, os que recebem o dom gratuito e superabundante da justiça. 18Como a falta de um só acarretou condenação para todos os homens, assim o ato de justiça de um só trouxe, para todos os homens, a justificação que dá a vida. 19Com efeito, como, pela desobediência de um só homem, a humanidade toda foi estabelecida numa situação de pecado, assim também, pela obediência de um só, toda a humanidade passará para uma situação de justiça."
+    },
+    "evangelho": {
+      "referencia": "Mt 4,1-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "texto": "Naquele tempo, 1o Espírito conduziu Jesus ao deserto, para ser tentado pelo diabo. 2Jesus jejuou durante quarenta dias e quarenta noites e, depois disso, teve fome. 3Então, o tentador aproximou-se e disse a Jesus: “Se és Filho de Deus, manda que estas pedras se transformem em pães!” 4Mas Jesus respondeu: “Está escrito: ‘Não só de pão vive o homem, mas de toda palavra que sai da boca de Deus'”. 5Então o diabo levou Jesus à cidade santa, colocou-o sobre a parte mais alta do templo 6e lhe disse: “Se és Filho de Deus, lança-te daqui abaixo! Porque está escrito: ‘Deus dará ordens aos seus anjos a teu respeito, e eles te levarão nas mãos, para que não tropeces em alguma pedra'”. 7Jesus lhe respondeu: “Também está escrito: ‘Não tentarás o Senhor teu Deus!'” 8Novamente, o diabo levou Jesus para um monte muito alto. Mostrou-lhe todos os reinos do mundo e sua glória 9e lhe disse: “Eu te darei tudo isso se te ajoelhares diante de mim, para me adorar”. 10Jesus lhe disse: “Vai-te embora, satanás, porque está escrito: ‘Adorarás ao Senhor teu Deus e somente a ele prestarás culto'”. 11Então o diabo o deixou. E os anjos se aproximaram e serviram a Jesus."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Convertei-vos e crede no Evangelho",
+      "autor": "CNBB",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/convertei-vos-e-crede-no-evangelho/",
+      "conteudo": "Tom: D\n\n[Refrão]\n       D9        Bm7          Em7 A G\nConvertei-vos e crede no Evangelho\n      D/F#  G   A  A/C# D  (A)\nEis o tempo favorável\n       D/F#       Dm7(5-)    Em7   A7\nConvertei-vos e crede no Evangelho\n      D/F#       G/B A/C#    D9\nEis o tempo favorável\n\n[Estrofe 1]\n    F#m7          Bm7        Em7\nTirarei de vós um coração de pedra\n     G            A         D\nE porei em vós um coração de carne!\n\n[Estrofe 2]\n    F#m7            Bm7      Em7\nDar-vos-ei o meu espírito de vida\n    G             A           D\nMudarei a escravidão em liberdade!\n\n[Estrofe 3]\nRetomai de coração arrependido\nPorque Deus é compassivo e indulgente!"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Senhor, meu Deus, a vós elevo a minha alma",
+      "autor": "Músicas para Missa",
+      "tom": "Am",
+      "youtube": "",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/1397-salmo-24-25-senhor-meu-deus-a-vos-elevo-a-minha-alma-musicas-para-missa",
+      "conteudo": "Tom: Am\n\n[Refrão]\nAm           Dm           Am   Em\nSENHOR MEU DEUS, A VÓS ELEVO A MINHA ALMA!\n           Am           Dm           Am   Em\nSENHOR MEU DEUS, A VÓS ELEVO A MINHA ALMA!\n\n[Estrofe 1]\nAm           Em             Am\nMOSTRAI-ME, Ó SENHOR, VOSSOS CAMINHOS,\n    Dm                        Am    Em\nE FAZEI-ME CONHECER A VOSSA ESTRADA!\n         Am         Em           Am\nVOSSA VERDADE ME ORIENTE E ME CONDUZA,\n       Dm                        Am    Em\nPORQUE SOIS O DEUS DA MINHA SALVAÇÃO.\n\n[Refrão]\nAm           Dm           Am   Em\nSENHOR MEU DEUS, A VÓS ELEVO A MINHA ALMA!\n\n[Estrofe 2]\nAm        Em         Am\nO SENHOR É PIEDADE E RETIDÃO,\n       Dm                        Am    Em\nE RECONDUZ AO BOM CAMINHO OS PECADORES.\n      Am        Em           Am\nELE DIRIGE OS HUMILDES NA JUSTIÇA,\n      Dm                        Am    Em\nE AOS POBRES ELE ENSINA O SEU CAMINHO.\n\n[Refrão]\nAm           Dm           Am   Em\nSENHOR MEU DEUS, A VÓS ELEVO A MINHA ALMA!\n\n[Estrofe 3]\nAm           Em          Am\nVERDADE E AMOR SÃO OS CAMINHOS DO SENHOR\n          Dm                           Am     Em\nPARA QUEM GUARDA SUA ALIANÇA E SEUS PRECEITOS.\n    Am            Em               Am\nO SENHOR SE TORNA ÍNTIMO AOS QUE O TEMEM\n       Dm                   Am    Em\nE LHES DÁ A CONHECER SUA ALIANÇA.\n\n[Refrão]\nAm           Dm           Am   Em\nSENHOR MEU DEUS, A VÓS ELEVO A MINHA ALMA!\n           Am           Dm           Am   Em\nSENHOR MEU DEUS, A VÓS ELEVO A MINHA ALMA!"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Eis o tempo de conversão",
+      "autor": "Pe. José Weber",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=qswIiK_eTOQ",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/eis-o-tempo-de-conversao/imprimir.html",
+      "conteudo": "Tom: D\n\n[Intro] D  G  A7  D\n        Bm  Em7  A7  D\n        D7  G  G/A  D9/F#\n        Bm  A7(4/9)  A7(9)  D\n\n[Refrão]\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\nD/F#       G      A/G      D/F#\nAo Pai voltemos, juntos andemos\nBm     Em7      A7    D\nEis o tempo de conversão!\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\nD/F#       G      A/G      D/F#\nAo Pai voltemos, juntos andemos\nBm     Em7      A7    D\nEis o tempo de conversão!\n\n[Primeira Parte]\n      D/F#         Am\nOs caminhos do Senhor\n     B7            Em\nSão verdade, são amor\n     Em/D         A/C#\nDirigi os passos meus\n          A          D\nEm vós espero, ó Senhor!\n      D/F#         Dm7\nEle guia ao bom caminho\n        D#°           Em\nQuem errou e quer voltar\n       Em7         A/C#\nEle é bom, fiel e justo\n     A              D\nEle busca e vem salvar\n\n[Refrão]\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\n D/F#      G      A4       Bm\nAo Pai voltemos, juntos andemos\nBm/E   A4       A7     D\nEis o tempo de conversão!\n\n[Segunda Parte]\n     D/F#\nViverei com o Senhor\n    B7          Em\nEle é o meu sustento\n       Em7         A/C#\nEu confio, mesmo quando\n       A              D\nMinha dor não mais aguento\n       D/F#          Cº\nTem valor aos olhos seus\n        B7           Em\nMeu sofrer e meu morrer\n      Em/D        A/C#\nLibertai o vosso servo\n     A         D\nE fazei-o reviver!\n\n[Refrão]\nD      Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D/F#\nEis o dia da salvação\nD7         G      Em       A\nAo Pai voltemos, juntos andemos\nD      G        A7    D\nEis o tempo de conversão!"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "A Mesa Santa",
+      "autor": "Pe. Almir G. dos Reis",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=uHYB5oQTco8",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/a-mesa-santa-que-preparamos-845/imprimir.html",
+      "conteudo": "Tom: A\n\n[Intro] D  E  F#m  C#m  D  E7  A\n\n[Estrofe 1]\n     A        F#m             C#m\nA mesa santa que preparamos\n              D       E        A\nMãos que se elevam a Ti, ó Senhor\n          F#m               C#m\nO pão e o vinho, frutos da Terra\n         D        G#       C#\nDuro trabalho, carinho e amor\n\n[Refrão]\n D   E   F#m          C#m\nÔ,  ô,  ô, recebe, Senhor\n D   E     E7        A\nÔ,  ô,  recebe, Senhor\n\n[Estrofe 2]\n          F#m          C#m\nFlores, espinhos, dor e alegria\n             D       E         A\nPais, mães e filhos diante do altar\n         F#m           C#m\nA nossa oferta em nova festa\n         D           G#          C#\nA nossa dor vem, Senhor, transformar\n\n[Refrão]\n D   E   F#m          C#m\nÔ,  ô,  ô, recebe, Senhor\n D   E     E7        A\nÔ,  ô,  recebe, Senhor\n\n[Estrofe 3]\n       F#m          C#m\nA vida nova, nova família\n          D       E         A\nQue celebramos aqui tem lugar\n     F#m            C#m\nTua bondade vem com fartura\n        D     G#         C#\nÉ só saber reunir, partilhar\n\n[Refrão]\n D   E   F#m          C#m\nÔ,  ô,  ô, recebe, Senhor\n D   E     E7        A\nÔ,  ô,  recebe, Senhor\n\n[Estrofe 4]\n     A        F#m             C#m\nE nós, unidos, participamos\n              D       E        A\nDa construção de um mundo melhor\n          F#m               C#m\nCom os dons colhidos que apresentamos\n         D        G#       C#\nBendito seja Deus Pai criador\n\n[Refrão]\n D   E   F#m          C#m\nÔ,  ô,  ô, recebe, Senhor\n D   E     E7        A\nÔ,  ô,  recebe, Senhor"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Nossa Oferta na Trindade Santa",
+      "autor": "Coral Palestrina",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=Ws240tNo6Ks",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/06/nossa-oferta-na-trindade-coral.html",
+      "conteudo": "Tom: F\n\n[Estrofe 1]\nF                    Gm\nQuando esse tudo era nada\n     C            F\nSó três Pessoas havia\n  Dm         Gm\nNuma comunicação de amor\n     C7          F       F7\nEm total e perfeita harmonia\nBb                F\nUma doou-se na Criação\n   Gm                    F\nA outra doou-se na Encarnação\n     Bb          F                 Gm\nE a terceira se doa e trabalha na Igreja\n     C           F\nPor nossa santificação\n\n[Refrão]\n       Bb\nNossa oferta, na Trindade Santa\n                             F\nDe nossas vidas, talentos e bens\n   Dm                         C\nApresentemos, pra que as consagrem\n              Bb       C       F\nPai, Filho e Espírito Santo. Amém\n         Bb\nNossa oferta, na Trindade Santa\n                             F\nDe nossas vidas, talentos e bens\n      Dm               G\nOfereçamos em nome do Pai\n               C7              F\nDo Filho e do Espírito Santo. Amém\n\n[Estrofe 2]\n  F                Gm\nTemos que ser solidários\nC                  F\nSaber nossos bens partilhar\nDm                   Gm\nTal qual o amor Trinitário\nC                  F\nQue se doa no comunicar\n  Bb              F\nO Pai doou-se no Filho\n   Gm             F\nO Filho se deu a nós por amor\nBb              F                 Gm\nE ao Espírito Santo no Pai e no Filho\n     C               F\nPrestemos o nosso louvor"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Senhor, Recebe a Nossa Oferta",
+      "autor": "Américo Soares Fonseca",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=hfSzHaa5uWM",
+      "fonte": "YouTube — descrição do vídeo",
+      "fonte_url": "https://www.youtube.com/watch?v=hfSzHaa5uWM",
+      "conteudo": "Tom: E\n\n[Intro] E  B7  F#m  B7  E  A  E  B7  E\n\n[Refrão]\nB7        E                                B7\nSenhor recebe a nossa oferta\n                     F#m        B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E          B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 1]\n            E\n1. Da terra brotou o trigo\n                                                      B7\nDas mãos do homem veio o pão\nTrazemos os frutos da vida\n                                             E\nCom fé e amor no coração\n\n[Refrão]\nB7      E                                  B7\n   Senhor recebe a nossa oferta\n                   F#m          B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E           B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 2]\n              E\n2. Da vinha colhemos as uvas\n                                                   B7\nQue se transformaram em vinho\nOfertamos nossas vidas\n                                               E\nVem conduzir nosso caminho\n\n[Refrão]\nB7       E                                  B7\n   Senhor recebe a nossa oferta\n                    F#m         B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E           B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 3]\n              E\n3. Neste tempo de esperança\n                                              B7\nPreparamos nosso coração\nEsperamos tua chegada\n                                       E\nCom amor e conversão\n\n[Refrão]\nB7       E                                  B7\n   Senhor recebe a nossa oferta\n                    F#m         B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E           B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 4]\n              E\n4. Recebe, Senhor, nossas lutas\n                                                  B7\nNosso trabalho e nosso amor\nQue o pão e o vinho ofertados\n                                            E\nSejam sinais do teu amor\n\n[Refrão]\nSenhor recebe a nossa oferta\nO pão e o vinho sobre o altar\nVigilantes te esperamos\nVenha, oh Senhor, nos renovar"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Provai e vede quão suave é o Senhor",
+      "autor": "Flávio Cardoso Matias",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/flavio-cardoso-matias/provai-e-vede-quao-suave-e-o-senhor-salmo-33-34-melodia-flavio-cardoso/",
+      "conteudo": "Tom: C\n\n[Refrão]\n         C           F          C (C4 C)\nProvai e vede quão suave é o Senhor!\n         F            G          C F/G\nProvai e vede quão suave é o Senhor!\n\n[Estrofe 1]\n      C           C/E            F   (F4 F)\nBendirei o Senhor Deus em todo o tempo\n       C           F               G\nSeu louvor estará sempre em minha boca\n       F         E7       Am  Am/G\nMinha alma se gloria no Senhor\n    D7         C/E   D/F#   G7\nQue ouçam os humildes e se alegrem!\n( G/F  Em7  G/D )\n\n[Estrofe 2]\n  C            C/E           F  (F4 F)\nComigo engrandecei ao Senhor Deus\n     C           F           G\nExaltemos todos juntos o seu nome!\n          F              E7            Am Am/G\nTodas às vezes que o busquei, ele me ouviu\n     D7         C/E  D/F#   G7\nE de todos os temores me livrou\n( G/F  Em7  G/D )\n\n[Estrofe 3]\n       C         C/E       F    (F4 F)\nContemplai a sua face e alegrai-vos\n        C              F          G\nE vosso rosto não se cubra de vergonha!\n         F            E7            Am  Am/G\nEste infeliz gritou a Deus, e foi ouvido\n       D7         C/E    D/F#   G7\nE o Senhor o libertou de toda angústia\n( G/F  Em7  G/D )\n\n[Estrofe 4]\n  C         C/E           F (F4 F)\nO anjo do Senhor vem acampar\n     C              F         G\nAo redor dos que o temem, e os salva\n         F            E7         Am Am/G\nProvai e vede quão suave é o Senhor!\n        D7            C/E   D/F#  G7\nFeliz o homem que tem nele o seu refúgio!\n( G/F  Em7  G/D )"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "A Quem Iremos, Senhor?",
+      "autor": "Pe. José Weber",
+      "tom": "E",
+      "youtube": "",
+      "fonte": "Músicas para Missa",
+      "fonte_url": "https://musicasparamissa.com.br/musica/a-quem-iremos-senhor-jose-weber/",
+      "conteudo": "Tom: E\n\n[Refrão]\n  E     C#m      A\nA QUEM IREMOS, SENHOR?\n  F#m   B        B7\nA QUEM IREMOS, SENHOR?\n   E         C#7             F#m\nSÓ TU TENS PALAVRAS DE VIDA ETERNA!\n   B7         F#m7     B7    E\nSÓ TU TENS PALAVRAS DE VIDA ETERNA! (BIS)\n\n[Estrofe 1]\n        E            B            F#m\n1. BENDIREI O SENHOR DEUS EM TODO TEMPO,\n       F#m6       B               E\nSEU LOUVOR ESTARÁ SEMPRE EM MINHA BOCA.\n      E          B        F#m\nMINHA ALMA SE GLORIA NO SENHOR,\n    A          B7           E\nQUE OUÇAM OS HUMILDES E SE ALEGREM!\n\n[Estrofe 2]\n     E            B             F#m\n2. COMIGO ENGRANDECEI AO SENHOR DEUS,\n    F#m6        B            E\nEXALTEMOS TODOS JUNTOS O SEU NOME!\n         E              B              F#m\nTODAS AS VEZES QUE O BUSQUEI, ELE ME OUVIU,\n     A          B7         E\nE DE TODOS OS TEMORES ME LIVROU.\n\n[Estrofe 3]\n         E          B         F#m\n3. CONTEMPLAI A SUA FACE E ALEGRAI-VOS,\n        F#m6         B           E\nE VOSSO ROSTO NÃO SE CUBRA DE VERGONHA!\n         E            B             F#m\nESTE INFELIZ GRITOU A DEUS, E FOI OUVIDO,\n      A           B7            E\nE O SENHOR O LIBERTOU DE TODA ANGÚSTIA.\n\n[Estrofe 4]\n          E             B       F#m\n4. QUAL O HOMEM QUE NÃO AMA SUA VIDA,\n     F#m6        B            E\nPROCURANDO SER FELIZ TODOS OS DIAS?\n E           B            F#m\nAFASTA-TE DO MAL E FAZE O BEM!\n          A             B7           E\nPROCURA A PAZ E VAI COM ELA EM SEU CAMINHO!"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu sou o pão vivo descido do céu",
+      "autor": "Carlos Silva",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=fT-qf_Z2h6c",
+      "fonte": "Músicas para Missa",
+      "fonte_url": "https://local.musicasparamissa.com.br/musica/eu-sou-o-pao-vivo-carlos-silva/",
+      "conteudo": "Tom: F\n\n[Refrão]\n   F         Dm      Bb C     F\nEU SOU O PÃO VIVO DESCI-DO DO CÉU;\n     C      Dm      Gm       C\nQUEM DELE COMER VIVERÁ ETERNAMENTE:\n  Bb  C7  F\nTOMAI E COMEI!\n\n[Estrofe 1]\nF                           C      Dm\n1. O PÃO DE DEUS É O QUE DESCEU DO CÉU,\nBb           Dm      F  C\n  PARA DAR A VIDA AO MUNDO.\n\n[Refrão]\n   F         Dm      Bb C     F\nEU SOU O PÃO VIVO DESCI-DO DO CÉU;\n     C      Dm      Gm       C\nQUEM DELE COMER VIVERÁ ETERNAMENTE:\n  Bb  C7  F\nTOMAI E COMEI!\n\n[Estrofe 2]\nF                          C       Dm\n2. ISTO É O MEU CORPO ENTREGUE POR VÓS.\nBb                        Dm F  C\n  ESTE É O CÁLICE DA NOVA ALIAN-ÇA.\n\n[Refrão]\n   F         Dm      Bb C     F\nEU SOU O PÃO VIVO DESCI-DO DO CÉU;\n     C      Dm      Gm       C\nQUEM DELE COMER VIVERÁ ETERNAMENTE:\n  Bb  C7  F\nTOMAI E COMEI!\n\n[Estrofe 3]\nF                          C    Dm\n3. SE NÃO COMERDES A CARNE DO FILHO DO HOMEM,\nBb             Dm      F  C\n  NÃO TEREIS A VIDA EM VÓ-ÓS.\n\n[Refrão]\n   F         Dm      Bb C     F\nEU SOU O PÃO VIVO DESCI-DO DO CÉU;\n     C      Dm      Gm       C\nQUEM DELE COMER VIVERÁ ETERNAMENTE:\n  Bb  C7  F\nTOMAI E COMEI!\n\n[Estrofe 4]\nF                          C    Dm\n4. A MINHA CARNE É VERDADEIRA COMIDA,\nBb                       Dm   F  C\n  O MEU SANGUE É VERDADEIRA BEBI-DA.\n\n[Refrão]\n   F         Dm      Bb C     F\nEU SOU O PÃO VIVO DESCI-DO DO CÉU;\n     C      Dm      Gm       C\nQUEM DELE COMER VIVERÁ ETERNAMENTE:\n  Bb  C7  F\nTOMAI E COMEI!\n\n[Estrofe 5]\nF                                 C     Dm\n5. QUEM COME A MINHA CARNE E BEBE O MEU SANGUE,\nBb                 Dm   F C\n  PERMANECE EM MIM E EU NELE.\n\n[Refrão]\n   F         Dm      Bb C     F\nEU SOU O PÃO VIVO DESCI-DO DO CÉU;\n     C      Dm      Gm       C\nQUEM DELE COMER VIVERÁ ETERNAMENTE:\n  Bb  C7  F\nTOMAI E COMEI!\n\n[Estrofe 6]\nF                          C      Dm\n6. MEU PAI É QUEM VOS DÁ O PÃO DO CÉU.\nBb                  Dm      F  C\n  SÓ EU POSSO DAR A VIDA AO MUNDO.\n\n[Refrão]\n   F         Dm      Bb C     F\nEU SOU O PÃO VIVO DESCI-DO DO CÉU;\n     C      Dm      Gm       C\nQUEM DELE COMER VIVERÁ ETERNAMENTE:\n  Bb  C7  F\nTOMAI E COMEI!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Perdão, Senhor",
+      "autor": "Pe. Zezinho",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/perdao-senhor/simplificada.html",
+      "conteudo": "Tom: C\n[Intro] F  G  C  Am\n         F  G  C\n\n[Primeira Parte]\nC           F      G   C\nPerdão, Senhor, tantos erros cometi\nC           Dm       G   C C7\nPerdão, Senhor, tantas vezes me omiti\nF          G           Em\nPerdão, Senhor, pelos males que causei\nAm           F           G             C    C7\nPelas coisas que falei, pelo irmão que eu julguei\nF          G           Em\nPerdão, Senhor, pelos males que causei\nAm           F           G             C    C7\nPelas coisas que falei, pelo irmão que eu julguei\n\n[Refrão]\nF        G          Em       Am\nPiedade, Senhor, tem piedade, Senhor,\nF          G            C   C7\nMeu pecado vem lavar com teu amor\nF        G           Em        Am\nPiedade, Senhor, tem piedade, Senhor,\nF           G            C\nE liberta minha alma para o amor\n\n[Segunda Parte]\nC           F       G      C\nPerdão, Senhor, por que sou tão pecador\nEm         F       G      C  C7\nPerdão, Senhor, sou pequeno e sem valor\nF         G\nMas mesmo assim tu me amas\nC           Am          F\nQuero então te entregar meu coração\nG            C   C7\nSuplicar o teu perdão\nF         G\nMas mesmo assim tu me amas\n( C  Am  F )\nQuero então te entregar meu coração\nG            C   C7\nSuplicar o teu perdão\n\n[Refrão]\nF        G           C        Am\nPiedade, Senhor, tem piedade, Senhor,\nF          G            C   C7\nMeu pecado vem lavar com teu amor\nF        G           C        Am\nPiedade, Senhor, tem piedade, Senhor,\nF           G            C\nE liberta minha alma para o amor\n\n[Final] C  F"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Misericórdia, ó Senhor, pois pecamos",
+      "autor": "Salmodiai ao nosso Deus",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=wKxwgzvnvvM",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/1957-salmo-50-51-misericordia-o-senhor-pois-pecamos-salmodiai-ao-nosso-deus",
+      "conteudo": "Tom: C\n\n[Intro]\nC9  G/B  Am  A7\nDm  F  G\n\n[Refrão]\n      C9          G/B          Am    A7\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n      Dm          F            G\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n      C9          G/B          Am    A7\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n      Dm          F            G\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n\n[Estrofe 1]\nGm                     Dm\nTENDE PIEDADE, Ó MEU DEUS, MISERICÓRDIA!\nG                       C9             G/B\nNA IMENSIDÃO DE VOSSO AMOR, PURIFICAI-ME!\nAm7              Dm\nLAVAI-ME TODO INTEIRO DO PECADO,\nG                 F             C9    G\nE APAGAI COMPLETAMENTE A MINHA CULPA!\n\n[Refrão]\n      Dm          F            G\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n\n[Estrofe 2]\nGm                    Dm\nEU RECONHEÇO TODA A MINHA INIQÜIDADE,\nG                  C9                  G/B\nO MEU PECADO ESTÁ SEMPRE À MINHA FRENTE.\nAm7                        Dm\nFOI CONTRA VÓS, SÓ CONTRA VÓS, QUE EU PEQUEI,\nG                  F              C9    G\nPRATIQUEI O QUE É MAU AOS VOSSOS OLHOS!\n\n[Refrão]\n      Dm          F            G\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n\n[Estrofe 3]\nGm                    Dm\nCRIAI EM MIM UM CORAÇÃO QUE SEJA PURO,\nG                    C9            G/B\nDAI-ME DE NOVO UM ESPÍRITO DECIDIDO.\nAm7                   Dm\nÓ SENHOR, NÃO ME AFASTEIS DE VOSSA FACE,\nG                      F             C9     G\nNEM RETIREIS DE MIM O VOSSO SANTO ESPÍRITO!\n\n[Refrão]\n      Dm          F            G\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n\n[Estrofe 4]\nGm                    Dm\nDAI-ME DE NOVO A ALEGRIA DE SER SALVO\nG                     C9             G/B\nE CONFIRMAI-ME COM ESPÍRITO GENEROSO!\nAm7                    Dm\nABRI MEUS LÁBIOS, Ó SENHOR, PARA CANTAR,\nG                    F           C9  G\nE MINHA BOCA ANUNCIARÁ VOSSO LOUVOR!\n\n[Refrão]\n      C9          G/B          Am    A7\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n      Dm          F            G\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n      C9          G/B          Am    A7\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!\n      Dm          F            G\nMISERICÓRDIA, Ó SENHOR, POIS PECAMOS!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Perdoa-me",
+      "autor": "Comunidade Católica Shalom",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=pIN2AxACA5E",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2013/09/perdoa-me-comunidade-shalom.html",
+      "conteudo": "Tom: E\n\n[Intro] E  B/D#  F#m7  E\n        B/D#  E  B/D#  C#m\n        B/D#  F#m7  E9\n\n[Primeira Parte]\nE9             B/D#       E9\nSenhor, que Te deixaste ferir\nE/G#    A      A/C#      E9\nDo Teu sangue vem a paz!\nF#m7       C#m7       B4  B\nAqui estou, perdoa-me!\n\n[Refrão 1]\nC#m7    B/D#    E4  E\nKyrie eleison\nE       B/D#  C#m  B  A\nKyrie eleison\nB/D#  E  F#m7  E/G#  A9\nKyrie eleison\nC#m7  B  E9\nOoooo\n\n[Segunda Parte]\nE9             B/D#       E9\nOh Cristo, elevado na cruz\nE/G#    A9     A/C#      E9\nÉs amigo do pecador!\nF#m7       C#m7       B4  B\nAqui estou, perdoa-me!\n\n[Refrão 2]\nC#m7    B/D#    E4  E\nChriste eleison\nE       B/D#  C#m  B  A\nChriste eleison\nB/D#  E  F#m7  E/G#  A9\nChriste eleison\nC#m7  B  E9\nOoooo\n\n[Terceira Parte]\nE9             B/D#       E9\nSenhor, da morte, vencedor\nE/G#    A9     A/C#      E9\nVerdadeiro Filho de Deus!\nF#m7       C#m7       B4  B\nAqui estou, perdoa-me!\n\n[Refrão 1]\nC#m7    B/D#    E4  E\nKyrie eleison\nE       B/D#  C#m  B  A\nKyrie eleison\nB/D#  E  F#m7  E/G#  A9\nKyrie eleison\nC#m7  B  E9\nOoooo\n\n[Final]\nC#m7  B  E9\nC#m7  B  E9"
+    },
+    {
+      "momento": "final",
+      "titulo": "Maria, Mãe da Igreja",
+      "autor": "Rafael Porto",
+      "tom": "G",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/rafael-porto/maria-mae-da-igreja/",
+      "conteudo": "Tom: G\n\n[Intro] G  D/F#  C  D\n\n[Estrofe 1]\nG             D     C          G\nMãe do novo Homem, mãe da Salvação\n   C           G          Am         D\nMaria mãe da Igreja, para nós intercessão.\n\n[Estrofe 2]\nG           D      C            G\nVirgem concebida, Mãe do meu Senhor,\n C          G         Am            F       D\nMãe do meu Salvador, Jesus meu Redentor.\n\n[Estrofe 3]\n  G        D/F#      Em       Bm\nMaria nossa Mãe, o caminho a Jesus,\n     C      G/B         Am           D\nMe ajuda a seguir, no caminho para o Céu\n\n[Refrão]\nG                  D               C         G\nJesus foi que nos disse: \" Filho, eis a tua Mãe.\n   C              G           Am             D\nMulher eis o teu Filho, permanecei com esse Amor.\n\n[Estrofe 2]\nG           D      C            G\nVirgem concebida, Mãe do meu Senhor,\n C          G         Am           F     D\nMãe do meu Salvador, Jesus meu Redentor.\n\n[Estrofe 3]\n G         D/F#      Em       Bm\nMaria nossa Mãe, o caminho a Jesus,\n   C        G/B        Am            D\nMe ajuda a seguir, no caminho para o Céu\n\n[Refrão]\nG                  D               C         G\nJesus foi que nos disse: \" Filho, eis a tua Mãe.\n   C              G           Am             D\nMulher eis o teu Filho, permanecei com esse Amor."
+    },
+    {
+      "momento": "final",
+      "titulo": "Virgem do silêncio",
+      "autor": "Pe. Jonas Abib",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=UKG09enKKyA",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/virgem-do-silencio/",
+      "conteudo": "Tom: C\n\n          C    Em       Dm           G\nVivias sempre silenciosa, ó Maria\n         C       Em       Dm               G\nGuardavas tudo meditando com muito amor\n      C        Em         Dm          G\nJesus que veio nos trazer a Boa Nova\n         C Em      Dm                  G\nGeraste silenciosamente em teu coração\nC   Em                    F      G\nNo Natal nos trouxestes, entre cantos\n      C      Em      F       G     Em       Dm\nA alegria de Cristo, Verbo Eterno\nC           G    C        Em   Dm G7\nQue veio a nós, Teu Jesus\nC            Em             F         G\nVirgem silenciosa, tu me ensinas silenciar também\nC          Em             F        G\nPara, no silêncio, Teu menino eu gerar também\nC            Em            F            C         Am\nQuero só contigo meditar tudo o que a vida me trouxer\nDm             E   Am        Dm    G7   C\nPara em meus atos proclamar Cristo Jesus"
+    },
+    {
+      "momento": "final",
+      "titulo": "Hino a Sete Dores da Santíssima Virgem Maria",
+      "autor": "Tradicional",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=1wMtJFRyACE",
+      "fonte": "Músicas para Missa",
+      "fonte_url": "https://musicasparamissa.com.br/musica/hino-a-sete-dores-da-santissima/",
+      "conteudo": "Tom: D\n\n[Estrofe 1]\n                   D       Bm\n1. Ó Mãe dolorosa,\n     Em       A7\nque aflita chorais\n  Em         A\nrepleta de angústias,\n   Em A    D\nbendita sejais.\n   D       Bm\nBendita sejais,\n  Em        A7\nSenhora das Dores\n  Em         A\nouvi nossos rogos,\n    G   A   D\nMãe dos pecadores!\n\n[Estrofe 2]\n     D          Bm\n2. A voz de Simeão\n   Em         A7\nno templo escutais\n   Em       A\ncruéis profecias,\n   Em A    D\nbendita sejais.\n\n[Estrofe 3]\n     D            Bm\n3. O céu manda um anjo\n   Em         A7\ndizer que fujais\n   Em        A\nda fúria de Herodes,\n   Em A    D\nbendita sejais.\n\n[Estrofe 4]\n      D        Bm\n4. Voltando do templo,\n   Em       A7\nJesus não achais\n    Em      A\nque susto sofrestes,\n   Em A    D\nbendita sejais.\n\n[Estrofe 5]\n     D       Bm\n5. Que dor invisível\n    Em        A\nquando o encontrais\n    Em        A\ncom a cruz às costas,\n   Em A    D\nbendita sejais.\n\n[Estrofe 6]\n      D         Bm\n6. A dor ainda cresce\n   Em       A7\nquando contemplais\n   Em      A\nJesus expirando,\n   Em A    D\nbendita sejais.\n\n[Estrofe 7]\n      D       Bm\n7. No vosso regaço,\n    Em        A7\nseu corpo abrigais\n    Em      A\ncom ele abraçada,\n   Em A    D\nbendita sejais.\n\n[Estrofe 8 — só na letra da fonte, sem acordes; mesma melodia das estrofes anteriores]\n8. Sem filho e tal filho\nentão suportais, cruel solidão,\nbendita sejais."
+    }
+  ]
+}

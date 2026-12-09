@@ -1,0 +1,221 @@
+{
+  "data": "2029-11-18",
+  "titulo": "33º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Pr 31,10-13.19-20.30-31 · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: 1Ts 5,1-6 · Evangelho: Mt 25,14-30",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Pr 31,10-13.19-20.30-31",
+      "titulo": "Leitura do livro dos Provérbios",
+      "texto": "10Uma mulher forte, quem a encontrará? Ela vale muito mais do que as joias. 11Seu marido confia nela plenamente e não terá falta de recursos. 12Ela lhe dá só alegria e nenhum desgosto, todos os dias de sua vida. 13Procura lã e linho, e com habilidade trabalham as suas mãos. 19Estende a mão para a roca, e seus dedos seguram o fuso. 20Abre suas mãos ao necessitado e estende suas mãos ao pobre. 30O encanto é enganador e a beleza é passageira; a mulher que teme ao Senhor, essa, sim, merece louvor. 31Proclamem o êxito de suas mãos, e na praça louvem-na as suas obras!"
+    },
+    "salmo": {
+      "referencia": "Sl 127(128)",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "texto": "– Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\n– A tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\n– Será assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião cada dia de tua vida."
+    },
+    "segunda_leitura": {
+      "referencia": "1Ts 5,1-6",
+      "titulo": "Leitura da primeira carta de São Paulo aos Tessalonicenses",
+      "texto": "1Quanto ao tempo e à hora, meus irmãos, não há por que vos escrever. 2Vós mesmos sabeis perfeitamente que o dia do Senhor virá como ladrão, de noite. 3Quando as pessoas disserem: “Paz e segurança!”, então de repente sobrevirá a destruição, como as dores de parto sobre a mulher grávida. E não poderão escapar. 4Mas vós, meus irmãos, não estais nas trevas, de modo que esse dia vos surpreenda como um ladrão. 5Todos vós sois filhos da luz e filhos do dia. Não somos da noite nem das trevas. 6Portanto, não durmamos, como os outros, mas sejamos vigilantes e sóbrios."
+    },
+    "evangelho": {
+      "referencia": "Mt 25,14-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "texto": "[Naquele tempo, Jesus contou esta parábola a seus discípulos: 14“Um homem ia viajar para o estrangeiro. Chamou seus empregados e lhes entregou seus bens. 15A um deu cinco talentos, a outro deu dois e ao terceiro, um; a cada qual de acordo com a sua capacidade. Em seguida viajou.] 16O empregado que havia recebido cinco talentos saiu logo, trabalhou com eles e lucrou outros cinco. 17Do mesmo modo, o que havia recebido dois lucrou outros dois. 18Mas aquele que havia recebido um só saiu, cavou um buraco na terra e escondeu o dinheiro do seu patrão. [19Depois de muito tempo, o patrão voltou e foi acertar contas com os empregados. 20O empregado que havia recebido cinco talentos entregou-lhe mais cinco, dizendo: ‘Senhor, tu me entregaste cinco talentos. Aqui estão mais cinco que lucrei’. 21O patrão lhe disse: ‘Muito bem, servo bom e fiel! Como foste fiel na administração de tão pouco, eu te confiarei muito mais. Vem participar da minha alegria!’] 22Chegou também o que havia recebido dois talentos e disse: ‘Senhor, tu me entregaste dois talentos. Aqui estão mais dois que lucrei’. 23O patrão lhe disse: ‘Muito bem, servo bom e fiel! Como foste fiel na administração de tão pouco, eu te confiarei muito mais. Vem participar da minha alegria!’ 24Por fim, chegou aquele que havia recebido um talento e disse: ‘Senhor, sei que és um homem severo, pois colhes onde não plantaste e ceifas onde não semeaste. 25Por isso fiquei com medo e escondi o teu talento no chão. Aqui tens o que te pertence’. 26O patrão lhe respondeu: ‘Servo mau e preguiçoso! Tu sabias que eu colho onde não plantei e ceifo onde não semeei? 27Então devias ter depositado meu dinheiro no banco, para que, ao voltar, eu recebesse com juros o que me pertence’. 28Em seguida, o patrão ordenou: ‘Tirai dele o talento e dai-o àquele que tem dez! 29Porque a todo aquele que tem será dado mais, e terá em abundância, mas daquele que não tem, até o que tem lhe será tirado. 30Quanto a este servo inútil, jogai-o lá fora, na escuridão. Aí haverá choro e ranger de dentes!'”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Eis-me aqui, Senhor",
+      "autor": "Pe. Pedro Brito Guimarães / Frei Fabreti",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=ksHn2iZwlkY",
+      "fonte": "Música Católica",
+      "fonte_url": "https://www.musicacatolica.com.br/cantosmissa/cifra/eis-me-aqui-senhor/",
+      "conteudo": "Tom: E\n\nRefrão:\nE\nEis-me aqui Senhor!\nA            E B\nEis-me aqui Senhor!\nE              A            B7           E\nPra fazer Tua Vontade pra viver do Teu Amor\n               A                         B7\nPra fazer Tua Vontade pra viver do Teu amor\n                E\nEis-me aqui Senhor!\n\nE                A             B7\nO Senhor é o Pastor que me conduz\n                   E      G#m  C#m\nPor caminhos nunca vistos me enviou\n                    F#m           B7\nSou chamado a ser fermento sal e luz\n                  E    A     B7\nE por isso respondi: aqui estou!\n(refrão)\n\nE                A             B7\nEle pôs em minha boca uma canção\n              E         G#m   C#m\nMe ungiu como profeta e trovador\n                    F#m           B7\nDa história e da vida do meu povo\n                  E   A     B7\nE por isso respondi: aqui estou!\n(refrão)\n\nE                A             B7\nPonho a minha confiança no Senhor\n                 E        G#m   C#m\nDa esperança sou chamado a ser sinal\n                    F#m           B7\nSeu ouvido se inclinou ao meu clamor\n                  E   A     B7\nE por isso respondi: aqui estou!\n(refrão)\n\nVariação nas estrofes (opcional):\n                 C           D\nE por isso respondi: aqui estou!"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Senhor, Se Tu Me Chamas",
+      "autor": "Frei Luiz Carlos Susin",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=5KkzmL3x-4g",
+      "fonte": "Música Católica",
+      "fonte_url": "https://musicacatolica.com.br/cantosmissa/cifra/senhor-se-tu-me-chamas/",
+      "conteudo": "Tom: D\n\nREFRÃO:\n  D             G\nSenhor, se Tu me chamas;\n A7        D\nEu quero te ouvir,\n Bm            Em\nSe queres que eu te siga,\n    A7            D\nRespondo: \"Eis-me aqui\"\n\n               Bm          G        A\n1. Profetas te ouviram e seguiram tua voz;\n  Em          A7                  D\nAndaram mundo afora e pregaram sem temor.\n     G           Em          A7         D\nSeus passos tu firmaste sustentando seu vigor.\nBm          Em          A7               D\nProfeta tu me chamas: Vê, Senhor, aqui estou.\n\nREFRÃO:\n  D             G\nSenhor, se Tu me chamas;\n A7        D\nEu quero te ouvir,\n Bm            Em\nSe queres que eu te siga,\n    A7            D\nRespondo: \"Eis-me aqui\"\n\n               Bm          G          A\n2. Nos passos do teu Filho toda a Igreja também vai,\n  Em          A7                  D\nSeguindo teu chamado de ser santo qual Jesus.\n     G           Em      A7         D\nApóstolos e mártires se deram sem medir;\nBm          Em        A7               D\nApóstolo me chamas: Vê, Senhor, estou aqui.\n\nREFRÃO:\n  D             G\nSenhor, se Tu me chamas;\n A7        D\nEu quero te ouvir,\n Bm            Em\nSe queres que eu te siga,\n    A7            D\nRespondo: \"Eis-me aqui\"\n\n               Bm          G        A\n3. Os séculos passaram, não passou porém tua voz\n  Em          A7                  D\nQue chama ainda hoje, que convida a te seguir.\n     G           Em          A7         D\nHá homens e mulheres que se amam mais que a si.\nBm          Em          A7               D\nE dizem com firmeza: Vê, Senhor, estou aqui."
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Vem e Segue-me",
+      "autor": "Gen Rosso",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=wejieTO2_kE",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/vem-e-segue-me/imprimir.html",
+      "conteudo": "Tom: G\n\nG           C                 G\nDeixa que o mundo siga pela sua estrada,\n         Bm           C           D/C\nDeixa que o Homem retorne a sua casa.\n        Em               C               G\nDeixa que os outros conservem a sua riqueza.\n      D   C          G         D  C          G\nMas tu, vem, vem e segue-me. Tuuu vem e segue-me.\n\n         G            C             G\nDeixa que o barco abra velas ao vento.\n         Bm7           C           D/C\nDeixa que encontre afeto quem segue o coração.\n        Em               C               G\nDeixa que da árvore caiam os frutos maduros.\n      D   C          G         D  C          G\nMas tu vem, vem e segue-me. Tuuu vem e segue-me.\n\nE                     A9       E               Bm    A9\nE serás luz para os homens, e serás como sal da terra,\nE                     A         E\nno mundo deserto abrirás uma nova estrada. ( bis)\n\nE           D/F#    E/G#     D/F#                  E\nE por esta estrada vai.... vai...., e não te voltes para trás,\nD/F#                  E/G#     D/F#                  E\ne não te voltes para trás, e não te voltes para trás."
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "autor": "José Acácio Santana",
+      "conteudo": "Tom: D\n\n[Intro] D  Em  A7  D\n\n[Estrofe 1]\n     D             Bm              Em   A7      D\nAs sementes que me deste e que não eram pra guardar\n       D             Bm           Em     A7      D D7\nPus no chão da minha vida, quis fazer frutificar\n\n[Refrão]\n         G            G/B       D/F#       Bm\nDos meus dons que recebi pelo Espírito do amor\n         Em           G            D          D7\nTrago os frutos que colhi e em Tua mesa quero pôr\n         G            G/B       D/F#       Bm\nDos meus dons que recebi pelo Espírito do amor\n         Em           G            D    A     D\nTrago os frutos que colhi e em Tua mesa quero pôr\n\n( D  Em  A7  D )\n\n[Estrofe 2]\n      D            Bm          Em     A7     D\nPelos campos deste mundo quero sempre semear\n     D             Bm            Em    A7      D D7\nOs talentos que me deste para eu mesmo cultivar\n\n[Refrão]\n         G            G/B       D/F#       Bm\nDos meus dons que recebi pelo Espírito do amor\n         Em           G            D          D7\nTrago os frutos que colhi e em Tua mesa quero pôr\n         G            G/B       D/F#       Bm\nDos meus dons que recebi pelo Espírito do amor\n         Em           G            D    A     D\nTrago os frutos que colhi e em Tua mesa quero pôr\n\n( D  Em  A7  D )\n\n[Estrofe 3]\n       D               Bm            Em    A7       D\nQuanto mais eu for plantando, mais terei para colher\n       D             Bm             Em     A      D D7\nQuanto mais eu for colhendo, mais terei a oferecer\n\n[Refrão]\n         G            G/B       D/F#       Bm\nDos meus dons que recebi pelo Espírito do amor\n         Em           G            D          D7\nTrago os frutos que colhi e em Tua mesa quero pôr\n         G            G/B       D/F#       Bm\nDos meus dons que recebi pelo Espírito do amor\n         Em           G            D    A     D   D2\nTrago os frutos que colhi e em Tua mesa quero pôr",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/coral-palestrina/as-sementes-que-me-deste/",
+      "momento": "oferendas",
+      "titulo": "As Sementes que Me Deste",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=9bVZUpdbNr4"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Muitos Grãos de Trigo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=RD6UG3Mlg64",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/muitos-graos-de-trigo/principal.html",
+      "conteudo": "Tom: C\nIntro: C  G  C\n\n[Primeira Parte]\n C       G7       C C7 F     G     C\nMuitos grãos de trigo se tornaram pão\n Am           Dm     G          C\nHoje são teu Corpo, ceia e comunhão\n Am              Dm   G7           C\nMuitos grãos de trigo se tornaram pão\n\n[Refrão]\n C      C7           F\nToma, Senhor, nossa vida em ação\n G               C         G\nPara mudá-la em fruto e missão!\n C       C7          F\nToma, senhor, nossa vida em ação\n G      G7          C\nPara mudá-la em missão\n\n[Segunda Parte]\n C      G7       C C7 F     G     C\nMuitos cachos de uva se tornaram vinho\n Am           Dm      G          C\nHoje são teu Sangue, força no caminho\n Am              Dm  G7           C\nMuitos cachos de uva se tornaram vinho\n\n[Refrão]\n\n[Terceira Parte]\n C      G7     C C7  F      G   C\nMuitas são as vidas feitas vocação\n Am        Dm   G          C\nHoje oferecidas em consagração\n Am           Dm    G7         C\nMuitas são as vidas feitas vocação\n\n[Refrão]"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Tudo o Que Tenho",
+      "autor": "Banda Em Nome do Pai",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=Ha7snTzHmkc",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/05/tudo-o-que-tenho.html",
+      "conteudo": "Tom: E\n\n[Intro] E  B4/D#  C#m  E/B  A9\n\n[Estrofe 1]\nE                A9                  E\nSei que está pra acontecer um milagre\nA9                B/A                 E\nPois o pão que eu levo se transformará\nB/D#         C#m      C#m/B       B/A       A9\nEm teu corpo que sofreu tanto por mim\nE                A9                  E\nSei que o vinho que eu levo ao altar\nA9                B/A              E\nEm breve será o teu sangue\nB/D#         C#m      C#m/B       B/A       A9     B\nQue foi derramado pelos pecados meus\n\n[Refrão]\nE          B/D#       C#m\nAo levar o vinho e o pão\nC#m/B        A9            B\nQue se transformarão em teu corpo e teu sangue\nE           B/D#       C#m\nQuero oferecer a minha vida\nC#m/B        A9          B        A9\nÉ tudo o que tenho, e hoje eu entrego sobre este altar\n\n[Estrofe 2]\nE                A9                    E\nSei que a minha vida não me pertence\nA9                B/A              E\nPois fui criado e redimido\nB/D#         C#m      C#m/B       B/A       A9\nPor este Cristo que hoje já se donou\nE                A9                  E\nSei que eu não mereço nem presenciar\nA9                B/A              E\nA este sacrifício de tão grande amor\nB/D#         C#m      C#m/B       B/A       A9     B\nE então por isso me prostrarei aos teus pés\n\n[Refrão]\nE          B/D#       C#m\nAo levar o vinho e o pão\nC#m/B        A9            B\nQue se transformarão em teu corpo e teu sangue\nE           B/D#       C#m\nQuero oferecer a minha vida\nC#m/B        A9          B        A9\nÉ tudo o que tenho, e hoje eu entrego sobre este altar\n\n[Refrão]\nE          B/D#       C#m\nAo levar o vinho e o pão\nC#m/B        A9            B\nQue se transformarão em teu corpo e teu sangue\nE           B/D#       C#m\nQuero oferecer a minha vida\nC#m/B        A9          B        A9\nÉ tudo o que tenho, e hoje eu entrego sobre este altar\n\n[Final] E  A  E  A"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Quem Faz a Vontade de Deus",
+      "autor": "Pe. Jocy Rodrigues",
+      "tom": "Dm",
+      "youtube": "",
+      "fonte": "Músicas de Igreja",
+      "fonte_url": "https://musicasdeigreja.com.br/cifra/quem-faz-a-vontade-de-deus",
+      "conteudo": "Tom: Dm\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 1]\nDm  Am  Dm\n1. Vamos juntos dar glória ao Senhor\nF  C  F\ne a seu nome fazer louvação.\nDm  Am  Dm\nProcurei o Senhor, me atendeu,\nGm  Am  Dm\nme livrou de uma grande aflição.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 2]\nDm  Am  Dm\n2. Olhem todos pra ele e se alegrem,\nF  C  F\ntodo tempo sua boca sorria!\nDm  Am  Dm\nEste pobre gritou e ele ouviu,\nGm  Am  Dm\nfiquei livre de minha agonia.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 3]\nDm  Am  Dm\n3. Acampou na batalha seu anjo,\nF  C  F\ndefendendo seu povo e o livrando.\nDm  Am  Dm\nProvem todos, pra ver como é bom\nGm  Am  Dm\no Senhor que nos vai abrigando.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 4]\nDm  Am  Dm\n4. Santos todos, adorem o Senhor,\nF  C  F\naos que o amam, nenhum mal assalta.\nDm  Am  Dm\nQuem é rico, empobrece e tem fome,\nGm  Am  Dm\nmas, a quem busca a Deus, nada falta.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 5]\nDm  Am  Dm\n5. Ó meus filhos, escutem o que eu digo,\nF  C  F\npra aprender o temor do Senhor.\nDm  Am  Dm\nQual o homem que ama sua vida,\nGm  Am  Dm\ne a seus dias quer dar mais valor?\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 6]\nDm  Am  Dm\n6. Tua língua preserva do mal\nF  C  F\ne não deixes tua boca mentir.\nDm  Am  Dm\nAma o bem e detesta a maldade,\nGm  Am  Dm\nvem a paz procurar e seguir!\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 7]\nDm  Am  Dm\n7. Sobre o justo o Senhor olha sempre,\nF  C  F\nseu ouvido se põe a escutar.\nDm  Gm  Dm\nQue teus olhos se afastem dos maus,\nGm  Am  Dm\npois, ninguém deles vai se lembrar.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 8]\nDm  Am  Dm\n8. Deus ouviu, quando os justos chamaram\nF  C  F\ne livrou-os de sua aflição.\nDm  Am  Dm\nEstá perto de quem se arrepende,\nGm  Am  Dm\nao pequeno ele dá salvação.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 9]\nDm  Am  Dm\n9. Para o justo há momentos amargos,\nF  C  F\nmas vem Deus pra lhe dar proteção.\nDm  Am  Dm\nEle guarda com amor os seus ossos,\nGm  Am  Dm\nnenhum deles terá perdição.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\n\n[Estrofe 10]\nDm  Am  Dm\n10. A malícia do ímpio o liquida,\nF  C  F\nquem persegue o inocente é arrasado.\nDm  Am  Dm\nO Senhor a seus servos liberta,\nGm  Am  Dm\nquem o abraça, não é castigado.\n\n[Refrão]\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!\nDm  Bb  Gm  A\nQuem faz a vontade de Deus, Pai do céu\nA7  Dm\né mãe, é irmã é como irmão meu!"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu Sou a Videira",
+      "autor": "Marcelo Oliveira",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=9kTyK2YwqiM",
+      "fonte": "Músicas de Igreja",
+      "fonte_url": "https://musicasdeigreja.com.br/cifra/eu-sou-a-videira-marcelo-oliveira",
+      "conteudo": "Tom: D\n\n[Intro] D9  F#m  G  A4  A\n\n[Refrão]\nD9          F#m7\nEu sou a videira, vós os ramos,\n   G         A\nDiz o Senhor.\nD9            F#m7\nQuem permanece em mim e eu nele,\n   G        A       D\nDá muito fruto, aleluia!\n\n[Estrofe 1]\nBm        A\nArrancastes do Egito esta videira,\n   G           D\nE expulsastes as nações para plantá-la;\nBm        A\nDiante dela preparastes o terreno,\n   G        A4      A\nLançou raízes e encheu a terra inteira.\n\n[Refrão]\nD9          F#m7\nEu sou a videira, vós os ramos,\n   G         A\nDiz o Senhor.\nD9            F#m7\nQuem permanece em mim e eu nele,\n   G        A       D\nDá muito fruto, aleluia!\n\n[Estrofe 2]\nBm        A\nOs montes recobriu com sua sombra,\n   G           D\nE os cedros do Senhor com os seus ramos;\nBm        A\nAté o mar se estenderam seus sarmentos,\n   G        A4      A\nAté o rio os seus rebentos se espalharam.\n\n[Refrão]\nD9          F#m7\nEu sou a videira, vós os ramos,\n   G         A\nDiz o Senhor.\nD9            F#m7\nQuem permanece em mim e eu nele,\n   G        A       D\nDá muito fruto, aleluia!\n\n[Estrofe 3]\nBm        A\nFoi a vossa mão direita que a plantou;\n   G           D\nProtegei-a e ao rebento que firmastes!\nBm        A\nE aqueles que a cortaram e a queimaram,\n   G        A4      A\nVão perecer ante o furor de vossa face.\n\n[Refrão]\nD9          F#m7\nEu sou a videira, vós os ramos,\n   G         A\nDiz o Senhor.\nD9            F#m7\nQuem permanece em mim e eu nele,\n   G        A       D\nDá muito fruto, aleluia!\n\n[Estrofe 4]\nBm        A\nPousai a mão por sobre o vosso protegido,\n   G           D\nO filho do homem que escolhestes para vós!\nBm        A\nE nunca mais vos deixaremos, Senhor Deus!\n   G        A4      A\nDai-nos vida, e louvaremos vosso nome!\n\n[Refrão]\nD9          F#m7\nEu sou a videira, vós os ramos,\n   G         A\nDiz o Senhor.\nD9            F#m7\nQuem permanece em mim e eu nele,\n   G        A       D\nDá muito fruto, aleluia!"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Se o Grão de Trigo Não Morrer",
+      "autor": "Pe. José Weber",
+      "tom": "Em",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cantos-quaresmais-ano-b/se-grao-de-trigo-nao-morrer/",
+      "conteudo": "Tom: Em\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 1]\nEm             D              Em\nEu vou exalto, ó Senhor, pois me livrastes\nC            Am6         Am\nE não deixastes rir de mim meus inimigos!\nAm6           C               D\nSenhor, clamei por vós pedindo ajuda\nB            B7          Em\nE vós meu Deus, me devolvestes a saúde\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 2]\nEm             D           Em\nVós tirastes minha alma dos abismos\nC            Am6         Am\nE me salvastes, quando estava já morrendo!\nAm6           C               D\nPor vós, ó meu Senhor, agora eu clamo\nB            B7          Em\nE imploro a piedade do meu Deus\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 3]\nEm             D           Em\nEscutai-me, Senhor Deus, tende piedade!\nC            Am6         Am\nSede, Senhor, o meu abrigo protetor!\nAm6           C               D\nTransformastes o meu pranto em uma festa,\nB            B7          Em\nMeus farrapos em adornos de alegria.\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 4]\nEm             D           Em\nCantai salmos ao Senhor, povo fiel,\nC            Am6         Am\nDai-lhe graças e invocai seu santo nome.\nAm6           C               D\nSe a tarde vem o pranto visitar-nos,\nB            B7          Em\nDe manhã nos vem saudar a alegria.\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Em Tudo Dai Graças",
+      "autor": "Ministério Santo Sopro",
+      "tom": "G",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/ministerio-santo-sopro/em-tudo-dai-gracas/",
+      "conteudo": "Tom: G\n[Intro] G  D9  Em  C\n\n[Primeira Parte]\nG              D9\nSenhor eu Te agradeço\nEm\nPelo Teu amor por mim\nC9\nPor Teu favor sem fim\nEm             D9\nPor me fazer crescer\nG              D9\nEu creio e vivo pela fé\nEm\nDeus se entregou por mim\nC9\nJustificado agora eu sou\nG              D         Em        C9\nPor Sua misericórdia\nG              D\nEm tudo daí graças\nEm             C9\nDaí graças!\n\nG              D9\nSenhor eu Te agradeço\nEm\nPelo Teu amor por mim\nC9\nPor Teu favor sem fim\nEm             D9\nPor me fazer crescer\nG              D9\nEu creio e vivo pela fé\nEm\nDeus se entregou por mim\nC9\nJustificado agora eu sou\nG              D         Em        C9\nPor Sua misericórdia\n\n[Refrão]\nG              D\nEm tudo daí graças\nEm             C9\nEm tudo dai graças\nG              D\nEm tudo daí graças\nEm             C9\nDai graças\n\n[Segunda Parte]\nG              D\nVou esperar com paciência\nEm\nE humilhar meu coração\nC9\nVou aprender a sofrer\nEm             D9\nAs demoras do Senhor\nG              D\nSustenta a minha decisão\nEm\nPois é na minha fraqueza\nC9\nQue Tua força manifesta\nG              D         Em        C9\nEm minha vida\n\n[Refrão]\nG              D\nEm tudo daí graças\nEm             C9\nEm tudo dai graças\nG              D\nEm tudo daí graças\nEm             C9\nDai graças\n\n[Terceira Parte]\nEm             D9        C9\nConheces as minhas vontades\nEm             D9        C9\nSondas o meu interior\nEm             D9        C9\nSei que sou quem mais preciso\nEm             D9        C9\nPermaneço em Teu amor\n\n[Refrão]\nG              D\nEm tudo daí graças\nEm             C9\nEm tudo dai graças\nG              D\nEm tudo daí graças\nEm             C9\nDai graças\nG              D\nEm tudo daí graças\nEm             C9\nEm tudo dai graças\nG              D\nEm tudo daí graças\nEm             C9        E\nDai graças\nA              E\nEm tudo daí graças\nF#m7           D9\nEm tudo dai graças\nA              E\nEm tudo daí graças\nF#m7           D9\nDai graças\nA              E\nEm tudo daí graças\nF#m7           D9\nEm tudo dai graças\nA              E\nEm tudo daí graças\nF#m7           D9\nDai graças, dai graças\n\n[Final] A  E  F#m7  D9"
+    },
+    {
+      "autor": "Músicas Católicas",
+      "conteudo": "Tom: A\n\n[Estrofe 1]\nA  C#m  D  Dm  A  E\nEu te louvarei Senhor, de todo meu coração\nA  C#m  D  Dm  A\nEu te louvarei Senhor, de todo meu coração\nD  C#7  F#m  B/D#  A  E  A\nNa presença dos anjos, a Ti cantarei louvores\nD  C#7  F#m  B/D#  A  E  A\nNa presença dos anjos, a Ti cantarei louvores\n\n[Estrofe 2]\nA  C#m  D  Dm  A  E\nEu te bendirei Senhor, de todo meu coração\nA  C#m  D  Dm  A\nEu te bendirei Senhor, de todo meu coração\nD  C#7  F#m  B/D#  A  E  A\nNa presença dos anjos, a Ti cantarei louvores\nD  C#7  F#m  B/D#  A  E  A\nNa presença dos anjos, a Ti cantarei louvores\n\n[Estrofe 3]\nA  C#m  D  Dm  A  E\nEu te exaltarei Senhor, de todo meu coração\nA  C#m  D  Dm  A\nEu te exaltarei Senhor, de todo meu coração\nD  C#7  F#m  B/D#  A  E  A\nNa presença dos anjos, a Ti cantarei louvores\nD  C#7  F#m  B/D#  A  E  A\nNa presença dos anjos, a Ti cantarei louvores",
+      "fonte": "CifraNET",
+      "fonte_url": "https://www.cifranet.com.br/repertorio-pdf.php?slug=corpus-christi",
+      "momento": "pos-comunhao",
+      "titulo": "Eu Te Louvarei, Senhor",
+      "tom": "A",
+      "youtube": ""
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Tudo Posso",
+      "autor": "Celina Borges",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=nTTeSKlR_ew",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/10/tudo-posso-celina-borges.html",
+      "conteudo": "Tom: G\nIntro: Em  D  C  Am  G  D4  D\n       C  G/B  Am  D  C  G/B  Am  Am/G  D\n\nG           D/F#     C                Em  D\nPosso, tudo posso Naquele que me fortalece\nC                 G/B                Am   D\nNada e ninguém no mundo vai me fazer desistir\n\nG             D/F#     C                     Em   D\nQuero, tudo quero sem medo entregar meus projetos\nC                  G/B\nDeixar-me guiar nos caminhos\nAm      D\nQue Deus desejou pra mim e ali está\n\nG          D/F#                  C/E        D\nVou perseguir tudo aquilo que Deus já escolheu pra mim\nG     D/F#                C\nVou persistir e mesmo nas marcas daquela dor\nG/B                  Am  D\nDo que ficou, vou me lembrar\nG     D/F#                  C/E        D\nE realizar o sonho mais lindo que Deus sonhou\nEb°       Em             Bm                  C\nEm meu lugar estar na espera de um novo que vai chegar\nG/B           Am           D  Em7  D/F#  D\nVou persistir, continuar a esperar e crer\nC           G/B         Am        D/F#  D       C\nMesmo quando a visão se turva e o coração só chora\nG/B          Am        D\nMas na alma, há certeza da vitória\n\nG           D/F#     C                Em  D\nPosso, tudo posso Naquele que me fortalece\nC                 G/B                Am   D\nNada e ninguém no mundo vai me fazer desistir\nG          D/F#                  C/E        D\nVou perseguir tudo aquilo que Deus já escolheu pra mim\nG     D/F#                C\nVou persistir e mesmo nas marcas daquela dor\nG/B                  Am  D\nDo que ficou, vou me lembrar\nG     D/F#                  C/E        D\nE realizar o sonho mais lindo que Deus sonhou\nEb°       Em             Bm                  C\nEm meu lugar estar na espera de um novo que vai chegar\nG/B           Am           D  Em7  D/F#  D\nVou persistir, continuar a esperar e crer\nC           G/B         Am        D/F#  D       C\nE mesmo quando a visão se turva e o coração só chora\nG/B          Am        D\nMas na alma, há certeza da vitória\n\n(Eb  F  G)\n(Eb  F  D4  D)\n\nC           G/B         Am        D/F#  D       C\nMesmo quando a visão se turva e o coração só chora\nG/B          Am        D\nMas na alma, há certeza da vitória\n\nC             G/B            Am\nEu vou sofrendo, mas seguindo enquanto tantos\nD/F#   D      C\nNão entendem vou cantando\nG/B          Am            D\nMinha história profetizando, que eu posso\nC    G/B  Am\nEu tudo posso\nD     C  G/B  Am  D/F#  G\nEm Jesus"
+    },
+    {
+      "momento": "final",
+      "titulo": "Envia, Senhor, Operários para a Messe",
+      "autor": "Músicas Católicas",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=cDNWdgT5ubE",
+      "fonte": "E-Chords",
+      "fonte_url": "https://www.e-chords.com/chords/catolicas/envia-senhor-operarios-para-a-messe",
+      "conteudo": "Tom: G\n\nG                  C            G\n1. Como membro desta Igreja Peregrina,\n                           A7                 D7\nRecebi de Jesus Cristo uma missão:\n       G              C                 G\nDe levar a Boa Nova a toda gente,\nEm     Am      D7              G      G7\nA  Verdade  a Paz e o Perdão.\n\n    C      D7        Bm  Em\nEnvia, envia, Senhor,\n     Am      D7           G   G7\nOperários para a messe.\n     C       D7              Bm  Em\nEscuta, escuta esta prece,\n    Am            D7              G\nMultidões te esperam, Senhor!\n\nG                  C            G\n2. Por caminhos tão difíceis\n                           A7                 D7\nMuita gente vai andando\n       G              C                 G\nSem ter rumo e direção.\nEm     Am      D7              G      G7\nNão conhecem a verdade do Evangelho\nQue liberta e dá força ao coração.\n\n    C      D7        Bm  Em\nEnvia, envia, Senhor,\n     Am      D7           G   G7\nOperários para a messe.\n     C       D7              Bm  Em\nEscuta, escuta esta prece,\n    Am            D7              G\nMultidões te esperam, Senhor!\n\nG                  C            G\n3. A missão nos acompanha\n                           A7                 D7\nDia a dia\n       G              C                 G\nNa escola, no trabalho e no lar.\nEm     Am      D7              G      G7\nPrecisamos ser no mundo testemunhas\nPra que Deus possa em nós\nSe revelar.\n\n    C      D7        Bm  Em\nEnvia, envia, Senhor,\n     Am      D7           G   G7\nOperários para a messe.\n     C       D7              Bm  Em\nEscuta, escuta esta prece,\n    Am            D7              G\nMultidões te esperam, Senhor!"
+    },
+    {
+      "momento": "final",
+      "titulo": "Tu És a Razão da Jornada",
+      "autor": "José Acácio Santana",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=Cck20G-xgdI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/jose-acacio-santana/tu-es-razao-da-jornada/",
+      "conteudo": "Tom: D\n\n[Intro] D7  G  A7  G  D\n        D7  G  D  A7  D\n\n[Estrofe 1]\n    D              A7\nUm dia escutei teu chamado\n        Bm                A G D\nDivino recado batendo no coração\n      G                  D\nDeixei deste mundo as promessas e\n          A7                 G A D\nFui bem depressa no rumo da Tua mão!\n\n[Refrão]\n     D7              G\nTu és a razão da jornada\n               A7        G       D\nTu és minha estrada meu guia meu fim\n    D7                  G\nNo grito que vem do teu povo\n             A         G         D   A7\nTe escuto de novo, chamando por mim\n\n[Estrofe 2]\n   D             A7\nOs anos passaram ligeiro\n          Bm                  A  G  D\nMe fiz um obreiro do reino de paz e amor\n    G                 D\nNos mares do mundo navego\n                 A7                   G A D\nE às redes me entrego, tornei-me teu pescador\n\n[Refrão]\n     D7              G\nTu és a razão da jornada\n               A7        G       D\nTu és minha estrada meu guia meu fim\n    D7                  G\nNo grito que vem do teu povo\n             A         G         D   A7\nTe escuto de novo, chamando por mim\n\n[Estrofe 3]\n  D                A7\nEmbora tão fraco e pequeno\n         Bm                     A    G  D\nCaminho sereno com a força que vem de ti\n    G                D\nE a cada momento que passa\n             A7                G A7 D\nRevivo esta graça de ser teu sinal aqui\n\n[Refrão]\n     D7              G\nTu és a razão da jornada\n               A7        G       D\nTu és minha estrada meu guia meu fim\n    D7                  G\nNo grito que vem do teu povo\n             A         G         D   A7\nTe escuto de novo, chamando por mim"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ide, Anunciai",
+      "autor": "Eliana Ribeiro",
+      "tom": "Dm",
+      "youtube": "https://www.youtube.com/watch?v=QB5RcU9d1Dw",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/eliana-ribeiro/ide-anunciai/imprimir.html",
+      "conteudo": "Tom: Dm\n\nIntr: Dm  Bb9  C  Am (2x)\n\nDm                      Bb9              C9          G\nEu te escolhi antes que fosse formado no seio de tua mãe\nDm               Bb9            C9           G\nOlhei por tua infância  te recobri com meu amor\nDm                 Bb9              C9                   G\nOlhei por tua juventude  para que o mal não pudesse te tocar\nBb9      C9            Bb9                   C9\nTe formei  te consagrei  chegou a hora minha luz vai brilhar em ti\n\nDm         Bb9        C9               Am\nIde  anunciai  o evangelho entre as nações\nDm      Bb9         C9          Am\nPara levar  o meu amor aos corações\nBb9                  C9\nUsai os dons do céu     E vos deixai tomar\nBb9                C9            Bb9   C9         Dm\npelo poder do meu santo espírito       Ide  anunciai!\n\nPassagem: Dm  Bb9  C  Am\n\nDm                 Bb9          C9             G\nNão olhei o teu passado  nem os erros que cometeste\nDm                      Bb9             C9                  G\nNão te escolhi pelo que és  mas te escolhi porque em ti eu sou\nDm              Bb9              C9         G\nEu vou te purificar  cada vez que eu te enviar  pois\nBb9      C9            Bb9                   C9\nTe formei  te consagrei  chegou a hora minha luz vai brilhar em ti\n\nDm         Bb9        C9               Am\nIde  anunciai  o evangelho entre as nações\nDm      Bb9         C9          Am\nPara levar  o meu amor aos corações\nBb9                  C9\nUsai os dons do céu     E vos deixai tomar\nBb9                C9            Bb9   C9         Dm    Bb9\npelo poder do meu santo espírito       Ide  anunciai!\n\n   C9          Am\nOOOOOOOOOOOOooooooooooooooo\nDm      Bb9         C9          Am\nPara levar  o meu amor aos corações\nBb9                  C9\nUsai os dons do céu     E vos deixai tomar\nBb9                C9            Bb9   C9         Bb9\npelo poder do meu santo espírito       Ide  anunciai!\n  Dm          F       C          Dm     Bb9    G              Dm\n  (Ide  Anunciai)     Ide  Anunciai   OOOOOooooo   Ide  Anunciai"
+    }
+  ]
+}

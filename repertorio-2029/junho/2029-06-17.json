@@ -1,0 +1,221 @@
+{
+  "data": "2029-06-17",
+  "titulo": "11º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Ex 19,2-6 · Salmo: Sl 99(100) — refrão: Nós somos o povo e o rebanho do Senhor. · 2ª Leitura: Rm 5,6-11 · Evangelho: Mt 9,36-10,8",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Ex 19,2-6",
+      "titulo": "Leitura do Livro do Êxodo",
+      "texto": "Naqueles dias, os israelitas, 2partindo de Rafidim, chegaram ao deserto do Sinai, onde acamparam. Israel armou aí suas tendas, defronte da montanha. 3Moisés, então, subiu ao encontro de Deus. O Senhor chamou-o do alto da montanha e disse: “Assim deverás falar à casa de Jacó e anunciar aos filhos de Israel: 4Vistes o que fiz aos egípcios e como vos levei sobre asas de águia e vos trouxe a mim. 5Portanto, se ouvirdes a minha voz e guardardes a minha aliança, sereis para mim a porção escolhida dentre todos os povos, porque minha é toda a terra. 6E vós sereis para mim um reino de sacerdotes e uma nação santa”."
+    },
+    "salmo": {
+      "referencia": "Sl 99(100)",
+      "refrao": "Nós somos o povo e o rebanho do Senhor.",
+      "texto": "– Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele, cantando jubilosos!\n– Sabei que o Senhor, só ele, é Deus, ele mesmo nos fez, e somos seus, nós somos seu povo e seu rebanho.\n– Sim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!"
+    },
+    "segunda_leitura": {
+      "referencia": "Rm 5,6-11",
+      "titulo": "Leitura da carta de São Paulo aos Romanos",
+      "texto": "Irmãos, 6quando éramos ainda fracos, Cristo morreu pelos ímpios, no tempo marcado. 7Dificilmente alguém morrerá por um justo; por uma pessoa muito boa, talvez alguém se anime a morrer. 8Pois bem, a prova de que Deus nos ama é que Cristo morreu por nós quando éramos ainda pecadores. 9Muito mais agora, que já estamos justificados pelo sangue de Cristo, seremos salvos da ira por ele. 10Quando éramos inimigos de Deus, fomos reconciliados com ele pela morte do seu Filho; quanto mais agora, estando já reconciliados, seremos salvos por sua vida! 11Ainda mais, nós nos gloriamos em Deus por nosso Senhor Jesus Cristo. É por ele que, já desde o tempo presente, recebemos a reconciliação."
+    },
+    "evangelho": {
+      "referencia": "Mt 9,36-10,8",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "texto": "Naquele tempo, 36vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas como ovelhas que não têm pastor. Então disse a seus discípulos: 37“A messe é grande, mas os trabalhadores são poucos. 38Pedi, pois, ao dono da messe que envie trabalhadores para a sua colheita!”\n10,1Jesus chamou os doze discípulos e deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade. 2Estes são os nomes dos doze apóstolos: primeiro, Simão, chamado Pedro, e André, seu irmão; Tiago, filho de Zebedeu, e seu irmão João; 3Filipe e Bartolomeu; Tomé e Mateus, o cobrador de impostos; Tiago, filho de Alfeu, e Tadeu; 4Simão, o zelota, e Judas Iscariotes, que foi o traidor de Jesus. 5Jesus enviou esses doze com as seguintes recomendações: “Não deveis ir aonde moram os pagãos nem entrar nas cidades dos samaritanos! 6Ide, antes, às ovelhas perdidas da casa de Israel! 7Em vosso caminho, anunciai: ‘O reino dos céus está próximo’. 8Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Povos, Batei Palmas",
+      "autor": "C. Silva",
+      "tom": "Eb",
+      "youtube": "https://www.youtube.com/watch?v=cNBc_5_H_g4",
+      "fonte": "MusiCristo",
+      "fonte_url": "https://musicristo.pt/canticos/ver/povos-batei-palmas/pdf",
+      "conteudo": "Tom: Eb\n\n[Refrão]\nEb         Ab     Cm       Gm     Ab   Fm   Bb\nPovos, batei palmas, aclamai a Deus com júbilo.\nAb   Eb   Gm   Cm   Eb   Bb   Eb\nAleluia, Aleluia, Aleluia!\n\n[Estrofe 1]\nEb\nPovos todos, batei palmas,\nCm      Gm\naclamai o Senhor com brados de alegria.\nAb  Cm  Fm  (Bb)\n\n[Estrofe 2]\nEb\nCantai hinos a Deus, cantai,\nCm      Gm\ncantai hinos ao nosso Rei, cantai.\nAb  Cm  Fm  (Bb)\n\n[Estrofe 3]\nEb\nDeus é Rei do universo:\nCm      Gm\ncantai os hinos mais belos.\nAb  Cm  Fm  (Bb)\n\n[Estrofe 4]\nEb\nDeus reina sobre os povos.\nCm      Gm\nDeus está sentado no trono sagrado.\nAb  Cm  Fm  (Bb)\n\n[Estrofe 5]\nEb\nPorque a Deus pertencem os poderes da terra,\nCm      Gm\nEle está acima de todas as coisas.\nAb  Cm  Fm  (Bb)"
+    },
+    {
+      "autor": "Frei Joaquim Fonseca",
+      "conteudo": "Tom: Bm\n\n[Refrão]\n Bm           E               F#m\nExulte de alegria Quem busca a Deus\n  D           E                 F#\nQuem busca a Deus Quem busca a Deus\n    Bm     F#m              Bm    F#7  Bm\nSua face é tudo o que eu queria!\n\n[Estrofe 1]\n                      E\n1. Que se abram seus ouvidos\n                      Bm\nAo clamor dos meus pedidos\n                      E\nSe dos erros vais lembrar\n          C#m          F#m\nQuem, Senhor, vai aguentar?\n       Bm           E\nPorque há em ti perdão\n      Bm\nTodos te respeitarão!\n\n[Refrão]\n Bm           E               F#m\nExulte de alegria Quem busca a Deus\n  D           E                 F#\nQuem busca a Deus Quem busca a Deus\n    Bm     F#m              Bm    F#7  Bm\nSua face é tudo o que eu queria!\n\n[Estrofe 2]\n2. No Senhor minh'alma espera\nEu confio em sua Palavra\nO vigia espera o sol\nEu espero o meu Senhor\nSeu amor, sua piedade\nNos libertam da maldade!\n\n[Refrão]\n Bm           E               F#m\nExulte de alegria Quem busca a Deus\n  D           E                 F#\nQuem busca a Deus Quem busca a Deus\n    Bm     F#m              Bm    F#7  Bm\nSua face é tudo o que eu queria!\n\n[Estrofe 3]\n3. Ao bondoso Pai cantemos\nA Jesus nos confiemos\nNo Espírito cantemos\nUns aos outros consolemos\nAo Deus vivo celebremos\nE um louvor, contrito, demos!\n\n[Refrão]\n Bm           E               F#m\nExulte de alegria Quem busca a Deus\n  D           E                 F#\nQuem busca a Deus Quem busca a Deus\n    Bm     F#m              Bm    F#7  Bm\nSua face é tudo o que eu queria!",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/exulte-de-alegria-quem-busca-a-deus/",
+      "momento": "entrada",
+      "titulo": "Exulte de Alegria Quem Busca a Deus",
+      "tom": "Bm",
+      "youtube": "https://www.youtube.com/watch?v=mFgy-R8-3mk"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Ide, Anunciai",
+      "autor": "Eliana Ribeiro",
+      "tom": "Dm",
+      "youtube": "https://www.youtube.com/watch?v=QB5RcU9d1Dw",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/eliana-ribeiro/ide-anunciai/imprimir.html",
+      "conteudo": "Tom: Dm\n\nIntr: Dm  Bb9  C  Am (2x)\n\nDm                      Bb9              C9          G\nEu te escolhi antes que fosse formado no seio de tua mãe\nDm               Bb9            C9           G\nOlhei por tua infância  te recobri com meu amor\nDm                 Bb9              C9                   G\nOlhei por tua juventude  para que o mal não pudesse te tocar\nBb9      C9            Bb9                   C9\nTe formei  te consagrei  chegou a hora minha luz vai brilhar em ti\n\nDm         Bb9        C9               Am\nIde  anunciai  o evangelho entre as nações\nDm      Bb9         C9          Am\nPara levar  o meu amor aos corações\nBb9                  C9\nUsai os dons do céu     E vos deixai tomar\nBb9                C9            Bb9   C9         Dm\npelo poder do meu santo espírito       Ide  anunciai!\n\nPassagem: Dm  Bb9  C  Am\n\nDm                 Bb9          C9             G\nNão olhei o teu passado  nem os erros que cometeste\nDm                      Bb9             C9                  G\nNão te escolhi pelo que és  mas te escolhi porque em ti eu sou\nDm              Bb9              C9         G\nEu vou te purificar  cada vez que eu te enviar  pois\nBb9      C9            Bb9                   C9\nTe formei  te consagrei  chegou a hora minha luz vai brilhar em ti\n\nDm         Bb9        C9               Am\nIde  anunciai  o evangelho entre as nações\nDm      Bb9         C9          Am\nPara levar  o meu amor aos corações\nBb9                  C9\nUsai os dons do céu     E vos deixai tomar\nBb9                C9            Bb9   C9         Dm    Bb9\npelo poder do meu santo espírito       Ide  anunciai!\n\n   C9          Am\nOOOOOOOOOOOOooooooooooooooo\nDm      Bb9         C9          Am\nPara levar  o meu amor aos corações\nBb9                  C9\nUsai os dons do céu     E vos deixai tomar\nBb9                C9            Bb9   C9         Bb9\npelo poder do meu santo espírito       Ide  anunciai!\n  Dm          F       C          Dm     Bb9    G              Dm\n  (Ide  Anunciai)     Ide  Anunciai   OOOOOooooo   Ide  Anunciai"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "autor": "Elvira Dordlom",
+      "conteudo": "Tom: Bm\n\n[Refrão]\nBm      G      D/F#     Em      Bm\nA vós, Senhor, apresentamos estes dons\nBm      D      G      Bm\nO pão e o vinho, aleluia!\n\n[Estrofe 1]\nD        Em       G     D/F#     Em     A     Bm\nQue poderei retribuir ao Senhor Deus\npor tudo aquilo que ele fez em meu favor?\n\n[Refrão]\nBm      G      D/F#     Em      Bm\nA vós, Senhor, apresentamos estes dons\nBm      D      G      Bm\nO pão e o vinho, aleluia!\n\n[Estrofe 2]\nBm      Em       G     D/F#     Em     A     Bm\nElevo o cálice da minha salvação\ninvocando o nome santo do Senhor\n\n[Refrão]\nBm      G      D/F#     Em      Bm\nA vós, Senhor, apresentamos estes dons\nBm      D      G      Bm\nO pão e o vinho, aleluia!\n\n[Estrofe 3]\nD        Em       G     D/F#     Em     A     Bm\nVou cumprir minha promessa ao Senhor\nna presença de seu povo reunido\n\n[Refrão]\nBm      G      D/F#     Em      Bm\nA vós, Senhor, apresentamos estes dons\nBm      D      G      Bm\nO pão e o vinho, aleluia!\n\n[Estrofe 4]\nBm      Em       G     D/F#     Em     A     Bm\nPor isso oferto um sacrifício de louvor\ninvocando o nome santo do Senhor\n\n[Refrão]\nBm      G      D/F#     Em      Bm\nA vós, Senhor, apresentamos estes dons\nBm      D      G      Bm\nO pão e o vinho, aleluia!",
+      "fonte": "Músicas de Igreja",
+      "fonte_url": "https://musicasdeigreja.com.br/cifra/A+V%C3%B3s%2C+Senhor%2C+apresentamos+estes+dons-2679/t=-6",
+      "momento": "oferendas",
+      "titulo": "A Vós, Senhor, Apresentamos",
+      "tom": "Bm",
+      "youtube": "https://www.youtube.com/watch?v=7o5vVug5FNw"
+    },
+    {
+      "autor": "Ministério Amor e Adoração",
+      "conteudo": "Tom: A\n\n[Intro] D9  C#m7  Bm7\n\n[Primeira Parte]\n       A9              E/G#          F#m7\nPão e vinho Te apresentamos nesse altar\n        C#m7         D9            C#m7\nComo sinal que Tu recolhes nossa oferta\n            Bm7      Bm7/A   E\nTudo o que somos deixamos aqui\n       A9              E/G#          F#m7\nPão e vinho Te apresentamos nesse altar\n        C#m7         D9            C#m7\nComo sinal que Tu recolhes nossa oferta\n            Bm7              E\nTudo o que somos deixamos aqui\n\n[Refrão]\nA/C#         D9           A/C#\n     É um milagre que se dá\n           D9       F°      F#m7\nO pão e o vinho em corpo e sangue\n         Bm        E\nVão se transformar\nA/C#           D9            A/C#\n     Não há limites para o amor\n             D9               F#m7\nVem transformar também minha vida\n       Bm7    E                    A4  A9\nOh Senhor, é Teu esse milagre de amor\n\n[Segunda Parte]\n       D9              A             Bm7\nPão e vinho Te apresentamos nesse altar\n        F#m7         G9            F#m7\nComo sinal que Tu recolhes nossa oferta\n            Em7              A\nTudo o que somos deixamos aqui\n       D9              A             Bm7\nPão e vinho Te apresentamos nesse altar\n        F#m7         G9            F#m7\nComo sinal que Tu recolhes nossa oferta\n            Em7              A\nTudo o que somos deixamos aqui\n\n[Refrão]\nD/F#         G9           F#m7\n     É um milagre que se dá\n           G9               Bm7\nO pão e o vinho em corpo e sangue\n         Em7       A\nVão se transformar\nD/F#           G9            F#m7\n     Não há limites para o amor\n             G9               Bm7\nVem transformar também minha vida\n       Em7    A                    D9  Bm7  Em7\nOh Senhor, é Teu esse milagre de amor\n\n[Final]\n   A                    D9  Bm7  Em7\nÉ Teu esse milagre de amor\n   A                    D9\nÉ Teu esse milagre de amor",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/ministerio-amor-e-adoracao/pao-e-vinho/",
+      "momento": "oferendas",
+      "titulo": "Pão e Vinho",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=m_piMLNVbVE"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "A Festa dos Dons",
+      "autor": "João de Araújo (letra) / André J. Zamur (música)",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=fBZ-wFG0Wgg",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/joao-de-araujo/a-festa-dos-dons-part-andre-zamur-e-coral-imaculada-conceicao/",
+      "conteudo": "Tom: C\n\n[Estrofe 1]\nC         G               Am\nNo templo santo, a te ofertar\n           F                 G\nUm dom sublime, ó Deus de amor\n    F       F#º   Em       A7\nTeu filho infante a nos salvar\nDm        G        F    C\nDa vida escrava, libertador!\n\n[Refrão]\n   Dm   G7              C\nNatal! Festa de harmonia\n   Dm  G7              C\nO amor veio nos libertar\n     Gm        C7       F\nE Deus na feliz liturgia\n                C    G7      C\nNos faz também dons neste altar!\n     F          C    G7      C   G7  C\nNos faz também dons neste altar!\n\n[Estrofe 2]\nC        G            Am\nRepica o sino lá em Belém\n           F              G\nE gente simples vem adorar\n    F      F#º   Em         A7\nÉ o Deus menino, salvar-nos vem\nDm         G          F     C\nDo mal, da morte, vem nos livrar\n\n[Refrão]\n   Dm   G7              C\nNatal! Festa de harmonia\n   Dm  G7              C\nO amor veio nos libertar\n     Gm        C7       F\nE Deus na feliz liturgia\n                C    G7      C\nNos faz também dons neste altar!\n     F          C    G7      C   G7  C\nNos faz também dons neste altar!\n\n[Estrofe 3]\nC      G                Am\nMãe oferente, mãe tão feliz\n           F             G\nQue tudo guarda no coração\n    F         F#º   Em       A7\nAssim, por todos o céu bendiz\nDm       G        F   C\nE dá seu filho em oblação\n\n[Refrão]\n   Dm   G7              C\nNatal! Festa de harmonia\n   Dm  G7              C\nO amor veio nos libertar\n     Gm        C7       F\nE Deus na feliz liturgia\n                C    G7      C\nNos faz também dons neste altar!\n     F          C    G7      C   G7  C\nNos faz também dons neste altar!"
+    },
+    {
+      "autor": "Joaquim Fonseca de Souza",
+      "conteudo": "Tom: Em\n\n[Refrão]\nEm       C     Am    B\nO Reino de Deus, qual grão de mostarda\nEm\nSe faz grande arbusto das aves pousadas.\nC     Am    B\nO Reino de Deus, qual grão de mostarda\nEm\nSe faz grande arbusto das aves pousadas.\n\n[Estrofe 1]\nEm     Bm    Em\n1. Vamos juntos dar glória ao Senhor\nG      D     G\nE a seu nome fazer louvação\nEm     Bm    Em\nProcurei o Senhor, me atendeu\nAm     C     Em\nMe livrou de uma grande aflição\n\n[Estrofe 2]\nEm     Bm    Em\n2. Olhem todos pra ele e se alegrem\nG      D     G\nTodo tempo sua boca sorria!\nEm     Bm    Em\nEste pobre gritou e ele ouviu\nAm     C     Em\nFiquei livre de minha agonia\n\n[Estrofe 3]\nEm     Bm    Em\n3. Acampou na batalha seu anjo\nG      D     G\nDefendendo seu povo e o livrando\nEm     Bm    Em\nProvem todos, pra ver como é bom\nAm     C     Em\nO Senhor que nos vai abrigando.\n\n[Estrofe 4]\nEm     Bm    Em\n4. Santos todos, adorem o Senhor\nG      D     G\nAos que o amam, nenhum mal assalta\nEm     Bm    Em\nQuem é rico, empobrece e tem fome\nAm     C     Em\nMas, a quem busca a Deus, nada falta.\n\n[Estrofe 5]\nEm     Bm    Em\n5. Ó meus filhos, escutem o que eu digo,\nG      D     G\nPra aprender o temor do Senhor.\nEm     Bm    Em\nQual o homem que ama sua vida,\nAm     C     Em\nPra viver os seus dias com amor?\n\n[Refrão]\nEm       C     Am    B\nO Reino de Deus, qual grão de mostarda\nEm\nSe faz grande arbusto das aves pousadas.\nC     Am    B\nO Reino de Deus, qual grão de mostarda\nEm\nSe faz grande arbusto das aves pousadas.\n\n[Estrofe 6]\nEm     Bm    Em\n6. Tua língua preserva do mal\nG      D     G\nE não deixes tua boca mentir.\nEm     Bm    Em\nAma o bem e detesta a maldade,\nAm     C     Em\nVem a paz procurar e seguir!\n\n[Estrofe 7]\nEm     Bm    Em\n7. Sobre o justo o Senhor olha sempre\nG      D     G\nSeu ouvido se põe a escutar\nEm     Bm    Em\nQue teus olhos se afastem dos maus\nAm     C     Em\nPois, ninguém deles vai se lembrar.\n\n[Estrofe 8]\nEm     Bm    Em\n8. Deus ouviu, quando os justos chamaram\nG      D     G\nE livrou-os de sua aflição.\nEm     Bm    Em\nEstá perto de quem se arrepende\nAm     C     Em\nAo pequeno ele dá salvação.\n\n[Estrofe 9]\nEm     Bm    Em\n9. Para o justo há momentos amargos,\nG      D     G\nMas vem Deus pra lhe dar proteção.\nEm     Bm    Em\nEle guarda com amor os seus ossos:\nAm     C     Em\nNenhum deles terá perdição.\n\n[Estrofe 10]\nEm     Bm    Em\n10. A malícia do ímpio o liquida,\nG      D     G\nQuem persegue o inocente é arrasado.\nEm     Bm    Em\nO Senhor a seus servos liberta,\nAm     C     Em\nQuem o abraça, não é castigado.\n\n[Refrão]\nEm       C     Am    B\nO Reino de Deus, qual grão de mostarda\nEm\nSe faz grande arbusto das aves pousadas.\nC     Am    B\nO Reino de Deus, qual grão de mostarda\nEm\nSe faz grande arbusto das aves pousadas.",
+      "fonte": "Acorde Santo",
+      "fonte_url": "https://acordesanto.com.br/musica/o-reino-de-deus-e-como-a-semente-joaquim-fonseca/",
+      "momento": "comunhao",
+      "titulo": "O Reino de Deus é Como a Semente",
+      "tom": "Em",
+      "youtube": ""
+    },
+    {
+      "autor": "José Miguel Cubeles",
+      "conteudo": "Tom: D\n\n[Refrão]\nC        Em       Am\nComo o Pai me amou,\nF        Dm       G\neu vos tenho amado.\nC        G        Am\nPermanecei no meu amor,\nF        G        C\npermanecei no meu amor.\n\n[Estrofe 1]\nAm       Em\nSe guardarem minhas palavras\nF        G        C\ne se amarem como irmãos,\nEm       Am\npartilharão com alegria\nF        Dm       G\no dom da fraternidade.\n\n[Estrofe 2]\nSe fizerem o que vos mando\ne se amarem a verdade,\nfrutos dareis em abundância,\nmeu amor manifestar-se-á.\n\n[Estrofe 3]\nNão vereis amor tão grande\ncomo aquele que vos dei.\nPor vós darei a minha vida,\namai-vos como Eu vos amei.\n\n[Estrofe 4]\nSe forem firmes no caminho,\nseguindo sempre a verdade,\npartilharão meu pleno gozo,\nde amar como o Pai me amou.\n\n[Refrão]\nC        Em       Am\nComo o Pai me amou,\nF        Dm       G\neu vos tenho amado.\nC        G        Am\nPermanecei no meu amor,\nF        G        C\npermanecei no meu amor.",
+      "fonte": "Cancioneiro MMaría (Yumpu)",
+      "fonte_url": "https://www.yumpu.com/pt/document/view/12723298/mmaria-musicas-maravilhas-missao-mariamusicasinfo/43",
+      "momento": "comunhao",
+      "titulo": "Como o Pai Me Amou",
+      "tom": "D",
+      "youtube": ""
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "A Força da Eucaristia",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=1RrG0ztKHUY",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/irma-miria-t-kolling/a-forca-da-eucaristia/imprimir.html",
+      "conteudo": "Tom: G\n\n[Estrofe 1]\n  G             Eº        Am  D7\n1. Quando te domina o cansaço\nG            Em         Am    B7\nE já não puderes dar um passo\n         Em             G7\nQuando o bem ao mal ceder\n      C              E7\nE tua vida não quiser\n        Am       D7\nVer um novo amanhecer\nG          G7      C         Cm\nLevanta-te e come! Levanta-te e come\nG                A7   D         G\nQue o caminho é longo, caminho longo!\n\n[Refrão]\nG              Em            Am    D7\nEu sou teu alimento, ó caminheiro!\n     G           Em        A7   D7\nEu sou o pão da vida verdadeiro!\n   G           G7\nTe faço caminhar\n         C          Cm\nVale e monte atravessar\nG          A7  D7       G\nPela Eucaristia, Eucaristia!\n\n[Estrofe 2]\n  G         Eº              Am   D7\n2. Quando te perderes no deserto\nG           Em          Am   B7\nE a morte então sentires perto\n           Em           G7\nSem mais força pra subir\n      C              E7\nSem coragem de assumir\n        Am         D7\nO que Deus de ti pedir\n G          G7       C         Cm\nLevanta-te e come! Levanta-te e come\nG                A7   D         G\nQue o caminho é longo, caminho longo!\n\n[Refrão]\nG              Em            Am    D7\nEu sou teu alimento, ó caminheiro!\n     G           Em        A7   D7\nEu sou o pão da vida verdadeiro!\n   G           G7\nTe faço caminhar\n         C          Cm\nVale e monte atravessar\nG          A7  D7       G\nPela Eucaristia, Eucaristia!\n\n[Estrofe 3]\n  G              Eº           Am    D7\n3. Quando a dor, o medo, a incerteza\nG         Em            Am   B7\nTentam apagar tua chama acesa\n    Em          G7\nE tirar do coração\n      C             E7\nA alegria e a paixão\n          Am           D7\nDe lutar, não ser em vão\nG            G7        C         Cm\nLevanta-te e come! Levanta-te e come\nG          A7   D          G\nQue o caminho é longo, caminho longo!\n\n[Refrão]\nG              Em            Am    D7\nEu sou teu alimento, ó caminheiro!\n     G           Em        A7   D7\nEu sou o pão da vida verdadeiro!\n   G           G7\nTe faço caminhar\n         C          Cm\nVale e monte atravessar\nG          A7  D7       G\nPela Eucaristia, Eucaristia!\n\n[Estrofe 4]\n  G            Eº        Am   D7\n4. Quando não achares o caminho\nG          Em           Am   B7\nTriste e abatido, vais sozinho\n    Em                G7\nO olhar sem brilho e luz\n        C             E7\nSob o peso de tua cruz\n        Am           D7\nQue a lugar nenhum conduz\nG            G7      C         Cm\nLevanta-te e come! Levanta-te e come\nG                A7   D          G\nQue o caminho é longo, caminho longo!\n\n[Refrão]\nG              Em            Am    D7\nEu sou teu alimento, ó caminheiro!\n     G           Em        A7   D7\nEu sou o pão da vida verdadeiro!\n   G           G7\nTe faço caminhar\n         C          Cm\nVale e monte atravessar\nG          A7  D7       G\nPela Eucaristia, Eucaristia!"
+    },
+    {
+      "autor": "Irmã Míria T. Kolling",
+      "conteudo": "Tom: D\n\n[Refrão]\nD           A/E     D/F# D\nO Senhor fez em mim maravi---lhas,\n  Am7   B7      Em Gm    D     A7      D\nE santo é o seu no-me, e santo é o seu nome!\n   G A7 D   Bm7   Em7 A7 D\nMagnifi-cat!   Magnifi-cat!\n\n[Estrofe 1]\n       Bm         F#m       G   B7\nGlorifica minha alma ao Senhor,\n      Em       E7       G#º A7\nDe alegria eu exulto em Deus,\nD          Am7 D7        G        Gm\nPois sobre mim quis derramar seu amor:\nD        E7       A\nCanto os louvores seus!\n\n[Estrofe 2]\n        Bm        F#m     G  B7\nDe sua serva ele viu a pobreza,\n     Em     E7        G#º A7\nE chamada serei de bendita,\nD        Am7  D7    G      Gm\nFeliz eu sou, amada pelo Senhor,\nD          E7       A\nMeu Deus e meu Salvador.\n\n[Estrofe 3]\n       Bm       F#m         G  B7\nSeu amor para sempre se estende\n      Em     E7           G#º A7\nSobre todos aqueles que o temem;\nD       Am7  D7    G          Gm\nÉ compaixão, misericórdia sem fim,\nD        E7     A\nPara com o povo seu!\n\n[Estrofe 4]\n     Bm        F#m        G  B7\nManifesta o poder do seu braço,\n    Em        E7         G#º-A7\nOrgulhosos, soberbos, dispersa,\nD          Am7   D7         G        Gm\nDerruba os maus, o humilde eleva aos céus:\nD            E7      A\nSenhor da história é Deus!\n\n[Estrofe 5]\n        Bm     F#m       G  B7\nDeus sacia de bens os famintos,\n       Em      E7        G#º A7\nMas despede os ricos sem nada;\nD      Am7 D7       G        Gm\nDe coração acolhe o seu servidor,\nD       E7          A\nFiel ao seu grande amor!\n\n[Estrofe 6]\n           Bm         F#m      G B7\nGlória ao Deus dos pequenos e pobres,\n       Em     E7      G#º A7\nQue confiam a ele sua vida,\nD          Am7 D7     G        Gm\nPois cumprirá sua promessa de paz,\nD         E7     A\nPor todas as gerações!\n\n[Refrão]\nD           A/E     D/F# D\nO Senhor fez em mim maravi---lhas,\n  Am7   B7      Em Gm    D     A7      D\nE santo é o seu no-me, e santo é o seu nome!\n   G A7 D   Bm7   Em7 A7 D\nMagnifi-cat!   Magnifi-cat!",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://cantemosamissa.com/musica/554-magnificat-irma-miria-kolling",
+      "momento": "pos-comunhao",
+      "titulo": "Magnificat",
+      "tom": "D",
+      "youtube": ""
+    },
+    {
+      "autor": "Comunidade Católica Shalom",
+      "conteudo": "Tom: G\n\n[Intro] G  Bm7  C9  C/D\n\nG        Bm7      C       C/D      G\nCantarei eternamente as bondades do Senhor,\nBm7      C        C#°      D9\npois Ele resgatou-me, rendo graças pelas\nD#°      Em7      E7\nmaravilhas que Ele fez\nAm7      Bm7      C9       D       Em7      Bm7\nViverei eternamente a serviço do meu Rei\nC9       D9       Em7      Bm7\nCantarei eternamente júbilos ao Senhor\nC9             D\nAo Senhor meu Rei\n\nEm7      Bm7      C9       D9       Em7\nLouvores sejam dados àquele que é o Senhor,\nBm7      C9       D9       Em7\nGlórias sejam dadas sempre com fervor\nBm7      C9       D9       G\nPois Ele nos libertou\n\nAm7      Bm7      C9       D       Em7      Bm7\nViverei eternamente a serviço do meu Rei\nC9       D9       Em7      Bm7\nCantarei eternamente júbilos ao Senhor\nC9             D\nAo Senhor meu Rei\n\n[Modulação para Bb]\nA#       Dm7      Eb9      F9\nViverei eternamente a serviço do meu Rei\nA#       Dm7      Eb9      F9\nCantarei eternamente júbilos ao Senhor\nCm7      Dm7      Eb9      F9\nAo Senhor meu Rei",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/comunidade-catolica-shalom/cantarei-eternamente/imprimir.html",
+      "momento": "pos-comunhao",
+      "titulo": "Cantarei Eternamente",
+      "tom": "G",
+      "youtube": ""
+    },
+    {
+      "autor": "Comunidade Católica Colo de Deus",
+      "conteudo": "Tom: C\n\n[Intro] F/A  C  G7/4\n\nF/A      C    G7/4\nO Senhor é bom\n      F/A C G7/4\nEle é bom\nF/A   C       G7/4\nO Senhor é bom\n      F/A C G7/4\nEle é bom\n\n  F    C   Am7       G7/4\nEterna é a sua misericórdia\n  F    C   Am7        G7/4\nEterna é a sua misericórdia\n  F    C   Am7      G7/4\nEterna é a sua misericórdia\n      F/A C  G7/4\nEle é bom",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/comunidade-catolica-colo-de-deus/o-senhor--bom/acustico-2018.html",
+      "momento": "pos-comunhao",
+      "titulo": "O Senhor É Bom",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=5uE5S-fYjD0"
+    },
+    {
+      "momento": "final",
+      "titulo": "Envia, Senhor, Operários para a Messe",
+      "autor": "Músicas Católicas",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=cDNWdgT5ubE",
+      "fonte": "E-Chords",
+      "fonte_url": "https://www.e-chords.com/chords/catolicas/envia-senhor-operarios-para-a-messe",
+      "conteudo": "Tom: G\n\nG                  C            G\n1. Como membro desta Igreja Peregrina,\n                           A7                 D7\nRecebi de Jesus Cristo uma missão:\n       G              C                 G\nDe levar a Boa Nova a toda gente,\nEm     Am      D7              G      G7\nA  Verdade  a Paz e o Perdão.\n\n    C      D7        Bm  Em\nEnvia, envia, Senhor,\n     Am      D7           G   G7\nOperários para a messe.\n     C       D7              Bm  Em\nEscuta, escuta esta prece,\n    Am            D7              G\nMultidões te esperam, Senhor!\n\nG                  C            G\n2. Por caminhos tão difíceis\n                           A7                 D7\nMuita gente vai andando\n       G              C                 G\nSem ter rumo e direção.\nEm     Am      D7              G      G7\nNão conhecem a verdade do Evangelho\nQue liberta e dá força ao coração.\n\n    C      D7        Bm  Em\nEnvia, envia, Senhor,\n     Am      D7           G   G7\nOperários para a messe.\n     C       D7              Bm  Em\nEscuta, escuta esta prece,\n    Am            D7              G\nMultidões te esperam, Senhor!\n\nG                  C            G\n3. A missão nos acompanha\n                           A7                 D7\nDia a dia\n       G              C                 G\nNa escola, no trabalho e no lar.\nEm     Am      D7              G      G7\nPrecisamos ser no mundo testemunhas\nPra que Deus possa em nós\nSe revelar.\n\n    C      D7        Bm  Em\nEnvia, envia, Senhor,\n     Am      D7           G   G7\nOperários para a messe.\n     C       D7              Bm  Em\nEscuta, escuta esta prece,\n    Am            D7              G\nMultidões te esperam, Senhor!"
+    },
+    {
+      "autor": "Pe. José Cândido da Silva",
+      "conteudo": "Tom: A\n\n[Refrão]\nA   E       A  E    A E       A  A7\n  Ide  pelo mundo,  ide pelo mundo\n        D   E         C#m  F#7\nE anunciai,    e anunciai\n      Bm       E        A\nO Evangelho a toda criatura\nA   E       A  E    A E       A  A7\n  Ide  pelo mundo,  ide pelo mundo\n        D   E         C#m  F#7\nE anunciai,    e anunciai\n      Bm       E        A\nO Evangelho a toda criatura\n\n[Estrofe 1]\n (E7)        A                   C#m  (F#7)\n 1. Eu vós envio, servidores do Reino\n         Bm      E                 A\nOnde estiverdes    eu convosco estarei\n(E7)          A                  C#m  (F#7)\n     Eu vos envio, despojados de tudo\n       Bm    E                A\nSó levareis     a bagagem do amor\n\n[Estrofe 2]\n(E7)         A                 C#m  (F#7)\n2.  Eu vos envio, promotores da paz\n           Bm  E               A\nMinistros sois   da reconciliação\n(E7)          A                C#m   (F#7)\n    Eu vos envio, mensageiros alegres\n           Bm     E                 A\nQuem encontrardes    tratareis com amor\n\n[Estrofe 3]\n (E7)          A                  C#m  (F#7)\n3.   Eu vos envio, testemunhas da vida\n          Bm   E                A\nClamor supremo,  vocação universal\n(E7)          A                   C#m   (F#7)\n    Eu dou a todos vida plena e fecunda\n          Bm    E                A\nSinais de morte   combatei, é o mal\n\n[Estrofe 4]\n (E7)          A                   C#m  (F#7)\n4.   Eu vos envio, construtores do amor\n        Bm    E                   A\nFazei irmãos,   Deus é o Pai, proclamai\n(E7)        A                 C#m  (F#7)\n    Cidade viva, um só povo formai\n        Bm     E                 A\nUm só batismo,   só um Senhor adorai",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/pe-jose-candido-da-silva/ide-pelo-mundo/imprimir.html",
+      "momento": "final",
+      "titulo": "Ide Pelo Mundo",
+      "tom": "A",
+      "youtube": ""
+    },
+    {
+      "momento": "final",
+      "titulo": "Eu Confio em Vós",
+      "autor": "Pe. Reginaldo Manzotti",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=jGFYuas42FU",
+      "fonte": "Música Católica",
+      "fonte_url": "https://www.musicacatolica.com.br/padrereginaldomanzotti/cifra/padre-reginaldo-manzotti-eu-confio-em-vos/",
+      "conteudo": "Tom: G\n\nIntro: Am7 D Bm E D/F# E/G# C7+ Cm7+ F#º G C/D\n\nG\nÓ sangue e água\n    C/G             C/D   D/C  Bm\nQue jorra do peito aberto de Jesus\n     Am             C/D    D/C   G   C/E D\nComo fonte de misericórdia para nós\nG            Em\nEu em Vós confio\nAm    D       G     C/D D\nEu confio em Vós\n\nG\nÓ sangue e água\n    Am              C/D   D/C  Bm Esus4 Em\nQue jorra do peito aberto de Jesus\n     Am             C/D    D/C   G   Am9 D\nComo fonte de misericórdia para nós\nG            Em\nEu em Vós confio\nAm    D      G     C/E D/F#\nEu confio em Vós\n\n      G          G/B        C           Cm\nLá no alto do calvário Este Deus crucificado\n       G/D        Em       Am   D Ebº\nJá nos tinha resgatado no amor\n     Em       G/D      C            Cm\nO cordeiro imolado, no peito transpassado\n  G     Em         Am   D Ebº\nA Misericórdia jorrou.\n\n1ª VEZ:\n----------\n      Em         Eb5+       G/D      A/C#\nNesta fonte buscarei e água viva beberei\n         G               Am  D   G\t Ebº\nEm vosso santo sangue me purificarei\n      Em         G/D        C        Cm\nNesta fonte buscarei e água viva beberei\n         G/D             C/D D   G\t C/D\nEm vosso santo sangue me purificarei\n\n2ª VEZ:\n----------\n      Em         Eb5+       G/D      A/C#\nNesta fonte buscarei e água viva beberei\n         G               Am  D   G\t Ebº\nEm vosso santo sangue me purificarei\n      Em         G/D      C        Cm\nNesta fonte buscarei água viva beberei\n         G               C/D  D/C Bm  Esus4 E/D\nEm vosso santo sangue me purificarei\n         C7+             Am   D  G/B     Am7  C/D  G\nEm vosso santo sangue me purificarei\n\n  G    C            Bm Em\nJesus, eu confio em Vós.\n  G    C     C/D    G   C/D D\nJesus, eu confio em Vós.\n  G    C            Bm Em\nJesus, eu confio em Vós.\n  G    C     C/D    G  C/E D/F#\nJesus, eu confio em Vós.\n\n  G                     Bm        Am      D   G\nDerrama sobre todos os jovens\tA vossa misericórdia\n  Em               Bm       C7+     D    G\nDerrama sobre as famílias A vossa misericórdia\n  G                    Bm     Am      D    G\nDerrama sobre toda a Igreja A vossa misericórdia\n  Em          Bm          Am      D   G\t      Ebº\nDerrama sobre todos nós A vossa misericórdia"
+    }
+  ]
+}
