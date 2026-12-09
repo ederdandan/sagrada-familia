@@ -189,7 +189,35 @@ export const MOMENTOS = [
   ['pos-comunhao', 'Pós-Comunhão / Ação de Graças'],
   ['final', 'Canto Final / Mariano'],
 ];
-export const nomeMomento = (id) => (MOMENTOS.find((m) => m[0] === id) || [id, id])[1];
+export const nomeMomento = (id, extras = []) => {
+  const ex = extras.find((x) => (x.slug || x[0]) === id);
+  if (ex) return ex.nome || ex[1];
+  return (MOMENTOS.find((m) => m[0] === id) || [id, id])[1];
+};
+
+/**
+ * Lista ordenada de momentos de uma missa: os 12 fixos mais os momentos
+ * personalizados cadastrados pelo ministério (ex.: Entrada da Bíblia,
+ * Entrada da Vela), cada um logo depois do momento indicado no cadastro.
+ * `extras` é a lista de { slug, nome, apos_momento, ordem }.
+ */
+export function momentosCompletos(extras = []) {
+  const lista = MOMENTOS.map(([id, nome]) => [id, nome]);
+  const ordenados = [...extras].sort((a, b) => (a.ordem || 0) - (b.ordem || 0) || String(a.nome).localeCompare(String(b.nome)));
+  for (const ex of ordenados) {
+    const slug = ex.slug || ex[0];
+    const nome = ex.nome || ex[1];
+    if (lista.some(([id]) => id === slug)) continue;
+    const apos = lista.findIndex(([id]) => id === (ex.apos_momento || 'entrada'));
+    lista.splice(apos >= 0 ? apos + 1 : lista.length, 0, [slug, nome]);
+  }
+  return lista;
+}
+/** Posição de um momento na lista completa (para ordenar o palco e o PDF). */
+export const ordemMomento = (id, extras = []) => {
+  const i = momentosCompletos(extras).findIndex(([mid]) => mid === id);
+  return i < 0 ? 999 : i;
+};
 
 /** Alertas de rubrica por momento: [{ nivel: 'proibido'|'atencao'|'dica', texto }] */
 export function rubricas(lit) {

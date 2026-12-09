@@ -1,7 +1,7 @@
 // Ministério de Música Sagrada Família — aplicação (roteador + telas).
 
-import { $, $$, esc, icon, fmt, isoDate, addDaysISO, fromISO, prefs, toast, sheet, confirmar, on, keepAwake, reducedMotion } from './util.js';
-import { diaLiturgico, MOMENTOS, nomeMomento, rubricas, buscarLiturgia, CORES } from './liturgy.js';
+import { $, $$, esc, icon, fmt, isoDate, addDaysISO, fromISO, prefs, toast, sheet, confirmar, on, keepAwake, reducedMotion, slugify } from './util.js';
+import { diaLiturgico, MOMENTOS, nomeMomento, momentosCompletos, ordemMomento, rubricas, buscarLiturgia, CORES } from './liturgy.js';
 import { renderSheet, detectKey, transposeKey, semisBetween, prefersFlat, chordsIn, ALL_KEYS, transposeText } from './music.js';
 import { voicings, diagramSVG, playVoicing, INSTRUMENTOS } from './instruments.js';
 import { store, auth, podeEditar, eAdmin, modo } from './store.js';
@@ -47,6 +47,7 @@ const rotas = [
   [/^#\/musica\/([^/]+)\/editar$/, (id) => telaEditorMusica(id)],
   [/^#\/musica\/([^/]+)$/, (id) => telaCanto({ musicaId: id })],
   [/^#\/acervo$/, telaAcervo],
+  [/^#\/momentos$/, telaMomentos],
   [/^#\/palco$/, telaPalcoEscolha],
   [/^#\/palco\/([^/]+)$/, telaPalco],
   [/^#\/conta$/, telaConta],
@@ -238,6 +239,9 @@ async function telaMissa(id) {
   aplicarCor(m.cor || lit.cor);
   const ed = podeEditar();
   const rub = rubricas(lit);
+  // Momentos fixos + personalizados (Entrada da Bíblia, Entrada da Vela...).
+  const extras = await store.momentosPersonalizados().catch(() => []);
+  const momentos = momentosCompletos(extras);
 
   view.innerHTML = `
   <article class="missa">
@@ -263,7 +267,7 @@ async function telaMissa(id) {
     </div>
 
     <ol class="roteiro" id="aba-rep">
-      ${MOMENTOS.map(([mid, nome], i) => {
+      ${momentos.map(([mid, nome], i) => {
         const itens = m.itens.filter((x) => x.momento === mid);
         const alertas = rub[mid] || [];
         if (!ed && !itens.length && !alertas.some((a) => a.nivel === 'proibido')) return '';
@@ -278,6 +282,7 @@ async function telaMissa(id) {
         </li>`;
       }).join('')}
     </ol>
+    ${ed ? `<p><button class="btn ghost" data-act="novo-momento">${icon('plus')} Novo momento (categoria)</button></p>` : ''}
     <section id="aba-leit" class="leituras" hidden><p class="carregando">Carregando leituras…</p></section>
   </article>`;
 
@@ -313,6 +318,7 @@ async function telaMissa(id) {
       return;
     }
     const act = t.dataset.act;
+    if (act === 'novo-momento') return dialogoNovoMomento();
     if (act === 'pdf') return dialogoPDF(m, lit);
     if (act === 'editar') return editarMissa(m);
     if (act === 'padroes') {
@@ -457,13 +463,14 @@ function clonarDialogo(m) {
 }
 
 async function adicionarCanto(m, momento) {
+  const extras = await store.momentosPersonalizados().catch(() => []);
   const s = sheet(`
     <div class="busca">${icon('search')}<input type="search" placeholder="Buscar no acervo" aria-label="Buscar no acervo" id="q"></div>
     <ul class="lista-acervo" id="res"></ul>
     <div class="row gap wrap">
       <a class="btn ghost" href="#/musica/nova?missa=${m.id}&momento=${momento}" data-close>${icon('plus')} Nova música</a>
       <a class="btn ghost" href="#/musica/nova?missa=${m.id}&momento=${momento}&pdf=1" data-close>${icon('upload')} Importar PDF</a>
-    </div>`, { title: nomeMomento(momento) });
+    </div>`, { title: nomeMomento(momento, extras) });
   const res = s.el.querySelector('#res');
   const buscar = async (q) => {
     const lista = await store.musicas(q).catch(() => []);
@@ -486,6 +493,70 @@ async function adicionarCanto(m, momento) {
   });
 }
 
+// ================================================================== MOMENTOS PERSONALIZADOS
+// Categorias de canto fora dos 12 momentos fixos (Entrada da Bíblia,
+// Entrada da Vela, procissão, etc.). Depois de cadastrar a categoria,
+// as músicas dela entram por "Adicionar música" no momento novo.
+async function dialogoNovoMomento() {
+  const extras = await store.momentosPersonalizados().catch(() => []);
+  const s = sheet(`
+    <form id="f-mom" class="form">
+      <label>Nome da categoria <input name="nome" required maxlength="60" placeholder="Ex.: Entrada da Bíblia"></label>
+      <label>Aparece depois de
+        <select name="apos_momento">${MOMENTOS.map(([id, nome]) => `<option value="${id}" ${id === 'entrada' ? 'selected' : ''}>${esc(nome)}</option>`).join('')}</select>
+      </label>
+      <p class="aviso">A categoria passa a aparecer em todas as missas, logo depois do momento escolhido. As músicas dela são cadastradas como as outras, pelo botão “Adicionar música”.</p>
+      <div class="row gap"><button class="btn primary" type="submit">Cadastrar categoria</button></div>
+    </form>`, { title: 'Nova categoria de canto' });
+  s.el.querySelector('#f-mom').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(e.target).entries());
+    const nome = String(f.nome || '').trim();
+    const slug = slugify(nome);
+    if (!nome) return;
+    if (MOMENTOS.some(([id]) => id === slug) || extras.some((x) => x.slug === slug)) {
+      toast('Já existe uma categoria com esse nome', 'erro');
+      return;
+    }
+    try {
+      const ordem = extras.filter((x) => x.apos_momento === f.apos_momento).length;
+      await store.salvarMomento({ slug, nome, apos_momento: f.apos_momento, ordem });
+      s.close();
+      toast(`Categoria “${nome}” criada`);
+      rotear();
+    } catch (err) { toast(erroMsg(err), 'erro'); }
+  });
+}
+
+async function telaMomentos() {
+  const extras = await store.momentosPersonalizados().catch(() => []);
+  const ed = podeEditar();
+  view.innerHTML = `
+  <article>
+    <header class="missa-head">
+      <a class="voltar" href="#/acervo">${icon('left')} Acervo</a>
+      <h1>Momentos personalizados</h1>
+      <p class="obs">Categorias de canto fora dos 12 momentos fixos da missa — Entrada da Bíblia, Entrada da Vela e outras que aparecerem. Elas valem para todas as missas.</p>
+    </header>
+    ${ed ? `<p><button class="btn primary" id="novo-mom">${icon('plus')} Nova categoria</button></p>` : ''}
+    <ul class="lista-acervo">
+      ${extras.length ? extras.map((x) => `<li><span style="flex:1;display:grid"><b>${esc(x.nome)}</b><small>Depois de ${esc(nomeMomento(x.apos_momento))}</small></span>${ed ? `<button class="icon-btn" data-del-mom="${x.id}" data-slug="${esc(x.slug)}" aria-label="Excluir ${esc(x.nome)}">${icon('trash')}</button>` : ''}</li>`).join('') : '<li class="nada">Nenhuma categoria cadastrada ainda.</li>'}
+    </ul>
+  </article>`;
+  $('#novo-mom')?.addEventListener('click', dialogoNovoMomento);
+  view.querySelector('article').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-del-mom]');
+    if (!b) return;
+    const emUso = await store.usosDoMomento(b.dataset.slug).catch(() => 0);
+    if (emUso > 0) return toast('Esta categoria já tem músicas em missas — remova-as antes de excluir', 'erro');
+    if (await confirmar(`Excluir a categoria “${b.closest('li').querySelector('b').textContent}”?`, { ok: 'Excluir', perigo: true })) {
+      await store.excluirMomento(b.dataset.delMom);
+      toast('Categoria excluída');
+      rotear();
+    }
+  });
+}
+
 // ================================================================== CANTO (cifra, transposição, diagramas)
 async function telaCanto({ missaId, itemId, musicaId }) {
   let missa = null, item = null, musica;
@@ -500,6 +571,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
   }
   const original = musica.tom || detectKey(musica.conteudo) || 'C';
   const tomBanda = item?.tom || original;
+  const extras = await store.momentosPersonalizados().catch(() => []);
   const chaveLocal = 'sf:tom-local:' + (item?.id || musica.id);
   const st = {
     offset: Number(localStorage.getItem(chaveLocal) || 0),
@@ -515,7 +587,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
   view.innerHTML = `
   <article class="canto-tela">
     <header class="canto-head">
-      ${missa ? `<a class="voltar" href="#/missa/${missa.id}">${icon('left')} ${esc(nomeMomento(item.momento))}</a>` : `<a class="voltar" href="#/acervo">${icon('left')} Acervo</a>`}
+      ${missa ? `<a class="voltar" href="#/missa/${missa.id}">${icon('left')} ${esc(nomeMomento(item.momento, extras))}</a>` : `<a class="voltar" href="#/acervo">${icon('left')} Acervo</a>`}
       <h1>${esc(musica.titulo)}</h1>
       ${musica.autor ? `<p class="autor">${esc(musica.autor)}</p>` : ''}
       ${musica.origem ? `<p><span class="etiqueta origem">${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[musica.origem] || musica.origem)}</span></p>` : ''}
@@ -626,7 +698,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
       const box = $('#usos');
       if (!box || !usos.length) return;
       usos.sort((a, b) => b.missa.data.localeCompare(a.missa.data));
-      box.innerHTML = `<h2>Tocada em</h2><ul>${usos.slice(0, 12).map((u) => `<li><a href="#/missa/${u.missa.id}">${fmt.short(u.missa.data)} — ${esc(nomeMomento(u.momento))}${u.tom ? ` (${esc(u.tom)})` : ''}</a></li>`).join('')}</ul>`;
+      box.innerHTML = `<h2>Tocada em</h2><ul>${usos.slice(0, 12).map((u) => `<li><a href="#/missa/${u.missa.id}">${fmt.short(u.missa.data)} — ${esc(nomeMomento(u.momento, extras))}${u.tom ? ` (${esc(u.tom)})` : ''}</a></li>`).join('')}</ul>`;
     }).catch(() => {});
   }
 }
@@ -770,7 +842,7 @@ async function telaAcervo() {
   view.innerHTML = `
   <article class="acervo">
     <header class="pag-head"><h1>Acervo</h1>
-      ${ed ? `<div class="row gap"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a></div>` : ''}
+      ${ed ? `<div class="row gap"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a><a class="btn ghost" href="#/momentos">Momentos</a></div>` : ''}
     </header>
     <div class="busca">${icon('search')}<input type="search" id="q" placeholder="Buscar por título ou autor" aria-label="Buscar música"></div>
     <ul class="lista-acervo" id="lista"></ul>
@@ -809,7 +881,8 @@ async function telaPalco(id) {
   const m = await store.missa(id);
   const lit = diaLiturgico(m.data);
   aplicarCor(m.cor || lit.cor);
-  const lista = m.itens.filter((i) => i.musica);
+  const extras = await store.momentosPersonalizados().catch(() => []);
+  const lista = m.itens.filter((i) => i.musica).sort((a, b) => ordemMomento(a.momento, extras) - ordemMomento(b.momento, extras) || a.posicao - b.posicao);
   if (!lista.length) throw new Error('Esta missa ainda não tem cantos no repertório.');
   keepAwake(true);
   document.body.classList.add('em-palco');
@@ -829,7 +902,7 @@ async function telaPalco(id) {
       ${podeEditar() ? '<button class="btn primary pequeno" id="reger">Reger</button>' : ''}
     </header>
     <nav class="setlist" id="setlist" aria-label="Cantos da missa">
-      ${lista.map((it, i) => `<button data-i="${i}"><small>${esc(nomeMomento(it.momento))}</small>${esc(it.musica.titulo)}</button>`).join('')}
+      ${lista.map((it, i) => `<button data-i="${i}"><small>${esc(nomeMomento(it.momento, extras))}</small>${esc(it.musica.titulo)}</button>`).join('')}
     </nav>
     <section class="palco-canto" id="palco-canto"></section>
     <footer class="palco-ctl">
@@ -867,7 +940,7 @@ async function telaPalco(id) {
     const formasSemis = total - (it.capo || 0);
     const formas = transposeKey(original, formasSemis);
     $('#p-tom').innerHTML = `<b>${esc(transposeKey(original, total))}</b>${it.capo ? `<small>capo ${it.capo}</small>` : ''}`;
-    const html = `<p class="p-momento">${esc(nomeMomento(it.momento))}</p><h1>${esc(s.titulo)}</h1>
+    const html = `<p class="p-momento">${esc(nomeMomento(it.momento, extras))}</p><h1>${esc(s.titulo)}</h1>
       <div class="cifra palco-cifra" style="--fs:${prefs.get('fonte') * 1.12}">${renderSheet(s.conteudo, { semis: formasSemis, flat: prefersFlat(formas) })}</div>`;
     $$('#setlist button').forEach((b, i) => b.setAttribute('aria-current', String(i === st.indice)));
     $('#setlist button[aria-current="true"]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' });
@@ -1086,7 +1159,8 @@ function dialogoPDF(m, lit) {
     btn.textContent = 'Gerando…';
     try {
       const { exportarMissaPDF } = await import('./pdf.js');
-      const itens = m.itens.filter((i) => i.musica).sort((a, b) => MOMENTOS.findIndex((x) => x[0] === a.momento) - MOMENTOS.findIndex((x) => x[0] === b.momento) || a.posicao - b.posicao).map((it) => {
+      const extras = await store.momentosPersonalizados().catch(() => []);
+      const itens = m.itens.filter((i) => i.musica).sort((a, b) => ordemMomento(a.momento, extras) - ordemMomento(b.momento, extras) || a.posicao - b.posicao).map((it) => {
         const original = it.musica.tom || detectKey(it.musica.conteudo) || 'C';
         const banda = it.tom || original;
         const total = semisBetween(original, banda);
@@ -1096,7 +1170,7 @@ function dialogoPDF(m, lit) {
       });
       let titulo = m.titulo;
       if (!titulo) { try { titulo = (await buscarLiturgia(m.data)).titulo; } catch { titulo = lit.titulo; } }
-      await exportarMissaPDF({ ...m, titulo, itens }, { diagramas: f.get('diag') === 'on', instrumento: f.get('inst'), dataLonga: fmt.longYear(m.data), lit });
+      await exportarMissaPDF({ ...m, titulo, itens }, { diagramas: f.get('diag') === 'on', instrumento: f.get('inst'), dataLonga: fmt.longYear(m.data), lit, extras });
       s.close();
       toast('PDF baixado');
     } catch (err) {

@@ -125,6 +125,19 @@ const supa = {
     return ok(await (await client()).from('missa_itens').upsert({ ...row, id: row.id || undefined }).select('*, musica:musicas(*)').single());
   },
   async excluirItem(id) { ok(await (await client()).from('missa_itens').delete().eq('id', id)); },
+
+  /** Momentos personalizados (categorias criadas pelo ministério). */
+  async momentosPersonalizados() {
+    return ok(await (await client()).from('momentos_personalizados').select('*').order('apos_momento').order('ordem').order('nome'));
+  },
+  async salvarMomento(mp) {
+    return ok(await (await client()).from('momentos_personalizados').upsert({ ...mp, id: mp.id || undefined }).select().single());
+  },
+  async excluirMomento(id) { ok(await (await client()).from('momentos_personalizados').delete().eq('id', id)); },
+  async usosDoMomento(slug) {
+    const rows = ok(await (await client()).from('missa_itens').select('id').eq('momento', slug).limit(1));
+    return rows.length;
+  },
   async clonarMissa(origemId, data) {
     const c = await client();
     const o = await this.missa(origemId);
@@ -232,6 +245,17 @@ const local = {
     return { ...r, musica: d.musicas.find((s) => s.id === r.musica_id) || null };
   },
   async excluirItem(id) { const d = db(); const it = d.itens.find((x) => x.id === id); d.itens = d.itens.filter((x) => x.id !== id); save(d); if (it) bc().postMessage({ t: 'missa', id: it.missa_id }); },
+  async momentosPersonalizados() { return [...(db().momentos || MOMENTOS_SEED)]; },
+  async salvarMomento(mp) {
+    const d = db();
+    if (!d.momentos) d.momentos = [...MOMENTOS_SEED];
+    const r = { ...mp, id: mp.id || uid() };
+    d.momentos = d.momentos.filter((x) => x.id !== r.id).concat(r);
+    save(d);
+    return r;
+  },
+  async excluirMomento(id) { const d = db(); d.momentos = (d.momentos || []).filter((x) => x.id !== id); save(d); },
+  async usosDoMomento(slug) { return db().itens.filter((i) => i.momento === slug).length; },
   async clonarMissa(origemId, data) {
     const o = await this.missa(origemId);
     const nova = await this.salvarMissa({ data, horario: o.horario, titulo: null, cor: null, observacoes: o.observacoes });
@@ -277,6 +301,12 @@ let _bc;
 const bc = () => (_bc ||= new BroadcastChannel('sf-demo'));
 
 // Músicas de exemplo com letras originais (substitua pelo repertório da banda).
+// Momentos personalizados de exemplo (modo demonstração e semente do banco).
+const MOMENTOS_SEED = [
+  { id: 'demo-mom-biblia', slug: 'entrada-da-biblia', nome: 'Entrada da Bíblia', apos_momento: 'entrada', ordem: 0 },
+  { id: 'demo-mom-vela', slug: 'entrada-da-vela', nome: 'Entrada da Vela', apos_momento: 'entrada', ordem: 1 },
+];
+
 function seed() {
   const hoje = isoDate();
   const d = new Date();
@@ -370,6 +400,7 @@ nossa canção é oração`),
     musicas,
     missas: [missaProx, passada],
     itens,
+    momentos: [...MOMENTOS_SEED],
     perfis: [
       { id: 'demo-2', nome: 'Ana (violão)', email: 'ana@exemplo.com', papel: 'editor' },
       { id: 'demo-3', nome: 'Zé (viola)', email: 'ze@exemplo.com', papel: 'pendente' },

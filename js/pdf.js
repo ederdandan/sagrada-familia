@@ -136,7 +136,7 @@ function paginaCanto(doc, { cor, logo, W, H }) {
  * @param missa  { data, titulo, cor, itens:[{momento, tom, capo, musica:{titulo,autor,tom,conteudo}, semis}] }
  * @param opts   { diagramas: boolean, instrumento: 'violao'|'viola', dataLonga: string }
  */
-export async function exportarMissaPDF(missa, { diagramas = false, instrumento = 'violao', dataLonga = '', lit = null } = {}) {
+export async function exportarMissaPDF(missa, { diagramas = false, instrumento = 'violao', dataLonga = '', lit = null, extras = [] } = {}) {
   await loadScript(JSPDF);
   const { jsPDF } = window.jspdf;
   const doc = new jsPDF({ unit: 'mm', format: 'a4' });
@@ -170,7 +170,7 @@ export async function exportarMissaPDF(missa, { diagramas = false, instrumento =
   missa.itens.forEach((it, i) => {
     if (!it.musica) return;
     doc.setTextColor(...CAFE);
-    doc.text(nomeMomento(it.momento), M + 14, y);
+    doc.text(nomeMomento(it.momento, extras), M + 14, y);
     doc.setTextColor(...TINTA);
     doc.text(it.musica.titulo, M + 72, y);
     doc.setFont('courier', 'bold');
@@ -188,7 +188,7 @@ export async function exportarMissaPDF(missa, { diagramas = false, instrumento =
     doc.setFont('times', 'normal');
     doc.setFontSize(10);
     doc.setTextColor(...CAFE);
-    doc.text(nomeMomento(it.momento).toUpperCase(), M, yy, { charSpace: 0.4 });
+    doc.text(nomeMomento(it.momento, extras).toUpperCase(), M, yy, { charSpace: 0.4 });
     doc.text(`${dataLonga}`, W - M, yy, { align: 'right' });
     yy += 9;
     doc.setFont('times', 'bold');

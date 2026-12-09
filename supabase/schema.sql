@@ -73,6 +73,24 @@ create table if not exists public.missa_itens (
 create index if not exists missa_itens_missa_idx on public.missa_itens (missa_id, posicao);
 create index if not exists missa_itens_musica_idx on public.missa_itens (musica_id);
 
+-- ---------------------------------------------------------------- momentos personalizados
+-- Categorias de canto criadas pelo ministério (ex.: Entrada da Bíblia,
+-- Entrada da Vela), que não estão nos 12 momentos fixos da missa.
+-- O slug vira o `momento` em missa_itens; apos_momento diz depois de qual
+-- momento fixo ele aparece na lista da missa.
+create table if not exists public.momentos_personalizados (
+  id            uuid primary key default gen_random_uuid(),
+  slug          text not null unique,
+  nome          text not null unique,
+  apos_momento  text not null default 'entrada',
+  ordem         integer not null default 0,
+  criado_em     timestamptz not null default now()
+);
+insert into public.momentos_personalizados (slug, nome, apos_momento, ordem) values
+  ('entrada-da-biblia', 'Entrada da Bíblia', 'entrada', 0),
+  ('entrada-da-vela', 'Entrada da Vela', 'entrada', 1)
+on conflict (slug) do nothing;
+
 -- ---------------------------------------------------------------- funções de papel
 create or replace function public.e_editor() returns boolean
 language sql stable security definer set search_path = public as $$
@@ -133,6 +151,7 @@ alter table public.perfis      enable row level security;
 alter table public.musicas     enable row level security;
 alter table public.missas      enable row level security;
 alter table public.missa_itens enable row level security;
+alter table public.momentos_personalizados enable row level security;
 
 -- leitura pública
 drop policy if exists "leitura publica" on public.musicas;
@@ -141,6 +160,8 @@ drop policy if exists "leitura publica" on public.missas;
 create policy "leitura publica" on public.missas for select to anon, authenticated using (true);
 drop policy if exists "leitura publica" on public.missa_itens;
 create policy "leitura publica" on public.missa_itens for select to anon, authenticated using (true);
+drop policy if exists "leitura publica" on public.momentos_personalizados;
+create policy "leitura publica" on public.momentos_personalizados for select to anon, authenticated using (true);
 
 -- escrita só para músicos aprovados
 drop policy if exists "editores escrevem" on public.musicas;
@@ -149,6 +170,8 @@ drop policy if exists "editores escrevem" on public.missas;
 create policy "editores escrevem" on public.missas for all to authenticated using (public.e_editor()) with check (public.e_editor());
 drop policy if exists "editores escrevem" on public.missa_itens;
 create policy "editores escrevem" on public.missa_itens for all to authenticated using (public.e_editor()) with check (public.e_editor());
+drop policy if exists "editores escrevem" on public.momentos_personalizados;
+create policy "editores escrevem" on public.momentos_personalizados for all to authenticated using (public.e_editor()) with check (public.e_editor());
 
 -- perfis: cada um vê o seu; admin vê e altera todos
 drop policy if exists "ver proprio perfil" on public.perfis;
