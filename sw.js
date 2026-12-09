@@ -11,7 +11,7 @@
 // Transição: quem já está com um service worker antigo só recebe o
 // service worker novo numa abertura e o código novo na seguinte —
 // isso vale para ESTA atualização; a correção vale para as próximas.
-const VERSAO = 'sf-v1.9.26';
+const VERSAO = 'sf-v1.9.27';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 // Santos do dia: NUNCA pré-carregados; só a imagem do dia entra em cache,

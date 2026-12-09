@@ -167,8 +167,18 @@ async function telaInicio() {
       <div class="selo" aria-hidden="true"><span class="emblema"></span></div>
     </div>`;
 
+  const tituloLit = `${litHero.titulo}${litHero.especial ? ` — ${litHero.especial}` : ''}`.trim();
+
   view.innerHTML = `
   ${modo === 'demo' ? `<p class="aviso demo">Modo demonstração: os dados ficam só neste aparelho e o login é simulado — a banda não vê o que você marca aqui. <a href="#/conta">Configure o Supabase</a> para todo mundo compartilhar o mesmo repertório.</p>` : ''}
+  <nav class="nav-topo-dia" aria-label="Navegar entre os dias">
+    <button class="nav-topo-seta" data-nav-dia="-1" aria-label="Dia anterior">‹</button>
+    <button class="nav-topo-data" id="nav-dia-data" aria-label="Escolher outro dia"><span class="nav-topo-data-txt">${esc(fmt.curto(heroISO))}</span></button>
+    <button class="nav-topo-seta" data-nav-dia="1" aria-label="Próximo dia">›</button>
+    <input type="date" id="nav-dia-input" value="${heroISO}" hidden>
+  </nav>
+  ${tituloLit ? `<p class="nav-topo-titulo">${esc(tituloLit)}</p>` : ''}
+  ${heroISO !== hoje ? `<p class="nav-topo-hoje"><button id="nav-dia-hoje">Voltar para hoje</button></p>` : ''}
   <section class="hero${heroImg ? ' hero-santo' : ''}">
     ${heroTop}
     <div class="hero-txt">
@@ -179,14 +189,6 @@ async function telaInicio() {
       <p class="lema">Cifras, leituras e repertório da banda — também sem sinal, dentro da igreja.</p>
     </div>
   </section>
-
-  <nav class="nav-dia" aria-label="Navegar entre os dias">
-    <button class="nav-dia-seta" data-nav-dia="-1" aria-label="Dia anterior">‹</button>
-    <button class="nav-dia-data" id="nav-dia-data" aria-label="Escolher outro dia">${esc(fmt.longYear(heroISO))}</button>
-    <button class="nav-dia-seta" data-nav-dia="1" aria-label="Próximo dia">›</button>
-    <input type="date" id="nav-dia-input" value="${heroISO}" hidden>
-  </nav>
-  ${heroISO !== hoje ? `<p class="nav-dia-hoje"><button id="nav-dia-hoje">Voltar para hoje</button></p>` : `<p class="nav-dia-dica">Toque na data para escolher outro dia</p>`}
 
   <section class="prox" aria-labelledby="prox-t">
     ${prox ? cartaoProxima(prox, lit) : `
@@ -217,11 +219,12 @@ async function telaInicio() {
     await desenharMes();
   });
 
-  // Navegação de dias (mockup navegação-dias): as setas ‹ › andam um
-  // dia; tocar na data abre o seletor nativo do celular. Só o hero
-  // segue o dia navegado — próxima missa e calendário continuam com a
-  // data real. Reaproveita o ?dia= que já existia: atualiza a URL e
-  // re-renderiza pela rota (rotear faz a limpeza da tela anterior).
+  // Navegação discreta de dias no topo (mockup calendário discreto):
+  // as setas ‹ › andam um dia; tocar na data abre o seletor nativo do
+  // celular. Só o hero segue o dia navegado — próxima missa e
+  // calendário continuam com a data real. Reaproveita o ?dia= que já
+  // existia: atualiza a URL e re-renderiza pela rota (rotear faz a
+  // limpeza da tela anterior).
   const irParaDia = (iso) => {
     // Validação estrita: o regex sozinho aceitaria 2026-13-40, que o
     // Date "corrige" rolando para outro mês — confere o round-trip.
@@ -235,7 +238,7 @@ async function telaInicio() {
     history.replaceState(null, '', u);
     rotear();
   };
-  view.querySelector('.nav-dia')?.addEventListener('click', (e) => {
+  view.querySelector('.nav-topo-dia')?.addEventListener('click', (e) => {
     const seta = e.target.closest('[data-nav-dia]');
     if (seta) { irParaDia(addDaysISO(heroISO, Number(seta.dataset.navDia))); return; }
     if (e.target.closest('#nav-dia-data')) {

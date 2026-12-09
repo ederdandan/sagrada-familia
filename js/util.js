@@ -53,6 +53,14 @@ export const fmt = {
     const d = fromISO(iso);
     return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`;
   },
+  // Data curta para a navegação discreta do topo (mockup calendário
+  // discreto): "Dom., 14 de dez."
+  curto(iso) {
+    const SEM_ABREV = ['Dom.', 'Seg.', 'Ter.', 'Qua.', 'Qui.', 'Sex.', 'Sáb.'];
+    const MES_ABREV = ['jan.', 'fev.', 'mar.', 'abr.', 'mai.', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
+    const d = fromISO(iso);
+    return `${SEM_ABREV[d.getDay()]}, ${d.getDate()} de ${MES_ABREV[d.getMonth()]}`;
+  },
   weekday(iso) {
     return DIAS[fromISO(iso).getDay()];
   },
