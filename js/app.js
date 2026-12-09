@@ -38,6 +38,47 @@ function ciclarTema() {
   toast({ pergaminho: 'Modo Pergaminho', presbiterio: 'Modo Presbitério (escuro)', contraste: 'Alto contraste' }[next]);
 }
 
+// ------------------------------------------------------------------ tamanho da letra (site todo)
+// A mesma preferência já usada pela cifra; aqui ela vira a escala global
+// (html { font-size: 16px * --escala }), então todo o texto do app cresce
+// ou diminui junto. A cifra usa px, por isso não soma duas vezes.
+const FONTE_MIN = 0.85, FONTE_MAX = 1.3;
+function aplicarFonte() {
+  document.documentElement.style.setProperty('--escala', prefs.get('fonte'));
+}
+function mudarFonte(v) {
+  const nv = Math.min(FONTE_MAX, Math.max(FONTE_MIN, +Number(v).toFixed(2)));
+  prefs.set('fonte', nv);
+  aplicarFonte();
+  // Se uma cifra estiver aberta, a letra dela acompanha na hora.
+  $$('.cifra').forEach((c) => c.style.setProperty('--fs', nv));
+  const out = $('#fonte-out');
+  if (out) out.textContent = Math.round(nv * 100) + '%';
+  const range = $('#fonte-range');
+  if (range) range.value = Math.round(nv * 100);
+  return nv;
+}
+function dialogoAjustes() {
+  const f = Math.min(FONTE_MAX, Math.max(FONTE_MIN, prefs.get('fonte')));
+  const s = sheet(`
+    <h2>Tamanho da letra</h2>
+    <div class="fonte-ctl">
+      <button class="icon-btn" data-df="-1" aria-label="Diminuir letra">A−</button>
+      <output id="fonte-out">${Math.round(f * 100)}%</output>
+      <button class="icon-btn" data-df="1" aria-label="Aumentar letra">A+</button>
+      <input type="range" id="fonte-range" min="85" max="130" step="5" value="${Math.round(f * 100)}" aria-label="Tamanho da letra">
+    </div>
+    <p class="dica">Vale para o site todo — listas, cifras e Modo Palco — e fica guardado neste aparelho.</p>
+    <h2>Modo de tela</h2>
+    <div class="temas" role="radiogroup" aria-label="Modo de tela">
+      ${[['pergaminho', 'Pergaminho', 'Claro, para o dia', 'sun'], ['presbiterio', 'Presbitério', 'Preto OLED, para a igreja escura', 'moon'], ['contraste', 'Alto contraste', 'Máxima legibilidade', 'contrast']].map(([k, n, d, i]) => `
+        <button role="radio" class="tema-op t-${k}" data-tema-btn="${k}" aria-pressed="${prefs.get('tema') === k}">${icon(i)}<b>${n}</b><small>${d}</small></button>`).join('')}
+    </div>`, { title: 'Ajustes' });
+  s.el.querySelectorAll('[data-df]').forEach((b) => b.addEventListener('click', () => mudarFonte(prefs.get('fonte') + Number(b.dataset.df) * 0.05)));
+  s.el.querySelector('#fonte-range').addEventListener('input', (e) => mudarFonte(Number(e.target.value) / 100));
+  s.el.querySelectorAll('[data-tema-btn]').forEach((b) => b.addEventListener('click', () => { prefs.set('tema', b.dataset.temaBtn); aplicarTema(b.dataset.temaBtn); }));
+}
+
 // ================================================================== roteador
 const rotas = [
   [/^#?\/?$/, telaInicio],
@@ -1192,8 +1233,10 @@ function erroMsg(e) {
 // ================================================================== inicialização
 async function iniciar() {
   aplicarTema(prefs.get('tema'));
+  aplicarFonte();
   aplicarCor(diaLiturgico(isoDate()).cor);
   $('#tema-btn').addEventListener('click', ciclarTema);
+  $('#menu-btn').addEventListener('click', dialogoAjustes);
   const atualizarConta = () => {
     const b = $('#conta-dock');
     b.querySelector('span').textContent = auth.perfil ? (auth.perfil.nome || 'Conta').split(' ')[0] : 'Entrar';
