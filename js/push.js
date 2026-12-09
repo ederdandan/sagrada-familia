@@ -86,3 +86,14 @@ export async function desativarLembretes() {
   }
   return true;
 }
+
+/** Avisa toda a banda de uma missa marcada (só editor/admin). */
+export async function avisarBanda(missaId) {
+  const c = await client();
+  const { data: { session } } = await c.auth.getSession();
+  if (!session) throw new Error('Entre com sua conta Google para avisar a banda.');
+  const { data, error } = await c.functions.invoke('lembrete-missa', { body: { tipo: 'nova-missa', missa_id: missaId } });
+  if (error) throw new Error(error.message);
+  if (data?.erro) throw new Error(data.erro);
+  return data;
+}

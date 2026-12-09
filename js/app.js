@@ -7,7 +7,7 @@ import { voicings, diagramSVG, playVoicing, INSTRUMENTOS } from './instruments.j
 import { store, auth, podeEditar, eAdmin, modo } from './store.js';
 import { CONFIG } from './config.js';
 import { montarRosacea } from './fx.js';
-import { suportePush, eIOS, eInstalado, estadoPush, ativarLembretes, desativarLembretes } from './push.js';
+import { suportePush, eIOS, eInstalado, estadoPush, ativarLembretes, desativarLembretes, avisarBanda } from './push.js';
 
 const view = $('#view');
 let cleanup = [];
@@ -298,6 +298,7 @@ async function telaMissa(id) {
         <button class="btn ghost" data-act="pdf">${icon('pdf')} Baixar PDF</button>
         ${ed ? `<button class="btn ghost" data-act="clonar">${icon('copy')} Clonar</button>
         <button class="btn ghost" data-act="padroes">${icon('plus')} Músicas padrões</button>
+        <button class="btn ghost" data-act="avisar">${icon('bell')} Avisar a banda</button>
         <button class="icon-btn" data-act="editar" aria-label="Editar dados da missa">${icon('edit')}</button>
         <button class="icon-btn" data-act="excluir" aria-label="Excluir missa">${icon('trash')}</button>` : ''}
       </div>
@@ -377,6 +378,14 @@ async function telaMissa(id) {
       return;
     }
     const act = t.dataset.act;
+    if (act === 'avisar') {
+      if (!(await confirmar('Avisar toda a banda desta missa agora?', { ok: 'Avisar a banda' }))) return;
+      try {
+        const r = await avisarBanda(m.id);
+        toast(r?.avisadoAntes ? 'A banda já tinha sido avisada desta missa' : `Banda avisada (${r?.enviados ?? 0} aparelho(s))`);
+      } catch (err) { toast(erroMsg(err), 'erro'); }
+      return;
+    }
     if (act === 'novo-momento') return dialogoNovoMomento();
     if (act === 'pdf') return dialogoPDF(m, lit);
     if (act === 'editar') return editarMissa(m);
@@ -489,7 +498,8 @@ function editarMissa(m) {
       <label>Cor litúrgica <small>(em branco usa a do dia)</small>
         <select name="cor"><option value="">Automática (${CORES[lit.cor].nome})</option>${Object.entries(CORES).map(([k, c]) => `<option value="${k}" ${m.cor === k ? 'selected' : ''}>${c.nome}</option>`).join('')}</select></label>
       <label>Observações para a banda<textarea name="observacoes" rows="3" placeholder="Ensaio, quem toca, avisos…">${esc(m.observacoes || '')}</textarea></label>
-      ${m.id ? '' : `<label class="check"><input type="checkbox" name="padroes" checked> Incluir músicas padrões <small>(Ato Penitencial, Santo e Cordeiro, e Glória quando a liturgia do dia prevê)</small></label>`}
+      ${m.id ? '' : `<label class="check"><input type="checkbox" name="padroes" checked> Incluir músicas padrões <small>(Ato Penitencial, Santo e Cordeiro, e Glória quando a liturgia do dia prevê)</small></label>
+      <label class="check"><input type="checkbox" name="avisar" checked> Avisar a banda <small>(notificação para todos os músicos com lembretes ativados)</small></label>`}
       <button class="btn primary full">${m.id ? 'Salvar alterações' : 'Marcar missa'}</button>
     </form>`, { title: m.id ? 'Editar missa' : 'Marcar missa' });
   s.el.querySelector('form').addEventListener('submit', async (e) => {
@@ -500,12 +510,20 @@ function editarMissa(m) {
     try {
       const salvo = await store.salvarMissa({ ...(m.id ? { id: m.id } : {}), data: f.data, horario: f.horario || null, titulo: f.titulo.trim() || null, cor: f.cor || null, observacoes: f.observacoes.trim() || null });
       s.close();
+      let msg;
       if (!m.id && f.padroes) {
         const { n } = await incluirPadroes({ ...salvo, itens: [] });
-        toast(n ? `Missa marcada com ${n} música(s) padrão(ões)` : 'Missa marcada (músicas padrões não encontradas no acervo)');
+        msg = n ? `Missa marcada com ${n} música(s) padrão(ões)` : 'Missa marcada (músicas padrões não encontradas no acervo)';
       } else {
-        toast(m.id ? 'Missa salva' : 'Missa marcada');
+        msg = m.id ? 'Missa salva' : 'Missa marcada';
       }
+      if (!m.id && f.avisar) {
+        try {
+          const r = await avisarBanda(salvo.id);
+          msg += r?.avisadoAntes ? ' · A banda já tinha sido avisada desta missa' : ` · Banda avisada (${r?.enviados ?? 0} aparelho(s))`;
+        } catch (err) { msg += ' · Não consegui avisar a banda: ' + erroMsg(err); }
+      }
+      toast(msg);
       location.hash = '#/missa/' + salvo.id;
       if (m.id) rotear();
     } catch (err) { toast(erroMsg(err), 'erro'); }
