@@ -1,0 +1,107 @@
+{
+  "data": "2026-12-18",
+  "titulo": "6ª feira da 3ª Semana do Advento",
+  "cor": "roxo",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jr 23,5-8 · Salmo: Sl 71(72) — refrão: Nos seus dias, a justiça florirá e paz em abundância, para sempre. · Evangelho: Mt 1,18-24",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Jr 23,5-8",
+      "titulo": "Leitura do livro do profeta Jeremias",
+      "texto": "″Eis que virão dias, diz o Senhor, em que farei nascer um descendente de Davi; reinará como rei e será sábio, fará valer a justiça e a retidão na terra. 6Naqueles dias, Judá será salvo e Israel viverá tranquilo; este é o nome com que o chamarão: ‘Senhor, nossa justiça’. 7Eis que virão dias, diz o Senhor, em que já não se usará jurar ‘pela vida do Senhor que tirou os filhos de Israel do Egito’, 8mas sim ‘pela vida do Senhor que tirou e reconduziu os descendentes da casa de Israel desde o país do norte e todos os outros países para onde os expulsara; eles então irão habitar em sua terra'”."
+    },
+    "salmo": {
+      "referencia": "Sl 71(72)",
+      "refrao": "Nos seus dias, a justiça florirá e paz em abundância, para sempre.",
+      "texto": "– Dai ao rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n– Libertará o indigente que suplica e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz e a vida dos humildes salvará.\n– Bendito seja o Senhor Deus de Israel, porque só ele realiza maravilhas! Bendito seja o seu nome glorioso! Bendito seja eternamente! Amém, amém!"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 1,18-24",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "texto": "18A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria em segredo. 20Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: “José, filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados”. 22Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23″Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco”. 24Quando acordou, José fez conforme o anjo do Senhor havia mandado e aceitou sua esposa."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Alegra-te, Jerusalém",
+      "autor": "Reginaldo Veloso e Eurivaldo Ferreira",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=iOcWSK9Wzts",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/alegra-te-jerusalem/",
+      "conteudo": "Tom: D\n[Intro] G  F#m  B7(b9)\n        Em  D  A7\n\n[Refrão]\n  D    A7         D   D7\nAlegra-te, Jerusalém\n   G       A             D\nE quem no mundo te quer bem\n    G     A             Bm\nSe junte alegre para a festa\n  C                   D\nQuem só curtia a tristeza\n    G     A          Bm\nContentes com satisfação\n      Em       A7     D\nTransbordem de consolação!\n\n[Estrofe 1]\n D   Am              Bm           D\nQue alegria quando ouvi que me disseram:\n         Em          D\nVamos à casa do Senhor!\n  D  Am          Bm           D\nE agora nossos pés já se detêm\n      Em           D       A7\nJerusalém, em tuas portas\n\n[Refrão]\n\n[Estrofe 2]\n  D   Am           Bm        D\nJerusalém, cidade bem edificada\n       Em           D\nNum conjunto harmonioso\nD    Am          Bm            D\nPara lá sobem as tribos de Israel\n   Em           D       A7\nAs tribos do Senhor\n\n[Refrão]\n\n[Estrofe 3]\n  D      Am              Bm        D\nPara louvar, segundo a lei de Israel\n   Em         D\nO nome do Senhor\n  D Am         Bm        D\nA sede da justiça lá está\n    Em         D       A7\nE o trono de Davi\n\n[Refrão]\n\n[Estrofe 4]\n D         Am      Bm        D\nRoguem que viva em paz Jerusalém\n         Em              D\nE em segurança os que te amam!\nD     Am         Bm             D\nQue a paz habite dentro de teus muros\n         Em              D       A7\nTranquilidade em teus palácios!\n\n[Refrão]\n\n[Estrofe 5]\n D   Am            Bm          D\nPor amor a meus irmãos e meus amigos\n         Em            D\nPeço: a paz esteja em ti!\nD     Am              Bm         D\nPelo amor que tenho à casa do Senhor\n        Em           D       A7\nEu te desejo todo o bem!"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Um Coração para Amar",
+      "autor": "Pe. Zezinho",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=LadrZqwfq3A",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/157-um-coracao-para-amar",
+      "conteudo": "Tom: G\n\n[Estrofe 1]\nG              Am\nUm coração para amar,\nD7             C         G\nPra perdoar e sentir\nG7             C\nPara chorar e sorrir\nD              E\nAo me criar tu me destes\nEm             Am\nUm coração pra sonhar,\nD7             G\nInquieto e sempre a bater\nG7             C\nAnsioso por entender\nD              E\nAs coisas que tu me deste\n\n[Refrão]\nEm             Am\nEis o que eu venho te dar.\nD7             G\nEis o que eu ponho no altar\nG7             C\nToma Senhor que ele é teu\nD              E\nMeu coração não é meu (bis)\n\n[Estrofe 2]\nG              Am\nQuero que o meu coração,\nD7             C         G\nSeja tão cheio de paz\nG7             C\nQue não se sinta capaz,\nD              E\nDe sentir ódio ou rancor\nEm             Am\nQuero que a minha oração,\nD7             G\nPossa me amadurecer\nG7             C\nLeve-me a compreender\nD              E\nAs consequências do amor\n\n[Refrão]\nEm             Am\nEis o que eu venho te dar.\nD7             G\nEis o que eu ponho no altar\nG7             C\nToma Senhor que ele é teu\nD              E\nMeu coração não é meu (bis)"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Dizei, Gritai aos Corações Desanimados",
+      "autor": "Reginaldo Veloso",
+      "tom": "Bm",
+      "youtube": "https://www.youtube.com/watch?v=astbtjPf3O8",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/1479-dizei-gritai-aos-coracoes-3-domingo-do-advento-ano-a",
+      "conteudo": "Tom: Bm\n\n[Refrão]\nBm  Em      Bm   Em    Bm\nDIZEI, GRITAI AOS CORAÇÕES DESANIMADOS:\nEm         Bm            F#                 Bm\nNÃO TENHAM MEDO! CRIEM CORAGEM, QUE DEUS JÁ VEM!\n          Em           Bm    Em      Bm\nDEUS DE VOCÊS, ELE VEM VINDO PARA JULGAR.\n               A       D     F#m      Bm   G A\nDIVINO PRÊMIO, CONSIGO TRAZ, VEM LIBERTAR!\n\n[Estrofe 1]\nBm       F#m Bm             F#m      Bm\nLOUVA, JERUSALÉM, LOUVA O SENHOR TEU DEUS:\n            F#m  Bm    D       E   F#m\nTUAS PORTAS REFORÇOU E OS TEUS ABENÇOOU.\nBm     E      Bm    Em       F#m    Bm    A  Bm\nTE CUMULOU DE PAZ E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\nBm  Em      Bm   Em    Bm\nDIZEI, GRITAI AOS CORAÇÕES DESANIMADOS:\nEm         Bm            F#                 Bm\nNÃO TENHAM MEDO! CRIEM CORAGEM, QUE DEUS JÁ VEM!\n          Em           Bm    Em      Bm\nDEUS DE VOCÊS, ELE VEM VINDO PARA JULGAR.\n               A       D     F#m      Bm   G A\nDIVINO PRÊMIO, CONSIGO TRAZ, VEM LIBERTAR!\n\n[Estrofe 2]\nBm    F#m      Bm           F#m     Bm\nSUA PALAVRA, ENVIA, CORRE VELOZ SUA VOZ.\n         F#m     Bm   D        E         F#m\nDA NÉVOA DESCE O VÉU, UNINDO A TERRA E O CÉU.\nBm        E     Bm       Em      F#m     Bm     A  Bm\nAS NUVENS SE DESMANCHAM, O VENTO SOPRA E AVANÇA.\n\n[Refrão]\nBm  Em      Bm   Em    Bm\nDIZEI, GRITAI AOS CORAÇÕES DESANIMADOS:\nEm         Bm            F#                 Bm\nNÃO TENHAM MEDO! CRIEM CORAGEM, QUE DEUS JÁ VEM!\n          Em           Bm    Em      Bm\nDEUS DE VOCÊS, ELE VEM VINDO PARA JULGAR.\n               A       D     F#m      Bm   G A\nDIVINO PRÊMIO, CONSIGO TRAZ, VEM LIBERTAR!\n\n[Estrofe 3]\nBm      F#m     Bm       F#m  Bm\nAO POVO REVELOU PALAVRAS DE  AMOR.\n      F#m     Bm    D      E     F#m\nA SUA LEI NOS DEU E O MANDAMENTO SEU.\nBm          E    Bm    Em    F#m  Bm   A  Bm\nCOM NINGUÉM FEZ ASSIM, AMOU ATÉ O FIM.\n\n[Refrão]\nBm  Em      Bm   Em    Bm\nDIZEI, GRITAI AOS CORAÇÕES DESANIMADOS:\nEm         Bm            F#                 Bm\nNÃO TENHAM MEDO! CRIEM CORAGEM, QUE DEUS JÁ VEM!\n          Em           Bm    Em      Bm\nDEUS DE VOCÊS, ELE VEM VINDO PARA JULGAR.\n               A       D     F#m      Bm   G A\nDIVINO PRÊMIO, CONSIGO TRAZ, VEM LIBERTAR!\n\n[Estrofe 4]\nBm       F#m   Bm             F#m   Bm\nA VIRGEM MÃE SERÁ, UM FILHO À LUZ DARÁ;\n           F#m Bm  D       E       F#m\nSEU NOME: EMANUEL \"CONOSCO DEUS DO CÉU\".\nBm       E    Bm  Em      F#m  Bm   A  Bm\nO MAL DESPREZARÁ, O BEM ESCOLHERÁ.\n\n[Refrão]\nBm  Em      Bm   Em    Bm\nDIZEI, GRITAI AOS CORAÇÕES DESANIMADOS:\nEm         Bm            F#                 Bm\nNÃO TENHAM MEDO! CRIEM CORAGEM, QUE DEUS JÁ VEM!\n          Em           Bm    Em      Bm\nDEUS DE VOCÊS, ELE VEM VINDO PARA JULGAR.\n               A       D     F#m      Bm   G A\nDIVINO PRÊMIO, CONSIGO TRAZ, VEM LIBERTAR!\n\n[Estrofe 5]\nBm        F#m    Bm             F#m     Bm\nAO PAI DO CÉU LOUVEMOS E AO QUE VEM, CANTEMOS.\n       F#m     Bm   D       E    F#m\nE AO DIVINO, ENTÃO, A NOSSA LOUVAÇÃO!\nBm           E      Bm    Em     F#m  Bm   A  Bm\nOS TRÊS, QUE SÃO UM DEUS, EXALTE POVO SEU!\n\n[Refrão]\nBm  Em      Bm   Em    Bm\nDIZEI, GRITAI AOS CORAÇÕES DESANIMADOS:\nEm         Bm            F#                 Bm\nNÃO TENHAM MEDO! CRIEM CORAGEM, QUE DEUS JÁ VEM!\n          Em           Bm    Em      Bm\nDEUS DE VOCÊS, ELE VEM VINDO PARA JULGAR.\n               A       D     F#m      Bm   G A\nDIVINO PRÊMIO, CONSIGO TRAZ, VEM LIBERTAR!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "O Cântico de Maria",
+      "autor": "Walmir Alencar (Ministério Adoração e Vida)",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=d6YA9xWcU1M",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/ministerio-adoracao-vida/o-cantico-de-maria/",
+      "conteudo": "Tom: F\n\nIntro: F9 F4 F F9 F4 F Dm C Bb\n\nF                Dm7         F/C\nA minha alma engrandece e glorifica ao Senhor\nBb                  Gm7            C/E\nMeu espírito se alegra em Deus, meu Salvador\nBb             C9/E   C      Bb9       Gm         C/E\nMeu Salvador, Meu Salvador, Meu Salvador, Meu Salvador\n\nF             Dm                      F/C\nEle olhou minha pequenez, fez-me bendita entre as nações\nBb                      Gm7       C/E\nRealizou em mim maravilhas, o Poderoso\nBb9      C9/E  C    Bb9  Gm7      C/E\nPoderoso, Poderoso, Poderoso, Poderoso\n\nF           Dm             F/C\nA sua misericórdia é de geração em geração\nBb                    Gm7          C\nSobre os que temem Aquele, cujo nome é Santo\nBb9      C9/E  C  Bb9  Gm7      C\nÉ Santo, É Santo, É Santo, É Santo\n\nBb9\nAgiu com poder, com o seu braço forte\nC/E                   C\nOrgulhosos dispersou, poderosos destronou\nBb9                 Gm7\nExaltou os humildes, saciou os famintos\nBb/C\nDespediu os ricos sem nada\nBb9\nLembrou-se do amor a Israel, o seu servo\nC9/E               C\nConforme prometeu a nossos pais, em favor\nBb9                   Gm7\nDe Abraão e sua posteridade, para todo o sempre\nBb/C\nPara todo o sempre (2x)\n\nBb7M(9)    C9/E    C    Bb7M(9)   Gm7      C\nPara sempre, Para sempre, Para sempre, Para sempre\nBb9         C9/E    C           Bb9   Gm7       C\nMeu Salvador, Poderoso, cujo nome é Santo para sempre!\nGm7          C       Gm7   C      Gm7      C\nPara sempre, Para sempre, sempre"
+    },
+    {
+      "momento": "final",
+      "titulo": "Estrela da Manhã",
+      "autor": "Melissa e Mateus",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=nbymKQN3F7U",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/melissa-e-mateus/estrela-da-manha/",
+      "conteudo": "Tom: A\nIntro: F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#  A\n       F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   (D  D/A)\n\nA      D(add9)  F#m  E     A Bm7 D(add9) E\nMãe do meu Senhor, Mãe do Amor\nA      D(add9)   F#m  E    A   Bm7 D(add9) E\nMãe Rainha do Céu, Mãe da Igreja\n       F#m7                  E\nEla é Maria, estrela da manhã\n     D(add9)          A  E/G#\nMaria, Virgem Mãe de Deus\n    F#m7            B7/F# A/C#\nEla é Maria, porta do Céu\n    D    E           A\nMaria, Mãe do Redentor\n\nPassagem:  F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   (D  D/A)\n\nA       D(add9)  F#m   E    A   Bm7   D(add9) E\nMãe, senhora da Paz, consolo dos pobres\nA       D(add9)    F#m   E    A   Bm7 D(add9) E\nMãe, primeiro sacrário, Ó Imaculada\n       F#m7                  E\nEla é Maria, estrela da manhã\n     D(add9)          A  E/G#\nMaria, Virgem Mãe de Deus\n    F#m7            B7/F# A/C#\nEla é Maria, porta do Céu\n    D    E           A\nMaria, Mãe do Redentor\n     E              D\nEm ti resplandece o Sol da Justiça\n    E              F#m  E   D  F#m E D\nBem-Aventurada pra sempre Maria, Maria\n       F#m7                  E\nEla é Maria, estrela da manhã\n     D(add9)          A  E/G#\nMaria, Virgem Mãe de Deus\n    F#m7            B7   A/C#\nEla é Maria, porta do Céu\n    D    E           A\nMaria, Mãe do Redentor\n\nPassagem:  F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   D    A"
+    }
+  ]
+}
