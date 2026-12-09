@@ -23,7 +23,7 @@
        do dia (Advento, Natal, Quaresma, Semana Santa, Páscoa, Tempo Comum)
        são calculados aqui, antes do app abrir. -->
   <script type="module">
-    import { diaLiturgico } from './js/liturgy.js';
+    import { diaLiturgico, solenidadeDoDia } from './js/liturgy.js';
     import { isoDate } from './js/util.js';
     const MOTIVOS = {
       advento: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c1.2 1.6 2 2.8 2 4a2 2 0 1 1-4 0c0-1.2.8-2.4 2-4z"/><path d="M12 8.5V11"/><path d="M9 11h6v9H9z"/><path d="M7 20h10"/></svg>',
@@ -34,14 +34,31 @@
       comum: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c-2.5 0-4-1.8-4-4 2.5 0 4 1.8 4 4z"/><path d="M12 9c2.5 0 4-1.8 4-4-2.5 0-4 1.8-4 4z"/><path d="M12 14c-2.5 0-4-1.8-4-4 2.5 0 4 1.8 4 4z"/><path d="M12 14c2.5 0 4-1.8 4-4-2.5 0-4 1.8-4 4z"/></svg>',
     };
     const NOMES = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Páscoa', comum: 'Tempo Comum' };
+    const NOMES_SOLENE = { 'maria-mae-de-deus': 'Santa Maria, Mãe de Deus', 'sao-jose': 'São José', anunciacao: 'Anunciação do Senhor', 'joao-batista': 'São João Batista', imaculada: 'Imaculada Conceição', natal: 'Natal do Senhor', 'sagrada-familia': 'Sagrada Família', epifania: 'Epifania do Senhor', batismo: 'Batismo do Senhor', pascoa: 'Páscoa do Senhor', ascensao: 'Ascensão do Senhor', pentecostes: 'Pentecostes', trindade: 'Santíssima Trindade', 'corpus-christi': 'Corpus Christi', 'sagrado-coracao': 'Sagrado Coração de Jesus', 'pedro-e-paulo': 'São Pedro e São Paulo', assuncao: 'Assunção de Nossa Senhora', 'todos-os-santos': 'Todos os Santos', 'cristo-rei': 'Cristo Rei' };
     try {
-      const lit = diaLiturgico(isoDate());
+      // ?dia=AAAA-MM-DD só para pré-visualizar outra data na tela de carregamento.
+      const diaPrev = new URLSearchParams(location.search).get('dia');
+      const hoje = diaPrev && /^\d{4}-\d{2}-\d{2}$/.test(diaPrev) ? diaPrev : isoDate();
+      const lit = diaLiturgico(hoje);
       document.documentElement.dataset.lit = lit.cor;
       document.documentElement.dataset.tempo = lit.tempo;
+      const solene = solenidadeDoDia(hoje);
+      const img = document.getElementById('carregando-solene');
+      const emblema = document.querySelector('.carregando-app .emblema');
       const motivo = document.getElementById('carregando-motivo');
-      if (motivo) motivo.innerHTML = MOTIVOS[lit.tempo] || MOTIVOS.comum;
       const tempo = document.getElementById('carregando-tempo');
-      if (tempo) tempo.textContent = NOMES[lit.tempo] || '';
+      if (solene && img) {
+        img.onerror = () => { img.style.display = 'none'; if (emblema) emblema.style.display = ''; if (motivo) motivo.innerHTML = MOTIVOS[lit.tempo] || MOTIVOS.comum; };
+        img.src = `assets/solenidades/web/${solene.slug}.jpg`;
+        img.alt = NOMES_SOLENE[solene.slug] || solene.nome;
+        img.hidden = false;
+        if (emblema) emblema.style.display = 'none';
+        if (motivo) motivo.style.display = 'none';
+        if (tempo) tempo.textContent = NOMES_SOLENE[solene.slug] || solene.nome;
+      } else {
+        if (motivo) motivo.innerHTML = MOTIVOS[lit.tempo] || MOTIVOS.comum;
+        if (tempo) tempo.textContent = NOMES[lit.tempo] || '';
+      }
     } catch { /* mantém o padrão verde */ }
   </script>
   <script type="module" src="js/app.js"></script>
@@ -63,7 +80,7 @@
   </header>
 
   <main id="view" tabindex="-1" aria-live="polite">
-    <div class="carregando-app"><span class="emblema"></span><span class="motivo" id="carregando-motivo" aria-hidden="true"></span><p class="tempo" id="carregando-tempo"></p></div>
+    <div class="carregando-app"><span class="emblema"></span><img class="solene" id="carregando-solene" alt="" hidden><span class="motivo" id="carregando-motivo" aria-hidden="true"></span><p class="tempo" id="carregando-tempo"></p></div>
   </main>
 
   <nav class="dock" aria-label="Seções">

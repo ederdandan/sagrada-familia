@@ -7,7 +7,7 @@
 //   plano. Por isso o index.html novo pode chegar com um js/app.js antigo:
 //   nunca deixe a inicialização quebrar por um botão que mudou de versão
 //   (use ?. nos botões do topo).
-const VERSAO = 'sf-v1.9.1';
+const VERSAO = 'sf-v1.9.2';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 // Leituras guardadas no aparelho, versionadas para não crescer sem fim.
@@ -23,6 +23,17 @@ const ARQUIVOS = [
   'assets/emblem-mask.png', 'assets/logo-mask.png',
   'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/maskable-512.png',
   'assets/icons/apple-touch-icon.png', 'assets/icons/favicon-64.png',
+  // Mosaicos das solenidades (versão leve, para a tela de carregamento).
+  'assets/solenidades/web/anunciacao.jpg', 'assets/solenidades/web/ascensao.jpg',
+  'assets/solenidades/web/assuncao.jpg', 'assets/solenidades/web/batismo.jpg',
+  'assets/solenidades/web/corpus-christi.jpg', 'assets/solenidades/web/cristo-rei.jpg',
+  'assets/solenidades/web/epifania.jpg', 'assets/solenidades/web/imaculada.jpg',
+  'assets/solenidades/web/joao-batista.jpg', 'assets/solenidades/web/maria-mae-de-deus.jpg',
+  'assets/solenidades/web/natal.jpg', 'assets/solenidades/web/pascoa.jpg',
+  'assets/solenidades/web/pedro-e-paulo.jpg', 'assets/solenidades/web/pentecostes.jpg',
+  'assets/solenidades/web/sagrada-familia.jpg', 'assets/solenidades/web/sagrado-coracao.jpg',
+  'assets/solenidades/web/sao-jose.jpg', 'assets/solenidades/web/todos-os-santos.jpg',
+  'assets/solenidades/web/trindade.jpg',
 ];
 
 // Bibliotecas usadas em toda missa: baixadas já na instalação (best effort)

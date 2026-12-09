@@ -174,6 +174,38 @@ function wd(t) {
 }
 function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
 
+// Solenidades com imagem em mosaico (assets/solenidades/<slug>.png).
+// O título vem de diaLiturgico, que já resolve precedências (domingos
+// privilegiados, transferências etc.), então a imagem só aparece quando
+// a celebração do dia é mesmo a solenidade.
+const SOLENIDADES = [
+  ['Santa Maria, Mãe de Deus', 'maria-mae-de-deus'],
+  ['São José, Esposo da Virgem Maria', 'sao-jose'],
+  ['Anunciação do Senhor', 'anunciacao'],
+  ['Natividade de São João Batista', 'joao-batista'],
+  ['Imaculada Conceição da Virgem Maria', 'imaculada'],
+  ['Natal do Senhor', 'natal'],
+  ['Sagrada Família de Jesus, Maria e José', 'sagrada-familia'],
+  ['Epifania do Senhor', 'epifania'],
+  ['Batismo do Senhor', 'batismo'],
+  ['Domingo da Páscoa na Ressurreição do Senhor', 'pascoa'],
+  ['Ascensão do Senhor', 'ascensao'],
+  ['Domingo de Pentecostes', 'pentecostes'],
+  ['Santíssima Trindade', 'trindade'],
+  ['Santíssimo Corpo e Sangue de Cristo', 'corpus-christi'],
+  ['Sagrado Coração de Jesus', 'sagrado-coracao'],
+  ['São Pedro e São Paulo, Apóstolos', 'pedro-e-paulo'],
+  ['Assunção de Nossa Senhora', 'assuncao'],
+  ['Todos os Santos', 'todos-os-santos'],
+  ['Nosso Senhor Jesus Cristo, Rei do Universo', 'cristo-rei'],
+];
+/** Retorna { slug, nome } da solenidade do dia, ou null. */
+export function solenidadeDoDia(iso) {
+  const lit = diaLiturgico(iso);
+  const hit = SOLENIDADES.find(([titulo]) => titulo === lit.titulo);
+  return hit ? { slug: hit[1], nome: lit.titulo } : null;
+}
+
 // ------------------------------------------------------------------ momentos da missa e rubricas
 export const MOMENTOS = [
   ['ambientacao', 'Ambientação'],
