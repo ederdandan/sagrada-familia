@@ -519,8 +519,8 @@ body.em-palco #toast { bottom: 110px; }
   .ferramentas::-webkit-scrollbar { display: none; }
   .ferramentas > * { flex: none; }
   .ferramentas input[type=range] { width: 84px; }
-  .palco-ctl { flex-wrap: wrap; gap: 4px; }
-  .palco-ctl input[type=range] { width: 64px; }
+  .palco-ctl { flex-wrap: wrap; gap: 4px; padding: 10px 8px calc(10px + env(safe-area-inset-bottom)); overflow-x: clip; }
+  .palco-ctl input[type=range] { width: 48px; min-width: 0; }
   .icon-btn.grande { width: 48px; height: 48px; min-width: 48px; }
   /* lista da missa no celular: título em cima, controles embaixo */
   .canto { flex-wrap: wrap; }
