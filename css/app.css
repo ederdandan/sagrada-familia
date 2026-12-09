@@ -255,6 +255,16 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
   font-family: var(--f-ui); font-size: .8rem; font-weight: 700;
   letter-spacing: .3em; text-transform: uppercase; line-height: 1;
 }
+/* Navegação de dias (mockup navegação-dias): pílula com a data por
+   extenso, setas ‹ › e seletor nativo de data. Só o hero segue o dia
+   navegado; próxima missa e calendário continuam com a data real.
+   Mesmas cores do selo: fundo #f3ead6, borda #967328, texto --ink. */
+.nav-dia { display: flex; align-items: center; justify-content: space-between; gap: 8px; max-width: 430px; margin: 18px auto 0; padding: 8px 10px; border: 2px solid #967328; border-radius: 999px; background: #f3ead6; }
+.nav-dia-seta { flex: 0 0 auto; width: 44px; height: 44px; border: 0; background: transparent; color: var(--cafe); font-family: var(--f-display); font-size: 1.9rem; line-height: 1; cursor: pointer; }
+.nav-dia-data { flex: 1 1 auto; min-width: 0; border: 0; background: transparent; color: var(--ink); font-family: var(--f-ui); font-size: 1.05rem; font-weight: 700; cursor: pointer; padding: 6px 0; }
+.nav-dia-dica { text-align: center; color: var(--muted); font-size: .9rem; margin: 10px 0 0; }
+.nav-dia-hoje { text-align: center; margin: 10px 0 0; }
+.nav-dia-hoje button { border: 0; background: transparent; color: var(--lit); font-family: var(--f-ui); font-size: .95rem; font-weight: 700; text-decoration: underline; cursor: pointer; }
 .selo {
   position: absolute; left: 50%; bottom: -46px; transform: translateX(-50%);
   width: 104px; height: 104px; border-radius: 50%;

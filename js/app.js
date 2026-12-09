@@ -180,6 +180,14 @@ async function telaInicio() {
     </div>
   </section>
 
+  <nav class="nav-dia" aria-label="Navegar entre os dias">
+    <button class="nav-dia-seta" data-nav-dia="-1" aria-label="Dia anterior">‹</button>
+    <button class="nav-dia-data" id="nav-dia-data" aria-label="Escolher outro dia">${esc(fmt.longYear(heroISO))}</button>
+    <button class="nav-dia-seta" data-nav-dia="1" aria-label="Próximo dia">›</button>
+    <input type="date" id="nav-dia-input" value="${heroISO}" hidden>
+  </nav>
+  ${heroISO !== hoje ? `<p class="nav-dia-hoje"><button id="nav-dia-hoje">Voltar para hoje</button></p>` : `<p class="nav-dia-dica">Toque na data para escolher outro dia</p>`}
+
   <section class="prox" aria-labelledby="prox-t">
     ${prox ? cartaoProxima(prox, lit) : `
       <div class="prox-card vazio-card">
@@ -208,6 +216,38 @@ async function telaInicio() {
     view.querySelector('#cal-t').textContent = fmt.monthYear(mesVisivel.y, mesVisivel.m);
     await desenharMes();
   });
+
+  // Navegação de dias (mockup navegação-dias): as setas ‹ › andam um
+  // dia; tocar na data abre o seletor nativo do celular. Só o hero
+  // segue o dia navegado — próxima missa e calendário continuam com a
+  // data real. Reaproveita o ?dia= que já existia: atualiza a URL e
+  // re-renderiza pela rota (rotear faz a limpeza da tela anterior).
+  const irParaDia = (iso) => {
+    // Validação estrita: o regex sozinho aceitaria 2026-13-40, que o
+    // Date "corrige" rolando para outro mês — confere o round-trip.
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return;
+    const [y, m, d] = iso.split('-').map(Number);
+    const dt = fromISO(iso);
+    if (dt.getFullYear() !== y || dt.getMonth() + 1 !== m || dt.getDate() !== d) return;
+    const u = new URL(location.href);
+    if (iso === hoje) u.searchParams.delete('dia');
+    else u.searchParams.set('dia', iso);
+    history.replaceState(null, '', u);
+    rotear();
+  };
+  view.querySelector('.nav-dia')?.addEventListener('click', (e) => {
+    const seta = e.target.closest('[data-nav-dia]');
+    if (seta) { irParaDia(addDaysISO(heroISO, Number(seta.dataset.navDia))); return; }
+    if (e.target.closest('#nav-dia-data')) {
+      const inp = view.querySelector('#nav-dia-input');
+      if (inp) {
+        if (typeof inp.showPicker === 'function') inp.showPicker();
+        else inp.click();
+      }
+    }
+  });
+  view.querySelector('#nav-dia-input')?.addEventListener('change', (e) => irParaDia(e.target.value));
+  view.querySelector('#nav-dia-hoje')?.addEventListener('click', () => irParaDia(hoje));
 
   // Rosácea 3D + abertura orquestrada (um único momento de movimento).
   // Só existe canvas quando não há santo/solenidade no hero.
