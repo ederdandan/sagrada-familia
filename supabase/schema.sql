@@ -68,10 +68,29 @@ create table if not exists public.missa_itens (
   tom            text check (tom is null or char_length(tom) <= 8),
   capo           int not null default 0 check (capo between 0 and 12),
   observacao     text,
+  oficial        boolean not null default false, -- true = a escolhida do momento; false = opcional
   atualizado_em  timestamptz not null default now()
 );
 create index if not exists missa_itens_missa_idx on public.missa_itens (missa_id, posicao);
 create index if not exists missa_itens_musica_idx on public.missa_itens (musica_id);
+-- Para bancos criados antes da coluna existir:
+alter table public.missa_itens add column if not exists oficial boolean not null default false;
+
+-- Backfill da oficial (só momentos sem nenhuma oficial ainda; seguro
+-- rodar de novo): a primeira música de cada momento vira a oficial.
+update public.missa_itens i
+  set oficial = true
+  where i.musica_id is not null
+    and i.id in (
+      select distinct on (missa_id, momento) id
+        from public.missa_itens
+        where musica_id is not null
+        order by missa_id, momento, posicao
+    )
+    and not exists (
+      select 1 from public.missa_itens x
+        where x.missa_id = i.missa_id and x.momento = i.momento and x.oficial
+    );
 
 -- ---------------------------------------------------------------- momentos personalizados
 -- Categorias de canto criadas pelo ministério (ex.: Entrada da Bíblia,

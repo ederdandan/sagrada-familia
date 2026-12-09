@@ -347,12 +347,12 @@ async function telaMissa(id) {
     if (!t) return;
     if (t.dataset.principal) {
       const item = m.itens.find((i) => i.id === t.dataset.principal);
-      const oficial = m.itens.filter((i) => i.momento === item?.momento && i.musica).sort((a, b) => a.posicao - b.posicao)[0];
-      if (item && oficial && item.id !== oficial.id) {
+      if (item && !item.oficial) {
         t.disabled = true;
         try {
-          await store.salvarItem({ ...oficial, posicao: item.posicao });
-          await store.salvarItem({ ...item, posicao: oficial.posicao });
+          const atual = m.itens.find((i) => i.momento === item.momento && i.musica && i.oficial);
+          if (atual) await store.salvarItem({ ...atual, oficial: false });
+          await store.salvarItem({ ...item, oficial: true });
           toast(`“${item.musica.titulo}” agora é a oficial`);
           rotear();
         } catch (err) { t.disabled = false; toast(erroMsg(err), 'erro'); }
@@ -435,15 +435,16 @@ function linhaItem(m, it, ed, indiceNoMomento = 0, mostrarSelo = true) {
   const s = it.musica;
   if (!s) return `<div class="canto orfao">Música removida do acervo ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover">${icon('trash')}</button>` : ''}</div>`;
   const tom = it.tom || s.tom || detectKey(s.conteudo) || '';
-  // A primeira música de cada momento é a oficial; as demais são opcionais.
-  const selo = !mostrarSelo ? '' : indiceNoMomento === 0
+  // A oficial do momento é a marcada com a estrela; as demais são opcionais.
+  // Uma missa pode não ter nenhuma oficial ainda (todas opcionais).
+  const selo = !mostrarSelo ? '' : it.oficial
     ? '<span class="etiqueta oficial">Oficial</span>'
     : '<span class="etiqueta opcional">Opcional</span>';
   return `<div class="canto">
     <a href="#/missa/${m.id}/canto/${it.id}"><b>${esc(s.titulo)}</b>${s.autor ? `<small>${esc(s.autor)}</small>` : ''}</a>
     ${selo}
     ${s.youtube_url ? `<a class="ouvir" href="${esc(s.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}
-    ${ed && indiceNoMomento > 0 ? `<button class="icon-btn" data-principal="${it.id}" title="Tornar principal (oficial)">${icon('star')}</button>` : ''}
+    ${ed && !it.oficial ? `<button class="icon-btn" data-principal="${it.id}" title="Tornar principal (oficial)">${icon('star')}</button>` : ''}
     ${tom ? `<span class="tom" title="Tom da banda">${esc(tom)}${it.capo ? `<small>capo ${it.capo}</small>` : ''}</span>` : ''}
     ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover ${esc(s.titulo)} da missa">${icon('trash')}</button>` : ''}
   </div>`;
@@ -578,8 +579,11 @@ async function adicionarCanto(m, momento) {
     b.disabled = true;
     const musica = await store.musica(b.dataset.id);
     const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
+    // Primeira música de um momento vazio já entra como oficial; as demais
+    // entram como opcionais (o músico marca com a estrela as que vai tocar).
+    const momentoVazio = !m.itens.some((i) => i.momento === momento && i.musica);
     try {
-      await store.salvarItem({ missa_id: m.id, momento, posicao: pos, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '' });
+      await store.salvarItem({ missa_id: m.id, momento, posicao: pos, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '', oficial: momentoVazio });
       s.close();
       toast(`“${musica.titulo}” adicionada`);
       rotear();
@@ -931,7 +935,8 @@ async function telaEditorMusica(id) {
         try {
           const m = await store.missa(q.get('missa'));
           const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
-          await store.salvarItem({ missa_id: m.id, momento: q.get('momento'), posicao: pos, musica_id: salvo.id, tom: salvo.tom, capo: 0, observacao: '' });
+          const momentoVazio = !m.itens.some((i) => i.momento === q.get('momento') && i.musica);
+          await store.salvarItem({ missa_id: m.id, momento: q.get('momento'), posicao: pos, musica_id: salvo.id, tom: salvo.tom, capo: 0, observacao: '', oficial: momentoVazio });
           toast('Música salva e adicionada à missa');
           location.hash = '#/missa/' + m.id;
         } catch (err) {
