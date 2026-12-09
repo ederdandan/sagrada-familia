@@ -122,6 +122,6 @@ Fonte: API de liturgia https://liturgia.up.railway.app/v2/ varrida para todos os
 | julho | 11 | publicado (sf-v1.9.21) |
 | agosto | 14 | publicado (sf-v1.9.21); 29/08 reutiliza joao-batista da solenidade |
 | setembro | 8 | publicado (sf-v1.9.21) |
-| outubro | 9 | pendente |
-| novembro | 9 | pendente |
-| dezembro | 8 | 6 prontos; faltam 13/12 Santa Luzia e 27/12 São João Apóstolo |
+| outubro | 9 | publicado (sf-v1.9.22); 01/10 reutiliza a amostra de Santa Teresinha |
+| novembro | 9 | publicado (sf-v1.9.22) |
+| dezembro | 8 | completo — publicado (sf-v1.9.22); faltavam 13/12 Santa Luzia e 27/12 São João Apóstolo |
