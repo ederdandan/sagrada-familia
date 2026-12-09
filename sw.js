@@ -7,7 +7,7 @@
 //   plano. Por isso o index.html novo pode chegar com um js/app.js antigo:
 //   nunca deixe a inicialização quebrar por um botão que mudou de versão
 //   (use ?. nos botões do topo).
-const VERSAO = 'sf-v1.9.13';
+const VERSAO = 'sf-v1.9.14';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 // Santos do dia: NUNCA pré-carregados; só a imagem do dia entra em cache,

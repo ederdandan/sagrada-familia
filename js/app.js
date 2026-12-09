@@ -1,7 +1,7 @@
 // Ministério de Música Sagrada Família — aplicação (roteador + telas).
 
 import { $, $$, esc, icon, fmt, isoDate, addDaysISO, fromISO, prefs, toast, sheet, confirmar, on, keepAwake, reducedMotion, slugify } from './util.js';
-import { diaLiturgico, MOMENTOS, nomeMomento, momentosCompletos, ordemMomento, rubricas, buscarLiturgia, CORES } from './liturgy.js';
+import { diaLiturgico, solenidadeDoDia, santoDoDia, MOMENTOS, nomeMomento, momentosCompletos, ordemMomento, rubricas, buscarLiturgia, CORES } from './liturgy.js';
 import { renderSheet, detectKey, transposeKey, semisBetween, prefersFlat, chordsIn, ALL_KEYS, transposeText } from './music.js';
 import { voicings, diagramSVG, playVoicing, INSTRUMENTOS } from './instruments.js';
 import { store, auth, podeEditar, eAdmin, modo } from './store.js';
@@ -133,14 +133,32 @@ async function telaInicio() {
   const lit = diaLiturgico(focoISO);
   aplicarCor(prox?.cor || lit.cor);
 
+  // Hero: mesma precedência da tela de carregamento — solenidade →
+  // santo do dia → rosácea. O ?dia=AAAA-MM-DD (pré-visualização) vale
+  // aqui também; sem ele, usa a data de hoje. O resto da tela inicial
+  // (próxima missa, calendário) continua com a data real.
+  const NOMES_TEMPO = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Páscoa', comum: 'Tempo Comum' };
+  const diaPrev = new URLSearchParams(location.search).get('dia');
+  const heroISO = diaPrev && /^\d{4}-\d{2}-\d{2}$/.test(diaPrev) ? diaPrev : hoje;
+  const soleneHero = solenidadeDoDia(heroISO);
+  const santoHero = soleneHero ? null : santoDoDia(heroISO);
+  const litHero = diaLiturgico(heroISO);
+  const heroImg = soleneHero
+    ? { src: `assets/solenidades/web/${soleneHero.slug}.jpg`, nome: soleneHero.nome }
+    : santoHero
+      ? { src: `assets/santos/web/${santoHero.slug}.jpg`, nome: santoHero.nome }
+      : null;
+  const heroCeleb = heroImg ? `${heroImg.nome} · ${NOMES_TEMPO[litHero.tempo] || ''}`.replace(/ · $/, '') : '';
+
   view.innerHTML = `
   ${modo === 'demo' ? `<p class="aviso demo">Modo demonstração: os dados ficam só neste aparelho e o login é simulado — a banda não vê o que você marca aqui. <a href="#/conta">Configure o Supabase</a> para todo mundo compartilhar o mesmo repertório.</p>` : ''}
   <section class="hero">
     <div class="rosa-wrap" data-cor="${lit.cor}">
       <canvas id="rosa" aria-hidden="true"></canvas>
-      <div class="selo" aria-hidden="true"><span class="emblema"></span></div>
+      <div class="selo" aria-hidden="true">${heroImg ? `<img class="selo-santo" src="${esc(heroImg.src)}" alt="${esc(heroImg.nome)}">` : `<span class="emblema"></span>`}</div>
     </div>
     <div class="hero-txt">
+      ${heroCeleb ? `<p class="hero-celeb">${esc(heroCeleb)}</p>` : ''}
       <p class="assina">Ministério de Música</p>
       <h1 class="marca">Sagrada Família</h1>
       <p class="lema">Cifras, leituras e repertório da banda — também sem sinal, dentro da igreja.</p>
@@ -184,6 +202,15 @@ async function telaInicio() {
     cleanup.push(() => { r.destruir(); rosa = null; });
     r.florescer();
   });
+  // Se a imagem do santo no selo falhar, volta ao selo com o logo.
+  const seloImg = view.querySelector('.selo-santo');
+  if (seloImg) {
+    seloImg.addEventListener('error', () => {
+      const selo = seloImg.closest('.selo');
+      if (selo) selo.innerHTML = '<span class="emblema"></span>';
+      view.querySelector('.hero-celeb')?.remove();
+    }, { once: true });
+  }
   const g = window.gsap;
   if (g && !reducedMotion()) {
     g.timeline({ defaults: { ease: 'power3.out' } })

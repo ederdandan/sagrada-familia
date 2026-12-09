@@ -228,6 +228,7 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
     repeating-conic-gradient(from 0deg, var(--lit) 0 12deg, color-mix(in srgb, var(--lit) 55%, #1d3d6b) 12deg 30deg);
   border: 10px solid #6b4423; opacity: .9;
 }
+.hero-celeb { font-family: var(--f-read); font-style: italic; font-size: 1.35rem; color: var(--lit); margin: 0 0 2px; }
 .selo {
   position: absolute; left: 50%; bottom: -46px; transform: translateX(-50%);
   width: 104px; height: 104px; border-radius: 50%;
@@ -236,6 +237,7 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
   box-shadow: 0 0 0 6px var(--bg), 0 0 0 7px var(--line-strong);
 }
 .selo .emblema { width: 74px; height: 56px; }
+.selo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
 .assina { font-family: var(--f-read); font-style: italic; font-size: 1.3rem; color: var(--cafe); margin: 0; }
 .marca { font-size: clamp(2.2rem, 10vw, 4.4rem); color: var(--ink); letter-spacing: .05em; margin: 0 0 .2em; line-height: 1; }
 .lema { color: var(--muted); max-width: 34ch; margin: 0 auto; }
