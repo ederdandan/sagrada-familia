@@ -1,0 +1,1827 @@
+{
+ "01-01": {
+  "titulo": "Santa Maria, Mãe de Deus, Solenidade",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "01-02": {
+  "titulo": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "01-03": {
+  "titulo": "Sábado do Tempo do Natal antes da Epifania",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "01-04": {
+  "titulo": "Epifania do Senhor, Solenidade",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "01-05": {
+  "titulo": "2ª feira do Tempo do Natal depois da Epifania",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "01-06": {
+  "titulo": "3ª feira do Tempo do Natal depois da Epifania",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "01-07": {
+  "titulo": "4ª feira do Tempo do Natal depois da Epifania",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "01-08": {
+  "titulo": "5ª feira do Tempo do Natal depois da Epifania",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "01-09": {
+  "titulo": "6ª feira do Tempo do Natal depois da Epifania",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "01-10": {
+  "titulo": "Sábado do Tempo do Natal depois da Epifania",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "01-11": {
+  "titulo": "Batismo do Senhor, Festa",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "01-12": {
+  "titulo": "2ª feira da 1ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "01-13": {
+  "titulo": "3ª feira da 1ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "01-14": {
+  "titulo": "4ª feira da 1ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "01-15": {
+  "titulo": "5ª feira da 1ª Semana do Tempo Comum",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "01-16": {
+  "titulo": "6ª feira da 1ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "01-17": {
+  "titulo": "Santo Antão, abade, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "01-18": {
+  "titulo": "2º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "01-19": {
+  "titulo": "2ª feira da 2ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "01-20": {
+  "titulo": "3ª feira da 2ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "01-21": {
+  "titulo": "Santa Inês, virgem e mártir, Memória",
+  "cor": "Vermelho",
+  "dow": 2
+ },
+ "01-22": {
+  "titulo": "5ª feira da 2ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "01-23": {
+  "titulo": "6ª feira da 2ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "01-24": {
+  "titulo": "São Francisco de Sales, bispo e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "01-25": {
+  "titulo": "3º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "01-26": {
+  "titulo": "Santos Timóteo e Tito, bispos, Memória",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "01-27": {
+  "titulo": "3ª feira da 3ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "01-28": {
+  "titulo": "Santo Tomás de Aquino, presbítero e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "01-29": {
+  "titulo": "5ª feira da 3ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "01-30": {
+  "titulo": "6ª feira da 3ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "01-31": {
+  "titulo": "São João Bosco, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "02-01": {
+  "titulo": "4º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "02-02": {
+  "titulo": "Apresentação do Senhor, Festa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "02-03": {
+  "titulo": "3ª feira da 4ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "02-04": {
+  "titulo": "4ª feira da 4ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "02-05": {
+  "titulo": "Santa Águeda, virgem e mártir, Memória",
+  "cor": "Vermelho",
+  "dow": 3
+ },
+ "02-06": {
+  "titulo": "São Paulo Miki e companheiros, Mártires, Memória",
+  "cor": "Vermelho",
+  "dow": 4
+ },
+ "02-07": {
+  "titulo": "Sábado da 4ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "02-08": {
+  "titulo": "5º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "02-09": {
+  "titulo": "2ª feira da 5ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "02-10": {
+  "titulo": "Santa Escolástica, virgem, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "02-11": {
+  "titulo": "4ª feira da 5ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "02-12": {
+  "titulo": "5ª feira da 5ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "02-13": {
+  "titulo": "6ª feira da 5ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "02-14": {
+  "titulo": "Santos Cirilo, monge, e Metódio, bispo",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "02-15": {
+  "titulo": "6º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "02-16": {
+  "titulo": "2ª feira da 6ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "02-17": {
+  "titulo": "3ª feira da 6ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "02-18": {
+  "titulo": "Quarta-feira de Cinzas",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "02-19": {
+  "titulo": "5ª feira depois das Cinzas",
+  "cor": "Roxo",
+  "dow": 3
+ },
+ "02-20": {
+  "titulo": "6ª feira depois das Cinzas",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "02-21": {
+  "titulo": "Sábado depois das Cinzas",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "02-22": {
+  "titulo": "1º Domingo da Quaresma",
+  "cor": "Roxo",
+  "dow": 6
+ },
+ "02-23": {
+  "titulo": "2ª feira da 1ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "02-24": {
+  "titulo": "3ª feira da 1ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "02-25": {
+  "titulo": "4ª feira da 1ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "02-26": {
+  "titulo": "5ª feira da 1ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 3
+ },
+ "02-27": {
+  "titulo": "6ª feira da 1ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "02-28": {
+  "titulo": "Sábado da 1ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "03-01": {
+  "titulo": "2º Domingo da Quaresma",
+  "cor": "Roxo",
+  "dow": 6
+ },
+ "03-02": {
+  "titulo": "2ª feira da 2ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "03-03": {
+  "titulo": "3ª feira da 2ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "03-04": {
+  "titulo": "4ª feira da 2ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "03-05": {
+  "titulo": "5ª feira da 2ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 3
+ },
+ "03-06": {
+  "titulo": "6ª feira da 2ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "03-07": {
+  "titulo": "Sábado da 2ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "03-08": {
+  "titulo": "3º Domingo da Quaresma",
+  "cor": "Roxo",
+  "dow": 6
+ },
+ "03-09": {
+  "titulo": "2ª feira da 3ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "03-10": {
+  "titulo": "3ª feira da 3ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "03-11": {
+  "titulo": "4ª feira da 3ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "03-12": {
+  "titulo": "5ª feira da 3ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 3
+ },
+ "03-13": {
+  "titulo": "6ª feira da 3ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "03-14": {
+  "titulo": "Sábado da 3ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "03-15": {
+  "titulo": "4º Domingo da Quaresma",
+  "cor": "Rosa",
+  "dow": 6
+ },
+ "03-16": {
+  "titulo": "2ª feira da 4ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "03-17": {
+  "titulo": "3ª feira da 4ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "03-18": {
+  "titulo": "4ª feira da 4ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "03-19": {
+  "titulo": "São José, esposo da Bem-Aventurada Virgem Maria, Padroeiro da Igreja Universal, Solenidade",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "03-20": {
+  "titulo": "6ª feira da 4ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "03-21": {
+  "titulo": "Sábado da 4ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "03-22": {
+  "titulo": "5º Domingo da Quaresma",
+  "cor": "Roxo",
+  "dow": 6
+ },
+ "03-23": {
+  "titulo": "2ª feira da 5ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "03-24": {
+  "titulo": "3ª feira da 5ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "03-25": {
+  "titulo": "Anunciação do Senhor, Solenidade",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "03-26": {
+  "titulo": "5ª feira da 5ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 3
+ },
+ "03-27": {
+  "titulo": "6ª feira da 5ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "03-28": {
+  "titulo": "Sábado da 5ª Semana da Quaresma",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "03-29": {
+  "titulo": "Domingo de Ramos da Paixão do Senhor",
+  "cor": "Vermelho",
+  "dow": 6
+ },
+ "03-30": {
+  "titulo": "2ª feira da Semana Santa",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "03-31": {
+  "titulo": "3ª feira da Semana Santa",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "04-01": {
+  "titulo": "4ª feira da Semana Santa",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "04-02": {
+  "titulo": "5ª feira da Semana Santa - Missa Vespertina da Ceia do Senhor",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "04-03": {
+  "titulo": "6ª feira da Paixão do Senhor",
+  "cor": "Vermelho",
+  "dow": 4
+ },
+ "04-04": {
+  "titulo": "Sábado Santo - Vigília Pascal",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "04-05": {
+  "titulo": "Domingo da Páscoa na Ressurreição do Senhor",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "04-06": {
+  "titulo": "2ª feira na Oitava da Páscoa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "04-07": {
+  "titulo": "3ª feira na Oitava da Páscoa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "04-08": {
+  "titulo": "4ª feira na Oitava da Páscoa",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "04-09": {
+  "titulo": "5ª feira na Oitava da Páscoa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "04-10": {
+  "titulo": "6ª feira na Oitava da Páscoa",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "04-11": {
+  "titulo": "Sábado na Oitava da Páscoa",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "04-12": {
+  "titulo": "2º Domingo da Páscoa ou Domingo da Divina Misericórdia",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "04-13": {
+  "titulo": "2ª feira da 2ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "04-14": {
+  "titulo": "3ª feira da 2ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "04-15": {
+  "titulo": "4ª feira da 2ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "04-16": {
+  "titulo": "5ª feira da 2ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "04-17": {
+  "titulo": "6ª feira da 2ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "04-18": {
+  "titulo": "Sábado da 2ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "04-19": {
+  "titulo": "3º Domingo da Páscoa",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "04-20": {
+  "titulo": "2ª feira da 3ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "04-21": {
+  "titulo": "3ª feira da 3ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "04-22": {
+  "titulo": "4ª feira da 3ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "04-23": {
+  "titulo": "5ª feira da 3ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "04-24": {
+  "titulo": "6ª feira da 3ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "04-25": {
+  "titulo": "São Marcos, Evangelista, Festa",
+  "cor": "Vermelho",
+  "dow": 5
+ },
+ "04-26": {
+  "titulo": "4º Domingo da Páscoa",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "04-27": {
+  "titulo": "2ª feira da 4ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "04-28": {
+  "titulo": "3ª feira da 4ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "04-29": {
+  "titulo": "Santa Catarina de Sena, virgem e doutora da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "04-30": {
+  "titulo": "5ª feira da 4ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "05-01": {
+  "titulo": "6ª feira da 4ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "05-02": {
+  "titulo": "Santo Atanásio, bispo e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "05-03": {
+  "titulo": "5º Domingo da Páscoa",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "05-04": {
+  "titulo": "2ª feira da 5ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "05-05": {
+  "titulo": "3ª feira da 5ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "05-06": {
+  "titulo": "4ª feira da 5ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "05-07": {
+  "titulo": "5ª feira da 5ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "05-08": {
+  "titulo": "6ª feira da 5ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "05-09": {
+  "titulo": "Sábado da 5ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "05-10": {
+  "titulo": "6º Domingo da Páscoa",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "05-11": {
+  "titulo": "2ª feira da 6ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "05-12": {
+  "titulo": "3ª feira da 6ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "05-13": {
+  "titulo": "4ª feira da 6ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "05-14": {
+  "titulo": "São Matias, Apóstolo, Festa",
+  "cor": "Vermelho",
+  "dow": 3
+ },
+ "05-15": {
+  "titulo": "6ª feira da 6ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "05-16": {
+  "titulo": "Sábado da 6ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "05-17": {
+  "titulo": "Ascensão do Senhor, Solenidade",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "05-18": {
+  "titulo": "2ª feira da 7ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "05-19": {
+  "titulo": "3ª feira da 7ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "05-20": {
+  "titulo": "4ª feira da 7ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "05-21": {
+  "titulo": "5ª feira da 7ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "05-22": {
+  "titulo": "6ª feira da 7ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "05-23": {
+  "titulo": "Sábado da 7ª Semana da Páscoa",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "05-24": {
+  "titulo": "Domingo de Pentecostes, Solenidade",
+  "cor": "Vermelho",
+  "dow": 6
+ },
+ "05-25": {
+  "titulo": "Bem-aventurada Virgem Maria, Mãe da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "05-26": {
+  "titulo": "São Filipe Néri, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "05-27": {
+  "titulo": "4ª feira da 8ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "05-28": {
+  "titulo": "5ª feira da 8ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "05-29": {
+  "titulo": "6ª feira da 8ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "05-30": {
+  "titulo": "Sábado da 8ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "05-31": {
+  "titulo": "Santíssima Trindade, Solenidade",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "06-01": {
+  "titulo": "São Justino, mártir, Memória",
+  "cor": "Vermelho",
+  "dow": 0
+ },
+ "06-02": {
+  "titulo": "3ª feira da 9ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "06-03": {
+  "titulo": "São Carlos Lwanga e companheiros mártires, Memória",
+  "cor": "Vermelho",
+  "dow": 2
+ },
+ "06-04": {
+  "titulo": "Santíssimo Corpo e Sangue de Cristo, Solenidade",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "06-05": {
+  "titulo": "São Bonifácio, bispo e mártir, Memória",
+  "cor": "Vermelho",
+  "dow": 4
+ },
+ "06-06": {
+  "titulo": "Sábado da 9ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "06-07": {
+  "titulo": "10º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "06-08": {
+  "titulo": "2ª feira da 10ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "06-09": {
+  "titulo": "São José de Anchieta, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "06-10": {
+  "titulo": "4ª feira da 10ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "06-11": {
+  "titulo": "São Barnabé, Apóstolo, Memória",
+  "cor": "Vermelho",
+  "dow": 3
+ },
+ "06-12": {
+  "titulo": "Sagrado Coração de Jesus, Solenidade",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "06-13": {
+  "titulo": "Imaculado Coração da Bem-aventurada Virgem Maria, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "06-14": {
+  "titulo": "11º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "06-15": {
+  "titulo": "2ª feira da 11ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "06-16": {
+  "titulo": "3ª feira da 11ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "06-17": {
+  "titulo": "4ª feira da 11ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "06-18": {
+  "titulo": "5ª feira da 11ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "06-19": {
+  "titulo": "6ª feira da 11ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "06-20": {
+  "titulo": "Sábado da 11ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "06-21": {
+  "titulo": "12º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "06-22": {
+  "titulo": "2ª feira da 12ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "06-23": {
+  "titulo": "3ª feira da 12ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "06-24": {
+  "titulo": "Natividade de São João Batista, Solenidade",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "06-25": {
+  "titulo": "5ª feira da 12ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "06-26": {
+  "titulo": "6ª feira da 12ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "06-27": {
+  "titulo": "Sábado da 12ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "06-28": {
+  "titulo": "Santos Pedro e Paulo Apóstolos, Solenidade",
+  "cor": "Vermelho",
+  "dow": 6
+ },
+ "06-29": {
+  "titulo": "2ª feira da 13ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "06-30": {
+  "titulo": "3ª feira da 13ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "07-01": {
+  "titulo": "4ª feira da 13ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "07-02": {
+  "titulo": "5ª feira da 13ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "07-03": {
+  "titulo": "São Tomé, Apóstolo, Festa",
+  "cor": "Vermelho",
+  "dow": 4
+ },
+ "07-04": {
+  "titulo": "Sábado da 13ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "07-05": {
+  "titulo": "14º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "07-06": {
+  "titulo": "2ª feira da 14ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "07-07": {
+  "titulo": "3ª feira da 14ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "07-08": {
+  "titulo": "4ª feira da 14ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "07-09": {
+  "titulo": "Santa Paulina do Coração Agonizante de Jesus, virgem, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "07-10": {
+  "titulo": "6ª feira da 14ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "07-11": {
+  "titulo": "São Bento, abade, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "07-12": {
+  "titulo": "15º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "07-13": {
+  "titulo": "2ª feira da 15ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "07-14": {
+  "titulo": "3ª feira da 15ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "07-15": {
+  "titulo": "São Boaventura, bispo e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "07-16": {
+  "titulo": "Bem-aventurada Virgem Maria do Monte Carmelo, Festa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "07-17": {
+  "titulo": "Bem-aventurado Inácio de Azevedo, presbítero, e companheiros, mártires, Memória",
+  "cor": "Vermelho",
+  "dow": 4
+ },
+ "07-18": {
+  "titulo": "Sábado da 15ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "07-19": {
+  "titulo": "16º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "07-20": {
+  "titulo": "2ª feira da 16ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "07-21": {
+  "titulo": "3ª feira da 16ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "07-22": {
+  "titulo": "Santa Maria Madalena, Festa",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "07-23": {
+  "titulo": "5ª feira da 16ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "07-24": {
+  "titulo": "6ª feira da 16ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "07-25": {
+  "titulo": "São Tiago, Apóstolo, Festa",
+  "cor": "Vermelho",
+  "dow": 5
+ },
+ "07-26": {
+  "titulo": "17º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "07-27": {
+  "titulo": "2ª feira da 17ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "07-28": {
+  "titulo": "3ª feira da 17ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "07-29": {
+  "titulo": "Santos Marta, Maria e Lázaro, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "07-30": {
+  "titulo": "5ª feira da 17ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "07-31": {
+  "titulo": "Santo Inácio de Loyola, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "08-01": {
+  "titulo": "Santo Afonso Maria de Ligório, bispo e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "08-02": {
+  "titulo": "18º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "08-03": {
+  "titulo": "2ª feira da 18ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "08-04": {
+  "titulo": "São João Maria Vianney, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "08-05": {
+  "titulo": "4ª feira da 18ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "08-06": {
+  "titulo": "Transfiguração do Senhor, Festa",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "08-07": {
+  "titulo": "6ª feira da 18ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "08-08": {
+  "titulo": "São Domingos, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "08-09": {
+  "titulo": "19º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "08-10": {
+  "titulo": "São Lourenço, diácono e mártir, Festa",
+  "cor": "Vermelho",
+  "dow": 0
+ },
+ "08-11": {
+  "titulo": "Santa Clara, virgem, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "08-12": {
+  "titulo": "4ª feira da 19ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "08-13": {
+  "titulo": "Santa Dulce Lopes Pontes, virgem, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "08-14": {
+  "titulo": "São Maximiliano Maria Kolbe, presbítero e mártir, Memória",
+  "cor": "Vermelho",
+  "dow": 4
+ },
+ "08-15": {
+  "titulo": "Sábado da 19ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "08-16": {
+  "titulo": "Assunção da Bem-aventurada Virgem Maria, Solenidade",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "08-17": {
+  "titulo": "2ª feira da 20ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "08-18": {
+  "titulo": "3ª feira da 20ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "08-19": {
+  "titulo": "4ª feira da 20ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "08-20": {
+  "titulo": "São Bernardo, abade e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "08-21": {
+  "titulo": "São Pio X, papa, Memória",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "08-22": {
+  "titulo": "Bem-aventurada Virgem Maria Rainha, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "08-23": {
+  "titulo": "21º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "08-24": {
+  "titulo": "São Bartolomeu, Apóstolo, Festa",
+  "cor": "Vermelho",
+  "dow": 0
+ },
+ "08-25": {
+  "titulo": "3ª feira da 21ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "08-26": {
+  "titulo": "4ª feira da 21ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "08-27": {
+  "titulo": "Santa Mônica, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "08-28": {
+  "titulo": "Santo Agostinho, bispo e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "08-29": {
+  "titulo": "Martírio de São João Batista, Memória",
+  "cor": "Vermelho",
+  "dow": 5
+ },
+ "08-30": {
+  "titulo": "22º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "08-31": {
+  "titulo": "2ª feira da 22ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "09-01": {
+  "titulo": "3ª feira da 22ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "09-02": {
+  "titulo": "4ª feira da 22ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "09-03": {
+  "titulo": "São Gregório Magno, papa e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "09-04": {
+  "titulo": "6ª feira da 22ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "09-05": {
+  "titulo": "Sábado da 22ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "09-06": {
+  "titulo": "23º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "09-07": {
+  "titulo": "2ª feira da 23ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "09-08": {
+  "titulo": "Natividade da Bem-aventurada Virgem Maria, Festa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "09-09": {
+  "titulo": "4ª feira da 23ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "09-10": {
+  "titulo": "5ª feira da 23ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "09-11": {
+  "titulo": "6ª feira da 23ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "09-12": {
+  "titulo": "Sábado da 23ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "09-13": {
+  "titulo": "24º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "09-14": {
+  "titulo": "Exaltação da Santa Cruz, Festa",
+  "cor": "Vermelho",
+  "dow": 0
+ },
+ "09-15": {
+  "titulo": "Bem-aventurada Virgem Maria das Dores, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "09-16": {
+  "titulo": "Santos Cornélio, papa, e Cipriano, bispo, mártires, Memória",
+  "cor": "Vermelho",
+  "dow": 2
+ },
+ "09-17": {
+  "titulo": "5ª feira da 24ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "09-18": {
+  "titulo": "6ª feira da 24ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "09-19": {
+  "titulo": "Sábado da 24ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "09-20": {
+  "titulo": "25º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "09-21": {
+  "titulo": "São Mateus, Apóstolo e Evangelista, Festa",
+  "cor": "Vermelho",
+  "dow": 0
+ },
+ "09-22": {
+  "titulo": "3ª feira da 25ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "09-23": {
+  "titulo": "São Pio de Pietrelcina, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "09-24": {
+  "titulo": "5ª feira da 25ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "09-25": {
+  "titulo": "6ª feira da 25ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "09-26": {
+  "titulo": "Sábado da 25ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "09-27": {
+  "titulo": "26º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "09-28": {
+  "titulo": "2ª feira da 26ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "09-29": {
+  "titulo": "Santos Miguel, Gabriel e Rafael, Arcanjos, Festa",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "09-30": {
+  "titulo": "São Jerônimo, presbítero e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "10-01": {
+  "titulo": "Santa Teresa do Menino Jesus, virgem e doutora da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "10-02": {
+  "titulo": "Santos Anjos da Guarda, Memória",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "10-03": {
+  "titulo": "Santos André de Soveral e Ambrósio Francisco Ferro, presbíteros, Mateus Moreira e companheiros, mártires, Memória",
+  "cor": "Vermelho",
+  "dow": 5
+ },
+ "10-04": {
+  "titulo": "27º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "10-05": {
+  "titulo": "2ª feira da 27ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "10-06": {
+  "titulo": "3ª feira da 27ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "10-07": {
+  "titulo": "Bem-aventurada Virgem Maria do Rosário, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "10-08": {
+  "titulo": "5ª feira da 27ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "10-09": {
+  "titulo": "6ª feira da 27ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "10-10": {
+  "titulo": "Sábado da 27ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "10-11": {
+  "titulo": "28º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "10-12": {
+  "titulo": "Bem-Aventurada Virgem Maria da Conceição Aparecida, Padroeira do Brasil, Solenidade",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "10-13": {
+  "titulo": "3ª feira da 28ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "10-14": {
+  "titulo": "4ª feira da 28ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "10-15": {
+  "titulo": "Santa Teresa de Jesus, virgem e doutora da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "10-16": {
+  "titulo": "6ª feira da 28ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "10-17": {
+  "titulo": "Santo Inácio de Antioquia, bispo e mártir, Memória",
+  "cor": "Vermelho",
+  "dow": 5
+ },
+ "10-18": {
+  "titulo": "29º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "10-19": {
+  "titulo": "2ª feira da 29ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "10-20": {
+  "titulo": "3ª feira da 29ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "10-21": {
+  "titulo": "4ª feira da 29ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "10-22": {
+  "titulo": "5ª feira da 29ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "10-23": {
+  "titulo": "6ª feira da 29ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "10-24": {
+  "titulo": "Sábado da 29ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "10-25": {
+  "titulo": "30º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "10-26": {
+  "titulo": "2ª feira da 30ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "10-27": {
+  "titulo": "3ª feira da 30ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "10-28": {
+  "titulo": "Santos Simão e Judas, Apóstolos, Festa",
+  "cor": "Vermelho",
+  "dow": 2
+ },
+ "10-29": {
+  "titulo": "5ª feira da 30ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "10-30": {
+  "titulo": "6ª feira da 30ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "10-31": {
+  "titulo": "Sábado da 30ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "11-01": {
+  "titulo": "Todos os Santos, Solenidade",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "11-02": {
+  "titulo": "Comemoração de Todos os Fiéis Defuntos",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "11-03": {
+  "titulo": "3ª feira da 31ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 1
+ },
+ "11-04": {
+  "titulo": "São Carlos Borromeu, bispo, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "11-05": {
+  "titulo": "5ª feira da 31ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "11-06": {
+  "titulo": "6ª feira da 31ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "11-07": {
+  "titulo": "Sábado da 31ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "11-08": {
+  "titulo": "32º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "11-09": {
+  "titulo": "Dedicação da Basílica do Latrão (Catedral de Roma), Festa",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "11-10": {
+  "titulo": "São Leão Magno, papa e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "11-11": {
+  "titulo": "São Martinho de Tours, bispo, Memória",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "11-12": {
+  "titulo": "São Josafá, bispo e mártir, Memória",
+  "cor": "Vermelho",
+  "dow": 3
+ },
+ "11-13": {
+  "titulo": "6ª feira da 32ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "11-14": {
+  "titulo": "Sábado da 32ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "11-15": {
+  "titulo": "33º Domingo do Tempo Comum",
+  "cor": "Verde",
+  "dow": 6
+ },
+ "11-16": {
+  "titulo": "2ª feira da 33ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "11-17": {
+  "titulo": "Santa Isabel da Hungria, religiosa, Memória",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "11-18": {
+  "titulo": "4ª feira da 33ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "11-19": {
+  "titulo": "Santos Roque González, Afonso Rodríguez e João de Castillo, presbíteros e mártires, Memória",
+  "cor": "Vermelho",
+  "dow": 3
+ },
+ "11-20": {
+  "titulo": "6ª feira da 33ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "11-21": {
+  "titulo": "Apresentação da Bem-aventurada Virgem Maria, Memória",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "11-22": {
+  "titulo": "Nosso Senhor Jesus Cristo, Rei do Universo, Solenidade",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "11-23": {
+  "titulo": "2ª feira da 34ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 0
+ },
+ "11-24": {
+  "titulo": "Santo André Dung-Lac, presbítero, e companheiros mártires, Memória",
+  "cor": "Vermelho",
+  "dow": 1
+ },
+ "11-25": {
+  "titulo": "4ª feira da 34ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 2
+ },
+ "11-26": {
+  "titulo": "5ª feira da 34ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 3
+ },
+ "11-27": {
+  "titulo": "6ª feira da 34ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 4
+ },
+ "11-28": {
+  "titulo": "Sábado da 34ª Semana do Tempo Comum",
+  "cor": "Verde",
+  "dow": 5
+ },
+ "11-29": {
+  "titulo": "1º Domingo do Advento",
+  "cor": "Roxo",
+  "dow": 6
+ },
+ "11-30": {
+  "titulo": "Santo André, Apóstolo, Festa",
+  "cor": "Vermelho",
+  "dow": 0
+ },
+ "12-01": {
+  "titulo": "3ª feira da 1ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "12-02": {
+  "titulo": "4ª feira da 1ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "12-03": {
+  "titulo": "São Francisco Xavier, presbítero, Memória",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "12-04": {
+  "titulo": "6ª feira da 1ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "12-05": {
+  "titulo": "Sábado da 1ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "12-06": {
+  "titulo": "2º Domingo do Advento",
+  "cor": "Roxo",
+  "dow": 6
+ },
+ "12-07": {
+  "titulo": "Santo Ambrósio, bispo e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "12-08": {
+  "titulo": "Imaculada Conceição da Bem-aventurada Virgem Maria, Solenidade",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "12-09": {
+  "titulo": "4ª feira da 2ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "12-10": {
+  "titulo": "5ª feira da 2ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 3
+ },
+ "12-11": {
+  "titulo": "6ª feira da 2ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "12-12": {
+  "titulo": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América, Festa",
+  "cor": "Branco",
+  "dow": 5
+ },
+ "12-13": {
+  "titulo": "3º Domingo do Advento",
+  "cor": "Rosa",
+  "dow": 6
+ },
+ "12-14": {
+  "titulo": "São João da Cruz, presbítero e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "dow": 0
+ },
+ "12-15": {
+  "titulo": "3ª feira da 3ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "12-16": {
+  "titulo": "4ª feira da 3ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "12-17": {
+  "titulo": "5ª feira da 3ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 3
+ },
+ "12-18": {
+  "titulo": "6ª feira da 3ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 4
+ },
+ "12-19": {
+  "titulo": "Sábado da 3ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 5
+ },
+ "12-20": {
+  "titulo": "4º Domingo do Advento",
+  "cor": "Roxo",
+  "dow": 6
+ },
+ "12-21": {
+  "titulo": "2ª feira da 4ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 0
+ },
+ "12-22": {
+  "titulo": "3ª feira da 4ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 1
+ },
+ "12-23": {
+  "titulo": "4ª feira da 4ª Semana do Advento",
+  "cor": "Roxo",
+  "dow": 2
+ },
+ "12-24": {
+  "titulo": "Natal do Senhor (Missa da Noite)",
+  "cor": "Branco",
+  "dow": 3
+ },
+ "12-25": {
+  "titulo": "Natal de Nosso Senhor Jesus Cristo, Solenidade",
+  "cor": "Branco",
+  "dow": 4
+ },
+ "12-26": {
+  "titulo": "Santo Estêvão, protomártir, Festa",
+  "cor": "Vermelho",
+  "dow": 5
+ },
+ "12-27": {
+  "titulo": "Sagrada Família de Jesus, Maria e José, Festa",
+  "cor": "Branco",
+  "dow": 6
+ },
+ "12-28": {
+  "titulo": "Os Santos Inocentes, mártires, Festa",
+  "cor": "Vermelho",
+  "dow": 0
+ },
+ "12-29": {
+  "titulo": "5º Dia na Oitava de Natal",
+  "cor": "Branco",
+  "dow": 1
+ },
+ "12-30": {
+  "titulo": "6º Dia na Oitava de Natal",
+  "cor": "Branco",
+  "dow": 2
+ },
+ "12-31": {
+  "titulo": "7º Dia na Oitava de Natal",
+  "cor": "Branco",
+  "dow": 3
+ }
+}
