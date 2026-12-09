@@ -164,7 +164,7 @@ export function diaLiturgico(iso) {
   r.domingo = isSun;
   r.cicloDominical = ciclo;
   r.gloria = (isSun && !['advento', 'quaresma'].includes(r.tempo) && r.tempo !== 'semana-santa') || festivo || r.tempo === 'natal' || (r.tempo === 'pascoa' && r.semana === 1) || /Quinta-feira Santa|Vigília/.test(r.titulo);
-  if (/Sexta-feira da Paixão|Fiéis Defuntos/.test(r.titulo)) r.gloria = false;
+  if (/Sexta-feira da Paixão|Fiéis Defuntos|Ramos/.test(r.titulo)) r.gloria = false;
   r.aleluia = !['quaresma'].includes(r.tempo) && !(r.tempo === 'semana-santa' && !/Vigília/.test(r.titulo));
   r.credo = isSun || r.rank === 'S';
   return r;
