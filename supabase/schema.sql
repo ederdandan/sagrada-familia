@@ -1,0 +1,164 @@
+-- =====================================================================
+-- Ministério de Música Sagrada Família — banco no Supabase (plano gratuito)
+-- Cole tudo no SQL Editor do Supabase e clique em "Run". Pode rodar de novo
+-- sem perder dados (os comandos são idempotentes).
+--
+-- Regras de acesso (RLS):
+--   • Qualquer pessoa (sem login) LÊ missas, repertórios e músicas.
+--   • Só perfis 'editor' ou 'admin' CRIAM, EDITAM e EXCLUEM.
+--   • Novos logins Google entram como 'pendente'.
+--   • A PRIMEIRA pessoa a entrar vira 'admin' automaticamente
+--     (entre você mesmo logo após configurar o login Google).
+--   • Só 'admin' muda o papel dos outros.
+-- =====================================================================
+
+create extension if not exists pgcrypto;
+
+-- ---------------------------------------------------------------- tabelas
+create table if not exists public.perfis (
+  id          uuid primary key references auth.users (id) on delete cascade,
+  email       text,
+  nome        text,
+  avatar_url  text,
+  papel       text not null default 'pendente' check (papel in ('pendente', 'editor', 'admin')),
+  criado_em   timestamptz not null default now()
+);
+
+create table if not exists public.musicas (
+  id             uuid primary key default gen_random_uuid(),
+  titulo         text not null check (char_length(titulo) between 1 and 200),
+  autor          text,
+  tom            text check (tom is null or char_length(tom) <= 8),
+  conteudo       text not null default '' check (char_length(conteudo) <= 40000),
+  criado_por     uuid references auth.users (id) on delete set null default auth.uid(),
+  atualizado_em  timestamptz not null default now()
+);
+
+create table if not exists public.missas (
+  id             uuid primary key default gen_random_uuid(),
+  data           date not null,
+  horario        text,
+  titulo         text,
+  cor            text check (cor is null or cor in ('verde', 'roxo', 'branco', 'vermelho', 'rosa')),
+  observacoes    text,
+  criado_por     uuid references auth.users (id) on delete set null default auth.uid(),
+  atualizado_em  timestamptz not null default now()
+);
+create index if not exists missas_data_idx on public.missas (data);
+
+create table if not exists public.missa_itens (
+  id             uuid primary key default gen_random_uuid(),
+  missa_id       uuid not null references public.missas (id) on delete cascade,
+  momento        text not null check (momento in ('ambientacao','entrada','ato-penitencial','gloria','salmo','aclamacao','oferendas','santo','cordeiro','comunhao','pos-comunhao','final')),
+  posicao        int not null default 0,
+  musica_id      uuid references public.musicas (id) on delete set null,
+  tom            text check (tom is null or char_length(tom) <= 8),
+  capo           int not null default 0 check (capo between 0 and 12),
+  observacao     text,
+  atualizado_em  timestamptz not null default now()
+);
+create index if not exists missa_itens_missa_idx on public.missa_itens (missa_id, posicao);
+create index if not exists missa_itens_musica_idx on public.missa_itens (musica_id);
+
+-- ---------------------------------------------------------------- funções de papel
+create or replace function public.e_editor() returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.perfis where id = auth.uid() and papel in ('editor', 'admin'));
+$$;
+
+create or replace function public.e_admin() returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.perfis where id = auth.uid() and papel = 'admin');
+$$;
+
+-- novo login Google → perfil 'pendente' (o primeiro de todos vira 'admin')
+create or replace function public.novo_usuario() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.perfis (id, email, nome, avatar_url, papel)
+  values (
+    new.id,
+    new.email,
+    coalesce(new.raw_user_meta_data ->> 'full_name', new.raw_user_meta_data ->> 'name', split_part(new.email, '@', 1)),
+    new.raw_user_meta_data ->> 'avatar_url',
+    case when exists (select 1 from public.perfis where papel = 'admin') then 'pendente' else 'admin' end
+  )
+  on conflict (id) do nothing;
+  return new;
+end $$;
+
+drop trigger if exists ao_criar_usuario on auth.users;
+create trigger ao_criar_usuario after insert on auth.users
+  for each row execute function public.novo_usuario();
+
+-- data de atualização automática
+create or replace function public.tocar_atualizado() returns trigger language plpgsql as $$
+begin new.atualizado_em := now(); return new; end $$;
+drop trigger if exists t_musicas_atualizado on public.musicas;
+create trigger t_musicas_atualizado before update on public.musicas for each row execute function public.tocar_atualizado();
+drop trigger if exists t_missas_atualizado on public.missas;
+create trigger t_missas_atualizado before update on public.missas for each row execute function public.tocar_atualizado();
+drop trigger if exists t_itens_atualizado on public.missa_itens;
+create trigger t_itens_atualizado before update on public.missa_itens for each row execute function public.tocar_atualizado();
+
+-- impede que alguém se promova sozinho ou rebaixe o último admin
+create or replace function public.proteger_papel() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then return new; end if; -- SQL Editor / painel do Supabase
+  if new.papel is distinct from old.papel then
+    if not public.e_admin() then raise exception 'Somente administradores mudam papéis'; end if;
+    if old.id = auth.uid() then raise exception 'Você não pode mudar o próprio papel'; end if;
+  end if;
+  return new;
+end $$;
+drop trigger if exists t_proteger_papel on public.perfis;
+create trigger t_proteger_papel before update on public.perfis for each row execute function public.proteger_papel();
+
+-- ---------------------------------------------------------------- RLS
+alter table public.perfis      enable row level security;
+alter table public.musicas     enable row level security;
+alter table public.missas      enable row level security;
+alter table public.missa_itens enable row level security;
+
+-- leitura pública
+drop policy if exists "leitura publica" on public.musicas;
+create policy "leitura publica" on public.musicas for select to anon, authenticated using (true);
+drop policy if exists "leitura publica" on public.missas;
+create policy "leitura publica" on public.missas for select to anon, authenticated using (true);
+drop policy if exists "leitura publica" on public.missa_itens;
+create policy "leitura publica" on public.missa_itens for select to anon, authenticated using (true);
+
+-- escrita só para músicos aprovados
+drop policy if exists "editores escrevem" on public.musicas;
+create policy "editores escrevem" on public.musicas for all to authenticated using (public.e_editor()) with check (public.e_editor());
+drop policy if exists "editores escrevem" on public.missas;
+create policy "editores escrevem" on public.missas for all to authenticated using (public.e_editor()) with check (public.e_editor());
+drop policy if exists "editores escrevem" on public.missa_itens;
+create policy "editores escrevem" on public.missa_itens for all to authenticated using (public.e_editor()) with check (public.e_editor());
+
+-- perfis: cada um vê o seu; admin vê e altera todos
+drop policy if exists "ver proprio perfil" on public.perfis;
+create policy "ver proprio perfil" on public.perfis for select to authenticated using (id = auth.uid() or public.e_admin());
+drop policy if exists "admin altera perfis" on public.perfis;
+create policy "admin altera perfis" on public.perfis for update to authenticated using (public.e_admin()) with check (public.e_admin());
+
+-- ---------------------------------------------------------------- Realtime
+-- Mudanças de tom/repertório aparecem na hora para quem está com a missa aberta.
+-- (O Modo Palco usa canais "broadcast", que não precisam de tabela.)
+do $$ begin
+  alter publication supabase_realtime add table public.missa_itens;
+exception when duplicate_object then null; end $$;
+
+-- ---------------------------------------------------------------- histórico de 12 meses (opcional)
+-- O app já mostra só os últimos 12 meses. Para também apagar missas antigas do banco,
+-- ative a extensão pg_cron (Database > Extensions) e rode:
+--
+-- select cron.schedule('limpar-missas-antigas', '0 4 1 * *',
+--   $$ delete from public.missas where data < current_date - interval '12 months' $$);
+--
+-- As músicas do acervo nunca são apagadas por essa rotina.
+
+-- ---------------------------------------------------------------- utilitários manuais
+-- Tornar alguém administrador manualmente (troque o e-mail):
+-- update public.perfis set papel = 'admin' where email = 'seu-email@gmail.com';

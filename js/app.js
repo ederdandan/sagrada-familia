@@ -1,0 +1,1060 @@
+// Ministério de Música Sagrada Família — aplicação (roteador + telas).
+
+import { $, $$, esc, icon, fmt, isoDate, addDaysISO, fromISO, prefs, toast, sheet, confirmar, on, keepAwake, reducedMotion } from './util.js';
+import { diaLiturgico, MOMENTOS, nomeMomento, rubricas, buscarLiturgia, CORES } from './liturgy.js';
+import { renderSheet, detectKey, transposeKey, semisBetween, prefersFlat, chordsIn, ALL_KEYS, transposeText } from './music.js';
+import { voicings, diagramSVG, playVoicing, INSTRUMENTOS } from './instruments.js';
+import { store, auth, podeEditar, eAdmin, modo } from './store.js';
+import { CONFIG } from './config.js';
+import { montarRosacea } from './fx.js';
+
+const view = $('#view');
+let cleanup = [];
+let rosa = null;
+let litAtual = 'verde';
+
+// ================================================================== tema e cor litúrgica
+const THEME_COLOR = { pergaminho: '#FAF6EE', presbiterio: '#000000', contraste: '#000000' };
+function aplicarTema(tema) {
+  document.documentElement.dataset.tema = tema;
+  $('meta[name="theme-color"]').setAttribute('content', THEME_COLOR[tema]);
+  rosa?.definirCor(litAtual, tema);
+  $$('[data-tema-btn]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.temaBtn === tema)));
+}
+function aplicarCor(cor) {
+  if (!cor || !CORES[cor]) return;
+  const mudou = cor !== litAtual;
+  litAtual = cor;
+  document.documentElement.dataset.lit = cor;
+  if (mudou) rosa?.definirCor(cor, prefs.get('tema'));
+  const pill = $('#lit-pill');
+  if (pill) pill.querySelector('span').textContent = CORES[cor].nome;
+}
+function ciclarTema() {
+  const ordem = ['pergaminho', 'presbiterio', 'contraste'];
+  const next = ordem[(ordem.indexOf(prefs.get('tema')) + 1) % ordem.length];
+  prefs.set('tema', next);
+  aplicarTema(next);
+  toast({ pergaminho: 'Modo Pergaminho', presbiterio: 'Modo Presbitério (escuro)', contraste: 'Alto contraste' }[next]);
+}
+
+// ================================================================== roteador
+const rotas = [
+  [/^#?\/?$/, telaInicio],
+  [/^#\/missa\/([^/]+)$/, telaMissa],
+  [/^#\/missa\/([^/]+)\/canto\/([^/]+)$/, (m, it) => telaCanto({ missaId: m, itemId: it })],
+  [/^#\/musica\/nova$/, () => telaEditorMusica(null)],
+  [/^#\/musica\/([^/]+)\/editar$/, (id) => telaEditorMusica(id)],
+  [/^#\/musica\/([^/]+)$/, (id) => telaCanto({ musicaId: id })],
+  [/^#\/acervo$/, telaAcervo],
+  [/^#\/palco$/, telaPalcoEscolha],
+  [/^#\/palco\/([^/]+)$/, telaPalco],
+  [/^#\/conta$/, telaConta],
+  [/^#\/admin$/, telaAdmin],
+];
+
+async function rotear() {
+  cleanup.forEach((f) => { try { f(); } catch { /* ignora */ } });
+  cleanup = [];
+  keepAwake(false);
+  document.body.classList.remove('em-palco');
+  const h = location.hash || '#/';
+  const secao = h.startsWith('#/acervo') || h.startsWith('#/musica') ? 'acervo' : h.startsWith('#/palco') ? 'palco' : h.startsWith('#/conta') || h.startsWith('#/admin') ? 'conta' : 'missas';
+  $$('.dock a').forEach((a) => a.setAttribute('aria-current', a.dataset.sec === secao ? 'page' : 'false'));
+  const caminho = h.split('?')[0];
+  for (const [re, fn] of rotas) {
+    const m = caminho.match(re);
+    if (m) {
+      try {
+        await fn(...m.slice(1).map(decodeURIComponent));
+      } catch (e) {
+        console.error(e);
+        view.innerHTML = `<section class="vazio"><h1>Não foi possível abrir esta página</h1><p>${esc(e.message)}</p><a class="btn primary" href="#/">Voltar às missas</a></section>`;
+      }
+      if (!reducedMotion() && window.gsap) window.gsap.fromTo(view, { opacity: 0 }, { opacity: 1, duration: 0.22, ease: 'none' });
+      view.focus({ preventScroll: true });
+      return;
+    }
+  }
+  location.hash = '#/';
+}
+
+// ================================================================== INÍCIO: rosácea + calendário
+let mesVisivel = null;
+async function telaInicio() {
+  const hoje = isoDate();
+  const d = new Date();
+  mesVisivel ||= { y: d.getFullYear(), m: d.getMonth() };
+  const proximas = await store.missas(hoje, addDaysISO(hoje, 60)).catch(() => []);
+  const prox = proximas[0];
+  const focoISO = prox?.data || hoje;
+  const lit = diaLiturgico(focoISO);
+  aplicarCor(prox?.cor || lit.cor);
+
+  view.innerHTML = `
+  <section class="hero">
+    <div class="rosa-wrap" data-cor="${lit.cor}">
+      <canvas id="rosa" aria-hidden="true"></canvas>
+      <div class="selo" aria-hidden="true"><span class="emblema"></span></div>
+    </div>
+    <div class="hero-txt">
+      <p class="assina">Ministério de Música</p>
+      <h1 class="marca">Sagrada Família</h1>
+      <p class="lema">Cifras, leituras e repertório da banda — também sem sinal, dentro da igreja.</p>
+    </div>
+  </section>
+
+  <section class="prox" aria-labelledby="prox-t">
+    ${prox ? cartaoProxima(prox, lit) : `
+      <div class="prox-card vazio-card">
+        <h2 id="prox-t">Nenhuma missa marcada</h2>
+        <p>${podeEditar() ? 'Toque num dia do calendário para marcar a próxima missa da banda.' : 'Quando a banda marcar a próxima missa, ela aparece aqui.'}</p>
+        <p class="lit-hoje"><i class="sw" style="--c:var(--lit)"></i>Hoje: ${esc(diaLiturgico(hoje).titulo)}</p>
+      </div>`}
+  </section>
+
+  <section class="cal" aria-labelledby="cal-t">
+    <header class="cal-head">
+      <button class="icon-btn" data-mes="-1" aria-label="Mês anterior">${icon('left')}</button>
+      <h2 id="cal-t">${fmt.monthYear(mesVisivel.y, mesVisivel.m)}</h2>
+      <button class="icon-btn" data-mes="1" aria-label="Próximo mês">${icon('right')}</button>
+    </header>
+    <div class="cal-grid" id="cal-grid"></div>
+    <ul class="cal-lista" id="cal-lista"></ul>
+  </section>`;
+
+  await desenharMes();
+  view.querySelector('.cal-head').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-mes]');
+    if (!b) return;
+    const n = new Date(mesVisivel.y, mesVisivel.m + Number(b.dataset.mes), 1);
+    mesVisivel = { y: n.getFullYear(), m: n.getMonth() };
+    view.querySelector('#cal-t').textContent = fmt.monthYear(mesVisivel.y, mesVisivel.m);
+    await desenharMes();
+  });
+
+  // Rosácea 3D + abertura orquestrada (um único momento de movimento)
+  const canvas = $('#rosa');
+  montarRosacea(canvas, { cor: litAtual, tema: prefs.get('tema') }).then((r) => {
+    if (!document.body.contains(canvas)) return r.destruir();
+    rosa = r;
+    cleanup.push(() => { r.destruir(); rosa = null; });
+    r.florescer();
+  });
+  const g = window.gsap;
+  if (g && !reducedMotion()) {
+    g.timeline({ defaults: { ease: 'power3.out' } })
+      .from('.selo', { scale: 0.6, opacity: 0, duration: 0.9 }, 0.9)
+      .from('.hero-txt > *', { y: 18, opacity: 0, duration: 0.8, stagger: 0.12 }, 1.2)
+      .from('.prox-card', { y: 24, opacity: 0, duration: 0.7 }, 1.6);
+  }
+  if (prox && !prox.cor) {
+    buscarLiturgia(prox.data).then((api) => {
+      if (api.cor && api.cor !== litAtual && location.hash.replace(/^#\/?$/, '') === '') aplicarCor(api.cor);
+      const t = $('#prox-celeb');
+      if (t && api.titulo && !prox.titulo) t.textContent = api.titulo;
+    }).catch(() => {});
+  }
+}
+
+function cartaoProxima(m, lit) {
+  const dias = Math.round((fromISO(m.data) - fromISO(isoDate())) / 86400000);
+  const quando = dias === 0 ? 'Hoje' : dias === 1 ? 'Amanhã' : `Em ${dias} dias`;
+  return `
+  <article class="prox-card">
+    <p class="quando">${quando}${m.horario ? ', às ' + esc(m.horario) : ''}</p>
+    <h2 id="prox-t">${esc(fmt.long(m.data))}</h2>
+    <p class="celeb" id="prox-celeb">${esc(m.titulo || lit.titulo)}</p>
+    <p class="lit-linha"><i class="sw"></i>${CORES[m.cor || lit.cor].nome} · Ano ${lit.cicloDominical}${lit.especial ? ` · <em>${esc(lit.especial)}</em>` : ''}</p>
+    <div class="row gap wrap">
+      <a class="btn primary" href="#/missa/${m.id}">Abrir repertório</a>
+      <a class="btn ghost" href="#/palco/${m.id}">${icon('stage')} Modo Palco</a>
+    </div>
+  </article>`;
+}
+
+async function desenharMes() {
+  const { y, m } = mesVisivel;
+  const first = new Date(y, m, 1);
+  const last = new Date(y, m + 1, 0);
+  const de = isoDate(first), ate = isoDate(last);
+  const missas = await store.missas(de, ate).catch(() => []);
+  const porDia = new Map();
+  missas.forEach((x) => (porDia.get(x.data) || porDia.set(x.data, []).get(x.data)).push(x));
+  const hoje = isoDate();
+  let cells = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'].map((d, i) => `<span class="cal-dow" aria-hidden="true" title="${['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'][i]}">${d}</span>`).join('');
+  for (let i = 0; i < first.getDay(); i++) cells += '<span class="cal-pad"></span>';
+  for (let d = 1; d <= last.getDate(); d++) {
+    const iso = isoDate(new Date(y, m, d));
+    const lit = diaLiturgico(iso);
+    const ms = porDia.get(iso) || [];
+    const destaque = lit.domingo || ['S', 'FS'].includes(lit.rank);
+    cells += `<button class="cal-dia ${lit.domingo ? 'dom' : ''} ${ms.length ? 'tem' : ''} ${iso === hoje ? 'hoje' : ''}" data-dia="${iso}" style="--c:${CORES[ms[0]?.cor || lit.cor].hex}" aria-label="${esc(fmt.long(iso))}: ${esc(lit.titulo)}${ms.length ? ', missa marcada' : ''}">
+      <span class="n">${d}</span>${destaque ? '<i class="fita"></i>' : ''}${ms.length ? '<i class="ponto"></i>' : ''}</button>`;
+  }
+  const grid = $('#cal-grid');
+  grid.innerHTML = cells;
+  grid.onclick = (e) => {
+    const b = e.target.closest('[data-dia]');
+    if (b) abrirDia(b.dataset.dia, porDia.get(b.dataset.dia) || []);
+  };
+  $('#cal-lista').innerHTML = missas.length
+    ? missas.map((x) => {
+      const lit = diaLiturgico(x.data);
+      return `<li><a href="#/missa/${x.id}" style="--c:${CORES[x.cor || lit.cor].hex}"><time datetime="${x.data}">${fmt.short(x.data)}</time><span><b>${esc(x.titulo || lit.titulo)}</b><small>${esc(fmt.weekday(x.data))}${x.horario ? ', ' + esc(x.horario) : ''}</small></span></a></li>`;
+    }).join('')
+    : `<li class="nada">Nenhuma missa marcada em ${fmt.meses[m]}.${podeEditar() ? ' Toque num dia para marcar.' : ''}</li>`;
+}
+
+async function abrirDia(iso, missas) {
+  const lit = diaLiturgico(iso);
+  aplicarCor(lit.cor);
+  const s = sheet(`
+    <p class="lit-linha big"><i class="sw" style="--c:${CORES[lit.cor].hex}"></i>${esc(CORES[lit.cor].nome)} · ${lit.tempo === 'comum' ? 'Tempo Comum' : esc({ advento: 'Advento', natal: 'Tempo do Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Tempo Pascal' }[lit.tempo])}</p>
+    <h3 class="dia-titulo" id="dia-tit">${esc(lit.titulo)}</h3>
+    ${lit.especial ? `<p class="especial">${esc(lit.especial)}</p>` : ''}
+    <div class="lista-missas">${missas.map((m) => `<a class="linha-link" href="#/missa/${m.id}" data-close>${icon('book')}<span>Missa ${m.horario ? 'das ' + esc(m.horario) : 'marcada'}</span>${icon('right')}</a>`).join('')}</div>
+    ${podeEditar() ? `<button class="btn primary full" data-nova>${icon('plus')} Marcar missa neste dia</button>` : ''}
+    <details class="leituras-mini"><summary>Leituras do dia</summary><div id="dia-leit"><p class="carregando">Carregando…</p></div></details>
+  `, { title: fmt.long(iso) });
+  s.el.querySelector('[data-nova]')?.addEventListener('click', () => { s.close(); editarMissa({ data: iso }); });
+  s.el.querySelector('details').addEventListener('toggle', async (e) => {
+    if (!e.target.open || e.target.dataset.ok) return;
+    e.target.dataset.ok = 1;
+    try {
+      const api = await buscarLiturgia(iso);
+      if (api.titulo) s.el.querySelector('#dia-tit').textContent = api.titulo;
+      s.el.querySelector('#dia-leit').innerHTML = htmlLeituras(api, true);
+    } catch {
+      s.el.querySelector('#dia-leit').innerHTML = '<p class="aviso">Sem conexão com o serviço de leituras. Elas aparecem quando houver internet e ficam guardadas no aparelho depois.</p>';
+    }
+  });
+}
+
+// ================================================================== MISSA
+async function telaMissa(id) {
+  const m = await store.missa(id);
+  const lit = diaLiturgico(m.data);
+  aplicarCor(m.cor || lit.cor);
+  const ed = podeEditar();
+  const rub = rubricas(lit);
+
+  view.innerHTML = `
+  <article class="missa">
+    <header class="missa-head">
+      <a class="voltar" href="#/">${icon('left')} Missas</a>
+      <p class="data">${esc(fmt.long(m.data))}${m.horario ? ', ' + esc(m.horario) : ''}</p>
+      <h1 id="missa-tit">${esc(m.titulo || lit.titulo)}</h1>
+      <p class="lit-linha"><i class="sw"></i><span id="missa-cor">${CORES[m.cor || lit.cor].nome}</span> · Ano ${lit.cicloDominical}${lit.especial ? ` · <em>${esc(lit.especial)}</em>` : ''}</p>
+      ${m.observacoes ? `<p class="obs">${esc(m.observacoes)}</p>` : ''}
+      <div class="acoes">
+        <a class="btn primary" href="#/palco/${m.id}">${icon('stage')} Modo Palco</a>
+        <button class="btn ghost" data-act="pdf">${icon('pdf')} Baixar PDF</button>
+        ${ed ? `<button class="btn ghost" data-act="clonar">${icon('copy')} Clonar</button>
+        <button class="icon-btn" data-act="editar" aria-label="Editar dados da missa">${icon('edit')}</button>
+        <button class="icon-btn" data-act="excluir" aria-label="Excluir missa">${icon('trash')}</button>` : ''}
+      </div>
+    </header>
+
+    <div class="abas" role="tablist">
+      <button role="tab" aria-selected="true" data-aba="rep">Repertório</button>
+      <button role="tab" aria-selected="false" data-aba="leit">Leituras</button>
+    </div>
+
+    <ol class="roteiro" id="aba-rep">
+      ${MOMENTOS.map(([mid, nome], i) => {
+        const itens = m.itens.filter((x) => x.momento === mid);
+        const alertas = rub[mid] || [];
+        if (!ed && !itens.length && !alertas.some((a) => a.nivel === 'proibido')) return '';
+        return `<li class="estacao ${itens.length ? 'com' : 'sem'} ${alertas.some((a) => a.nivel === 'proibido') ? 'omitir' : ''}">
+          <span class="num" aria-hidden="true">${i + 1}</span>
+          <div class="est-corpo">
+            <h3>${esc(nome)}</h3>
+            ${alertas.map((a) => `<p class="rubrica ${a.nivel}">${esc(a.texto)}</p>`).join('')}
+            ${itens.map((it) => linhaItem(m, it, ed)).join('')}
+            ${ed ? `<button class="add" data-add="${mid}">${icon('plus')} Adicionar canto</button>` : ''}
+          </div>
+        </li>`;
+      }).join('')}
+    </ol>
+    <section id="aba-leit" class="leituras" hidden><p class="carregando">Carregando leituras…</p></section>
+  </article>`;
+
+  const art = view.querySelector('.missa');
+  art.addEventListener('click', async (e) => {
+    const t = e.target.closest('[data-act],[data-add],[data-aba],[data-del-item]');
+    if (!t) return;
+    if (t.dataset.aba) {
+      $$('[data-aba]', art).forEach((b) => b.setAttribute('aria-selected', String(b === t)));
+      $('#aba-rep').hidden = t.dataset.aba !== 'rep';
+      $('#aba-leit').hidden = t.dataset.aba !== 'leit';
+      if (t.dataset.aba === 'leit') carregarLeituras();
+      return;
+    }
+    if (t.dataset.add) return adicionarCanto(m, t.dataset.add);
+    if (t.dataset.delItem) {
+      if (await confirmar('Remover este canto da missa? A música continua no acervo.', { ok: 'Remover', perigo: true })) {
+        await store.excluirItem(t.dataset.delItem);
+        toast('Canto removido');
+        rotear();
+      }
+      return;
+    }
+    const act = t.dataset.act;
+    if (act === 'pdf') return dialogoPDF(m, lit);
+    if (act === 'editar') return editarMissa(m);
+    if (act === 'clonar') return clonarDialogo(m);
+    if (act === 'excluir' && (await confirmar('Excluir esta missa e o repertório dela? As músicas continuam no acervo.', { ok: 'Excluir', perigo: true }))) {
+      await store.excluirMissa(m.id);
+      toast('Missa excluída');
+      location.hash = '#/';
+    }
+  });
+
+  let leitOk = false;
+  async function carregarLeituras() {
+    if (leitOk) return;
+    leitOk = true;
+    const box = $('#aba-leit');
+    try {
+      const api = await buscarLiturgia(m.data);
+      box.innerHTML = htmlLeituras(api);
+    } catch {
+      leitOk = false;
+      box.innerHTML = '<p class="aviso">Sem conexão com o serviço de leituras. Abra esta aba uma vez com internet antes da missa: depois elas ficam guardadas no aparelho.</p>';
+    }
+  }
+  // Título e cor oficiais da API (quando a missa não tem valores próprios)
+  buscarLiturgia(m.data).then((api) => {
+    if (!m.titulo && api.titulo && $('#missa-tit')) $('#missa-tit').textContent = api.titulo;
+    if (!m.cor && api.cor && $('#missa-cor')) { aplicarCor(api.cor); $('#missa-cor').textContent = CORES[api.cor].nome; }
+  }).catch(() => {});
+
+  const off = store.assinarMissa(m.id, () => { toast('Repertório atualizado pela banda'); rotear(); });
+  cleanup.push(off);
+}
+
+function linhaItem(m, it, ed) {
+  const s = it.musica;
+  if (!s) return `<div class="canto orfao">Música removida do acervo ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover">${icon('trash')}</button>` : ''}</div>`;
+  const tom = it.tom || s.tom || detectKey(s.conteudo) || '';
+  return `<div class="canto">
+    <a href="#/missa/${m.id}/canto/${it.id}"><b>${esc(s.titulo)}</b>${s.autor ? `<small>${esc(s.autor)}</small>` : ''}</a>
+    <span class="tom" title="Tom da banda">${esc(tom)}${it.capo ? `<small>capo ${it.capo}</small>` : ''}</span>
+    ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover ${esc(s.titulo)} da missa">${icon('trash')}</button>` : ''}
+  </div>`;
+}
+
+function htmlLeituras(api, compacto = false) {
+  if (!api.leituras?.length) return '<p class="aviso">Leituras indisponíveis para esta data.</p>';
+  return `${api.doCache ? '<p class="nota-cache">Cópia guardada no aparelho.</p>' : ''}` + api.leituras.map((l) => `
+    <article class="leitura ${l.tipo}">
+      <header><h3>${esc(l.rotulo)}</h3><span class="ref">${esc(l.referencia)}</span></header>
+      ${l.titulo && !compacto ? `<p class="l-tit">${esc(l.titulo)}</p>` : ''}
+      ${l.refrao ? `<p class="refrao">${esc(l.refrao)}</p>` : ''}
+      ${compacto ? '' : l.texto.map((p) => `<p>${esc(p)}</p>`).join('')}
+    </article>`).join('') + '<p class="fonte">Fonte: Liturgia Diária API (CNBB), a mesma da página Liturgia do Dia.</p>';
+}
+
+function editarMissa(m) {
+  const lit = diaLiturgico(m.data);
+  const s = sheet(`
+    <form class="form" id="f-missa">
+      <label>Data<input type="date" name="data" required value="${esc(m.data)}"></label>
+      <label>Horário<input type="time" name="horario" value="${esc(m.horario || '19:00')}"></label>
+      <label>Título <small>(em branco usa o da liturgia)</small><input name="titulo" placeholder="${esc(lit.titulo)}" value="${esc(m.titulo || '')}"></label>
+      <label>Cor litúrgica <small>(em branco usa a do dia)</small>
+        <select name="cor"><option value="">Automática (${CORES[lit.cor].nome})</option>${Object.entries(CORES).map(([k, c]) => `<option value="${k}" ${m.cor === k ? 'selected' : ''}>${c.nome}</option>`).join('')}</select></label>
+      <label>Observações para a banda<textarea name="observacoes" rows="3" placeholder="Ensaio, quem toca, avisos…">${esc(m.observacoes || '')}</textarea></label>
+      <button class="btn primary full">${m.id ? 'Salvar alterações' : 'Marcar missa'}</button>
+    </form>`, { title: m.id ? 'Editar missa' : 'Marcar missa' });
+  s.el.querySelector('form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(e.target));
+    try {
+      const salvo = await store.salvarMissa({ ...(m.id ? { id: m.id } : {}), data: f.data, horario: f.horario || null, titulo: f.titulo.trim() || null, cor: f.cor || null, observacoes: f.observacoes.trim() || null });
+      s.close();
+      toast(m.id ? 'Missa salva' : 'Missa marcada');
+      location.hash = '#/missa/' + salvo.id;
+      if (m.id) rotear();
+    } catch (err) { toast(erroMsg(err), 'erro'); }
+  });
+}
+
+function clonarDialogo(m) {
+  const sugestao = addDaysISO(isoDate(), (7 - new Date().getDay()) % 7 || 7);
+  const s = sheet(`
+    <p>Copia todos os cantos, tons e capotrastes desta missa para outra data.</p>
+    <form class="form"><label>Nova data<input type="date" name="data" required value="${sugestao}"></label>
+    <button class="btn primary full">${icon('copy')} Clonar repertório</button></form>`, { title: 'Clonar repertório' });
+  s.el.querySelector('form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    try {
+      const nova = await store.clonarMissa(m.id, new FormData(e.target).get('data'));
+      s.close();
+      toast('Repertório clonado');
+      location.hash = '#/missa/' + nova.id;
+    } catch (err) { toast(erroMsg(err), 'erro'); }
+  });
+}
+
+async function adicionarCanto(m, momento) {
+  const s = sheet(`
+    <div class="busca">${icon('search')}<input type="search" placeholder="Buscar no acervo" aria-label="Buscar no acervo" id="q"></div>
+    <ul class="lista-acervo" id="res"></ul>
+    <div class="row gap wrap">
+      <a class="btn ghost" href="#/musica/nova?missa=${m.id}&momento=${momento}" data-close>${icon('plus')} Nova música</a>
+      <a class="btn ghost" href="#/musica/nova?missa=${m.id}&momento=${momento}&pdf=1" data-close>${icon('upload')} Importar PDF</a>
+    </div>`, { title: nomeMomento(momento) });
+  const res = s.el.querySelector('#res');
+  const buscar = async (q) => {
+    const lista = await store.musicas(q).catch(() => []);
+    res.innerHTML = lista.length ? lista.map((x) => `<li><button data-id="${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small><span class="tom">${esc(x.tom || '')}</span></button></li>`).join('') : '<li class="nada">Nada encontrado. Cadastre uma nova música.</li>';
+  };
+  let tmr;
+  s.el.querySelector('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
+  buscar('');
+  res.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-id]');
+    if (!b) return;
+    const musica = await store.musica(b.dataset.id);
+    const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
+    try {
+      await store.salvarItem({ missa_id: m.id, momento, posicao: pos, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '' });
+      s.close();
+      toast(`“${musica.titulo}” adicionada`);
+      rotear();
+    } catch (err) { toast(erroMsg(err), 'erro'); }
+  });
+}
+
+// ================================================================== CANTO (cifra, transposição, diagramas)
+async function telaCanto({ missaId, itemId, musicaId }) {
+  let missa = null, item = null, musica;
+  if (missaId) {
+    missa = await store.missa(missaId);
+    item = missa.itens.find((i) => i.id === itemId);
+    if (!item?.musica) throw new Error('Canto não encontrado nesta missa');
+    musica = item.musica;
+    aplicarCor(missa.cor || diaLiturgico(missa.data).cor);
+  } else {
+    musica = await store.musica(musicaId);
+  }
+  const original = musica.tom || detectKey(musica.conteudo) || 'C';
+  const tomBanda = item?.tom || original;
+  const chaveLocal = 'sf:tom-local:' + (item?.id || musica.id);
+  const st = {
+    offset: Number(localStorage.getItem(chaveLocal) || 0),
+    capo: item?.capo || 0,
+    inst: prefs.get('instrumento'),
+    fonte: prefs.get('fonte'),
+    rolando: false,
+    vel: prefs.get('velocidade'),
+  };
+  const ed = podeEditar();
+  keepAwake(true);
+
+  view.innerHTML = `
+  <article class="canto-tela">
+    <header class="canto-head">
+      ${missa ? `<a class="voltar" href="#/missa/${missa.id}">${icon('left')} ${esc(nomeMomento(item.momento))}</a>` : `<a class="voltar" href="#/acervo">${icon('left')} Acervo</a>`}
+      <h1>${esc(musica.titulo)}</h1>
+      ${musica.autor ? `<p class="autor">${esc(musica.autor)}</p>` : ''}
+    </header>
+    <div class="ferramentas" role="toolbar" aria-label="Ajustes da cifra">
+      <div class="grupo tom-ctl">
+        <button class="icon-btn" data-t="-1" aria-label="Meio tom abaixo">${icon('minus')}<small>½</small></button>
+        <output id="tom-out" aria-live="polite"></output>
+        <button class="icon-btn" data-t="1" aria-label="Meio tom acima">${icon('plus')}<small>½</small></button>
+      </div>
+      <label class="grupo capo">Capo<select id="capo">${[...Array(10)].map((_, i) => `<option value="${i}" ${i === st.capo ? 'selected' : ''}>${i || '—'}</option>`).join('')}</select></label>
+      <div class="seg" role="radiogroup" aria-label="Instrumento">
+        ${Object.values(INSTRUMENTOS).map((i) => `<button role="radio" data-inst="${i.id}" aria-checked="${st.inst === i.id}">${i.id === 'viola' ? 'Viola' : 'Violão'}</button>`).join('')}
+      </div>
+      <div class="grupo">
+        <button class="icon-btn" data-f="-1" aria-label="Diminuir letra">A−</button>
+        <button class="icon-btn" data-f="1" aria-label="Aumentar letra">A+</button>
+      </div>
+      <div class="grupo rolar">
+        <button class="icon-btn" id="rolar" aria-label="Rolagem automática">${icon('play')}</button>
+        <input type="range" id="vel" min="1" max="10" value="${st.vel}" aria-label="Velocidade da rolagem">
+      </div>
+      ${ed && missa ? '<button class="btn primary salvar-tom" id="salvar-tom" hidden>Salvar tom para a banda</button>' : ''}
+      ${ed && !missa ? `<a class="btn ghost" href="#/musica/${musica.id}/editar">${icon('edit')} Editar</a>` : ''}
+    </div>
+    <p class="tom-info" id="tom-info"></p>
+    <div class="acordes-faixa" id="faixa" aria-label="Acordes desta música"></div>
+    <div class="cifra" id="cifra"></div>
+    ${!missa ? '<section class="usos" id="usos"></section>' : ''}
+  </article>`;
+
+  const calc = () => {
+    const base = semisBetween(original, tomBanda);
+    const total = base + st.offset;
+    const soa = transposeKey(original, total);
+    const formasSemis = total - st.capo;
+    const formas = transposeKey(original, formasSemis);
+    return { total, soa, formasSemis, formas, flat: prefersFlat(formas) };
+  };
+  const desenhar = () => {
+    const c = calc();
+    $('#tom-out').innerHTML = `<b>${esc(c.soa)}</b>`;
+    $('#tom-info').innerHTML = [
+      st.offset ? `Tom alterado só neste aparelho (banda: ${esc(tomBanda)}).` : item ? `Tom da banda: ${esc(tomBanda)}.` : `Tom original: ${esc(original)}.`,
+      st.capo ? `Capotraste na ${st.capo}ª casa: formas de ${esc(c.formas)}.` : '',
+      st.inst === 'viola' ? 'Viola caipira em Cebolão Mi.' : '',
+    ].filter(Boolean).join(' ');
+    const cifra = $('#cifra');
+    cifra.style.setProperty('--fs', st.fonte);
+    cifra.innerHTML = renderSheet(musica.conteudo, { semis: c.formasSemis, flat: c.flat });
+    const acordes = chordsIn(transposeText(musica.conteudo, c.formasSemis, c.flat));
+    $('#faixa').innerHTML = acordes.map((a) => `<button class="mini" data-chord="${esc(a)}" aria-label="Ver acorde ${esc(a)}">${diagramSVG(a, voicings(a, st.inst, 1)[0], st.inst, { size: 0.62 })}</button>`).join('');
+    const btn = $('#salvar-tom');
+    if (btn) btn.hidden = !(st.offset || st.capo !== (item?.capo || 0));
+    $$('[data-inst]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.inst === st.inst)));
+  };
+  desenhar();
+
+  const tela = view.querySelector('.canto-tela');
+  tela.addEventListener('click', async (e) => {
+    const ch = e.target.closest('[data-chord]');
+    if (ch) return mostrarAcorde(ch.dataset.chord, st.inst);
+    const t = e.target.closest('[data-t],[data-inst],[data-f],#rolar,#salvar-tom');
+    if (!t) return;
+    if (t.dataset.t) {
+      st.offset += Number(t.dataset.t);
+      if (st.offset > 11 || st.offset < -11) st.offset = 0;
+      try { localStorage.setItem(chaveLocal, String(st.offset)); } catch { /* ignora */ }
+    }
+    if (t.dataset.inst) { st.inst = t.dataset.inst; prefs.set('instrumento', st.inst); }
+    if (t.dataset.f) { st.fonte = Math.min(1.8, Math.max(0.7, +(st.fonte + Number(t.dataset.f) * 0.1).toFixed(2))); prefs.set('fonte', st.fonte); }
+    if (t.id === 'rolar') { st.rolando = !st.rolando; t.innerHTML = icon(st.rolando ? 'pause' : 'play'); if (st.rolando) rolar(); }
+    if (t.id === 'salvar-tom') {
+      const c = calc();
+      try {
+        await store.salvarItem({ ...item, tom: c.soa, capo: st.capo });
+        localStorage.removeItem(chaveLocal);
+        toast(`Tom ${c.soa} salvo para toda a banda`);
+        return rotear();
+      } catch (err) { return toast(erroMsg(err), 'erro'); }
+    }
+    desenhar();
+  });
+  $('#capo').addEventListener('change', (e) => { st.capo = Number(e.target.value); desenhar(); });
+  $('#vel').addEventListener('input', (e) => { st.vel = Number(e.target.value); prefs.set('velocidade', st.vel); });
+
+  let raf = 0, last = 0, acc = 0;
+  function rolar() {
+    last = performance.now();
+    const step = (now) => {
+      if (!st.rolando) return;
+      acc += ((now - last) / 1000) * (6 + st.vel * 7);
+      last = now;
+      if (acc >= 1) { window.scrollBy(0, Math.floor(acc)); acc -= Math.floor(acc); }
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) { st.rolando = false; $('#rolar').innerHTML = icon('play'); return; }
+      raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  }
+  cleanup.push(() => { st.rolando = false; cancelAnimationFrame(raf); });
+
+  if (!missa) {
+    store.usosDaMusica(musica.id).then((usos) => {
+      const box = $('#usos');
+      if (!box || !usos.length) return;
+      usos.sort((a, b) => b.missa.data.localeCompare(a.missa.data));
+      box.innerHTML = `<h2>Tocada em</h2><ul>${usos.slice(0, 12).map((u) => `<li><a href="#/missa/${u.missa.id}">${fmt.short(u.missa.data)} — ${esc(nomeMomento(u.momento))}${u.tom ? ` (${esc(u.tom)})` : ''}</a></li>`).join('')}</ul>`;
+    }).catch(() => {});
+  }
+}
+
+function mostrarAcorde(nome, instId) {
+  let inst = instId;
+  let k = 0;
+  const s = sheet(`<div class="acorde-grande">
+      <div class="seg" role="radiogroup" aria-label="Instrumento">${Object.values(INSTRUMENTOS).map((i) => `<button role="radio" data-inst="${i.id}" aria-checked="${i.id === inst}">${i.nome}</button>`).join('')}</div>
+      <div id="dg"></div>
+      <div class="row center gap">
+        <button class="icon-btn" data-v="-1" aria-label="Digitação anterior">${icon('left')}</button>
+        <button class="btn primary" data-play>${icon('sound')} Ouvir</button>
+        <button class="icon-btn" data-v="1" aria-label="Próxima digitação">${icon('right')}</button>
+      </div>
+      <p class="dg-info" id="dg-info"></p>
+    </div>`, { title: `Acorde ${nome}` });
+  const draw = () => {
+    const vs = voicings(nome, inst, 6);
+    k = (k + vs.length) % Math.max(1, vs.length);
+    s.el.querySelector('#dg').innerHTML = diagramSVG(nome, vs[k], inst, { size: 1.6 });
+    s.el.querySelector('#dg-info').textContent = vs.length ? `Digitação ${k + 1} de ${vs.length} · ${INSTRUMENTOS[inst].nome}${INSTRUMENTOS[inst].afinacao ? ' (' + INSTRUMENTOS[inst].afinacao + ')' : ''}` : 'Não encontrei digitação para este acorde.';
+    $$('[data-inst]', s.el).forEach((b) => b.setAttribute('aria-checked', String(b.dataset.inst === inst)));
+    return vs;
+  };
+  let vs = draw();
+  playVoicing(vs[0], inst);
+  s.el.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-v],[data-play],[data-inst]');
+    if (!b) return;
+    if (b.dataset.v) k += Number(b.dataset.v);
+    if (b.dataset.inst) { inst = b.dataset.inst; k = 0; }
+    vs = draw();
+    playVoicing(vs[k], inst);
+  });
+}
+
+// ================================================================== EDITOR DE MÚSICA (com importação de PDF)
+async function telaEditorMusica(id) {
+  if (!podeEditar()) throw new Error('Somente músicos aprovados podem editar músicas.');
+  const q = new URLSearchParams(location.hash.split('?')[1] || '');
+  const musica = id ? await store.musica(id) : { titulo: '', autor: '', tom: '', conteudo: '' };
+  view.innerHTML = `
+  <article class="editor">
+    <header class="canto-head">
+      <a class="voltar" href="${q.get('missa') ? '#/missa/' + q.get('missa') : id ? '#/musica/' + id : '#/acervo'}">${icon('left')} Voltar</a>
+      <h1>${id ? 'Editar música' : 'Nova música'}</h1>
+    </header>
+    <form class="form" id="f-mus">
+      <div class="importar">
+        <label class="btn ghost">${icon('upload')} Importar PDF<input type="file" accept="application/pdf" id="pdf" hidden></label>
+        <p class="dica">O texto é extraído aqui no aparelho. PDFs escaneados passam por OCR, que pode levar um minuto. Revise o alinhamento dos acordes antes de salvar.</p>
+        <div class="progresso" id="prog" hidden><div class="barra"><i></i></div><span></span></div>
+      </div>
+      <label>Título<input name="titulo" required value="${esc(musica.titulo)}"></label>
+      <div class="row gap">
+        <label class="grow">Autor / fonte<input name="autor" value="${esc(musica.autor || '')}"></label>
+        <label>Tom original<input name="tom" list="tons" size="5" value="${esc(musica.tom || '')}" placeholder="auto"></label>
+        <datalist id="tons">${ALL_KEYS.flatMap((k) => [k, k + 'm']).map((k) => `<option value="${k}">`).join('')}</datalist>
+      </div>
+      <div class="editor-split">
+        <label>Cifra <small>(acordes na linha de cima, letra embaixo)</small>
+          <textarea name="conteudo" id="conteudo" rows="18" spellcheck="false" required>${esc(musica.conteudo)}</textarea></label>
+        <div><span class="rot">Pré-visualização</span><div class="cifra prev" id="prev"></div></div>
+      </div>
+      <div class="row gap wrap">
+        <button class="btn primary">${icon('book')} Salvar música</button>
+        ${id ? `<button type="button" class="btn danger ghost" id="excluir">${icon('trash')} Excluir</button>` : ''}
+      </div>
+    </form>
+  </article>`;
+  const ta = $('#conteudo');
+  const prev = () => { $('#prev').innerHTML = renderSheet(ta.value); };
+  ta.addEventListener('input', prev);
+  prev();
+
+  $('#pdf').addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const prog = $('#prog');
+    prog.hidden = false;
+    const set = (msg, f) => { prog.querySelector('span').textContent = msg; prog.querySelector('i').style.width = Math.round(f * 100) + '%'; };
+    try {
+      const { importarPDF } = await import('./pdf.js');
+      const r = await importarPDF(file, set);
+      ta.value = r.texto;
+      const f = $('#f-mus');
+      if (!f.titulo.value) f.titulo.value = r.titulo;
+      if (!f.tom.value) f.tom.value = detectKey(r.texto) || '';
+      prev();
+      set(r.usouOCR ? 'Pronto (com OCR). Confira os acordes.' : 'Pronto. Confira o alinhamento.', 1);
+    } catch (err) {
+      set('Não consegui ler este PDF: ' + err.message, 0);
+    }
+  });
+  if (q.get('pdf')) setTimeout(() => $('#pdf').click(), 300);
+
+  $('#f-mus').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(e.target));
+    try {
+      const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo });
+      toast('Música salva');
+      if (q.get('missa')) {
+        const m = await store.missa(q.get('missa'));
+        const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
+        await store.salvarItem({ missa_id: m.id, momento: q.get('momento'), posicao: pos, musica_id: salvo.id, tom: salvo.tom, capo: 0, observacao: '' });
+        location.hash = '#/missa/' + m.id;
+      } else location.hash = '#/musica/' + salvo.id;
+    } catch (err) { toast(erroMsg(err), 'erro'); }
+  });
+  $('#excluir')?.addEventListener('click', async () => {
+    if (await confirmar('Excluir esta música do acervo? Ela some também das missas em que foi usada.', { ok: 'Excluir', perigo: true })) {
+      await store.excluirMusica(id);
+      toast('Música excluída');
+      location.hash = '#/acervo';
+    }
+  });
+}
+
+// ================================================================== ACERVO + HISTÓRICO
+async function telaAcervo() {
+  const ed = podeEditar();
+  const hoje = isoDate();
+  const d = new Date();
+  d.setMonth(d.getMonth() - CONFIG.mesesHistorico);
+  aplicarCor(diaLiturgico(hoje).cor);
+  view.innerHTML = `
+  <article class="acervo">
+    <header class="pag-head"><h1>Acervo</h1>
+      ${ed ? `<div class="row gap"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a></div>` : ''}
+    </header>
+    <div class="busca">${icon('search')}<input type="search" id="q" placeholder="Buscar por título ou autor" aria-label="Buscar música"></div>
+    <ul class="lista-acervo" id="lista"></ul>
+    <section class="historico">
+      <h2>Missas dos últimos ${CONFIG.mesesHistorico} meses</h2>
+      <p class="dica">Abra uma missa passada para reaproveitar cantos${ed ? ' ou clonar o repertório inteiro para uma nova data' : ''}.</p>
+      <ul class="cal-lista" id="hist"></ul>
+    </section>
+  </article>`;
+  const lista = $('#lista');
+  const buscar = async (q) => {
+    const ms = await store.musicas(q).catch(() => []);
+    lista.innerHTML = ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small><span class="tom">${esc(x.tom || '')}</span></a></li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
+  };
+  let tmr;
+  $('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
+  buscar('');
+  const hist = await store.missas(isoDate(d), addDaysISO(hoje, -1)).catch(() => []);
+  $('#hist').innerHTML = hist.length ? hist.reverse().map((x) => {
+    const lit = diaLiturgico(x.data);
+    return `<li><a href="#/missa/${x.id}" style="--c:${CORES[x.cor || lit.cor].hex}"><time datetime="${x.data}">${fmt.short(x.data)}</time><span><b>${esc(x.titulo || lit.titulo)}</b><small>${fromISO(x.data).getFullYear()}</small></span></a></li>`;
+  }).join('') : '<li class="nada">Ainda não há missas passadas registradas.</li>';
+}
+
+// ================================================================== MODO PALCO
+async function telaPalcoEscolha() {
+  const hoje = isoDate();
+  const ms = await store.missas(addDaysISO(hoje, -1), addDaysISO(hoje, 45)).catch(() => []);
+  if (ms.length === 1) { location.replace('#/palco/' + ms[0].id); return; }
+  view.innerHTML = `<article class="pag"><header class="pag-head"><h1>Modo Palco</h1></header>
+    <p class="lede">Todos os aparelhos da banda acompanham a mesma música, no mesmo tom, enquanto quem rege avança os cantos.</p>
+    <ul class="cal-lista">${ms.length ? ms.map((x) => { const lit = diaLiturgico(x.data); return `<li><a href="#/palco/${x.id}" style="--c:${CORES[x.cor || lit.cor].hex}"><time>${fmt.short(x.data)}</time><span><b>${esc(x.titulo || lit.titulo)}</b><small>${esc(fmt.weekday(x.data))}${x.horario ? ', ' + esc(x.horario) : ''}</small></span></a></li>`; }).join('') : '<li class="nada">Nenhuma missa marcada para os próximos dias.</li>'}</ul></article>`;
+}
+
+async function telaPalco(id) {
+  const m = await store.missa(id);
+  const lit = diaLiturgico(m.data);
+  aplicarCor(m.cor || lit.cor);
+  const lista = m.itens.filter((i) => i.musica);
+  if (!lista.length) throw new Error('Esta missa ainda não tem cantos no repertório.');
+  keepAwake(true);
+  document.body.classList.add('em-palco');
+  const temaAntes = prefs.get('tema');
+  if (temaAntes === 'pergaminho') aplicarTema('presbiterio');
+  cleanup.push(() => aplicarTema(prefs.get('tema')));
+
+  const st = { indice: 0, ajustes: {}, rolando: false, vel: prefs.get('velocidade'), regente: null, seguindo: true, inst: prefs.get('instrumento') };
+  const souRegente = () => st.regente && st.regente.id === (auth.user?.id || 'eu');
+
+  view.innerHTML = `
+  <article class="palco">
+    <header class="palco-top">
+      <a class="voltar" href="#/missa/${m.id}">${icon('left')}</a>
+      <div class="palco-tit"><b>${esc(m.titulo || lit.titulo)}</b><small id="regencia">Modo livre</small></div>
+      <span class="presenca" id="presenca" title="Aparelhos conectados">${icon('user')}<b>1</b></span>
+      ${podeEditar() ? '<button class="btn primary pequeno" id="reger">Reger</button>' : ''}
+    </header>
+    <nav class="setlist" id="setlist" aria-label="Cantos da missa">
+      ${lista.map((it, i) => `<button data-i="${i}"><small>${esc(nomeMomento(it.momento))}</small>${esc(it.musica.titulo)}</button>`).join('')}
+    </nav>
+    <section class="palco-canto" id="palco-canto"></section>
+    <footer class="palco-ctl">
+      <button class="icon-btn grande" data-nav="-1" aria-label="Canto anterior">${icon('left')}</button>
+      <div class="grupo tom-ctl"><button class="icon-btn" data-t="-1" aria-label="Meio tom abaixo">${icon('minus')}</button><output id="p-tom"></output><button class="icon-btn" data-t="1" aria-label="Meio tom acima">${icon('plus')}</button></div>
+      <button class="icon-btn grande" id="p-rolar" aria-label="Rolagem automática">${icon('play')}</button>
+      <input type="range" id="p-vel" min="1" max="10" value="${st.vel}" aria-label="Velocidade da rolagem">
+      <button class="icon-btn grande" data-nav="1" aria-label="Próximo canto">${icon('right')}</button>
+    </footer>
+  </article>`;
+
+  const area = $('#palco-canto');
+  const render = (anima = 0) => {
+    const it = lista[st.indice];
+    const s = it.musica;
+    const original = s.tom || detectKey(s.conteudo) || 'C';
+    const banda = it.tom || original;
+    const off = st.ajustes[st.indice] || 0;
+    const total = semisBetween(original, banda) + off;
+    const formasSemis = total - (it.capo || 0);
+    const formas = transposeKey(original, formasSemis);
+    $('#p-tom').innerHTML = `<b>${esc(transposeKey(original, total))}</b>${it.capo ? `<small>capo ${it.capo}</small>` : ''}`;
+    const html = `<p class="p-momento">${esc(nomeMomento(it.momento))}</p><h1>${esc(s.titulo)}</h1>
+      <div class="cifra palco-cifra" style="--fs:${prefs.get('fonte') * 1.12}">${renderSheet(s.conteudo, { semis: formasSemis, flat: prefersFlat(formas) })}</div>`;
+    $$('#setlist button').forEach((b, i) => b.setAttribute('aria-current', String(i === st.indice)));
+    $('#setlist button[aria-current="true"]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' });
+    const g = window.gsap;
+    if (anima && g && !reducedMotion()) {
+      g.to(area, { x: -40 * anima, opacity: 0, duration: 0.16, ease: 'power2.in', onComplete: () => { area.innerHTML = html; window.scrollTo(0, 0); g.fromTo(area, { x: 40 * anima, opacity: 0 }, { x: 0, opacity: 1, duration: 0.28, ease: 'power3.out' }); } });
+    } else { area.innerHTML = html; if (anima) window.scrollTo(0, 0); }
+  };
+  render();
+
+  const canal = store.palco(m.id, {
+    onEstado: (p) => {
+      if (p.regente) st.regente = p.regente;
+      if (!st.seguindo || souRegente()) return;
+      const mudou = p.indice !== st.indice;
+      const dir = Math.sign(p.indice - st.indice);
+      st.indice = p.indice;
+      st.ajustes = p.ajustes || {};
+      st.vel = p.vel;
+      $('#p-vel').value = st.vel;
+      if (p.rolando !== st.rolando) { st.rolando = p.rolando; $('#p-rolar').innerHTML = icon(st.rolando ? 'pause' : 'play'); if (st.rolando) rolar(); }
+      render(mudou ? dir || 1 : 0);
+      if (!mudou && typeof p.pos === 'number' && Math.abs(window.scrollY - p.pos * maxScroll()) > 80) window.scrollTo({ top: p.pos * maxScroll(), behavior: 'smooth' });
+      atualizarRegencia();
+    },
+    onPresenca: (lista2) => {
+      $('#presenca b').textContent = String(Math.max(1, lista2.length));
+      const reg = lista2.find((x) => x.regente);
+      if (reg && !souRegente()) st.regente = { id: reg.id, nome: reg.nome };
+      if (!reg && st.regente && !souRegente()) st.regente = null;
+      atualizarRegencia();
+    },
+  });
+  cleanup.push(() => canal.sair());
+
+  const maxScroll = () => Math.max(1, document.body.scrollHeight - innerHeight);
+  const publicar = () => {
+    if (!souRegente()) return;
+    canal.enviar({ indice: st.indice, ajustes: st.ajustes, rolando: st.rolando, vel: st.vel, pos: window.scrollY / maxScroll(), regente: st.regente, ts: Date.now() });
+  };
+  function atualizarRegencia() {
+    const el = $('#regencia');
+    if (souRegente()) el.textContent = 'Você está regendo';
+    else if (st.regente) el.textContent = st.seguindo ? `Seguindo ${st.regente.nome}` : `Livre (rege: ${st.regente.nome})`;
+    else el.textContent = 'Modo livre';
+    const b = $('#reger');
+    if (b) b.textContent = souRegente() ? 'Parar de reger' : 'Reger';
+  }
+  let posTimer = setInterval(() => { if (souRegente() && st.rolando) publicar(); }, 1200);
+  cleanup.push(() => clearInterval(posTimer));
+
+  view.querySelector('.palco').addEventListener('click', async (e) => {
+    const t = e.target.closest('[data-i],[data-nav],[data-t],#p-rolar,#reger,[data-chord]');
+    if (!t) return;
+    if (t.dataset.chord) return mostrarAcorde(t.dataset.chord, st.inst);
+    const seguidor = st.regente && !souRegente() && st.seguindo;
+    if (seguidor && !t.id?.startsWith('reger')) {
+      st.seguindo = false;
+      toast('Você saiu da regência. Toque em “Seguir” para voltar.');
+      atualizarRegencia();
+      mostrarSeguir();
+    }
+    if (t.dataset.i !== undefined) { const ni = Number(t.dataset.i); const dir = Math.sign(ni - st.indice); st.indice = ni; render(dir || 1); }
+    if (t.dataset.nav) { const ni = Math.min(lista.length - 1, Math.max(0, st.indice + Number(t.dataset.nav))); if (ni !== st.indice) { st.indice = ni; render(Number(t.dataset.nav)); } }
+    if (t.dataset.t) { st.ajustes[st.indice] = (st.ajustes[st.indice] || 0) + Number(t.dataset.t); render(); }
+    if (t.id === 'p-rolar') { st.rolando = !st.rolando; t.innerHTML = icon(st.rolando ? 'pause' : 'play'); if (st.rolando) rolar(); }
+    if (t.id === 'reger') {
+      if (souRegente()) { st.regente = null; canal.anunciar({ id: auth.user?.id || 'eu', nome: auth.perfil?.nome || 'Músico', regente: false }); }
+      else {
+        st.regente = { id: auth.user?.id || 'eu', nome: auth.perfil?.nome || 'Músico' };
+        st.seguindo = true;
+        canal.anunciar({ ...st.regente, regente: true });
+        toast('Agora os aparelhos da banda seguem você');
+      }
+      atualizarRegencia();
+    }
+    publicar();
+  });
+  $('#p-vel').addEventListener('input', (e) => { st.vel = Number(e.target.value); prefs.set('velocidade', st.vel); publicar(); });
+
+  function mostrarSeguir() {
+    if ($('#seguir')) return;
+    const b = document.createElement('button');
+    b.id = 'seguir';
+    b.className = 'btn primary seguir';
+    b.textContent = 'Seguir regência';
+    b.onclick = () => { st.seguindo = true; b.remove(); atualizarRegencia(); toast('Seguindo a regência'); };
+    view.querySelector('.palco').appendChild(b);
+  }
+
+  let raf = 0, last = 0, acc = 0;
+  function rolar() {
+    cancelAnimationFrame(raf);
+    last = performance.now();
+    const step = (now) => {
+      if (!st.rolando) return;
+      acc += ((now - last) / 1000) * (6 + st.vel * 7);
+      last = now;
+      if (acc >= 1) { window.scrollBy(0, Math.floor(acc)); acc -= Math.floor(acc); }
+      raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  }
+  cleanup.push(() => { st.rolando = false; cancelAnimationFrame(raf); });
+
+  const keys = (e) => {
+    if (e.target.matches('input,textarea,select')) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') view.querySelector('[data-nav="1"]').click();
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') view.querySelector('[data-nav="-1"]').click();
+  };
+  addEventListener('keydown', keys);
+  cleanup.push(() => removeEventListener('keydown', keys));
+}
+
+// ================================================================== CONTA, PREFERÊNCIAS, ADMIN
+let instalarEvt = null;
+addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); instalarEvt = e; });
+
+async function telaConta() {
+  aplicarCor(diaLiturgico(isoDate()).cor);
+  const p = auth.perfil;
+  const papel = { pendente: 'Aguardando aprovação', editor: 'Músico aprovado', admin: 'Administrador' };
+  view.innerHTML = `
+  <article class="pag conta">
+    <header class="pag-head"><h1>Conta e aparelho</h1></header>
+    ${modo === 'demo' ? `<p class="aviso demo">Modo demonstração: os dados ficam só neste aparelho e o login é simulado. Configure o Supabase em <code>js/config.js</code> para a banda inteira compartilhar o repertório.</p>` : ''}
+    <section class="bloco">
+      ${p ? `
+        <div class="perfil">
+          ${p.avatar_url ? `<img src="${esc(p.avatar_url)}" alt="" width="48" height="48" referrerpolicy="no-referrer">` : `<span class="avatar">${esc((p.nome || p.email || '?').charAt(0))}</span>`}
+          <div><b>${esc(p.nome || p.email)}</b><small>${esc(p.email || '')}</small><span class="papel ${p.papel}">${papel[p.papel] || p.papel}</span></div>
+        </div>
+        ${p.papel === 'pendente' ? '<p class="dica">Um administrador precisa liberar seu acesso de edição. Enquanto isso, você vê tudo como visitante.</p>' : ''}
+        <div class="row gap wrap">${eAdmin() ? `<a class="btn primary" href="#/admin">${icon('shield')} Aprovar músicos</a>` : ''}<button class="btn ghost" id="sair">Sair</button></div>`
+      : `
+        <h2>Músico da banda?</h2>
+        <p>Entre com sua conta Google. Depois que um administrador aprovar, você poderá marcar missas, cadastrar cifras, salvar tons para a banda e reger o Modo Palco.</p>
+        <button class="btn google" id="entrar">${icon('google')} Entrar com Google</button>
+        <p class="dica">Visitantes não precisam entrar: tudo pode ser visto, transposto e baixado sem conta.</p>`}
+    </section>
+    <section class="bloco">
+      <h2>Tela</h2>
+      <div class="temas" role="radiogroup" aria-label="Modo de tela">
+        ${[['pergaminho', 'Pergaminho', 'Claro, para o dia', 'sun'], ['presbiterio', 'Presbitério', 'Preto OLED, para a igreja escura', 'moon'], ['contraste', 'Alto contraste', 'Máxima legibilidade', 'contrast']].map(([k, n, d, i]) => `
+          <button role="radio" class="tema-op t-${k}" data-tema-btn="${k}" aria-pressed="${prefs.get('tema') === k}">${icon(i)}<b>${n}</b><small>${d}</small></button>`).join('')}
+      </div>
+      <label class="linha-pref">Instrumento padrão
+        <select id="inst">${Object.values(INSTRUMENTOS).map((i) => `<option value="${i.id}" ${prefs.get('instrumento') === i.id ? 'selected' : ''}>${i.nome}${i.afinacao ? ' — ' + i.afinacao : ''}</option>`).join('')}</select></label>
+    </section>
+    <section class="bloco">
+      <h2>Aplicativo</h2>
+      <div class="row gap wrap">
+        <button class="btn ghost" id="instalar">${icon('install')} Instalar no celular</button>
+        <button class="btn ghost" id="limpar">Apagar cópias guardadas</button>
+      </div>
+      <p class="dica">Instalado, o app abre em tela cheia e funciona sem internet com as missas e leituras que você já abriu.</p>
+    </section>
+  </article>`;
+  $('#entrar')?.addEventListener('click', async () => { try { await store.entrar(); if (modo === 'demo') { toast('Entrou em modo demonstração como administrador'); rotear(); } } catch (e) { toast(erroMsg(e), 'erro'); } });
+  $('#sair')?.addEventListener('click', async () => { await store.sair(); toast('Você saiu'); rotear(); });
+  $$('[data-tema-btn]').forEach((b) => b.addEventListener('click', () => { prefs.set('tema', b.dataset.temaBtn); aplicarTema(b.dataset.temaBtn); }));
+  $('#inst').addEventListener('change', (e) => prefs.set('instrumento', e.target.value));
+  $('#instalar').addEventListener('click', async () => {
+    if (instalarEvt) { instalarEvt.prompt(); instalarEvt = null; }
+    else toast('No iPhone: toque em Compartilhar › Adicionar à Tela de Início. No Android: menu ⋮ › Instalar app.');
+  });
+  $('#limpar').addEventListener('click', async () => {
+    if (!(await confirmar('Apagar as cópias offline de missas, cifras e leituras deste aparelho? Nada é apagado da banda.', { ok: 'Apagar cópias' }))) return;
+    Object.keys(localStorage).filter((k) => k.startsWith('sf:off:') || k.startsWith('sf:lit:')).forEach((k) => localStorage.removeItem(k));
+    if ('caches' in window) (await caches.keys()).filter((k) => k.startsWith('sf-dados')).forEach((k) => caches.delete(k));
+    toast('Cópias apagadas');
+  });
+}
+
+async function telaAdmin() {
+  if (!eAdmin()) throw new Error('Esta página é só para administradores.');
+  const perfis = await store.perfis();
+  view.innerHTML = `
+  <article class="pag">
+    <header class="pag-head"><a class="voltar" href="#/conta">${icon('left')} Conta</a><h1>Músicos</h1></header>
+    <p class="lede">Libere a edição para quem toca na banda. Visitantes continuam vendo tudo sem conta.</p>
+    <ul class="membros">${perfis.map((p) => `
+      <li class="${p.papel}">
+        <span class="avatar">${esc((p.nome || p.email || '?').charAt(0))}</span>
+        <div><b>${esc(p.nome || '—')}</b><small>${esc(p.email || '')}</small></div>
+        <select data-id="${p.id}" aria-label="Papel de ${esc(p.nome || p.email)}" ${p.id === auth.user?.id ? 'disabled title="Você não pode mudar o próprio papel"' : ''}>
+          ${[['pendente', 'Pendente'], ['editor', 'Músico (edita)'], ['admin', 'Administrador']].map(([v, n]) => `<option value="${v}" ${p.papel === v ? 'selected' : ''}>${n}</option>`).join('')}
+        </select>
+      </li>`).join('')}</ul>
+  </article>`;
+  view.querySelector('.membros').addEventListener('change', async (e) => {
+    const sel = e.target.closest('select[data-id]');
+    if (!sel) return;
+    try {
+      await store.definirPapel(sel.dataset.id, sel.value);
+      sel.closest('li').className = sel.value;
+      toast(sel.value === 'pendente' ? 'Acesso de edição revogado' : 'Acesso atualizado');
+    } catch (err) { toast(erroMsg(err), 'erro'); }
+  });
+}
+
+// ================================================================== PDF do repertório
+function dialogoPDF(m, lit) {
+  const s = sheet(`
+    <form class="form">
+      <p>Gera um PDF A4 com capa e uma página por canto, já nos tons da banda.</p>
+      <label class="check"><input type="checkbox" name="diag" checked> Incluir diagramas de acordes</label>
+      <label>Instrumento dos diagramas<select name="inst">${Object.values(INSTRUMENTOS).map((i) => `<option value="${i.id}" ${prefs.get('instrumento') === i.id ? 'selected' : ''}>${i.nome}</option>`).join('')}</select></label>
+      <button class="btn primary full">${icon('pdf')} Gerar PDF</button>
+    </form>`, { title: 'Baixar repertório' });
+  s.el.querySelector('form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const btn = e.target.querySelector('button');
+    btn.disabled = true;
+    btn.textContent = 'Gerando…';
+    try {
+      const { exportarMissaPDF } = await import('./pdf.js');
+      const itens = m.itens.filter((i) => i.musica).sort((a, b) => MOMENTOS.findIndex((x) => x[0] === a.momento) - MOMENTOS.findIndex((x) => x[0] === b.momento) || a.posicao - b.posicao).map((it) => {
+        const original = it.musica.tom || detectKey(it.musica.conteudo) || 'C';
+        const banda = it.tom || original;
+        const total = semisBetween(original, banda);
+        const formasSemis = total - (it.capo || 0);
+        const formas = transposeKey(original, formasSemis);
+        return { ...it, tomFinal: transposeKey(original, total), semisFormas: formasSemis, tomFormas: formas, flat: prefersFlat(formas) };
+      });
+      let titulo = m.titulo;
+      if (!titulo) { try { titulo = (await buscarLiturgia(m.data)).titulo; } catch { titulo = lit.titulo; } }
+      await exportarMissaPDF({ ...m, titulo, itens }, { diagramas: f.get('diag') === 'on', instrumento: f.get('inst'), dataLonga: fmt.longYear(m.data), lit });
+      s.close();
+      toast('PDF baixado');
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = 'Gerar PDF';
+      toast('Não foi possível gerar o PDF: ' + err.message, 'erro');
+    }
+  });
+}
+
+// ================================================================== mensagens de erro
+function erroMsg(e) {
+  const m = String(e?.message || e);
+  if (/row-level security|permission|42501/i.test(m)) return 'Sem permissão: só músicos aprovados podem salvar.';
+  if (/Failed to fetch|NetworkError|network/i.test(m)) return 'Sem internet: alterações precisam de conexão. A leitura continua funcionando.';
+  return m;
+}
+
+// ================================================================== inicialização
+async function iniciar() {
+  aplicarTema(prefs.get('tema'));
+  aplicarCor(diaLiturgico(isoDate()).cor);
+  $('#tema-btn').addEventListener('click', ciclarTema);
+  const atualizarConta = () => {
+    const b = $('#conta-dock');
+    b.querySelector('span').textContent = auth.perfil ? (auth.perfil.nome || 'Conta').split(' ')[0] : 'Entrar';
+  };
+  on('auth', atualizarConta);
+  on('offline', () => $('#offline').hidden = false);
+  addEventListener('online', () => { $('#offline').hidden = true; });
+  addEventListener('offline', () => { $('#offline').hidden = false; });
+  $('#offline').hidden = navigator.onLine;
+
+  try { await store.init(); } catch (e) { console.warn('Login indisponível', e); }
+  atualizarConta();
+  on('auth', () => { if (/^#\/(conta|admin)/.test(location.hash)) rotear(); });
+  addEventListener('hashchange', rotear);
+  await rotear();
+
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('sw.js').then((reg) => {
+      reg.addEventListener('updatefound', () => {
+        const nw = reg.installing;
+        nw?.addEventListener('statechange', () => {
+          if (nw.state === 'installed' && navigator.serviceWorker.controller) toast('Nova versão disponível: feche e abra o app para atualizar.');
+        });
+      });
+    }).catch(() => {});
+  }
+}
+
+iniciar();

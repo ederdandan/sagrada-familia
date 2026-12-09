@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="pergaminho" data-lit="verde">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ministério de Música Sagrada Família</title>
+  <meta name="description" content="Repertório, cifras, leituras e Modo Palco do Ministério de Música Sagrada Família.">
+  <meta name="theme-color" content="#FAF6EE">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sagrada Família">
+  <meta property="og:title" content="Ministério de Música Sagrada Família">
+  <meta property="og:image" content="assets/icons/icon-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="pular" href="#view">Ir para o conteúdo</a>
+  <div class="estola" aria-hidden="true"></div>
+
+  <header class="topo">
+    <a class="logo" href="#/" aria-label="Início — Sagrada Família">
+      <span class="emblema"></span>
+      <span class="nome">Sagrada Família</span>
+    </a>
+    <span id="offline" class="offline" hidden>Sem internet · usando cópia salva</span>
+    <span id="lit-pill" class="lit-pill" title="Cor litúrgica em foco"><i class="sw"></i><span>Verde</span></span>
+    <button id="tema-btn" class="icon-btn" aria-label="Alternar modo de tela">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg>
+    </button>
+  </header>
+
+  <main id="view" tabindex="-1" aria-live="polite">
+    <div class="carregando-app"><span class="emblema"></span></div>
+  </main>
+
+  <nav class="dock" aria-label="Seções">
+    <a href="#/" data-sec="missas"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Missas</span></a>
+    <a href="#/acervo" data-sec="acervo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><span>Acervo</span></a>
+    <a href="#/palco" data-sec="palco"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18"/><path d="M5 8c2-1.5 4.5-1.5 7 0s5 1.5 7 0"/><path d="M5 14c2-1.5 4.5-1.5 7 0s5 1.5 7 0"/></svg><span>Palco</span></a>
+    <a href="#/conta" data-sec="conta" id="conta-dock"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg><span>Entrar</span></a>
+  </nav>
+
+  <div id="sheet-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">Ative o JavaScript para usar o aplicativo do ministério.</p></noscript>
+</body>
+</html>

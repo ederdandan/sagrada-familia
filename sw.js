@@ -1,0 +1,102 @@
+// Service Worker — offline-first para usar dentro da igreja sem sinal.
+// • Casca do app: pré-cache na instalação.
+// • Bibliotecas de CDN (versões fixas) e fontes: cache-first.
+// • Leituras (API de liturgia): rede primeiro, cópia em cache se falhar.
+// • Supabase: não passa pelo cache (o app guarda as cópias dos dados no aparelho).
+// Ao publicar mudanças, aumente VERSAO para os aparelhos baixarem a nova casca.
+
+const VERSAO = 'sf-v1.0.0';
+const CASCA = `sf-casca-${VERSAO}`;
+const LIBS = 'sf-libs-v1';
+const DADOS = 'sf-dados-v1';
+
+const ARQUIVOS = [
+  './',
+  'index.html',
+  'manifest.webmanifest',
+  'css/app.css',
+  'js/app.js', 'js/util.js', 'js/config.js', 'js/liturgy.js', 'js/music.js',
+  'js/instruments.js', 'js/store.js', 'js/fx.js', 'js/pdf.js',
+  'assets/emblem-mask.png', 'assets/logo-mask.png',
+  'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/maskable-512.png',
+  'assets/icons/apple-touch-icon.png', 'assets/icons/favicon-64.png',
+];
+
+// Bibliotecas usadas em toda missa: baixadas já na instalação (best effort)
+const LIBS_ESSENCIAIS = [
+  'https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js',
+  'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js',
+  'https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js',
+];
+
+const HOSTS_LIBS = ['cdn.jsdelivr.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'cdnjs.cloudflare.com'];
+const HOSTS_DADOS = ['liturgia.up.railway.app'];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil((async () => {
+    const c = await caches.open(CASCA);
+    await c.addAll(ARQUIVOS);
+    const l = await caches.open(LIBS);
+    await Promise.all(LIBS_ESSENCIAIS.map((u) => l.add(new Request(u, { mode: 'cors' })).catch(() => {})));
+    self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil((async () => {
+    const nomes = await caches.keys();
+    await Promise.all(nomes.filter((n) => n.startsWith('sf-casca-') && n !== CASCA).map((n) => caches.delete(n)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+
+  if (url.hostname.endsWith('supabase.co') || url.hostname.endsWith('supabase.in')) return;
+
+  if (url.origin === self.location.origin) {
+    if (req.mode === 'navigate') {
+      e.respondWith(redePrimeiro(req, CASCA, 'index.html'));
+    } else {
+      e.respondWith(cacheAtualiza(req, CASCA));
+    }
+    return;
+  }
+  if (HOSTS_LIBS.includes(url.hostname)) {
+    e.respondWith(cachePrimeiro(req, LIBS));
+    return;
+  }
+  if (HOSTS_DADOS.includes(url.hostname)) {
+    e.respondWith(redePrimeiro(req, DADOS));
+  }
+});
+
+async function cachePrimeiro(req, nome) {
+  const c = await caches.open(nome);
+  const hit = await c.match(req);
+  if (hit) return hit;
+  const resp = await fetch(req);
+  if (resp.ok || resp.type === 'opaque') c.put(req, resp.clone());
+  return resp;
+}
+
+async function cacheAtualiza(req, nome) {
+  const c = await caches.open(nome);
+  const hit = await c.match(req, { ignoreSearch: true });
+  const rede = fetch(req).then((resp) => { if (resp.ok) c.put(req, resp.clone()); return resp; }).catch(() => null);
+  return hit || (await rede) || new Response('', { status: 504 });
+}
+
+async function redePrimeiro(req, nome, reserva) {
+  const c = await caches.open(nome);
+  try {
+    const resp = await fetch(req);
+    if (resp.ok) c.put(reserva || req, resp.clone());
+    return resp;
+  } catch {
+    return (await c.match(reserva || req, { ignoreSearch: true })) || (await caches.match('index.html')) || new Response('Sem conexão', { status: 503 });
+  }
+}
