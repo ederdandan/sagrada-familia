@@ -117,8 +117,8 @@ Fonte: API de liturgia https://liturgia.up.railway.app/v2/ varrida para todos os
 | fevereiro | 5 | publicado (sf-v1.9.19) |
 | março | 0 | nada a fazer |
 | abril | 2 | publicado (sf-v1.9.20) |
-| maio | 4 | 3 publicados (sf-v1.9.20); Mãe da Igreja (25/05) é festa móvel — imagem gerada, fora do mapa fixo |
-| junho | 6 | 5 publicados (sf-v1.9.20); Imaculado Coração de Maria (13/06) é festa móvel — imagem gerada, fora do mapa fixo |
+| maio | 4 | 3 publicados (sf-v1.9.20); Mãe da Igreja resolvida pelo calendário (Páscoa + 50) em js/liturgy.js |
+| junho | 6 | 5 publicados (sf-v1.9.20); Imaculado Coração de Maria resolvido pelo calendário (Páscoa + 69) em js/liturgy.js — exceto em 2028, quando 24/06 é a solenidade da Natividade de São João Batista e o Imaculado Coração fica deslocado |
 | julho | 11 | publicado (sf-v1.9.21) |
 | agosto | 14 | publicado (sf-v1.9.21); 29/08 reutiliza joao-batista da solenidade |
 | setembro | 8 | publicado (sf-v1.9.21) |

@@ -208,14 +208,34 @@ export function solenidadeDoDia(iso) {
   return hit ? { slug: hit[1], nome: lit.titulo } : null;
 }
 
+// Festas móveis com imagem de santo (assets/santos/web/<slug>.jpg).
+// Não entram no mapa fixo MM-DD de js/santos.js porque a data muda todo
+// ano: são resolvidas aqui pelo cálculo da Páscoa (pascoa(y)).
+// [deslocamento em dias a partir da Páscoa, nome, slug]
+// - Mãe da Igreja: segunda-feira depois de Pentecostes (Páscoa + 50).
+// - Imaculado Coração de Maria: sábado depois do Sagrado Coração (Páscoa + 69).
+// Conferido: ICM 13/06/2026, 05/06/2027, 24/06/2028, 09/06/2029; sempre sábado.
+// Precedência: a festa móvel (ciclo temporal) vence o santo fixo do mapa
+// quando caem no mesmo dia (ex.: ICM 05/06/2027 x São Bonifácio 06-05;
+// Mãe da Igreja 05/06/2028 x São Bonifácio 06-05).
+const MOVEIS = [
+  [50, 'Nossa Senhora, Mãe da Igreja', 'nossa-senhora-mae-da-igreja'],
+  [69, 'Imaculado Coração de Maria', 'imaculado-coracao-de-maria'],
+];
+
 /**
  * Retorna { slug, nome } do santo do dia, ou null.
- * Lê o mapa MM-DD em js/santos.js (só santos de data fixa). Nunca
+ * Lê o mapa MM-DD em js/santos.js (só santos de data fixa) e a tabela
+ * MOVEIS acima (festas móveis, calculadas a partir da Páscoa). Nunca
  * substitui uma solenidade, uma festa do Senhor nem um domingo: nesses
  * dias o santo fica deslocado e a tela mostra a celebração do dia.
  */
 export function santoDoDia(iso) {
-  const hit = SANTOS[iso.slice(5)];
+  const t = tFromISO(iso);
+  const y = new Date(t).getUTCFullYear();
+  const P = pascoa(y);
+  const movel = MOVEIS.find(([dias]) => t === P + dias * DAY);
+  const hit = movel ? [movel[1], movel[2]] : SANTOS[iso.slice(5)];
   if (!hit) return null;
   if (solenidadeDoDia(iso)) return null;
   const lit = diaLiturgico(iso);

@@ -6,12 +6,12 @@
 // Só santos de data fixa. Festas móveis e solenidades continuam sendo
 // resolvidas por diaLiturgico/solenidadeDoDia em js/liturgy.js — este
 // mapa nunca substitui uma solenidade nem um domingo privilegiado.
-// Exceção documentada: Nossa Senhora Mãe da Igreja (25/05 em 2026) e
-// Imaculado Coração de Maria (13/06 em 2026) são festas MÓVEIS — as
-// imagens foram geradas (assets/santos/web/nossa-senhora-mae-da-igreja.jpg
-// e imaculado-coracao-de-maria.jpg) mas NÃO entram neste mapa fixo, pois
-// em 2027 elas caem noutras datas (25/05/2027 é 3ª feira do Tempo Comum
-// e 13/06/2027 é domingo). Precisam de resolução pelo calendário.
+// Exceção resolvida: Nossa Senhora Mãe da Igreja e Imaculado Coração
+// de Maria são festas MÓVEIS — as imagens estão em
+// assets/santos/web/nossa-senhora-mae-da-igreja.jpg e
+// imaculado-coracao-de-maria.jpg e a resolução é pelo calendário em
+// js/liturgy.js (MOVEIS em santoDoDia: Páscoa + 50 e + 69 dias), nunca
+// por este mapa fixo.
 export const SANTOS = {
   // Janeiro
   '01-02': ['Santos Basílio Magno e Gregório Nazianzeno', 'santos-basilio-magno-e-gregorio-nazianzeno'],
