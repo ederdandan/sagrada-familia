@@ -196,6 +196,7 @@ export async function montarRosacea(canvas, { cor = 'verde', tema = 'pergaminho'
     const p = e.touches ? e.touches[0] : e;
     alvo.y = (p.clientX / innerWidth - 0.5) * 0.5;
     alvo.x = (p.clientY / innerHeight - 0.5) * 0.35;
+    loop();
   };
   addEventListener('pointermove', onMove, { passive: true });
 
@@ -210,19 +211,28 @@ export async function montarRosacea(canvas, { cor = 'verde', tema = 'pergaminho'
   ro.observe(canvas);
   resize();
 
-  let visivel = true, raf = 0, t0 = performance.now();
+  let visivel = true, raf = 0, idleTimer = 0, destruido = false, animando = false;
+  const t0 = performance.now();
   const io = new IntersectionObserver(([en]) => { visivel = en.isIntersecting; if (visivel) loop(); }, { threshold: 0 });
   io.observe(canvas);
   const estatico = reducedMotion();
   function loop() {
+    if (destruido) return;
     cancelAnimationFrame(raf);
+    clearTimeout(idleTimer);
     const frame = () => {
-      if (!visivel || document.hidden) return;
+      if (destruido || !visivel || document.hidden) return;
       U.uTime.value = estatico ? 8 : (performance.now() - t0) / 1000;
-      group.rotation.y += (alvo.y - group.rotation.y) * 0.05;
-      group.rotation.x += (alvo.x - group.rotation.x) * 0.05;
+      const dx = alvo.y - group.rotation.y, dy = alvo.x - group.rotation.x;
+      group.rotation.y += dx * 0.05;
+      group.rotation.x += dy * 0.05;
       renderer.render(scene, camera);
-      if (!estatico) raf = requestAnimationFrame(frame);
+      if (estatico) return;
+      // Parada: com a rotação assentada e nada animando, o brilho segue
+      // a 4 quadros/s em vez de 60 — a rosácea parada não precisa
+      // renderizar sem parar, e o celular agradece na bateria.
+      if (Math.abs(dx) > 0.0005 || Math.abs(dy) > 0.0005 || animando) raf = requestAnimationFrame(frame);
+      else idleTimer = setTimeout(frame, 250);
     };
     frame();
   }
@@ -233,12 +243,14 @@ export async function montarRosacea(canvas, { cor = 'verde', tema = 'pergaminho'
   return {
     florescer() {
       if (!gsap || reducedMotion()) { U.uBloom.value = 1; loop(); return; }
+      animando = true;
       gsap.fromTo(U.uBloom, { value: 0 }, { value: 1, duration: 2.4, ease: 'power2.inOut', onUpdate: () => estatico && loop() });
-      gsap.fromTo(group.rotation, { z: -0.5 }, { z: 0, duration: 2.6, ease: 'power3.out' });
+      gsap.fromTo(group.rotation, { z: -0.5 }, { z: 0, duration: 2.6, ease: 'power3.out', onComplete: () => { animando = false; loop(); } });
     },
     definirCor(novaCor, novoTema) {
       const [na, nb, nc] = PALETAS[novaCor] || PALETAS.verde;
       const dark = novoTema && novoTema !== 'pergaminho' ? 1 : 0;
+      animando = !!(gsap && !reducedMotion());
       const to = (col, hex) => { const t = new THREE.Color(hex); return gsap ? gsap.to(col, { r: t.r, g: t.g, b: t.b, duration: 1.2, ease: 'sine.inOut' }) : col.set(hex); };
       to(U.uA.value, na); to(U.uB.value, nb); to(U.uC.value, nc);
       if (novoTema) {
@@ -248,11 +260,13 @@ export async function montarRosacea(canvas, { cor = 'verde', tema = 'pergaminho'
         dust.material.needsUpdate = true;
         gsap ? gsap.to(U.uDark, { value: dark, duration: 0.8 }) : (U.uDark.value = dark);
       }
-      if (gsap && !reducedMotion()) gsap.fromTo(group.rotation, { z: group.rotation.z - 0.35 }, { z: 0, duration: 1.6, ease: 'power3.out' });
+      if (gsap && !reducedMotion()) gsap.fromTo(group.rotation, { z: group.rotation.z - 0.35 }, { z: 0, duration: 1.6, ease: 'power3.out', onComplete: () => { animando = false; loop(); } });
       loop();
     },
     destruir() {
+      destruido = true;
       cancelAnimationFrame(raf);
+      clearTimeout(idleTimer);
       removeEventListener('pointermove', onMove);
       document.removeEventListener('visibilitychange', loop);
       ro.disconnect(); io.disconnect();

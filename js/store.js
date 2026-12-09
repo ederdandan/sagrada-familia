@@ -22,8 +22,35 @@ function setAuth(user, perfil) {
 }
 
 // ------------------------------------------------------------------ cópia offline
+// A cópia offline vive no localStorage (cota ~5 MB) e nunca expirava:
+// cada música aberta guardava a cifra inteira e, quando a cota estourava,
+// guardar() falhava em silêncio e a cópia parava de atualizar — o app
+// deixava de funcionar sem sinal sem avisar. Limite com poda das mais
+// antigas: no máximo 300 entradas; 'perfil' e 'momentos' nunca saem.
+const OFF_MAX = 300;
+const OFF_ORDEM = OFF + 'ordem';
+function lerOrdem() {
+  try { return JSON.parse(localStorage.getItem(OFF_ORDEM) || '[]'); } catch { return []; }
+}
+function salvarOrdem(lista) {
+  try { localStorage.setItem(OFF_ORDEM, JSON.stringify(lista)); } catch { /* ignora */ }
+}
+function podarOrdem(lista, max = OFF_MAX) {
+  while (lista.length > max) {
+    const i = lista.findIndex((k) => k !== 'perfil' && k !== 'momentos');
+    if (i < 0) break;
+    const velha = lista.splice(i, 1)[0];
+    try { localStorage.removeItem(OFF + velha); } catch { /* ignora */ }
+  }
+  return lista;
+}
 function guardar(key, val) {
-  try { localStorage.setItem(OFF + key, JSON.stringify(val)); } catch { /* cota */ }
+  try { localStorage.setItem(OFF + key, JSON.stringify(val)); } catch {
+    // Cota cheia: apaga as mais antigas e tenta de novo uma vez.
+    salvarOrdem(podarOrdem(lerOrdem(), 150));
+    try { localStorage.setItem(OFF + key, JSON.stringify(val)); } catch { /* cota */ }
+  }
+  salvarOrdem(podarOrdem(lerOrdem().filter((k) => k !== key).concat(key)));
   return val;
 }
 function recuperar(key) {
@@ -169,7 +196,7 @@ const supa = {
     const o = await this.missa(origemId);
     const nova = ok(await c.from('missas').insert({ data, horario: o.horario, titulo: null, cor: null, observacoes: o.observacoes }).select().single());
     try {
-      if (o.itens.length) ok(await c.from('missa_itens').insert(o.itens.map((i) => ({ missa_id: nova.id, momento: i.momento, posicao: i.posicao, musica_id: i.musica_id, tom: i.tom, capo: i.capo, observacao: i.observacao }))));
+      if (o.itens.length) ok(await c.from('missa_itens').insert(o.itens.map((i) => ({ missa_id: nova.id, momento: i.momento, posicao: i.posicao, musica_id: i.musica_id, tom: i.tom, capo: i.capo, observacao: i.observacao, oficial: i.oficial }))));
     } catch (e) {
       // Falha no meio não pode deixar uma missa clonada vazia no calendário.
       await c.from('missas').delete().eq('id', nova.id).catch(() => {});
