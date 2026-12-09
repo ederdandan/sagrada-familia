@@ -31,8 +31,18 @@ function recuperar(key) {
 }
 async function comCopia(key, fn) {
   try {
-    return guardar(key, await fn());
+    const v = await fn();
+    emit('offline', false);
+    return guardar(key, v);
   } catch (e) {
+    const m = String(e?.message || '');
+    // Registro excluído no servidor, sem permissão ou dado inválido: a cópia
+    // guardada está errada — apaga e mostra o erro, em vez de ressuscitar
+    // um dado que não existe mais. A cópia só vale para falha de rede.
+    if (/no\) rows|PGRST116|row-level security|42501|violates check constraint/i.test(m)) {
+      try { localStorage.removeItem(OFF + key); } catch { /* ignora */ }
+      throw e;
+    }
     const c = recuperar(key);
     if (c !== null) { emit('offline', true); return c; }
     throw e;
@@ -106,7 +116,7 @@ const supa = {
 
   async musicas(busca = '') {
     return comCopia('musicas:' + busca, async () => {
-      const todas = ok(await (await client()).from('musicas').select('id,titulo,autor,tom,youtube_url,origem,atualizado_em').order('titulo').limit(500));
+      const todas = ok(await (await client()).from('musicas').select('id,titulo,autor,tom,conteudo,youtube_url,origem,atualizado_em').order('titulo').limit(500));
       return casaBusca(todas, busca);
     });
   },
@@ -128,12 +138,17 @@ const supa = {
 
   /** Momentos personalizados (categorias criadas pelo ministério). */
   async momentosPersonalizados() {
-    return ok(await (await client()).from('momentos_personalizados').select('*').order('apos_momento').order('ordem').order('nome'));
+    return comCopia('momentos', async () => ok(await (await client()).from('momentos_personalizados').select('*').order('apos_momento').order('ordem').order('nome')));
   },
   async salvarMomento(mp) {
-    return ok(await (await client()).from('momentos_personalizados').upsert({ ...mp, id: mp.id || undefined }).select().single());
+    const r = ok(await (await client()).from('momentos_personalizados').upsert({ ...mp, id: mp.id || undefined }).select().single());
+    try { localStorage.removeItem(OFF + 'momentos'); } catch { /* ignora */ }
+    return r;
   },
-  async excluirMomento(id) { ok(await (await client()).from('momentos_personalizados').delete().eq('id', id)); },
+  async excluirMomento(id) {
+    ok(await (await client()).from('momentos_personalizados').delete().eq('id', id));
+    try { localStorage.removeItem(OFF + 'momentos'); } catch { /* ignora */ }
+  },
   async usosDoMomento(slug) {
     const rows = ok(await (await client()).from('missa_itens').select('id').eq('momento', slug).limit(1));
     return rows.length;
@@ -142,7 +157,13 @@ const supa = {
     const c = await client();
     const o = await this.missa(origemId);
     const nova = ok(await c.from('missas').insert({ data, horario: o.horario, titulo: null, cor: null, observacoes: o.observacoes }).select().single());
-    if (o.itens.length) ok(await c.from('missa_itens').insert(o.itens.map((i) => ({ missa_id: nova.id, momento: i.momento, posicao: i.posicao, musica_id: i.musica_id, tom: i.tom, capo: i.capo, observacao: i.observacao }))));
+    try {
+      if (o.itens.length) ok(await c.from('missa_itens').insert(o.itens.map((i) => ({ missa_id: nova.id, momento: i.momento, posicao: i.posicao, musica_id: i.musica_id, tom: i.tom, capo: i.capo, observacao: i.observacao }))));
+    } catch (e) {
+      // Falha no meio não pode deixar uma missa clonada vazia no calendário.
+      await c.from('missas').delete().eq('id', nova.id).catch(() => {});
+      throw e;
+    }
     return nova;
   },
 
@@ -152,26 +173,36 @@ const supa = {
   /** Mudanças no repertório de uma missa (ex.: novo tom salvo por outro músico). */
   assinarMissa(id, cb) {
     let ch;
+    let cancelado = false;
     client().then((c) => {
+      if (cancelado) return;
       ch = c.channel('missa-' + id).on('postgres_changes', { event: '*', schema: 'public', table: 'missa_itens', filter: `missa_id=eq.${id}` }, () => cb()).subscribe();
-    });
-    return () => ch && sb.removeChannel(ch);
+    }).catch((e) => console.warn('Assinatura da missa falhou', e));
+    return () => { cancelado = true; if (ch) sb.removeChannel(ch); };
   },
 
   /** Canal do Modo Palco: broadcast leve + presença de quem está conectado. */
-  palco(missaId, { onEstado, onPresenca }) {
+  palco(missaId, { onEstado, onPresenca, onPedidoEstado }) {
     let ch;
     const me = auth.user?.id || 'visitante-' + uid().slice(0, 8);
     const ready = client().then((c) => {
       ch = c.channel('palco-' + missaId, { config: { broadcast: { self: false }, presence: { key: me } } });
       ch.on('broadcast', { event: 'estado' }, ({ payload }) => onEstado(payload));
+      ch.on('broadcast', { event: 'pedido-estado' }, () => onPedidoEstado?.());
       ch.on('presence', { event: 'sync' }, () => onPresenca(Object.values(ch.presenceState()).map((a) => a[0])));
-      return new Promise((res) => ch.subscribe((st) => { if (st === 'SUBSCRIBED') { ch.track({ nome: auth.perfil?.nome || 'Visitante', regente: false }); res(); } }));
+      return Promise.race([
+        new Promise((res, rej) => ch.subscribe((st) => {
+          if (st === 'SUBSCRIBED') { ch.track({ nome: auth.perfil?.nome || 'Visitante', regente: false }); res(); }
+          else if (st === 'CHANNEL_ERROR' || st === 'TIMED_OUT' || st === 'CLOSED') rej(new Error('Não foi possível conectar ao Modo Palco'));
+        })),
+        new Promise((_, rej) => setTimeout(() => rej(new Error('Tempo esgotado ao conectar ao Modo Palco')), 8000)),
+      ]);
     });
     return {
       async enviar(estado) { await ready; ch.send({ type: 'broadcast', event: 'estado', payload: estado }); },
       async anunciar(meta) { await ready; ch.track(meta); },
-      sair() { if (ch) sb.removeChannel(ch); },
+      async pedirEstado() { await ready; ch.send({ type: 'broadcast', event: 'pedido-estado' }); },
+      sair() { ready.then(() => { if (ch) sb.removeChannel(ch); }).catch(() => {}); },
     };
   },
 };

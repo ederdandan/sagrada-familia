@@ -62,7 +62,7 @@ create index if not exists missas_data_idx on public.missas (data);
 create table if not exists public.missa_itens (
   id             uuid primary key default gen_random_uuid(),
   missa_id       uuid not null references public.missas (id) on delete cascade,
-  momento        text not null check (momento in ('ambientacao','entrada','ato-penitencial','gloria','salmo','aclamacao','oferendas','santo','cordeiro','comunhao','pos-comunhao','final')),
+  momento        text not null, -- validado pelo trigger t_validar_momento (12 fixos + slugs de momentos_personalizados)
   posicao        int not null default 0,
   musica_id      uuid references public.musicas (id) on delete set null,
   tom            text check (tom is null or char_length(tom) <= 8),
@@ -90,6 +90,24 @@ insert into public.momentos_personalizados (slug, nome, apos_momento, ordem) val
   ('entrada-da-biblia', 'Entrada da Bíblia', 'entrada', 0),
   ('entrada-da-vela', 'Entrada da Vela', 'entrada', 1)
 on conflict (slug) do nothing;
+
+-- Validação do momento: 12 fixos OU slug cadastrado em momentos_personalizados.
+-- (CHECK não aceita subconsulta, por isso é trigger; ver migracao-momento-livre.sql)
+create or replace function public.validar_momento() returns trigger
+language plpgsql as $$
+begin
+  if new.momento in ('ambientacao', 'entrada', 'ato-penitencial', 'gloria', 'salmo',
+    'aclamacao', 'oferendas', 'santo', 'cordeiro', 'comunhao', 'pos-comunhao', 'final') then
+    return new;
+  end if;
+  if exists (select 1 from public.momentos_personalizados where slug = new.momento) then
+    return new;
+  end if;
+  raise exception 'Momento desconhecido: %', new.momento;
+end $$;
+drop trigger if exists t_validar_momento on public.missa_itens;
+create trigger t_validar_momento before insert or update on public.missa_itens
+  for each row execute function public.validar_momento();
 
 -- ---------------------------------------------------------------- funções de papel
 create or replace function public.e_editor() returns boolean

@@ -13,7 +13,7 @@ const tFromISO = (iso) => { const [y, m, d] = iso.split('-').map(Number); return
 export const CORES = {
   verde: { nome: 'Verde', hex: '#2E7D4F' },
   roxo: { nome: 'Roxo', hex: '#6A3D9A' },
-  branco: { nome: 'Branco', hex: '#B08A2E' },
+  branco: { nome: 'Branco', hex: '#7A5C14' },
   vermelho: { nome: 'Vermelho', hex: '#B3261E' },
   rosa: { nome: 'Rosa', hex: '#C2577F' },
 };
@@ -204,12 +204,16 @@ export const nomeMomento = (id, extras = []) => {
 export function momentosCompletos(extras = []) {
   const lista = MOMENTOS.map(([id, nome]) => [id, nome]);
   const ordenados = [...extras].sort((a, b) => (a.ordem || 0) - (b.ordem || 0) || String(a.nome).localeCompare(String(b.nome)));
+  const desloc = {};
   for (const ex of ordenados) {
     const slug = ex.slug || ex[0];
     const nome = ex.nome || ex[1];
     if (lista.some(([id]) => id === slug)) continue;
-    const apos = lista.findIndex(([id]) => id === (ex.apos_momento || 'entrada'));
-    lista.splice(apos >= 0 ? apos + 1 : lista.length, 0, [slug, nome]);
+    const apos = ex.apos_momento || 'entrada';
+    const base = lista.findIndex(([id]) => id === apos);
+    const k = desloc[apos] || 0;
+    lista.splice(base >= 0 ? base + 1 + k : lista.length, 0, [slug, nome]);
+    desloc[apos] = k + 1;
   }
   return lista;
 }
