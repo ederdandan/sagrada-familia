@@ -1,0 +1,18 @@
+{
+  "projeto": "Ministério de Música Sagrada Família",
+  "origem": "https://dserlvoczufaiiapixst.supabase.co",
+  "exportado_em": "2026-12-09T20:23:49+00:00",
+  "tabelas": {
+    "musicas": 308,
+    "missas": 21,
+    "missa_itens": 402,
+    "momentos_personalizados": 2
+  },
+  "excluidas": {
+    "perfis": "dados pessoais dos músicos",
+    "push_subscriptions": "chaves de push dos aparelhos",
+    "app_config": "contém a chave privada VAPID",
+    "push_envios": "log operacional"
+  },
+  "observacao": "Foto do banco no momento da exportação. Restaurar com: importar cada arquivo na tabela de mesmo nome, respeitando as chaves (musicas.id, missas.id, missa_itens.id, momentos_personalizados.slug) e a ordem missas/musicas antes de missa_itens."
+}
