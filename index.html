@@ -19,6 +19,31 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/app.css">
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <!-- Tela de carregamento com a cara do tempo litúrgico: a cor e o símbolo
+       do dia (Advento, Natal, Quaresma, Semana Santa, Páscoa, Tempo Comum)
+       são calculados aqui, antes do app abrir. -->
+  <script type="module">
+    import { diaLiturgico } from './js/liturgy.js';
+    import { isoDate } from './js/util.js';
+    const MOTIVOS = {
+      advento: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c1.2 1.6 2 2.8 2 4a2 2 0 1 1-4 0c0-1.2.8-2.4 2-4z"/><path d="M12 8.5V11"/><path d="M9 11h6v9H9z"/><path d="M7 20h10"/></svg>',
+      natal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>',
+      quaresma: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18"/><path d="M6.5 8.5h11"/></svg>',
+      'semana-santa': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18"/><path d="M6.5 8.5h11"/><path d="M8 21h8"/></svg>',
+      pascoa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></svg>',
+      comum: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c-2.5 0-4-1.8-4-4 2.5 0 4 1.8 4 4z"/><path d="M12 9c2.5 0 4-1.8 4-4-2.5 0-4 1.8-4 4z"/><path d="M12 14c-2.5 0-4-1.8-4-4 2.5 0 4 1.8 4 4z"/><path d="M12 14c2.5 0 4-1.8 4-4-2.5 0-4 1.8-4 4z"/></svg>',
+    };
+    const NOMES = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Páscoa', comum: 'Tempo Comum' };
+    try {
+      const lit = diaLiturgico(isoDate());
+      document.documentElement.dataset.lit = lit.cor;
+      document.documentElement.dataset.tempo = lit.tempo;
+      const motivo = document.getElementById('carregando-motivo');
+      if (motivo) motivo.innerHTML = MOTIVOS[lit.tempo] || MOTIVOS.comum;
+      const tempo = document.getElementById('carregando-tempo');
+      if (tempo) tempo.textContent = NOMES[lit.tempo] || '';
+    } catch { /* mantém o padrão verde */ }
+  </script>
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
@@ -38,7 +63,7 @@
   </header>
 
   <main id="view" tabindex="-1" aria-live="polite">
-    <div class="carregando-app"><span class="emblema"></span></div>
+    <div class="carregando-app"><span class="emblema"></span><span class="motivo" id="carregando-motivo" aria-hidden="true"></span><p class="tempo" id="carregando-tempo"></p></div>
   </main>
 
   <nav class="dock" aria-label="Seções">

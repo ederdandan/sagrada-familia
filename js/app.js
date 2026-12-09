@@ -133,6 +133,7 @@ async function telaInicio() {
   aplicarCor(prox?.cor || lit.cor);
 
   view.innerHTML = `
+  ${modo === 'demo' ? `<p class="aviso demo">Modo demonstração: os dados ficam só neste aparelho e o login é simulado — a banda não vê o que você marca aqui. <a href="#/conta">Configure o Supabase</a> para todo mundo compartilhar o mesmo repertório.</p>` : ''}
   <section class="hero">
     <div class="rosa-wrap" data-cor="${lit.cor}">
       <canvas id="rosa" aria-hidden="true"></canvas>
