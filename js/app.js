@@ -968,7 +968,7 @@ async function telaAcervo() {
   view.innerHTML = `
   <article class="acervo">
     <header class="pag-head"><h1>Acervo</h1>
-      ${ed ? `<div class="botoes"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a><a class="btn ghost" href="#/momentos">Momentos</a></div>` : ''}
+      ${ed ? `<div class="botoes"><a class="btn primary pequeno" href="#/musica/nova">Nova música</a><a class="btn ghost pequeno" href="#/musica/nova?pdf=1">Importar PDF</a><a class="btn ghost pequeno" href="#/momentos">Momentos</a></div>` : ''}
     </header>
     <div class="busca">${icon('search')}<input type="search" id="q" placeholder="Buscar por título ou autor" aria-label="Buscar música"></div>
     <ul class="lista-acervo" id="lista"></ul>
