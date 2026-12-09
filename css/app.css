@@ -332,6 +332,10 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .links-canto a:not(.btn) { color: var(--accent); }
 .ouvir { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); font-weight: 600; white-space: nowrap; }
 .ouvir svg { width: 16px; height: 16px; }
+.canto a.ouvir { flex: none; display: inline-flex; }
+.lista-acervo li { display: flex; align-items: center; gap: 8px; }
+.lista-acervo li > a:first-child { flex: 1; min-width: 0; }
+.lista-acervo a.ouvir { display: inline-flex; width: auto; border: 0; padding: 6px 2px; }
 .ferramentas {
   position: sticky; top: calc(var(--topo) + env(safe-area-inset-top)); z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
