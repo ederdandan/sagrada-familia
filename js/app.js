@@ -30,13 +30,6 @@ function aplicarCor(cor) {
   const pill = $('#lit-pill');
   if (pill) pill.querySelector('span').textContent = CORES[cor].nome;
 }
-function ciclarTema() {
-  const ordem = ['pergaminho', 'presbiterio', 'contraste'];
-  const next = ordem[(ordem.indexOf(prefs.get('tema')) + 1) % ordem.length];
-  prefs.set('tema', next);
-  aplicarTema(next);
-  toast({ pergaminho: 'Modo Pergaminho', presbiterio: 'Modo Presbitério (escuro)', contraste: 'Alto contraste' }[next]);
-}
 
 // ------------------------------------------------------------------ tamanho da letra (site todo)
 // A mesma preferência já usada pela cifra; aqui ela vira a escala global
@@ -1235,7 +1228,6 @@ async function iniciar() {
   aplicarTema(prefs.get('tema'));
   aplicarFonte();
   aplicarCor(diaLiturgico(isoDate()).cor);
-  $('#tema-btn').addEventListener('click', ciclarTema);
   $('#menu-btn').addEventListener('click', dialogoAjustes);
   const atualizarConta = () => {
     const b = $('#conta-dock');
