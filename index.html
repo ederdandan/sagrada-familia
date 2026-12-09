@@ -19,56 +19,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/app.css">
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <!-- Tela de carregamento com a cara do tempo litúrgico: a cor e o símbolo
-       do dia (Advento, Natal, Quaresma, Semana Santa, Páscoa, Tempo Comum)
-       são calculados aqui, antes do app abrir. -->
+  <!-- Tela de carregamento: só o logo da Sagrada Família, bem grande.
+       O script abaixo só pré-pinta a cor litúrgica do dia no documento
+       antes do app abrir; o santo/solenidade do dia continua no hero
+       da tela inicial, não aqui. -->
   <script type="module">
-    import { diaLiturgico, solenidadeDoDia, santoDoDia } from './js/liturgy.js';
+    import { diaLiturgico } from './js/liturgy.js';
     import { isoDate } from './js/util.js';
-    const MOTIVOS = {
-      advento: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c1.2 1.6 2 2.8 2 4a2 2 0 1 1-4 0c0-1.2.8-2.4 2-4z"/><path d="M12 8.5V11"/><path d="M9 11h6v9H9z"/><path d="M7 20h10"/></svg>',
-      natal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>',
-      quaresma: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18"/><path d="M6.5 8.5h11"/></svg>',
-      'semana-santa': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18"/><path d="M6.5 8.5h11"/><path d="M8 21h8"/></svg>',
-      pascoa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></svg>',
-      comum: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c-2.5 0-4-1.8-4-4 2.5 0 4 1.8 4 4z"/><path d="M12 9c2.5 0 4-1.8 4-4-2.5 0-4 1.8-4 4z"/><path d="M12 14c-2.5 0-4-1.8-4-4 2.5 0 4 1.8 4 4z"/><path d="M12 14c2.5 0 4-1.8 4-4-2.5 0-4 1.8-4 4z"/></svg>',
-    };
-    const NOMES = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Páscoa', comum: 'Tempo Comum' };
-    const NOMES_SOLENE = { 'maria-mae-de-deus': 'Santa Maria, Mãe de Deus', 'sao-jose': 'São José', anunciacao: 'Anunciação do Senhor', 'joao-batista': 'São João Batista', imaculada: 'Imaculada Conceição', natal: 'Natal do Senhor', 'sagrada-familia': 'Sagrada Família', epifania: 'Epifania do Senhor', batismo: 'Batismo do Senhor', pascoa: 'Páscoa do Senhor', ascensao: 'Ascensão do Senhor', pentecostes: 'Pentecostes', trindade: 'Santíssima Trindade', 'corpus-christi': 'Corpus Christi', 'sagrado-coracao': 'Sagrado Coração de Jesus', 'pedro-e-paulo': 'São Pedro e São Paulo', assuncao: 'Assunção de Nossa Senhora', 'todos-os-santos': 'Todos os Santos', 'cristo-rei': 'Cristo Rei' };
     try {
-      // ?dia=AAAA-MM-DD só para pré-visualizar outra data na tela de carregamento.
+      // ?dia=AAAA-MM-DD só para pré-visualizar outra data.
       const diaPrev = new URLSearchParams(location.search).get('dia');
       const hoje = diaPrev && /^\d{4}-\d{2}-\d{2}$/.test(diaPrev) ? diaPrev : isoDate();
       const lit = diaLiturgico(hoje);
       document.documentElement.dataset.lit = lit.cor;
       document.documentElement.dataset.tempo = lit.tempo;
-      const solene = solenidadeDoDia(hoje);
-      // Precedência: solenidade → santo do dia → emblema do tempo.
-      const santo = solene ? null : santoDoDia(hoje);
-      const img = document.getElementById('carregando-solene');
-      const emblema = document.querySelector('.carregando-app .emblema');
-      const motivo = document.getElementById('carregando-motivo');
-      const tempo = document.getElementById('carregando-tempo');
-      if (solene && img) {
-        img.onerror = () => { img.style.display = 'none'; if (emblema) emblema.style.display = ''; if (motivo) motivo.innerHTML = MOTIVOS[lit.tempo] || MOTIVOS.comum; };
-        img.src = `assets/solenidades/web/${solene.slug}.jpg`;
-        img.alt = NOMES_SOLENE[solene.slug] || solene.nome;
-        img.hidden = false;
-        if (emblema) emblema.style.display = 'none';
-        if (motivo) motivo.style.display = 'none';
-        if (tempo) tempo.textContent = NOMES_SOLENE[solene.slug] || solene.nome;
-      } else if (santo && img) {
-        img.onerror = () => { img.style.display = 'none'; if (emblema) emblema.style.display = ''; if (motivo) { motivo.innerHTML = MOTIVOS[lit.tempo] || MOTIVOS.comum; motivo.style.display = ''; } if (tempo) tempo.textContent = NOMES[lit.tempo] || ''; };
-        img.src = `assets/santos/web/${santo.slug}.jpg`;
-        img.alt = santo.nome;
-        img.hidden = false;
-        if (emblema) emblema.style.display = 'none';
-        if (motivo) motivo.style.display = 'none';
-        if (tempo) tempo.textContent = `${santo.nome} · ${NOMES[lit.tempo] || ''}`.replace(/ · $/, '');
-      } else {
-        if (motivo) motivo.innerHTML = MOTIVOS[lit.tempo] || MOTIVOS.comum;
-        if (tempo) tempo.textContent = NOMES[lit.tempo] || '';
-      }
     } catch { /* mantém o padrão verde */ }
   </script>
   <script type="module" src="js/app.js"></script>
@@ -90,7 +54,7 @@
   </header>
 
   <main id="view" tabindex="-1" aria-live="polite">
-    <div class="carregando-app"><span class="emblema"></span><img class="solene" id="carregando-solene" alt="" hidden><span class="motivo" id="carregando-motivo" aria-hidden="true"></span><p class="tempo" id="carregando-tempo"></p><img class="carregando-logo" src="assets/logo.jpg" alt="Sagrada Família — Ministério de Música" onerror="this.style.display='none'"></div>
+    <div class="carregando-app"><img class="carregando-logo" src="assets/logo.jpg" alt="Sagrada Família — Ministério de Música" onerror="this.style.display='none'"></div>
   </main>
 
   <nav class="dock" aria-label="Seções">
