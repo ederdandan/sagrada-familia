@@ -340,6 +340,7 @@ function linhaItem(m, it, ed) {
   const tom = it.tom || s.tom || detectKey(s.conteudo) || '';
   return `<div class="canto">
     <a href="#/missa/${m.id}/canto/${it.id}"><b>${esc(s.titulo)}</b>${s.autor ? `<small>${esc(s.autor)}</small>` : ''}</a>
+    ${s.youtube_url ? `<a class="ouvir" href="${esc(s.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}
     <span class="tom" title="Tom da banda">${esc(tom)}${it.capo ? `<small>capo ${it.capo}</small>` : ''}</span>
     ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover ${esc(s.titulo)} da missa">${icon('trash')}</button>` : ''}
   </div>`;
@@ -718,7 +719,7 @@ async function telaAcervo() {
   const lista = $('#lista');
   const buscar = async (q) => {
     const ms = await store.musicas(q).catch(() => []);
-    lista.innerHTML = ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small><span class="tom">${esc(x.tom || '')}</span></a></li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
+    lista.innerHTML = ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small><span class="tom">${esc(x.tom || '')}</span></a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
   };
   let tmr;
   $('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });

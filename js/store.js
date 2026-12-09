@@ -96,7 +96,7 @@ const supa = {
 
   async musicas(busca = '') {
     return comCopia('musicas:' + busca, async () => {
-      let q = (await client()).from('musicas').select('id,titulo,autor,tom,atualizado_em').order('titulo').limit(500);
+      let q = (await client()).from('musicas').select('id,titulo,autor,tom,youtube_url,atualizado_em').order('titulo').limit(500);
       if (busca) q = q.or(`titulo.ilike.%${busca.replace(/[%,()]/g, ' ')}%,autor.ilike.%${busca.replace(/[%,()]/g, ' ')}%`);
       return ok(await q);
     });
