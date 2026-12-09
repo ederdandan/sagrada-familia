@@ -137,6 +137,11 @@ async function telaInicio() {
   // santo do dia → rosácea. O ?dia=AAAA-MM-DD (pré-visualização) vale
   // aqui também; sem ele, usa a data de hoje. O resto da tela inicial
   // (próxima missa, calendário) continua com a data real.
+  // Layout aprovado (mockup v6): com santo/solenidade, a imagem grande
+  // e redonda substitui a rosácea, sozinha, sem selo/logo por cima; o
+  // nome da celebração fica logo abaixo dela, com um espaço pequeno e
+  // claro (14px, .hero-santo .hero-celeb) — sem encostar e sem cortar.
+  // Sem santo/solenidade, tudo como antes: rosácea + selo do logo.
   const NOMES_TEMPO = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', 'semana-santa': 'Semana Santa', pascoa: 'Páscoa', comum: 'Tempo Comum' };
   const diaPrev = new URLSearchParams(location.search).get('dia');
   const heroISO = diaPrev && /^\d{4}-\d{2}-\d{2}$/.test(diaPrev) ? diaPrev : hoje;
@@ -149,14 +154,17 @@ async function telaInicio() {
       ? { src: `assets/santos/web/${santoHero.slug}.jpg`, nome: santoHero.nome }
       : null;
   const heroCeleb = heroImg ? `${heroImg.nome} · ${NOMES_TEMPO[litHero.tempo] || ''}`.replace(/ · $/, '') : '';
+  const heroTop = heroImg ? `
+    <div class="hero-santo-img"><img class="hero-santo-foto" src="${esc(heroImg.src)}" alt="${esc(heroImg.nome)}"></div>` : `
+    <div class="rosa-wrap" data-cor="${lit.cor}">
+      <canvas id="rosa" aria-hidden="true"></canvas>
+      <div class="selo" aria-hidden="true"><span class="emblema"></span></div>
+    </div>`;
 
   view.innerHTML = `
   ${modo === 'demo' ? `<p class="aviso demo">Modo demonstração: os dados ficam só neste aparelho e o login é simulado — a banda não vê o que você marca aqui. <a href="#/conta">Configure o Supabase</a> para todo mundo compartilhar o mesmo repertório.</p>` : ''}
-  <section class="hero">
-    <div class="rosa-wrap" data-cor="${lit.cor}">
-      <canvas id="rosa" aria-hidden="true"></canvas>
-      <div class="selo" aria-hidden="true">${heroImg ? `<img class="selo-santo" src="${esc(heroImg.src)}" alt="${esc(heroImg.nome)}">` : `<span class="emblema"></span>`}</div>
-    </div>
+  <section class="hero${heroImg ? ' hero-santo' : ''}">
+    ${heroTop}
     <div class="hero-txt">
       ${heroCeleb ? `<p class="hero-celeb">${esc(heroCeleb)}</p>` : ''}
       <p class="assina">Ministério de Música</p>
@@ -194,27 +202,42 @@ async function telaInicio() {
     await desenharMes();
   });
 
-  // Rosácea 3D + abertura orquestrada (um único momento de movimento)
+  // Rosácea 3D + abertura orquestrada (um único momento de movimento).
+  // Só existe canvas quando não há santo/solenidade no hero.
   const canvas = $('#rosa');
-  montarRosacea(canvas, { cor: litAtual, tema: prefs.get('tema') }).then((r) => {
-    if (!document.body.contains(canvas)) return r.destruir();
-    rosa = r;
-    cleanup.push(() => { r.destruir(); rosa = null; });
-    r.florescer();
-  });
-  // Se a imagem do santo no selo falhar, volta ao selo com o logo.
-  const seloImg = view.querySelector('.selo-santo');
-  if (seloImg) {
-    seloImg.addEventListener('error', () => {
-      const selo = seloImg.closest('.selo');
-      if (selo) selo.innerHTML = '<span class="emblema"></span>';
+  if (canvas) {
+    montarRosacea(canvas, { cor: litAtual, tema: prefs.get('tema') }).then((r) => {
+      if (!document.body.contains(canvas)) return r.destruir();
+      rosa = r;
+      cleanup.push(() => { r.destruir(); rosa = null; });
+      r.florescer();
+    });
+  }
+  // Se a imagem grande do santo/solenidade falhar, volta ao hero de
+  // sempre: rosácea + selo do logo, sem nome de celebração.
+  const santoImg = view.querySelector('.hero-santo-foto');
+  if (santoImg) {
+    santoImg.addEventListener('error', () => {
+      const hero = view.querySelector('.hero-santo');
+      if (!hero) return;
+      hero.classList.remove('hero-santo');
+      hero.querySelector('.hero-santo-img').outerHTML = `<div class="rosa-wrap" data-cor="${lit.cor}"><canvas id="rosa" aria-hidden="true"></canvas><div class="selo" aria-hidden="true"><span class="emblema"></span></div></div>`;
       view.querySelector('.hero-celeb')?.remove();
+      const c2 = $('#rosa');
+      if (c2) {
+        montarRosacea(c2, { cor: litAtual, tema: prefs.get('tema') }).then((r) => {
+          if (!document.body.contains(c2)) return r.destruir();
+          rosa = r;
+          cleanup.push(() => { r.destruir(); rosa = null; });
+          r.florescer();
+        });
+      }
     }, { once: true });
   }
   const g = window.gsap;
   if (g && !reducedMotion()) {
     g.timeline({ defaults: { ease: 'power3.out' } })
-      .from('.selo', { scale: 0.6, opacity: 0, duration: 0.9 }, 0.9)
+      .from('.selo, .hero-santo-img', { scale: 0.6, opacity: 0, duration: 0.9 }, 0.9)
       .from('.hero-txt > *', { y: 18, opacity: 0, duration: 0.8, stagger: 0.12 }, 1.2)
       .from('.prox-card', { y: 24, opacity: 0, duration: 0.7 }, 1.6);
   }
