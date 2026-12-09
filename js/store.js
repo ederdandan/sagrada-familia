@@ -106,7 +106,7 @@ const supa = {
 
   async musicas(busca = '') {
     return comCopia('musicas:' + busca, async () => {
-      const todas = ok(await (await client()).from('musicas').select('id,titulo,autor,tom,youtube_url,atualizado_em').order('titulo').limit(500));
+      const todas = ok(await (await client()).from('musicas').select('id,titulo,autor,tom,youtube_url,origem,atualizado_em').order('titulo').limit(500));
       return casaBusca(todas, busca);
     });
   },

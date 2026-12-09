@@ -33,6 +33,10 @@ create table if not exists public.musicas (
   youtube_url    text,
   fonte          text,
   fonte_url      text,
+  -- origem da música: 'manual' (digitada na mão), 'pdf' (importada por PDF/OCR),
+  -- 'web' (trazida da web). Toda música nova vai para o acervo e pode ser
+  -- reutilizada em qualquer missa futura.
+  origem         text check (origem is null or origem in ('manual', 'pdf', 'web')),
   criado_por     uuid references auth.users (id) on delete set null default auth.uid(),
   atualizado_em  timestamptz not null default now()
 );
@@ -41,6 +45,7 @@ create table if not exists public.musicas (
 alter table public.musicas add column if not exists youtube_url text;
 alter table public.musicas add column if not exists fonte text;
 alter table public.musicas add column if not exists fonte_url text;
+alter table public.musicas add column if not exists origem text;
 
 create table if not exists public.missas (
   id             uuid primary key default gen_random_uuid(),

@@ -339,6 +339,7 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .selo { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
 .selo.oficial { background: var(--lit); color: var(--on-lit); }
 .selo.opcional { border: 1px solid var(--line-strong); color: var(--muted); }
+.selo.origem { border: 1px solid var(--line-strong); color: var(--muted); }
 .ferramentas {
   position: sticky; top: calc(var(--topo) + env(safe-area-inset-top)); z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;

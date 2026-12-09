@@ -506,6 +506,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
       ${missa ? `<a class="voltar" href="#/missa/${missa.id}">${icon('left')} ${esc(nomeMomento(item.momento))}</a>` : `<a class="voltar" href="#/acervo">${icon('left')} Acervo</a>`}
       <h1>${esc(musica.titulo)}</h1>
       ${musica.autor ? `<p class="autor">${esc(musica.autor)}</p>` : ''}
+      ${musica.origem ? `<p><span class="selo origem">${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[musica.origem] || musica.origem)}</span></p>` : ''}
       ${(musica.youtube_url || musica.fonte_url) ? `<p class="links-canto">
         ${musica.youtube_url ? `<a class="btn ghost" href="${esc(musica.youtube_url)}" target="_blank" rel="noopener">${icon('play')} Ouvir no YouTube</a>` : ''}
         ${musica.fonte_url ? `<a href="${esc(musica.fonte_url)}" target="_blank" rel="noopener">Fonte da cifra: ${esc(musica.fonte || 'ver fonte')}</a>` : (musica.fonte ? `<span>Fonte da cifra: ${esc(musica.fonte)}</span>` : '')}
@@ -655,7 +656,7 @@ function mostrarAcorde(nome, instId) {
 async function telaEditorMusica(id) {
   if (!podeEditar()) throw new Error('Somente músicos aprovados podem editar músicas.');
   const q = new URLSearchParams(location.hash.split('?')[1] || '');
-  const musica = id ? await store.musica(id) : { titulo: '', autor: '', tom: '', conteudo: '', youtube_url: '', fonte: '', fonte_url: '' };
+  const musica = id ? await store.musica(id) : { titulo: '', autor: '', tom: '', conteudo: '', youtube_url: '', fonte: '', fonte_url: '', origem: q.get('pdf') ? 'pdf' : 'manual' };
   view.innerHTML = `
   <article class="editor">
     <header class="canto-head">
@@ -676,6 +677,11 @@ async function telaEditorMusica(id) {
       </div>
       <div class="row gap">
         <label class="grow">Ouvir no YouTube (link)<input name="youtube_url" type="url" value="${esc(musica.youtube_url || '')}" placeholder="https://www.youtube.com/watch?v=…"></label>
+        <label>Origem <small>(tag)</small><select name="origem">
+          <option value="manual" ${musica.origem === 'manual' ? 'selected' : ''}>Manual — digitada na mão</option>
+          <option value="pdf" ${musica.origem === 'pdf' ? 'selected' : ''}>Automático — importada por PDF</option>
+          <option value="web" ${musica.origem === 'web' ? 'selected' : ''}>Web</option>
+        </select></label>
       </div>
       <div class="row gap">
         <label class="grow">Fonte da cifra<input name="fonte" value="${esc(musica.fonte || '')}" placeholder="Ex.: Cifra Club, folheto da arquidiocese"></label>
@@ -710,6 +716,7 @@ async function telaEditorMusica(id) {
       const f = $('#f-mus');
       if (!f.titulo.value) f.titulo.value = r.titulo;
       if (!f.tom.value) f.tom.value = detectKey(r.texto) || '';
+      if (f.origem) f.origem.value = 'pdf'; // importada por PDF (automático, com ou sem OCR)
       prev();
       set(r.usouOCR ? 'Pronto (com OCR). Confira os acordes.' : 'Pronto. Confira o alinhamento.', 1);
     } catch (err) {
@@ -722,7 +729,7 @@ async function telaEditorMusica(id) {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(e.target));
     try {
-      const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo, youtube_url: (f.youtube_url || '').trim() || null, fonte: (f.fonte || '').trim() || null, fonte_url: (f.fonte_url || '').trim() || null });
+      const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo, youtube_url: (f.youtube_url || '').trim() || null, fonte: (f.fonte || '').trim() || null, fonte_url: (f.fonte_url || '').trim() || null, origem: f.origem || null });
       toast('Música salva');
       if (q.get('missa')) {
         const m = await store.missa(q.get('missa'));
@@ -764,7 +771,7 @@ async function telaAcervo() {
   const lista = $('#lista');
   const buscar = async (q) => {
     const ms = await store.musicas(q).catch(() => []);
-    lista.innerHTML = ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small><span class="tom">${esc(x.tom || '')}</span></a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
+    lista.innerHTML = ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small><span class="tom">${esc(x.tom || '')}</span></a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
   };
   let tmr;
   $('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
