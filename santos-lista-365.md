@@ -116,9 +116,9 @@ Fonte: API de liturgia https://liturgia.up.railway.app/v2/ varrida para todos os
 | janeiro | 8 | publicado (sf-v1.9.19) |
 | fevereiro | 5 | publicado (sf-v1.9.19) |
 | março | 0 | nada a fazer |
-| abril | 2 | pendente |
-| maio | 4 | pendente |
-| junho | 6 | pendente |
+| abril | 2 | publicado (sf-v1.9.20) |
+| maio | 4 | 3 publicados (sf-v1.9.20); Mãe da Igreja (25/05) é festa móvel — imagem gerada, fora do mapa fixo |
+| junho | 6 | 5 publicados (sf-v1.9.20); Imaculado Coração de Maria (13/06) é festa móvel — imagem gerada, fora do mapa fixo |
 | julho | 11 | pendente |
 | agosto | 14 | pendente |
 | setembro | 8 | pendente |
