@@ -1,0 +1,221 @@
+{
+  "data": "2028-06-11",
+  "titulo": "Santíssima Trindade",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Pr 8,22-31 · Salmo: Sl 8 — refrão: Ó Senhor, nosso Deus, como é grande vosso nome por todo o universo! · 2ª Leitura: Rm 5,1-5 · Evangelho: Jo 16,12-15",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Pr 8,22-31",
+      "titulo": "Leitura do Livro dos Provérbios",
+      "texto": "Assim fala a sabedoria de Deus: 22“O Senhor me possuiu como primícias de seus caminhos, antes de suas obras mais antigas; 23desde a eternidade fui constituída, desde o princípio, antes das origens da terra. 24Fui gerada quando não existiam os abismos, quando não havia os mananciais das águas, 25antes que fossem estabelecidas as montanhas, antes das colinas fui gerada. 26Ele ainda não havia feito as terras e os campos nem os primeiros vestígios de terra do mundo. 27Quando preparava os céus, ali estava eu; quando traçava a abóbada sobre o abismo, 28quando firmava as nuvens lá no alto e reprimia as fontes do abismo, 29quando fixava ao mar os seus limites – de modo que as águas não ultrapassassem suas bordas – e lançava os fundamentos da terra, 30eu estava ao seu lado como mestre de obras; eu era seu encanto, dia após dia, brincando, todo o tempo, em sua presença, 31brincando na superfície da terra e alegrando-me em estar com os filhos dos homens”."
+    },
+    "salmo": {
+      "referencia": "Sl 8",
+      "refrao": "Ó Senhor, nosso Deus, como é grande vosso nome por todo o universo!",
+      "texto": "— Contemplando estes céus que plasmastes e formastes com dedos de artista; vendo a lua e estrelas brilhantes, perguntamos: “Senhor, que é o homem, para dele assim vos lembrardes e o tratardes com tanto carinho?”\n— Pouco abaixo de Deus o fizestes, coroando-o de glória e esplendor; vós lhe destes poder sobre tudo, vossas obras aos pés lhe pusestes.\n— As ovelhas, os bois, os rebanhos, todo o gado e as feras da mata; passarinhos e peixes dos mares, todo ser que se move nas águas."
+    },
+    "segunda_leitura": {
+      "referencia": "Rm 5,1-5",
+      "titulo": "Leitura da carta de São Paulo aos Romanos",
+      "texto": "Irmãos, 1justificados pela fé, estamos em paz com Deus pela mediação do Senhor nosso, Jesus Cristo. 2Por ele tivemos acesso, pela fé, a esta graça, na qual estamos firmes e nos gloriamos, na esperança da glória de Deus. 3E não só isso, pois nos gloriamos também de nossas tribulações, sabendo que a tribulação gera a constância, 4a constância leva a uma virtude provada, a virtude provada desabrocha em esperança; 5e a esperança não decepciona, porque o amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado."
+    },
+    "evangelho": {
+      "referencia": "Jo 16,12-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "texto": "Naquele tempo, disse Jesus a seus discípulos: 12“Tenho ainda muitas coisas a dizer-vos, mas não sois capazes de as compreender agora. 13Quando, porém, vier o Espírito da verdade, ele vos conduzirá à plena verdade. Pois ele não falará por si mesmo, mas dirá tudo o que tiver ouvido; e até as coisas futuras vos anunciará. 14Ele me glorificará, porque receberá do que é meu e vo-lo anunciará. 15Tudo o que o Pai possui é meu. Por isso disse que o que ele receberá e vos anunciará é meu”."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "À Santíssima Trindade",
+      "autor": "Coral Palestrina",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=arpFkHiyoLg",
+      "fonte": "Cifras Católicas",
+      "fonte_url": "https://cifrascatolicas.com.br/coral-palestrina-de-apucarana/a-santissima-trindade",
+      "conteudo": "Tom: G\n\n[Intro] C  G  D  G\n\nG             D7     G\nDEUS ETERNO A VÓS LOUVOR!\nG              D7\nGLÓRIA A VOSSA MAJESTADE!\nG              D7     G\nANJOS E HOMENS COM FERVOR,\nG           D7\nVOS ADORAM, DEUS TRINDADE.\nAm            G\nCANTE A TERRA COM AMOR!\nC      G/B   Am    G\nSANTO, SANTO É O SENHOR.\nD7            G\nCANTE A TERRA COM AMOR!\nC      G/B   Am    G\nSANTO, SANTO É O SENHOR.\n\nG             D7  G\nPAI ETERNO, A CRIAÇÃO\nG            D7\nQUE TIRASTES VÓS DO NADA,\nG             D7    G\nREPOUSANDO EM VOSSA MÃO,\nG          D7\nUM ACORDE IMENSO BRADA:\nAm              G\nQUEM ME FEZ FOI VOSSO AMOR,\nC        G/B      Am  G\nGLÓRIA A VÓS, PAI CRIADOR!\nD7              G\nQUEM ME FEZ FOI VOSSO AMOR,\nC        G/B  Am     G\nGLÓRIA A VÓS, PAI CRIADOR!\n\nE             B7      E\nFILHO ETERNO, NOSSO IRMÃO,\nE           B7\nVOSSA MORTE DEU-NOS VIDA,\nE             B7   E\nVOSSO SANGUE, SALVAÇÃO.\nE               B7\nTODA A IGREJA, AGRADECIDA,\nF#m             E\nLOUVA, EXALTA A VÓS, JESUS,\nA      E/G#    F#m   E\nGLÓRIA CANTA A VOSSA CRUZ!\nB7              E\nLOUVA, EXALTA A VÓS, JESUS,\nA      E/G#    F#m   E\nGLÓRIA CANTA A VOSSA CRUZ!\n\nE             B7      E\nDEUS ESPÍRITO, SOL DE AMOR,\nE            B7\nPROCEDEIS DO PAI, DO FILHO.\nE             B7   E\nVOSSOS DONS SEMPRE MANDAIS\nE               B7\nA NÓS POBRES QUE CANTAMOS.\nF#m             E\nSANTO, SANTO É O SENHOR,\nA      E/G#    F#m   E\nUNO E TRINO, DEUS DE AMOR.\nB7              E\nSANTO, SANTO É O SENHOR,\nA      E/G#    F#m   E\nUNO E TRINO, DEUS DE AMOR."
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Ó Trindade Santa",
+      "autor": "Daio",
+      "tom": "E",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/daio/o-trindade-santa/",
+      "conteudo": "Tom: E\n\nE        F#m  B9            E    C#m        F#m       B9   E    E7\nEm nome do Pai, em nome do filho em nome do Espirito Santo amém\n                A   B9              G#m    C#m        F#m\nLouvemos a Deus Pai Louvemos a Deus filho louvemos e adoremos\n           B9       E      E7\nO Deus no Espirito Santo\n                A    B9             G#m    C#m        F#m\nLouvemos a Deus Pai Louvemos a Deus filho louvemos e adoremos\nB9             E\nA trindade Santa\n E        F#m  B9           E    C#m        F#m      B9    E\nEm nome do Pai, em nome do filho em nome do Espirito Santo amém"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Glória ao Pai, dos Homens, dos Anjos",
+      "autor": "Pe. Josmar Braga / Pe. José Alves",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=rFSQJjk4ilw",
+      "fonte": "Músicas para Missa",
+      "fonte_url": "https://musicasparamissa.com.br/musica/gloria-ao-pai-dos-homens-dos-anjos-padre-jose-alves/",
+      "conteudo": "Tom: F\n\n   F         Am       Bb\n1. GLÓRIA AO PAI, DOS HOMENS,\n    Dm        Gm          F\nDOS ANJOS, DO MUNDO O CRIADOR.\nF        Bb    F\nGLÓRIA A TI, SENHOR!\n   F        Am       Bb      Dm\n2. GLÓRIA A CRISTO, FILHO DE DEUS,\nGm               F\nNOSSO IRMÃO REDENTOR.\nF        Bb    F\nGLÓRIA A TI, SENHOR!\n   F        Am       Bb   Dm\n3. GLÓRIA A DEUS ESPÍRITO SANTO\n    Gm       F\nE SANTIFICADOR.\nF        Bb    F\nGLÓRIA A TI, SENHOR!"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Nossa Oferta na Trindade Santa",
+      "autor": "Coral Palestrina",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=Ws240tNo6Ks",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/06/nossa-oferta-na-trindade-coral.html",
+      "conteudo": "Tom: F\n\nF                    Gm\nQuando esse tudo era nada\n     C            F\nSó três Pessoas havia\n  Dm         Gm\nNuma comunicação de amor\n     C7          F       F7\nEm total e perfeita harmonia\nBb                F\nUma doou-se na Criação\n   Gm                    F\nA outra doou-se na Encarnação\n     Bb          F                 Gm\nE a terceira se doa e trabalha na Igreja\n       C           F\nPor nossa santificação\n       Bb\nNossa oferta, na Trindade Santa\n                             F\nDe nossas vidas, talentos e bens\n   Dm                         C\nApresentemos, pra que as consagrem\n              Bb       C       F\nPai, Filho e Espírito Santo. Amém\n         Bb\nNossa oferta, na Trindade Santa\n                             F\nDe nossas vidas, talentos e bens\n      Dm               G\nOfereçamos em nome do Pai\n               C7              F\nDo Filho e do Espírito Santo. Amém\n  F                Gm\nTemos que ser solidários\nC                  F\nSaber nossos bens partilhar\nDm                   Gm\nTal qual o amor Trinitário\nC                  F\nQue se doa no comunicar\n  Bb              F\nO Pai doou-se no Filho\n   Gm             F\nO Filho se deu a nós por amor\nBb              F                 Gm\nE ao Espírito Santo no Pai e no Filho\n     C               F\nPrestemos o nosso louvor"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Ó Trindade, Imensa e Una",
+      "autor": "Ir. Míria T. Kolling",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=7RRAVIrW5DA",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/musicas-de-igreja/o-trindade-imensa-e-una/imprimir.html",
+      "conteudo": "Tom: F\n\nC7   F     C7      F           Am    D    Gm\n1. Ó Trindade imensa e una, vossa força tudo cria\n       Bb               F           C7      F\nVossa mão que rege os tempos, antes deles existia\n   C7      F    C7     F            Am      D      Gm\n2. Pai, da graça fonte viva, luz da glória de Deus Pai\n       Bb          F            C7         F\nSanto Espírito da vida, que no amor os enlaçais\n   C7     F       C7     F        Am       D    Gm\n3. Só por vós, Trindade Santa, suma origem, todo bem\n       Bb       F          C7        F\nTodo ser, toda beleza, toda vida se mantém\n   C7      F     C7    F         Am    D     Gm\n4. Nós os filhos adotivos, pela graça consagrados\n       Bb         F            C7            F\nNos tornemos templos vivos, a vós sempre dedicados"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Bendito Sejas, Ó Rei da Glória",
+      "autor": "Pe. José Cândido da Silva",
+      "tom": "Fm",
+      "youtube": "https://www.youtube.com/watch?v=BPXOO7gPx4Y",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/pe-jose-candido-da-silva/bendito-sejas-o-rei-da-gloria/imprimir.html",
+      "conteudo": "Tom: Fm\n\n[Intro] Fm  C7  Db  C7\n\n[Primeira Parte]\n Fm      C7\nBendito sejas\nFm         C7\nÓ Rei da glória\n Fm      Bbm\nRessuscitado\n Eb          C7\nSenhor da Igreja\nFm       C7\nAqui trazemos as\n Fm      C7   F\nNossas ofertas\n\n[Refrão]\n F          Bb\nVê com bons olhos\n F        G7      C\nNossas humildes ofertas\n F          Bb\nTudo o que temos\n F        C        F\nSeja pra Ti, ó Senhor\n\n[Segunda Parte]\n Fm         C7\nVidas se encontram\n   Fm        C7\nNo altar de Deus\n Fm       Bbm\nGente se doa\n Eb          C7\nDom que se imola\nFm       C7\nAqui trazemos as\n Fm      C7   F\nNossas ofertas\n\n[Refrão]\n F          Bb\nVê com bons olhos\n F        G7      C\nNossas humildes ofertas\n F          Bb\nTudo o que temos\n F        C        F\nSeja pra Ti, ó Senhor\n\n[Terceira Parte]\n Fm      C7\nMaior motivo\nFm    C7\nDe oferenda\nFm         Bbm\nPois, o Senhor\nEb      C7\nRessuscitou\nFm       C7\nPara que todos\n   Fm     C7  F\nTivessem vida\n\n[Refrão]\n F          Bb\nVê com bons olhos\n F        G7      C\nNossas humildes ofertas\n F          Bb\nTudo o que temos\n F        C        F\nSeja pra Ti, ó Senhor\n\n[Quarta Parte]\nFm         C7\nIrmãos da terra\nFm         C7\nIrmãos do céu\nFm        Bbm\nJuntos cantemos\n  Eb       C7\nGlória ao Senhor\nFm       C7\nAqui trazemos as\nFm      C7   F\nNossas ofertas\n\n[Refrão]\n F          Bb\nVê com bons olhos\n F        G7      C\nNossas humildes ofertas\n F          Bb\nTudo o que temos\n F        C        F\nSeja pra Ti, ó Senhor"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Glória ao Pai e ao Filho e ao Espírito Santo",
+      "autor": "Delphim Rezende Porto",
+      "tom": "Em",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/delphim-rezende-porto/gloria-ao-pai-e-ao-filho-e-ao-santo-espirito-comunhao-ssa-trindade/",
+      "conteudo": "Tom: Em\n\n[Intro] Em  D\n\n          D   Am6/C B\nGlória ao Pai, e ao Filho\n             Em\nE ao Santo Espírito\n            G      A         F#m\nAo Deus que é, que era e que vem\nBm    G               A     D G D\nPelos séculos dos séculos. Amém\n\n  D          Bm            A\nÓ justos, alegrai-vos no Senhor!\n    F#m        G          Em\nAos retos fica bem glorificá-lo\n    G           A              Em\nDai graças ao Senhor ao som da harpa\n   Em6         A          D\nNa lira de dez cordas celebrai-o!\n\n          D   Am6/C B\nGlória ao Pai, e ao Filho\n             Em\nE ao Santo Espírito\n            G      A         F#m\nAo Deus que é, que era e que vem\nBm    G               A     D G D\nPelos séculos dos séculos. Amém\n\n   D            Bm            A\nCantai para o Senhor um canto novo\n    F#m        G          Em\nCom arte sustentai a louvação!\n     G          A          Em\nPois reta é a palavra do Senhor\n   Em6            A          D\nE tudo o que Ele faz merece fé\n\n          D   Am6/C B\nGlória ao Pai, e ao Filho\n             Em\nE ao Santo Espírito\n            G      A         F#m\nAo Deus que é, que era e que vem\nBm    G               A     D G D\nPelos séculos dos séculos. Amém\n\n      D      Bm           A\nDeus ama o direito e a justiça\n     F#m             G           Em\nTransborda em toda a terra a sua graça\n      G          A             Em\nA palavra do Senhor criou os céus\n    Em6           A            D\nE o sopro de seus lábios, as estrelas\n\n          D   Am6/C B\nGlória ao Pai, e ao Filho\n             Em\nE ao Santo Espírito\n            G      A         F#m\nAo Deus que é, que era e que vem\nBm    G               A     D G D\nPelos séculos dos séculos. Amém\n\n D         Bm             A\nAdore ao Senhor a terra inteira\n       F#m             G          Em\nE o respeitem os que habitam o universo!\n      G            A            Em\nEle falou e toda a terra foi criada\n        Em6             A         D\nEle ordenou e as coisas todas existiram\n\n          D   Am6/C B\nGlória ao Pai, e ao Filho\n             Em\nE ao Santo Espírito\n            G      A         F#m\nAo Deus que é, que era e que vem\nBm    G               A     D G D\nPelos séculos dos séculos. Amém"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Trindade Santa (Kyrios Dei)",
+      "autor": "Kyrios Dei",
+      "tom": "Em",
+      "youtube": "https://www.youtube.com/watch?v=nOO_5AP3NDY",
+      "fonte": "Música Católica",
+      "fonte_url": "https://www.musicacatolica.com.br/kyriosdei/cifra/kyrios-dei-trindade-santa/",
+      "conteudo": "Tom: Em\n\nEm         Em/D C               D\nTanto questionei, tanto te busquei\n              Em\nE tudo que eu consegui\n     C               D   D#°\nFoi ser conquistado por Teu amor\n          Em    C      D\nPelo Teu amor\n      Em                   D\nE sem nada entender mergulhei\n         C               D\nE me lancei em Teus mistérios de amor\n       Em                 D\nE sem nada entender mergulhei\n        C              D          D#dim\nE me lancei em teus mistérios de amor\n               G Em                   C    D\nPai Santo Criador, Jesus Cristo Salvador\n         G    D/F#  Em\nEspírito Santificador\n    C            Cm          D\nO amor em Ti resume-se, Trindade Santa\n     G        A/G\nTrindade Santa,\n   F#7         Bm\nEm Ti se consome toda a vida\n   G           A/G         D       D7\nDeus Uno e Trino, Deus meu e Senhor\n     G            A/G\nTrindade Santa,\n   F#7         Bm\nEm Ti se consome toda a vida\n  G          A/G           D\nDeus Uno e Trino, meu Senhor\n\n(Am    D)\nAm          G\nDerrama todo Teu poder e graça\nC           D               Em\nA criação agora por Ti se fará\n        C               D\nDos desertos brotarão flores\n       Bm         Em\nDos corações água viva\n      C             D      Bm    Em\nE da majestade todo o amor\nC            D           G    G7\nVida nova flui em mim, ó meu Senhor\n       C           D          Bm   Em\nE da majestade todo o amor\n      C         D            E\nVida nova flui em mim, ó meu Senhor\n       A       B/A\nTrindade Santa,\n  G#7        C#m\nEm Ti se consome toda a vida\nA           B/A         E         E7\nDeus Uno e Trino, Deus meu e Senhor\n       A       B/A\nTrindade Santa,\n  G#7            C#m\nEm Ti se consome toda a vida\n   A            B           E\nDeus Uno e Trino, meu Senhor\n       E        B7          A        E     B7\n(Deus Uno e Trino, Deus meu e Senhor...)\n      E      B7         A         B7/9-     E\n(Deus Uno e Trino, Deus meu e Senhor...)"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Trindade Santa (Dunga)",
+      "autor": "Dunga",
+      "tom": "Em",
+      "youtube": "https://www.youtube.com/watch?v=162Xp-5mOpQ",
+      "fonte": "Música Católica",
+      "fonte_url": "https://www.musicacatolica.com.br/dunga/cifra/dunga-trindade-santa/",
+      "conteudo": "Tom: Em\n\n[Intro] Em7   Em7   Am7   Am7   Em7   Em7   C7 9   B4\n\nCantemos glória ao Pai, ao Filho\nCantemos glória ao Santo Espírito\nTrindade Santa, vamos cantar\n              Em7\nGlória a Deus\n           Am                   Em\nAo Criador, Soberano e Pai\n            Am7\nGlória a Deus\n                 Em7\nSoberano e Pai\n     B4           A                        Em7\nAleluuuuuia! Glória e Aleluia, Amém!\n              Em7\nGlória ao Filho\n             Am7                 Em7\nAo Redentor, Príncipe da Paz\n             Am7\nGlória ao Filho\n                     Em7\nAo Príncipe da Paz\n     B4        A                        Em\nAleluuuuia! Glória e Aleluia, Amém!\n                    Em Em7+ Em7 Em6\nGlória ao Espírito\n             Am7                   Em\nAo Defensor, Paráclito do Pai\n                  Am Am7+ Am7 Am6\nGlória ao Espírito\n                 Em\nParáclito do Pai\n     B4         A                       Em       G   B7 9+\nAleluuuuia! Glória e Aleluia, Amém!\n              Em\nTrindade Santa\n                  Am7                   Em7\nPresente no começo, meio e fim\n               Am7\nTrindade Santa\n                        Em7\nComeço, meio e fim\n     B4         A                      Em\nAleluuuuia! Glória e Aleluia Amém!\n     B4         A                       Em     Em7+\nAleluuuuia! Glória e Aleluia Amém!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Ó Meu Deus, Trindade Santa",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=TcCjK5xpkdQ",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/06/o-meu-deus-trindade-santa-banda-paixao.html",
+      "conteudo": "Tom: D\n\n[Estrofe 1]\n          D              F#7\nÓ meu Deus, Trindade Santa\n         G      Gm      D    B7\nEu me ofereço ao vosso amor!\n         Em    Gm         D\nSede vós mesmo minha santidade\nBm       Em       A7     D\nCoração amável do meu Senhor!\n      F#m    C#7           F#m\nE atendei, ó Deus, o meu desejo\nB7          E7               A7    D\nVinde tomar posse do meu coração!\n         F#7            Bm\nVossa vontade em mim se faça\nE7        A7\nQuero só amar!\nBm        F#m\nEm vosso amor\n        D7          G     B7\nChama ardente de paixão\nEm        G°      F#m      B7\nVou consumir minh'alma meu ser\nEm            Gm             D\nAté vos contemplar, enfim no céu!\n\n[Estrofe 2]\n       D          F#7\nCoração divina chama\n        G    Gm     D   B7\nVos agradeço tanto amor\n         Em   Gm            D\nQue se revela no sofrer, na glória\nBm          Em         A7     D\nDe quem escolheis para vós, Senhor!\n       F#m   C#7         F#m\nDesejo apenas, ó meu bem-amado\nB7         E7                    A7   D\nEntregar a vida pra os irmãos salvar\n         F#7                Bm\nNas mãos vazias, vós, meu tesouro\nE7              A7\nNossa oferta ao Pai!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Cantemos Glória",
+      "autor": "Músicas Católicas",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cantemos-gloria/",
+      "conteudo": "Tom: D\n\n D                                A\nCantemos glória ao nosso Pai do céu\n                                  D\nCantemos glória ao nosso irmão Jesus\n          D7                 G\nCantemos glória ao Espírito Santo\n             D              A           D\nSantíssima Trindade, um só Deus que é amor\n            G             D             A        D\nGlória ao Pai, glória ao Filho e ao Espírito também\n      G             D           A            D\nÀ Santíssima Trindade, glória para sempre! Amém!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Glória, Glória a Deus nos Altos Céus",
+      "autor": "Músicas Católicas",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/gloria-gloria-a-deus-nos-altos-ceus/",
+      "conteudo": "Tom: D\n\n[Refrão]\n   D\nGlória, glória à Deus nos altos céus!\n        A7                         Em  A7     D\nReine a paz sobre terra entre os filhos de Deus. (2x)\n\n             Bm                       G\n1. Glória ao Pai que nos criou, com poder e grande amor!\n         Em         A7  D         Bm    Em  A7  D\nÀ Santíssima Trindade, nosso canto de louvor.\n\n[Refrão]\n   D\nGlória, glória à Deus nos altos céus!\n        A7                         Em  A7     D\nReine a paz sobre terra entre os filhos de Deus. (2x)\n\n              Bm                         G\n2. Glória ao Filho que salvou, com seu sangue redentor!\n         Em         A7  D         Bm    Em  A7  D\nÀ Santíssima Trindade, nosso canto de louvor.\n\n[Refrão]\n   D\nGlória, glória à Deus nos altos céus!\n        A7                         Em  A7     D\nReine a paz sobre terra entre os filhos de Deus. (2x)\n\n             Bm                          G\n3. Glória, glória ao Santo Espírito, nos une em seu amor!\n         Em         A7  D         Bm    Em  A7  D\nÀ Santíssima Trindade, nosso canto de louvor.\n\n[Refrão]\n   D\nGlória, glória à Deus nos altos céus!\n        A7                         Em  A7     D\nReine a paz sobre terra entre os filhos de Deus. (2x)"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ide por Todo o Mundo",
+      "autor": "Renato Caron",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/ide-por-todo-o-mundo/",
+      "conteudo": "Tom: C\n[Estrofe 1]\n   C                 Em        Am          G\n1. Ide por todo o universo meu Reino anunciar\nC                Em           Am          F\nDizei a todos os povos que eu vim pra salvar\nF                  G                 C\nQuero que todos conheçam a luz da verdade\nDm                   G7             C\nPossam trilhar os caminhos da felicidade\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G         C\nEstarei convosco e serei vossa luz na missão\n\n[Estrofe 2]\n    C                 Em        Am            G\n2. Vós sois os meus mensageiros e meus missionários\nC               Em        Am        F\nIde salvar o meu povo de tantos calvários\nF               G                  C\nMinha verdade liberta e a vida promove\nDm              G7                   C\nMeu Evangelho ilumina e as trevas remove\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G       C\nEstarei convosco e serei vossa luz na missão\n\n[Estrofe 3]\n      C             Em        Am         G\n3. Eu anunciei o meu Reino na cruz e no templo\nC                 Em        Am          F\nDei minha vida por todos, deixei meu exemplo\nF                    G                C    Am\nQuem por amor der a vida, será meu amigo\nDm              G7               C\nE na riqueza do Pai terá parte comigo\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G       C\nEstarei convosco e serei vossa luz na missão"
+    },
+    {
+      "momento": "final",
+      "titulo": "Glória ao Pai Criador",
+      "autor": "Músicas Católicas",
+      "tom": "G",
+      "youtube": "",
+      "fonte": "Som e Liturgia",
+      "fonte_url": "https://www.someliturgia.com.br/som-e-liturgia/gloria-ao-pai-criador/102/cifra",
+      "conteudo": "Tom: G\n\n[Intro] C (C C C C C)  G (G G)\n\n       Em  Am  D  G\n G C  G   C D  G\nGlóória, glóória\n    C       D\nAo Pai criador\n    G          Em\nAo Filho redentor\n       Am      D   G\nE ao Espírito glória\n    G       C      G\nAo Pai criador do mundo\n    C          D       G\nAo Filho redentor dos homens\n        C   D      G\nE ao Espírito de Amor\n         Em     Am D G\nDemos sempre glóri-a"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ide e Anunciai a Meus Irmãos",
+      "autor": "Caminho Neocatecumenal",
+      "tom": "Am",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/caminho-neocatecumenal/ide-e-anunciai-a-meus-irmaos/imprimir.html",
+      "conteudo": "Tom: Am\n\nAm\nIde e anunciai a meus irmãos,\n         G             Am\nQue se dirijam à galiléia.\n         E\nQue ali me verão,\n                Am\nQue ali me verão.\n                 Dm            Am\nOs discípulos foram à galiléia,\n                         Dm             Am\nAo monte onde jesus lhes havia indicado.\n               E           Am\nQuando o viram, o adoraram,\n    F            E\nE jesus lhes disse:\n  C                    G\nFoi-me dado todo poder\n C\nNo céu e na terra\n  C                          G\nIde pois, e fazei discípulos\n                 C\nA todas a nações,\n Am                             E\nBatizando-as em nome do pai, do filho\n                   Am\nE do espírito santo,\n F\nEnsinando-lhes a pôr em prática,\n                          E Am\nTudo o que eu vos ordenei.\n\nAm\nIde e anunciai a meus irmãos,\n          G            Am\nQue se dirijam à galiléia.\nAm\nEis que eu estou convosco!\n                      G\nEis que eu estou convosco!\n          Am\nTodos os dias\nE\nAté o fim do mundo,\n               Am\nAté o fim do mundo.\n\nAm\nIde e anunciai a meus irmãos...\nAm\nEis que eu estou convosco!."
+    }
+  ]
+}

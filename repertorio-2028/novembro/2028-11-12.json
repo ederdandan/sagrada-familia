@@ -1,0 +1,221 @@
+{
+  "data": "2028-11-12",
+  "titulo": "32º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: 2Mc 7, 1-2. 9-14 · Salmo: Sl 16(17) — refrão: Ao despertar, me saciará vossa presença e verei a vossa face! · 2ª Leitura: 2Ts 2, 16-3, 5 · Evangelho: Lc 20, 27-38",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "2Mc 7, 1-2. 9-14",
+      "titulo": "Leitura do Segundo Livro dos Macabeus",
+      "texto": "Naqueles dias, 1aconteceu que foram presos sete irmãos, com sua mãe, aos quais o rei, por meio de golpes de chicote e de nervos de boi, quis obrigar a comer carne de porco, que lhes era proibida. 2Um deles, tomando a palavra em nome de todos, falou assim: “Que pretendes? E que procuras saber de nós? Estamos prontos a morrer, antes que violar as leis de nossos pais”. 9O segundo, prestes a dar o último suspiro, disse: “Tu, ó malvado, nos tiras desta vida presente. Mas o Rei do universo nos ressuscitará para uma vida eterna, a nós que morremos por suas leis”. 10Depois deste, começaram a torturar o terceiro. Apresentou a língua logo que o intimidaram e estendeu corajosamente as mãos. 11E disse, cheio de confiança: “Do Céu recebi estes membros; por causa de suas leis os desprezo, pois do Céu espero recebê-los de novo”. 12O próprio rei e os que o acompanhavam ficaram impressionados com a coragem desse adolescente, que considerava os sofrimentos como se nada fossem. 13Morto também este, submeteram o quarto irmão aos mesmos suplícios, desfigurando-o. 14Estando quase a expirar, ele disse: “Prefiro ser morto pelos homens tendo em vista a esperança dada por Deus, que um dia nos ressuscitará. Para ti, porém, ó rei, não haverá ressurreição para a vida!”"
+    },
+    "salmo": {
+      "referencia": "Sl 16(17)",
+      "refrao": "Ao despertar, me saciará vossa presença e verei a vossa face!",
+      "texto": "— Ó Senhor, ouvi a minha justa causa, escutai-me e atendei o meu clamor! Inclinai o vosso ouvido à minha prece, pois não existe falsidade nos meus lábios!\n— Os meus passos eu firmei na vossa estrada, e por isso os meus pés não vacilaram. Eu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me!\n— Protegei-me qual dos olhos a pupila e guardai-me, à proteção de vossas asas.\n— Mas eu verei, justificado, a vossa face e ao despertar me saciará vossa presença."
+    },
+    "segunda_leitura": {
+      "referencia": "2Ts 2, 16-3, 5",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses",
+      "texto": "Irmãos: 16Nosso Senhor Jesus Cristo e Deus nosso Pai, que nos amou em sua graça e nos proporcionou uma consolação eterna e feliz esperança, 17animem os vossos corações e vos confirmem em toda boa ação e palavra. 3,1Quanto ao mais, irmãos, rezai por nós, para que a palavra do Senhor seja divulgada e glorificada como foi entre vós. 2Rezai também para que sejamos livres dos homens maus e perversos, pois nem todos têm a fé! 3Mas o Senhor é fiel; ele vos confirmará e vos guardará do mal. 4O Senhor nos dá a certeza de que vós estais seguindo e sempre seguireis as nossas instruções. 5Que o Senhor dirija os vossos corações ao amor de Deus e à firme esperança em Cristo."
+    },
+    "evangelho": {
+      "referencia": "Lc 20, 27-38",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "texto": "Naquele tempo, 27aproximaram-se de Jesus alguns saduceus, que negam a ressurreição, 28e lhe perguntaram: “Mestre, Moisés deixou-nos escrito: ‘Se alguém tiver um irmão casado e este morrer sem filhos, deve casar-se com a viúva a fim de garantir a descendência para o seu irmão’. 29Ora, havia sete irmãos. O primeiro casou e morreu sem deixar filhos. 30Também o segundo 31e o terceiro se casaram com a viúva. E assim os sete: todos morreram sem deixar filhos. 32Por fim, morreu também a mulher. 33Na ressurreição, ela será esposa de quem? Todos os sete estiveram casados com ela”. 34Jesus respondeu aos saduceus: “Nesta vida, os homens e as mulheres casam-se, 35mas os que forem julgados dignos da ressurreição dos mortos e de participar da vida futura, nem eles se casam nem elas se dão em casamento; 36e já não poderão morrer, pois serão iguais aos anjos, serão filhos de Deus, porque ressuscitaram. 37Que os mortos ressuscitam, Moisés também o indicou na passagem da sarça, quando chama o Senhor de 'o Deus de Abraão, o Deus de Isaac e o Deus de Jacó'. 38Deus não é Deus dos mortos, mas dos vivos, pois todos vivem para ele”."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Cristo Vive",
+      "autor": "Músicas Católicas",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=gjD_O7XFxtU",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cristo-vive/",
+      "conteudo": "Tom: C\n\nC               G/B\nCristo vive em mim, Aleluia\nAm              Em\nCristo vive em mim, Aleluia\nF           C     Am\nOh! Que maravilha é\nDm       G7         C\nQue Cristo vive em mim.\n\nCristo vive em Ti...\nCristo vive em nós...\n\nC               G/B\nCristo vive em mim, Aleluia\nAm            Em\nCristo vive em Ti, Aleluia\nF           C     Am\nOh! Que maravilha é\nDm       G7         C\nQue Cristo vive em Nós."
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Ressuscitou",
+      "autor": "Músicas Católicas",
+      "tom": "Em",
+      "youtube": "https://www.youtube.com/watch?v=Rr--7IwKUdk",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/ressuscitou/imprimir.html",
+      "conteudo": "Tom: Em\n\n[Intro] Em  Em/D  Em/C  Em/B  Em\n\n[Refrão]\n                Em           D           C       B\nRessuscitou, Ressuscitou, Ressuscitou Aleluia,\n            Em       D        C           B\n      Aleluia, Aleluia, Aleluia Ressuscitou.\n\n[Estrofe 1]\n     Em                    D\nO morte, onde estás, ó morte?\n                 C\nQuem és tu ó morte?\n                 B\nQual a sua vitória\n\n[Refrão]\n                Em           D           C       B\nRessuscitou, Ressuscitou, Ressuscitou Aleluia,\n            Em       D        C           B\n      Aleluia, Aleluia, Aleluia Ressuscitou.\n\n[Estrofe 2]\n     Em               D\nAlegria, irmãos alegria.\n                C\nNós hoje Cantamos.\n                 B\nO senhor ressurgiu\n\n[Refrão]\n                Em           D           C       B\nRessuscitou, Ressuscitou, Ressuscitou Aleluia,\n            Em       D        C           B\n      Aleluia, Aleluia, Aleluia Ressuscitou.\n\n[Estrofe 3]\n        Em                  D\nCom Cristo, nos ressuscitamos.\n                 C\nJuntos Proclamamos\n               B C D Em\nO Senhor nos salvou."
+    },
+    {
+      "autor": "Pe. Joãozinho",
+      "conteudo": "Tom: C\n\n[Refrão]\nC            F            C  G\nAlegrai-vos sempre no Senhor\nC            F      G     C   G\nAlegrai-vos sempre no Senhor     (2x)\n\n[Estrofe]\nC              F\nNão vos inquieteis com nada\nC        F              G\nem toda circunstância, orai ao Senhor\nAm      Em       Am              Em          F\nApresentai a Deus as vossas preocupações com orações\nDm              Bb      G\nSuplicas e louvor\n\n[Final]\nC           F         C                  F          G\nE a paz do nosso Deus, maior que toda inteligência, há de guardar\nAm     Em       Am       Em              F             Dm\nVossos corações, vossos pensamentos, em Jesus Cristo, Nosso\n Bb   G\nSenhor...",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/agnus-dei/alegrai-vos/imprimir.html",
+      "momento": "entrada",
+      "titulo": "Alegrai-vos Sempre no Senhor",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=0UWPYgQR63w"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "As Nossas Ofertas de Vinho e de Pão",
+      "autor": "Maria de Fátima de Oliveira / André J. Zamur",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=JZkaTIffyK0",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/nossa-oferta-de-vinho-e-pao-catolicas.html",
+      "conteudo": "Tom: C\n\n[Intro] C\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição\n\n[Estrofe 1]\n      Am                  Em\n1. O grão que morrera no seio do chão\n   F                  C\nRenasce no trigo tornando-se pão\n  Dm       G        Em       Am\nA uva amassada, pisada, moída\n    D                 F        G\nRessurge no vinho, sustento da vida\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição\n\n[Estrofe 2]\n     Am                 Em\n2. O pão e o vinho são hoje memória\n    F                 C\nDo novo Cordeiro na sua vitória\n  Dm        G         Em         Am\nSinais da aliança da terra e dos céus\n    D                    F         G\nNo corpo e no sangue do Filho de Deus\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição\n\n[Estrofe 3]\n      Am                 Em\n3. Ao Pai ofertamos também nossa vida\n    F                   C\nO chão que pisamos, a relva florida\n    Dm        G          Em       Am\nOs frutos da terra, por nós cultivados\n    D                  F        G\nSe tornem o corpo do Ressuscitado\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Pão e Vinho Apresentamos com Louvor",
+      "autor": "Pe. José Weber",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=JtKWIxq5VO8",
+      "fonte": "Músicas de Igreja",
+      "fonte_url": "https://musicasdeigreja.com.br/cifra/P%C3%A3o+e+vinho+apresentamos+com+louvor-1732/t=-1",
+      "conteudo": "Tom: C\n\n[Intro] C  F  G  C\n\n[Refrão] (2x)\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!\n\n     G            C       Am\n1. Pão e vinho, repartidos entre irmãos,\n   Dm       G       C     C7\nsão o laço da unidade do teu povo.\nF        G       C       Am\nNossas vidas são também pequenos grãos,\n   Dm       G       C\nque contigo vão formar o homem novo.\n\n[Refrão]\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!\n\n     G            C       Am\n2. Eis aqui a nossa luta, dia a dia,\n   Dm       G       C     C7\npra ganhar com o trabalho nosso pão.\nF        G       C       Am\nMas Tu és o alimento da alegria,\n   Dm       G       C\nque dos pobres fortalece o coração.\n\n[Refrão]\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!\n\n     G            C       Am\n3. Vem, Senhor, vem caminhar à nossa frente,\n   Dm       G       C     C7\nvem conosco toda a terra transformar.\nF        G       C       Am\nE no mundo libertado e transparente,\n   Dm       G       C\nos irmãos à mesma mesa vão sentar.\n\n[Refrão]\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Muitos Grãos de Trigo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=RD6UG3Mlg64",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/muitos-graos-de-trigo/principal.html",
+      "conteudo": "Tom: C\nIntro: C  G  C\n\n[Primeira Parte]\n C       G7       C C7 F     G     C\nMuitos grãos de trigo se tornaram pão\n Am           Dm     G          C\nHoje são teu Corpo, ceia e comunhão\n Am              Dm   G7           C\nMuitos grãos de trigo se tornaram pão\n\n[Refrão]\n C      C7           F\nToma, Senhor, nossa vida em ação\n G               C         G\nPara mudá-la em fruto e missão!\n C       C7          F\nToma, senhor, nossa vida em ação\n G      G7          C\nPara mudá-la em missão\n\n[Segunda Parte]\n C      G7       C C7 F     G     C\nMuitos cachos de uva se tornaram vinho\n Am           Dm      G          C\nHoje são teu Sangue, força no caminho\n Am              Dm  G7           C\nMuitos cachos de uva se tornaram vinho\n\n[Refrão]\n\n[Terceira Parte]\n C      G7     C C7  F      G   C\nMuitas são as vidas feitas vocação\n Am        Dm   G          C\nHoje oferecidas em consagração\n Am           Dm    G7         C\nMuitas são as vidas feitas vocação\n\n[Refrão]"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu Sou o Pão da Vida",
+      "autor": "Agnus Dei",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=kQtuFaRCa1Y",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/agnus-dei/eu-sou-pao-da-vida/imprimir.html",
+      "conteudo": "Tom: G\n\n[Primeira Parte]\nG               Bm          C                  D\nEu sou o pão da vida, o que vem a mim não terá fome\n      G      Bm           C\nO que crê em mim não terá sede\nG       Bm    Em  E7      A7         D7\nNinguém vem a mim se meu Pai não o atrair\n\n[Refrão]\n        G     D   Em   G7\nEu o ressus...citarei\n        C     A7  D    D7\nEu o ressus...citarei\n        G     G7   C   Cm   G  D7   G\nEu o ressus...citarei no   di__a final\n\n[Segunda Parte]\nG               Bm          C                    D\nEu sou o pão da vida que se prova e não se sente fome\n      G        Bm         C      G   Bm    Em  E7  A7         D7\nO que sempre beber do meu sangue viverá em mim e terá a vida eterna\n\n[Refrão]\n        G     D   Em   G7\nEu o ressus...citarei\n        C     A7  D    D7\nEu o ressus...citarei\n        G     G7   C   Cm   G  D7   G\nEu o ressus...citarei no   di__a final\n\n[Terceira Parte]\nG              Bm        C                  D\nO pão que eu darei é meu corpo, vida para o mundo\n      G        Bm           C     G   Bm    Em E7  A7         D7\nO que sempre comer de minha carne viverá em mim como eu vivo no Pai\n\n[Refrão]\n        G     D   Em   G7\nEu o ressus...citarei\n        C     A7  D    D7\nEu o ressus...citarei\n        G     G7   C   Cm   G  D7   G\nEu o ressus...citarei no   di__a final\n\n[Quarta Parte]\nG                   Bm          C                 D\nSim, meu Senhor, eu creio que vieste ao mundo para redimi-lo\n       G    Bm       C    G       Bm   Em         C           D7\nQue tu és o Filho de Deus e que estás aqui alimentando nossas vidas\n\n[Refrão]\n        G     D   Em   G7\nEu o ressus...citarei\n        C     A7  D    D7\nEu o ressus...citarei\n        G     G7   C   Cm   G  D7   G\nEu o ressus...citarei no   di__a final"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "O Pão da Vida, a Comunhão",
+      "autor": "Pe. José Weber",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=sq91NWbCivU",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://cantemosamissa.com/musica/509-o-pao-da-vida-a-comunhao-18-domingo-ano-a-e-b-corpus-christi",
+      "conteudo": "Tom: D\n\n[Refrão]\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\n\n[Estrofe 1]\n           F#           Bm\nLÁ NO DESERTO A MULTIDÃO\n         B7             Em\nCOM FOME SEGUE O BOM PASTOR,\n         Bm             F#\nCOM SEDE BUSCA A NOVA PALAVRA:\n          G        F#7     Bm  D\nJESUS TEM PENA E REPARTE O PÃO.\n\n[Refrão]\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\n\n[Estrofe 2]\n             F#           Bm\nNA PÁSCOA NOVA DA NOVA LEI,\n        B7            Em\nQUANDO AMOU-NOS ATÉ O FIM,\n         Bm                      F#\nPARTIU O PÃO, DISSE: “ISTO É MEU CORPO\n          G      F#7    Bm  D\nPOR VÓS DOADO: TOMAI, COMEI!”\n\n[Refrão]\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\n\n[Estrofe 3]\n            F#             Bm\nSE NESTE PÃO, NESTA COMUNHÃO,\n           B7                Em\nJESUS, POR NÓS, DÁ A PRÓPRIA VIDA,\n         Bm              F#\nVAMOS TAMBÉM REPARTIR OS DONS,\n       G        F#7     Bm\nDOAR A VIDA POR NOSSO IRMÃO.\n\n[Refrão]\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\n\n[Estrofe 4]\n               F#             Bm\nONDE HOUVER FOME REPARTE O PÃO\n       B7                Em\nE TUAS TREVAS HÃO DE SER LUZ;\n        Bm              F#\nENCONTRARÁS CRISTO NO IRMÃO,\n         G        F#7   Bm\nSERÁS BENDITO DO ETERNO PAI.\n\n[Refrão]\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\n\n[Estrofe 5]\n            F#                Bm\nNÃO É FELIZ QUEM NÃO SABE DAR.\n          B7                  Em\nQUEM NÃO APRENDE A LIÇÃO DO ALTAR\n           Bm          F#\nDE ABRIR A MÃO E O CORAÇÃO,\n       G        F#7     Bm  D\nPARA DOAR-SE NO PRÓPRIO ALTAR.\n\n[Refrão]\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\n\n[Estrofe 6]\n            F#                 Bm\nABRI, SENHOR, ESTAS MINHAS MÃOS,\n          B7               Em\nQUE, PARA TUDO GUARDAR, SE FECHAR!\n          Bm            F#\nABRI MINH'ALMA, MEU CORAÇÃO,\n       G        F#7    Bm   D\nPARA DOAR-ME NO ETERNO DOM!\n\n[Refrão]\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO\nO PÃO DA VIDA, A COMUNHÃO,\n          A7             D\nNOS UNE A CRISTO E AOS IRMÃOS,\n        G             D\nE NOS ENSINA ABRIR AS MÃOS\n        A7              D\nPARA PARTIR, REPARTIR O PÃO"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Se o Grão de Trigo Não Morrer",
+      "autor": "Pe. José Weber",
+      "tom": "Em",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cantos-quaresmais-ano-b/se-grao-de-trigo-nao-morrer/",
+      "conteudo": "Tom: Em\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 1]\nEm             D              Em\nEu vou exalto, ó Senhor, pois me livrastes\nC            Am6         Am\nE não deixastes rir de mim meus inimigos!\nAm6           C               D\nSenhor, clamei por vós pedindo ajuda\nB            B7          Em\nE vós meu Deus, me devolvestes a saúde\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 2]\nEm             D           Em\nVós tirastes minha alma dos abismos\nC            Am6         Am\nE me salvastes, quando estava já morrendo!\nAm6           C               D\nPor vós, ó meu Senhor, agora eu clamo\nB            B7          Em\nE imploro a piedade do meu Deus\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 3]\nEm             D           Em\nEscutai-me, Senhor Deus, tende piedade!\nC            Am6         Am\nSede, Senhor, o meu abrigo protetor!\nAm6           C               D\nTransformastes o meu pranto em uma festa,\nB            B7          Em\nMeus farrapos em adornos de alegria.\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!\n\n[Estrofe 4]\nEm             D           Em\nCantai salmos ao Senhor, povo fiel,\nC            Am6         Am\nDai-lhe graças e invocai seu santo nome.\nAm6           C               D\nSe a tarde vem o pranto visitar-nos,\nB            B7          Em\nDe manhã nos vem saudar a alegria.\n\n[Refrão]\nEm            C\nSe o grão de trigo não morrer\nD          Em\nCaindo em terra fica só\nC\nMas se morrer dentro da terra\nD          Em\nDará frutos abundantes!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Na Verdade o Cristo Ressuscitou",
+      "autor": "Marcelo Oliveira",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifras Católicas",
+      "fonte_url": "https://cifrascatolicas.com.br/marcelo-oliveira/perene-pascoa-marcelo-oliveira",
+      "conteudo": "Tom: C\n\n[Intro] C  D  Em\n        C  D  G\n\n[Refrão]\n      C      D              Em\nNA VERDADE O CRISTO RESSUSCITOU,\n   C     D/F#           G\nALELUIA, CRISTO RESSUSCITOU!\n  Am              Em\nA ELE O PODER E A GLÓRIA\n      F           D\nPELOS SÉCULOS ETERNOS,\n      F        D/F# G\nPELOS SÉCULOS ETER--NOS.\n\n[Estrofe 1]\n      D\n1. DESDOBRA-SE NO CÉU\n         Em\nRESPLANDECENTE AURORA.\n      D               D/F#\nALEGRE, EXULTA O MUNDO;\n         G\nGEMENDO, O INFERNO CHORA.\n         Am\nPOIS EIS QUE O REI, DESCIDO\n         Em\nÀ REGIÃO DA MORTE,\n         F\nÀQUELES QUE O ESPERAVAM\n         B7(4)        B7\nCONDUZ À NOVA SORTE.\n\n[Refrão]\n      C      D              Em\nNA VERDADE O CRISTO RESSUSCITOU,\n   C     D/F#           G\nALELUIA, CRISTO RESSUSCITOU!\n  Am              Em\nA ELE O PODER E A GLÓRIA\n      F           D\nPELOS SÉCULOS ETERNOS,\n      F        D/F# G\nPELOS SÉCULOS ETER--NOS.\n\n[Estrofe 2]\n      D\n2. POR SOB A PEDRA POSTO,\n         Em\nPOR GUARDAS VIGIADO,\n      D               D/F#\nSEPULTA A PRÓPRIA MORTE\n         G\nJESUS RESSUSCITADO.\n         Am\nDA REGIÃO DA MORTE\n         Em\nENCERRE O APELO INGENTE:\n         F\nRESSUSCITOU! EXCLAMA\n         B7(4)        B7\nO ANJO REFULGENTE.\n\n[Refrão]\n      C      D              Em\nNA VERDADE O CRISTO RESSUSCITOU,\n   C     D/F#           G\nALELUIA, CRISTO RESSUSCITOU!\n  Am              Em\nA ELE O PODER E A GLÓRIA\n      F           D\nPELOS SÉCULOS ETERNOS,\n      F        D/F# G\nPELOS SÉCULOS ETER--NOS.\n\n[Estrofe 3]\n      D\n3. JESUS, PERENE PÁSCOA,\n         Em\nA TODOS ALEGRAI-NOS.\n      D            D/F#\nNASCIDOS PARA A VIDA,\n         G\nDA MORTE LIBERTAI-NOS.\n         Am\nLOUVOR AO QUE DA MORTE\n         Em\nRESSUSCITADO VEM,\n         F\nAO PAI E AO PARÁCLITO\n         B7(4)            B7\nETERNAMENTE. AMÉM.\n\n[Refrão]\n      C      D              Em\nNA VERDADE O CRISTO RESSUSCITOU,\n   C     D/F#           G\nALELUIA, CRISTO RESSUSCITOU!\n  Am              Em\nA ELE O PODER E A GLÓRIA\n      F           D\nPELOS SÉCULOS ETERNOS,\n      F        D/F# G\nPELOS SÉCULOS ETER--NOS."
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Obrigado, Senhor",
+      "autor": "Martin Valverde",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=tsap8J8mNzI",
+      "fonte": "Música Católica (musicacatolica.com.br)",
+      "fonte_url": "https://www.musicacatolica.com.br/martinvalverde/cifra/martin-valverde-obrigado-senhor/",
+      "conteudo": "Tom: G\nIntro: Am7  D7/9  Am7  D7/9\n\nAm7          D7/9 F7+         E7/9-  E7/9+\nCada dia que passa, em cada momento.\nAm7               D7/9     Bm7/5-    E7/9+\nSei que vai ao meu lado Senhor e que Tu me amas\nAm7                  D7/9 B7          Em7          D9 C9         G/B\nEm cada coisa que eu faço, em cada problema Senhor Tu vais aí\nAm7      G/B C9               C/D  D9 D/F#\nPerto de mim dando-me fortaleza.\n\nRefrão:\n    G9          B7            Em7          A7\nObrigado Senhor, cada dia obrigado meu Senhor.\n  Am7   G/B   C9 G/B       C/D  C/E Am7 C/D\nO sol cada manhã brilha mais.\n    G9          B7            Em7          A7\nObrigado Senhor, cada dia obrigado meu Senhor.\n  Am7   G/B   C9 C/D        ( G9  F7+  C9  C/D )\nO sol cada manhã brilha mais.\n\nAm7         D7/9 F7+      E7/9-    E7/9+\nTu és meu refúgio e minha rocha forte\nAm7      D7/9 Bm7/5-        E7/9+\nMe leva pela mão por todo este longo caminho\nAm7           D7/9 B7   Em7             D9          C9\nMesmo que não seja fácil seguir pela estrada Senhor\nG/B       Am7    G/B  C9                C/D D9 D/F#\nMe guiarás, me usarás como instrumento Teu\n\nRefrão:\n    G9\nObrigado Senhor...\n         Am7   G/B   C9 C/D       F7+  Cm7        G9\nO sol cada manhã brilha mais, brilha mais."
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Sempre Te Darei Graças",
+      "autor": "Coral Pequenos Cantores de Curitiba",
+      "tom": "B",
+      "youtube": "https://www.youtube.com/watch?v=UPKQKcmTKJI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/grupo-de-canto-dalbergia/sempre-te-darei-gracas/",
+      "conteudo": "Tom: B\n\n[Intro] B  F#  G#m\n        E  B  F#\n\nB                           F#         G°  G#m                D#m\nGraças, sempre te darei graças Senhor,   graças, pelo teu infinito amor\nE                         B      C#m            F#            B  B7\nGraças, pois nesta comunhão, és fonte de vida eterna e salvação\n\n   E                   F#          D#m      G#m\nJesus, estou em tua mesa de fraterna refeição\nC#m                  F#                    B  B7\nFonte de vida, esperança e presença de luz\n         E           F#   D#m         G#m\nQue me faz ficar contigo e com teu amor\n       C#m             F#                E  B/D#\nTransborda em meu coração tua paz, Jesus\n\nE                           F#         G°  G#m                D#m\nGraças, sempre te darei graças senhor,   graças, pelo teu infinito amor\n   E                     B        C#m            F#           B  F#\nGraças, pois nesta comunhão, és fonte de vida eterna e salvação\n\n[Solo] B  F#  G#m  E\n       B  F#  B7\n\n   E              F#         D#m             G#m\nJesus, eu te agradeço pela tua presença sagrada\n    C#m                F#                  B  B7\nTu és verdadeiro alimento no vinho e no pão\n       E                 F#            D#m           G#m\nTeu corpo e teu sangue saciam toda a sede e toda a fome\n      C#m              F#               E  B/D#\nTe louvo e te dou graças nesta comunhão\n\n  E                       B           G°  G#m                D#m\nGraças, sempre te darei graças senhor,   graças, pelo teu infinito amor\n    E                     B       F#                          B  F#\nGraças, pois nesta comunhão, és fonte de vida eterna e salvação\n\n[Solo] B  F#  G#m  E\n       B  F#  B\n\n  E                   F#         D#m                 G#m\nJesus, és pão vivo do céu, que desceu para a vida do mundo\n C#m           F#                 B       B7\nTeu Espírito Santo renova-me e traz a luz\n E                    F#        D#m          G#m\nLuz que ilumina os caminhos e conduz a tua igreja\n    C#m         F#                E   B/D#\nCom fé e confiança, te louvo, Jesus"
+    },
+    {
+      "momento": "final",
+      "titulo": "Eu Creio Num Mundo Novo",
+      "autor": "Pe. Geraldo Pennock",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=8SwkZ_1DYJ4",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/eu-creio-num-mundo-novo/imprimir.html",
+      "conteudo": "Tom: E\n\n[Refrão]\nE                                 B          E\nEu creio num mundo novo  pois Cristo ressuscitou!\nE                                      B              E\nEu vejo  sua  luz  no  povo    por  isso  alegre  estou!\n\n[Estrofe 1]\n    B7             E           B7       E\nEm toda pequena oferta,  na força da união\n        A                E    F#           B7\nNo  pobre  que  se  liberta Eu  vejo ressurreição!\n\n[Refrão]\nE                                 B          E\nEu creio num mundo novo  pois Cristo ressuscitou!\nE                                      B              E\nEu vejo  sua  luz  no  povo    por  isso  alegre  estou!\n\n[Estrofe 2]\n     B7              E         B7            E\nNa mão que foi estendida, no dom da libertação\nA               E         F#         B7\nNascendo uma nova vida, eu vejo ressurreição!\n\n[Refrão]\nE                                 B          E\nEu creio num mundo novo  pois Cristo ressuscitou!\nE                                      B              E\nEu vejo  sua  luz  no  povo    por  isso  alegre  estou!\n\n[Estrofe 3]\n      B7         E         B7            E     B7\nNas flores oferecidas e quando se dá perdão\n      A           E           F#         B7\nNas dores compadecidas, eu vejo ressurreição!\n\n[Refrão]\nE                                 B          E\nEu creio num mundo novo  pois Cristo ressuscitou!\nE                                      B              E\nEu vejo  sua  luz  no  povo    por  isso  alegre  estou!\n\n[Estrofe 4]\n      B7               E          B7                 E\nNos homens que estão unidos/ com outros, partindo o pão\n    A         E\nNos fracos fortalecidos\n     F#         B7\nEu vejo ressurreição!\n\n[Refrão]\nE                                 B          E\nEu creio num mundo novo  pois Cristo ressuscitou!\nE                                      B              E\nEu vejo  sua  luz  no  povo    por  isso  alegre  estou!"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ó Morte, Estás Vencida",
+      "autor": "Antônio do Prado",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=iv2tRdxyUE8",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/o-morte-estas-vencida/",
+      "conteudo": "Tom: F\n\nRefrão:\nF       Bb       F\nÓ morte, estás vencida\nC\nPelo Senhor da vida\nDm    Gm    C F\nPelo Senhor da vida!\n\nEstrofe 1:\nDm    C    F       Gm         C\nO Servo do Senhor Fez sua, nossa dor\n\nEstrofe 2:\nDm     C       F            Gm              C\nDe Adão a triste sorte, Ao Cristo trouxe a morte\n\nEstrofe 3:\nDm     C       F     Gm         C\nEis o Cordeiro mudo, Vazio está de tudo\n\nEstrofe 4:\nDm      C      F     Gm         C\nAmou a humilhação, Por ela a redenção\n\nEstrofe 5:\nDm      C      F     Gm         C\nAo Filho e a ti, Senhora,Chegada é a hora\n\nEstrofe 6:\nDm      C      F     Gm         C\nA espada te feria, Pois, Mãe tu és, Maria"
+    },
+    {
+      "momento": "final",
+      "titulo": "Este é o Dia do Senhor",
+      "autor": "Pe. Geraldo Pennock",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=n8BgbAX0IYI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/este-e-o-dia-do-senhor/imprimir.html",
+      "conteudo": "Tom: F\n\n          F   C      F\nEste é o dia do Senhor\n           C         F\nDia de festa e de alegria\nF7      Bb   C7         F\nCristo Jesus ressuscitou\n    Dm    Gm  C7          F\nVenceu a morte, nos libertou\nF7      Bb   C7        F\nCristo Jesus, ressuscitou\n    Dm    Gm  C7          F\nVenceu a morte, nos libertou\nBb  C7      F  Dm    Gm  C  F  F7\nAleluia, aleluia, aleluia\nBb  C7     F  Dm     Gm  C7  F\nAleluia, aleluia, aleluia!"
+    }
+  ]
+}

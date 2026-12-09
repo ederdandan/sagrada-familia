@@ -1,0 +1,211 @@
+{
+  "data": "2028-12-24",
+  "titulo": "4º Domingo do Advento",
+  "cor": "roxa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Is 7,10-14 · Salmo: Sl 23(24) — refrão: O rei da glória é o Senhor onipotente; abri as portas para que ele possa entrar! · 2ª Leitura: Rm 1,1-7 · Evangelho: Mt 1,18-24",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Is 7,10-14",
+      "titulo": "Leitura do Livro do profeta Isaías",
+      "texto": "Naqueles dias, 10o Senhor falou com Acaz, dizendo: 11“Pede ao Senhor teu Deus que te faça ver um sinal, quer provenha da profundeza da terra, quer venha das alturas do céu”. 12Mas Acaz respondeu: “Não pedirei nem tentarei o Senhor”. 13Disse o profeta: “Ouvi, então, vós, casa de Davi: será que achais pouco incomodar os homens e passais a incomodar até o meu Deus? 14Pois bem, o próprio Senhor vos dará um sinal. Eis que uma virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel”."
+    },
+    "salmo": {
+      "referencia": "Sl 23(24)",
+      "refrao": "O rei da glória é o Senhor onipotente; abri as portas para que ele possa entrar!",
+      "texto": "– Ao Senhor pertence a terra e o que ela encerra, o mundo inteiro com os seres que o povoam; porque ele a tornou firme sobre os mares e, sobre as águas, a mantém inabalável.\n– “Quem subirá até o monte do Senhor, quem ficará em sua santa habitação?” “Quem tem mãos puras e inocente coração, quem não dirige sua mente para o crime.\n– Sobre este desce a bênção do Senhor e a recompensa de seu Deus e salvador.” “É assim a geração dos que o procuram e do Deus de Israel buscam a face.”"
+    },
+    "segunda_leitura": {
+      "referencia": "Rm 1,1-7",
+      "titulo": "Leitura da carta de São Paulo aos Romanos",
+      "texto": "1Eu, Paulo, servo de Jesus Cristo, apóstolo por vocação, escolhido para o evangelho de Deus, 2que pelos profetas havia prometido, nas Sagradas Escrituras, 3e que diz respeito a seu Filho, descendente de Davi segundo a carne, 4autenticado como Filho de Deus com poder pelo Espírito de santidade que o ressuscitou dos mortos, Jesus Cristo, nosso Senhor. 5É por ele que recebemos a graça da vocação para o apostolado, a fim de podermos trazer à obediência da fé todos os povos pagãos, para a glória de seu nome. 6Entre esses povos estais também vós, chamados a ser discípulos de Jesus Cristo. 7A vós todos que morais em Roma, amados de Deus e santos por vocação, graça e paz da parte de Deus, nosso Pai, e de nosso Senhor Jesus Cristo."
+    },
+    "evangelho": {
+      "referencia": "Mt 1,18-24",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "texto": "18A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria em segredo. 20Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe em sonho e lhe disse: “José, filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados”. 22Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23“Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco”. 24Quando acordou, José fez conforme o anjo do Senhor havia mandado e aceitou sua esposa."
+    }
+  },
+  "musicas": [
+    {
+      "autor": "Ruzye (Cantando Antífonas)",
+      "conteudo": "Tom: C\n\nC              G      Am    A\nCéus, deixai cair o orvalho,\nDm          F     G\nNuvens, chovei o justo;\nC    G    Am\nAbra-se a terra,\n  F       G    C\nE brote o Salvador!\n\n  F                                G\n1. Os céus proclamam a glória do Senhor,\n       F                       G\nE o firmamento, a obra de suas mãos;\n\nC              G      Am    A\nCéus, deixai cair o orvalho,\nDm          F     G\nNuvens, chovei o justo;\nC    G    Am\nAbra-se a terra,\n  F       G    C\nE brote o Salvador!\n\n  F                               G\n2. O dia ao dia transmite esta mensagem,\nF                              G\nA noite à noite publica esta notícia.\n\nC              G      Am    A\nCéus, deixai cair o orvalho,\nDm          F     G\nNuvens, chovei o justo;\nC    G    Am\nAbra-se a terra,\n  F       G    C\nE brote o Salvador!",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://cantemosamissa.com/musica/1173-ceus-deixai-cair-o-orvalho-advento",
+      "momento": "entrada",
+      "titulo": "Céus, deixai cair o orvalho",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=0Ry646bweMQ"
+    },
+    {
+      "autor": "Reginaldo Veloso",
+      "conteudo": "Tom: Am\n\nIntro: Bm7(5-)  E7  Am\n\n      Am      E7/B      Am\nDas alturas orvalhem os céus\n       Dm7         E7      Am7\nE as nuvens, que chovam justiça\n    Bm7(5-)    E7      Am7\nQue a terra se abra ao amor\n      B7             E7\nE germine o Deus Salvador\n      Am      E7/B      Am\nDas alturas orvalhem os céus\n       Dm7         E7      Am7\nE as nuvens, que chovam justiça\n    Bm7(5-)    E7      Am7\nQue a terra se abra ao amor\n      B7     E7       Am\nE germine o Deus Salvador\n\n      Am7      G   Am7\n1. Foste amigo, antigamente\n        F   G     Am7  A/C#\nDesta terra que amaste,\nDm7     Bm7(5-)  Am\nDeste povo que escolheste;\nB7         E7\nSua sorte melhoraste,\nDm7     Bm7(5-)  Am\nPerdoaste seus pecados,\nBm7(5-)  E7     Am\nTua ira acalmaste.\n\n      Am      E7/B      Am\nDas alturas orvalhem os céus\n       Dm7         E7      Am7\nE as nuvens, que chovam justiça\n    Bm7(5-)    E7      Am7\nQue a terra se abra ao amor\n      B7     E7       Am\nE germine o Deus Salvador\n\n      Am7      G   Am7\n2. Escutemos suas palavras,\n        F   G     Am7  A/C#\nÉ de paz que vai falar;\nDm7     Bm7(5-)  Am\nPaz ao povo, a seus fiéis,\nB7         E7\nA quem dele se achegar.\nDm7     Bm7(5-)  Am\nEstá perto a salvação\nBm7(5-)  E7     Am\nE a glória vai voltar.\n\n      Am      E7/B      Am\nDas alturas orvalhem os céus\n       Dm7         E7      Am7\nE as nuvens, que chovam justiça\n    Bm7(5-)    E7      Am7\nQue a terra se abra ao amor\n      B7     E7       Am\nE germine o Deus Salvador\n\n      Am7      G   Am7\n3. Eis: amor, fidelidade\n        F   G     Am7  A/C#\nVão unidos se encontrar;\nDm7     Bm7(5-)  Am\nBem assim, justiça e paz\nB7         E7\nVão beijar-se e se abraçar.\nDm7     Bm7(5-)  Am\nVai brotar fidelidade\nBm7(5-)  E7     Am\nE a justiça se mostrar.\n\n      Am      E7/B      Am\nDas alturas orvalhem os céus\n       Dm7         E7      Am7\nE as nuvens, que chovam justiça\n    Bm7(5-)    E7      Am7\nQue a terra se abra ao amor\n      B7     E7       Am\nE germine o Deus Salvador\n\n      Am7      G   Am7\n4. E virão os benefícios\n        F   G     Am7  A/C#\nDo Senhor a abençoar,\nDm7     Bm7(5-)  Am\nE os frutos de amor\nB7         E7\nDesta terra vão brotar.\nDm7     Bm7(5-)  Am\nA justiça diante dele\nBm7(5-)  E7     Am\nE a paz o seguirá.\n\n      Am      E7/B      Am\nDas alturas orvalhem os céus\n       Dm7         E7      Am7\nE as nuvens, que chovam justiça\n    Bm7(5-)    E7      Am7\nQue a terra se abra ao amor\n      B7     E7       Am\nE germine o Deus Salvador",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/reginaldo-veloso/das-alturas-orvalhem-os-ceus/",
+      "momento": "entrada",
+      "titulo": "Das alturas orvalhem os céus",
+      "tom": "Am",
+      "youtube": "https://www.youtube.com/watch?v=y45hWHf6CsI"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Que Germine o Salvador",
+      "autor": "Pe. Silvio Milanez",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=wMZAX2ykzpQ",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/que-germine-o-salvador/",
+      "conteudo": "Tom: D\n\n      D        G      D\nO Senhor está pra chegar\n       Bm7      A7    D\nJá se cumpre a profecia\n         D      G    D\nE o seu reino então será\n  Bm7      A7    D D7\nLiberdade e alegria\n        G     A9    F#m  Bm\nE as nações enfim recebem\n     Em    A9   D\nSalvação a cada dia\n      A9      A7         D\nDas alturas orvalhem os céus\n       A9         A7         D  D7\nE das nuvens que chova a justiça!\n      G         A9      F#m Bm\nQue a terra se abra ao amor\n     Em     A9         D  A7\nE germine o Deus Salvador\n\n        D    G     D\nVem de novo restaurar-nos\n       Bm7   A7    D\nDe que lado estarás?\n     D      A7    D\nIndignado contra nós?\n    Bm7  A7     D D7\nE a vida não darás?\n      G    A9  F#m Bm\nSalvação e alegria\n      Em       A9     D\nOutra vez não nos trará?\n      A9      A7         D\nDas alturas orvalhem os céus\n       A9         A7         D  D7\nE das nuvens que chova a justiça!\n      G         A9      F#m Bm\nQue a terra se abra ao amor\n     Em     A9         D  A7\nE germine o Deus salvador\n\n     D     G     D\nEscutemos sua palavra\n     Bm7     A7     D\nÉ de paz que vai falar\n        D          A7    D\nPaz ao povo e aos seus fiéis\n    Bm7    A7   D  D7\nA quem dele se achegar\n      G       A7  F#m Bm\nEstá perto a salvação\n     Em     A7    D\nE a glória vai voltar\n\n      A9      A7         D\nDas alturas orvalhem os céus\n       A9         A7         D  D7\nE das nuvens que chova a justiça!\n      G         A9      F#m Bm\nQue a terra se abra ao amor\n     Em     A9         D  A7\nE germine o Deus Salvador"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "As Nossas Ofertas de Vinho e de Pão",
+      "autor": "Maria de Fátima de Oliveira / André J. Zamur",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=JZkaTIffyK0",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/nossa-oferta-de-vinho-e-pao-catolicas.html",
+      "conteudo": "Tom: C\n\n[Intro] C\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição\n\n[Estrofe 1]\n      Am                  Em\n1. O grão que morrera no seio do chão\n   F                  C\nRenasce no trigo tornando-se pão\n  Dm       G        Em       Am\nA uva amassada, pisada, moída\n    D                 F        G\nRessurge no vinho, sustento da vida\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição\n\n[Estrofe 2]\n     Am                 Em\n2. O pão e o vinho são hoje memória\n    F                 C\nDo novo Cordeiro na sua vitória\n  Dm        G         Em         Am\nSinais da aliança da terra e dos céus\n    D                    F         G\nNo corpo e no sangue do Filho de Deus\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição\n\n[Estrofe 3]\n      Am                 Em\n3. Ao Pai ofertamos também nossa vida\n    F                   C\nO chão que pisamos, a relva florida\n    Dm        G          Em       Am\nOs frutos da terra, por nós cultivados\n    D                  F        G\nSe tornem o corpo do Ressuscitado\n\n[Refrão]\n    C       Em       Am        Em\nAs nossas ofertas de vinho e de pão\n  F         C         D7        G\nCelebram a glória da ressurreição\n    F       G         C\nA glória da ressurreição"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Senhor, Recebe a Nossa Oferta",
+      "autor": "Américo Soares Fonseca",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=hfSzHaa5uWM",
+      "fonte": "YouTube — descrição do vídeo",
+      "fonte_url": "https://www.youtube.com/watch?v=hfSzHaa5uWM",
+      "conteudo": "Tom: E\n\n[Intro] E  B7  F#m  B7  E  A  E  B7  E\n\n[Refrão]\nB7        E                                B7\nSenhor recebe a nossa oferta\n                     F#m        B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E          B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 1]\n            E\n1. Da terra brotou o trigo\n                                                      B7\nDas mãos do homem veio o pão\nTrazemos os frutos da vida\n                                             E\nCom fé e amor no coração\n\n[Refrão]\nB7      E                                  B7\n   Senhor recebe a nossa oferta\n                   F#m          B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E           B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 2]\n              E\n2. Da vinha colhemos as uvas\n                                                   B7\nQue se transformaram em vinho\nOfertamos nossas vidas\n                                               E\nVem conduzir nosso caminho\n\n[Refrão]\nB7       E                                  B7\n   Senhor recebe a nossa oferta\n                    F#m         B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E           B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 3]\n              E\n3. Neste tempo de esperança\n                                              B7\nPreparamos nosso coração\nEsperamos tua chegada\n                                       E\nCom amor e conversão\n\n[Refrão]\nB7       E                                  B7\n   Senhor recebe a nossa oferta\n                    F#m         B7        E\nO pão e o vinho sobre o altar\n          E         E7          A\nVigilantes te esperamos\n                              E           B7     E\nVenha, oh Senhor, nos renovar\n\n[Estrofe 4]\n              E\n4. Recebe, Senhor, nossas lutas\n                                                  B7\nNosso trabalho e nosso amor\nQue o pão e o vinho ofertados\n                                            E\nSejam sinais do teu amor\n\n[Refrão]\nSenhor recebe a nossa oferta\nO pão e o vinho sobre o altar\nVigilantes te esperamos\nVenha, oh Senhor, nos renovar"
+    },
+    {
+      "autor": "Eliana Ribeiro (Ofertório JMJ Rio 2013)",
+      "conteudo": "Tom: C\nIntro: C  Am7  Dm7  G7\n\n[Estrofe 1]\n  C\nÉ teu o que somos\n                  Am7\nE tudo que temos, ó Senhor\n    Dm7\nPra reconhecer\n               G7\nQue só tu és o Salvador\nC                   Am7\nPra retribuir e ofertar\nDm7\nCom o pão e o vinho\n      G                F\nNossa vida em teu altar\n\n[Refrão]\nC\nRecebe Senhor nossa vida,\nAm7         F\nPalavras e ações\nC\nSeguimos fazendo discípulos\n   Am7        F\nEm todas as nações\n  Dm7\nRecebe Senhor nossa oferta\nF\nÉ de coração\nDm7\nE com todo amor,\n      Fm        C   Am7 C Am7\nSomos teus, ó Senhor\n\n[Estrofe 2]\nC\nNós somos teus,\n                 Am7\nSomos milhões de mil lugares\nDm7\nJovens na igreja\n              G7\nUma só fé nos corações\nC\nRecebe nosso sim\n        Am7\nE compromisso\nDm7\nDe fazer discípulos\n      G              F\nEntre todas as nações\n[Refrão]\n\n[Estrofe 3]\nC\nA alegria\n                    Am7\nNos nossos sonhos e atitudes\nDm7\nToda energia\n               G7\nDo nosso ser e nosso amor\nC\nRecebe nossa fé\n       Am7\nE juventude\nDm7\nOferendas vivas\n         G         F\nDo teu altar Senhor\n[Refrão]\n\n[Estrofe 4]\nC\nNessa jornada\n           Am7\nBuscando a tua vontade\nDm7\nNo santuário\n              G7\nDo nosso Cristo Redentor\nC\nRecebe a tua igreja\n      Am7\nEm unidade\nDm7\nCulturas tão diversas,\n    G            F\nUma só identidade\n[Refrão]\n\n[Estrofe 5]\nC\nTodos os frutos\n                 Am7\nDe nosso esforço e trabalho\nDm7\nOferecemos com o vinho\n  G7\nE com o pão\nC\nJuntos de mãos dadas\n       Am7\nCom a igreja\nDm7\nPlantamos semente\n     G7          F\nPra evangelização\n[Refrão]",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/191-recebe-senhor-nossa-vida-eliana-ribeiro",
+      "momento": "oferendas",
+      "titulo": "Recebe, Senhor, Nossa Vida",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=aTItDWL3xBU"
+    },
+    {
+      "autor": "Marcelo Oliveira",
+      "conteudo": "Tom: G\n\n[Intro] Eb  F  G\n\nG                   D/F#\nO Anjo Gabriel foi enviado\n    F                   C\nÀ Galileia, para Nazaré\n    Eb                      Bb\nÀ virgem prometida em casamento\n        F                    D  C/E  D/F#\nA um homem cujo nome era José\n\n[Refrão]\nG               A/G\nO anjo disse a Maria\n    C         D     G     G7     C\nTu vais conceber e dar à luz um filho\n   G     Em    Am7  D    G\nE lhe porás o nome de Jesus\n\nG                       D/F#\nDavi tinha José por descendente\n   F                         C\nMaria, assim a virgem se chamava\n   Eb                            Bb\nO anjo entrou onde ela estava e disse\n   F                         D     C/E  D/F#\n“Alegra-te, tu és cheia de graça!”\n\n[Refrão]\nG               A/G\nO anjo disse a Maria\n    C         D     G     G7     C\nTu vais conceber e dar à luz um filho\n   G     Em    Am7  D    G\nE lhe porás o nome de Jesus\n\nG                           D/F#\nMaria perturbou-se com as palavras\n   F                     C\n“O que significava a saudação?”\n    Eb                         Bb\n“De ti virá, por graça do Altíssimo\n   F                        D    C/E  D/F#\nAquele que do mundo é redenção!”\n\n[Refrão]\nG               A/G\nO anjo disse a Maria\n    C         D     G     G7     C\nTu vais conceber e dar à luz um filho\n   G     Em    Am7  D    G\nE lhe porás o nome de Jesus\n\nG                          D/F#\n“E saibas que Isabel, tua parenta\n   F                    C\nUm filho na velhice concebeu\n Eb                               Bb\nJá está no sexto mês a que era estéril\n  F                           D   C/E  D/F#\nPois nada é impossível para Deus!”\n\n[Refrão]\nG               A/G\nO anjo disse a Maria\n    C         D     G     G7     C\nTu vais conceber e dar à luz um filho\n   G     Em    Am7  D    G\nE lhe porás o nome de Jesus\n\nG                           D/F#\nMaria disse ao anjo, quando soube\n     F                     C\nQue iria ser a mãe do Salvador\n Eb                              Bb\nConforme tua palavra, em mim se faça\nF                       D    C/E  D/F#\nEstá aqui a serva do Senhor!\n\n[Refrão]\nG               A/G\nO anjo disse a Maria\n    C         D     G     G7     C\nTu vais conceber e dar à luz um filho\n   G     Em    Am7  D    G\nE lhe porás o nome de Jesus\n\n[Refrão]\nG               A/G\nO anjo disse a Maria\n    C         D     G     G7     C\nTu vais conceber e dar à luz um filho\n   G     Em    Am7  D    G\nE lhe porás o nome de Jesus",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/marcelo-oliveira-catolico/a-anunciacao-4-domingo-do-advento/imprimir.html",
+      "momento": "comunhao",
+      "titulo": "A Anunciação (4° Domingo do Advento)",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=Bmoz1g-EYbY"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu Não Sou Digno",
+      "autor": "Pe. Zezinho, SCJ",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=iY1Rddu_tj8",
+      "fonte": "Conexão+",
+      "fonte_url": "https://conexao-catolica.vercel.app/musicas/eu-nao-sou-digno",
+      "conteudo": "Tom: G\nIntro: Am7 D7 C#º G\n       E7 Am7 C G D7 G\n\nG Am7 D7\nEU NÃO SOU DIGNO, Ó MEU SENHOR.\nC G\nEU NÃO SOU DIGNO\nAm7 D7\nDE QUE TU ENTRES, Ó MEU SENHOR.\nC G\nNA MINHA CASA,\nDm7 G7 C C#º\nPORQUE ÉS TÃO SANTO E EU PECADOR.\nG Am D7 G\nEU NEM ME ATREVO A TE PEDIR ESTE FAVOR\n\nG Am7 D7\nEU NÃO SOU DIGNA, Ó MEU SENHOR.\nC G\nEU NÃO SOU DIGNA\nAm7 D7\nDE QUE TU ENTRES, Ó MEU SENHOR.\nC G\nNA MINHA CASA.\nDm7 G7 C C#º\nMEU CORAÇÃO É TÃO PECADOR\nG Am D7 G\nQUE NEM ME ATREVO A TE PEDIR ESTE FAVOR\n\nD7 G\nMAS SE DISSERES UMA PALAVRA,\nD Am7 D7 G\nA MINHA CASA SE TRANSFOR..MA....RÁ\nD7 G\nUMA PALAVRA É SUFICIENTE,\nAm D7 G\nSUAVEMENTE ELA NOS SALVARÁ."
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu Sou o Pão que Vem do Céu",
+      "autor": "Pe. José Cândido da Silva",
+      "tom": "Bm",
+      "youtube": "https://www.youtube.com/watch?v=1DuIcBxTSY0",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/eu-sou-o-pao-que-vem-do-ceu/",
+      "conteudo": "Tom: Bm\n\n[Refrão]\nBm             D         Bm        A         D\nEu sou o pão que vem do céu.\nBm             D         Bm        F#7       Bm\nQuem crer em mim irá viver\n\n[Estrofe 1]\nF#7            Bm        A         D\nNós reconhecemos o Senhor, partindo o pão\nC#7            F#m       D         Bm        F#7\nMistério de amor a nossa refeição\n\n[Refrão]\nBm             D         Bm        A         D\nEu sou o pão que vem do céu.\nBm             D         Bm        F#7       Bm\nQuem crer em mim irá viver\n\n[Estrofe 2]\nF#7            Bm        A         D\nO Senhor Jesus no sacramento nos deixou\nC#7            F#m       D         Bm        F#7\nMemorial da cruz morte e ressurreição\n\n[Refrão]\nBm             D         Bm        A         D\nEu sou o pão que vem do céu.\nBm             D         Bm        F#7       Bm\nQuem crer em mim irá viver\n\n[Estrofe 3]\nF#7            Bm        A         D\nTão grande mistério adoramos, neste altar\nC#7            F#m       D         Bm        F#7\nQue nossa fé sustente o nosso caminhar\n\n[Refrão]\nBm             D         Bm        A         D\nEu sou o pão que vem do céu.\nBm             D         Bm        F#7       Bm\nQuem crer em mim irá viver\n\n[Estrofe 4]\nF#7            Bm        A         D\nAo povo de Deus lá no deserto, sem pão, sem lar\nC#7            F#m       D         Bm        F#7\nDeus fez cair do céu comida salutar\n\n[Refrão]\nBm             D         Bm        A         D\nEu sou o pão que vem do céu.\nBm             D         Bm        F#7       Bm\nQuem crer em mim irá viver\n\n[Estrofe 5]\nF#7            Bm        A         D\nTodos se assentaram todos comeram, até fartar\nC#7            F#m       D         Bm        F#7\nGlória e louvor a Deus que vem nos saciar\n\n[Refrão]\nBm             D         Bm        A         D\nEu sou o pão que vem do céu.\nBm             D         Bm        F#7       Bm\nQuem crer em mim irá viver\n\n[Estrofe 6]\nF#7            Bm        A         D\nCorpo do Senhor é o pão que temos no altar\nC#7            F#m       D         Bm        F#7\nE o vinho consagrado é o Sangue Redentor\n\n[Refrão]\nBm             D         Bm        A         D\nEu sou o pão que vem do céu.\nBm             D         Bm        F#7       Bm\nQuem crer em mim irá viver"
+    },
+    {
+      "autor": "Kellen Cristine",
+      "conteudo": "Tom: E\n\nIntro: B/C# C#m B/A A Bsus4\n\nC#m                 G#m                   A\nSenhor! Me ensina a ter um coração muito grato\nB             A\nPor toda vida Graças Te dou!\nB                    A\nPor morrer na cruz em meu lugar\nB             A\nPara me salvar Graças Te dou!\nB                 A\nPelo Teu amor que tens por mim\nB               A      B\nPela Tua Graça que não tem fim Senhor!\n\n(Refrão)\nE     A          E         B\nGraças Te dou Senhor, pelo ar que respiro\nC#m   A          E   B\nGraças Te dou Senhor, pelo alimento\nE     A          E      B\nGraças Te dou Senhor, pela vida eterna\nC#m   A          E     B\nGraças Te dou Senhor, pelo Teu amor\nA             E           B\nTe dou Graças, pelas bênçãos recebidas (2x)\nA                     E      B\nTe dou Graças Senhor, pelo o que há vir\n\n(Refrão, um tom acima)\nF#    B          F#          C#\nGraças Te dou Senhor, pelo ar que respiro\nD#m   B          F#     C#\nGraças Te dou Senhor, pelo alimento\nD#m   B           F#      C#\nGraças Te dou Senhor, pela vida eterna\nD#m   B          F#   C#       B\nGraças Te dou Senhor, pelo Teu amor por mim\nF#        C#      B     (F#)\nPelo Teu amor por mim Senhor",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/kellen-cristine/gracas-te-dou/",
+      "momento": "pos-comunhao",
+      "titulo": "Graças Te Dou",
+      "tom": "E",
+      "youtube": ""
+    },
+    {
+      "autor": "Esther Bimbato",
+      "conteudo": "Tom: Am\n[Refrão]\n              Am                       Dm\nSenhor meu Deus, a vós elevo a minha alma!\n              G                        Am\nSenhor meu Deus, a vós elevo a minha alma!\n\n[Estrofe 1]\n                   A7            Dm\nMostrai-me, ó Senhor, vossos caminhos\n       G                        Am\nE fazei-me conhecer a vossa estrada!\n                      A7           Dm\nVossa verdade me oriente e me conduza\n          E                         Am\nPorque sois o Deus da minha salvação!\n\n[Refrão]\n\n[Estrofe 2]\n                A7          Dm\nO Senhor é piedade e retidão\n          G                        Am\nE reconduz ao bom caminho os pecadores\n                   A7           Dm\nEle dirige os humildes na justiça\n         E                         Am\nE aos pobres Ele ensina o seu caminho\n\n[Refrão]\n\n[Estrofe 3]\n             A7                       Dm\nVerdade e amor são os caminhos do Senhor\n             G                           Am\nPara quem guarda sua Aliança e seus preceitos\n                     A7                Dm\nO Senhor se torna íntimo aos que o temem\n         E                    Am\nE lhes dá a conhecer sua Aliança",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/esther-bimbato/salmo-24-senhor-meu-deus-a-vos-elevo-a-minha-alma/",
+      "momento": "pos-comunhao",
+      "titulo": "Salmo 24 — Senhor Meu Deus, a Vós Elevo a Minha Alma",
+      "tom": "Am",
+      "youtube": "https://www.youtube.com/watch?v=asBensGd430"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Criai em Mim um Coração que Seja Puro",
+      "autor": "Carlos Tocco e Paulinho de Jesus (Canção Nova)",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=3OcXKArnJJ4",
+      "fonte": "YouTube — descrição do vídeo (Canção Nova)",
+      "fonte_url": "https://www.youtube.com/watch?v=3OcXKArnJJ4",
+      "conteudo": "Tom: C\n[Intro] A9  Am  A4  Am  Dm7  D9(7)  A4/D  Am/D  G4  G5  Dm/G  C5  C  Bm7  E7\n\nA9            Am               Dm7             Dm7/C\nCriai em mim um coração que seja puro\nG4              G                C     Bm7  E7\nDai-me de novo um espírito  decidido\nA9            Am               Dm7             Dm7/C\nÓ Senhor, não me afasteis de Vossa face\nG4          G                    C       G4          G\nNem retireis de mim o vosso Santo Espírito\n\n   C           Em7             Dm7            G4  G\nCriai em mim um coração que seja  puro\n   C           Em7             Dm7            G4  G\nCriai em mim um coração que seja  puro\n\nA9              Am           Dm7          Dm7/C\nDai-me de novo a alegria de ser salvo\nG4           G                         C     Bm7  E7\nE confirmai-me com um espírito generoso\nA9        Am             Dm7                 Dm7/C\nEnsinarei vosso caminho aos transviados\nG4        G                C        G4    G\nE para vós se voltarão os pecadores\n\n   C           Em7             Dm7            G4  G\nCriai em mim um coração que seja  puro\n   C           Em7             Dm7            G4  G\nCriai em mim um coração que seja  puro\n\n       Am              A4          Bm7  E7\nDa morte como pena libertai-me\n    G4                   G               C         C5\nE minha língua exaltará vossa justiça\nF9               F                   C/E\nAbre meus lábios, ó Senhor\n               Dm               Dm7/C        G4  G  E\nE minha boca anunciará vosso louvor!\n\n[Solo] A9  Am  A4  Am  Dm7  D9(7)  A4/D  Am/D  G4  G5  Dm/G  C5  C  Bm7  E7\nA9  D4  Dm  D5(9)  D5  Am/D  G4  G  G6  G7 C5  C  G  G9  G\n\n  C5           Em             Dm7              G4  G\nCriai em mim um coração que seja  puro\n  C5           Em             Dm7              G4  G\nCriai em mim um coração que seja  puro\n\n[Final] C5  C  C9  C  C5"
+    },
+    {
+      "autor": "Pe. José Weber",
+      "conteudo": "Tom: D\n[Intro] D  G  A7  D\n        Bm  Em7  A7  D\n        D7  G  G/A  D9/F#\n        Bm  A7(4/9)  A7(9)  D\n\n[Refrão]\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\nD/F#       G      A/G      D/F#\nAo Pai voltemos, juntos andemos\nBm     Em7      A7    D\nEis o tempo de conversão!\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\nD/F#       G      A/G      D/F#\nAo Pai voltemos, juntos andemos\nBm     Em7      A7    D\nEis o tempo de conversão!\n\n[Primeira Parte]\n      D/F#         Am\nOs caminhos do Senhor\n     B7            Em\nSão verdade, são amor\n     Em/D         A/C#\nDirigi os passos meus\n          A          D\nEm vós espero, ó Senhor!\n      D/F#         Dm7\nEle guia ao bom caminho\n        D#°           Em\nQuem errou e quer voltar\n       Em7         A/C#\nEle é bom, fiel e justo\n     A              D\nEle busca e vem salvar\n\n[Refrão]\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\n D/F#      G      A4       Bm\nAo Pai voltemos, juntos andemos\nBm/E   A4       A7     D\nEis o tempo de conversão!\n\n[Segunda Parte]\n     D/F#\nViverei com o Senhor\n    B7          Em\nEle é o meu sustento\n       Em7         A/C#\nEu confio, mesmo quando\n       A              D\nMinha dor não mais aguento\n       D/F#          Cº\nTem valor aos olhos seus\n        B7           Em\nMeu sofrer e meu morrer\n      Em/D        A/C#\nLibertai o vosso servo\n      A         D\nE fazei-o reviver!\n\n[Refrão]\nD      Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D/F#\nEis o dia da salvação\nD7         G      Em       A\nAo Pai voltemos, juntos andemos\nD      G        A7    D\nEis o tempo de conversão!",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/eis-o-tempo-de-conversao/imprimir.html",
+      "momento": "final",
+      "titulo": "Eis o Tempo de Conversão",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=oRXYKTxPSnw"
+    },
+    {
+      "momento": "final",
+      "titulo": "Um Novo Caminho",
+      "autor": "Adair Bertoni",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=cCAByGND4Pg",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/1593-um-novo-caminho",
+      "conteudo": "Tom: A\n\nE              A         E         A\nHoje o mundo oferece caminhos demais\nE              A         C#m\nVocê chora, você ri.\nC              D         E         A         E\nNem sempre é feliz, é feliz\nE              A         E         A\nO mundo não te satisfaz\nE              A         C#m       C         D         E         A         E\nPois sua alma é grande demais. Só Deus pode enchê-la. Pode enchê-la.\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalah tirurirurirurirurah\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalalah tirurirurirurirurah\n\n[Estrofe 2]\nE              A         E         A\nPois Ele quer transformar sua vida\nE              A         C#m       C         D         E         A         E\nAlegria e paz encontrarás, quando nele se apoiar. Se apoiar.\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalalalah tirurirurirurirurah\n\n[Refrão]\nB              A         E\nHoje seus passos se perdem na estrada.\nB              A         E\nNem sempre você tem chegada.\nE              A         E         B\nEntregue seu caminho a Deus\nE              A         E\nEntregue seu caminho a Deus\nB              A         E         A         E         A\nLaialalalalalalalah tirurirurirurirurah"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ó Mãe do Redentor",
+      "autor": "Pe. José Weber",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=sOrGvvEhbeM",
+      "fonte": "Arquidiocese de Goiânia — Cifras do Folheto",
+      "fonte_url": "https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/05-jan-2025-epifania-01847602.pdf",
+      "conteudo": "Tom: D\n[Intro] G  Bm  A9  D\n\nD              G         D         Bm\nÓ Mãe do Redentor, do céu, ó porta,\nEm             Bm        A\nAo povo que caiu, socorre e exorta,\nBm7            D         F#m\nPois busca levantar-se, Virgem pura,\nEm             Bm        A\nNascendo o Criador da criatura:\nG              A         G         Bm        Em\nTem piedade de nós e ouve, suave,\nG              Em        A7        D\nO anjo te saudando com seu Ave!"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    }
+  ]
+}
