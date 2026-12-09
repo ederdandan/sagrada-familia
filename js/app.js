@@ -251,6 +251,7 @@ async function telaMissa(id) {
         <a class="btn primary" href="#/palco/${m.id}">${icon('stage')} Modo Palco</a>
         <button class="btn ghost" data-act="pdf">${icon('pdf')} Baixar PDF</button>
         ${ed ? `<button class="btn ghost" data-act="clonar">${icon('copy')} Clonar</button>
+        <button class="btn ghost" data-act="padroes">${icon('plus')} Músicas padrões</button>
         <button class="icon-btn" data-act="editar" aria-label="Editar dados da missa">${icon('edit')}</button>
         <button class="icon-btn" data-act="excluir" aria-label="Excluir missa">${icon('trash')}</button>` : ''}
       </div>
@@ -271,8 +272,8 @@ async function telaMissa(id) {
           <div class="est-corpo">
             <h3>${esc(nome)}</h3>
             ${alertas.map((a) => `<p class="rubrica ${a.nivel}">${esc(a.texto)}</p>`).join('')}
-            ${itens.map((it) => linhaItem(m, it, ed)).join('')}
-            ${ed ? `<button class="add" data-add="${mid}">${icon('plus')} Adicionar canto</button>` : ''}
+            ${itens.map((it, j) => linhaItem(m, it, ed, j)).join('')}
+            ${ed ? `<button class="add" data-add="${mid}">${icon('plus')} Adicionar música</button>` : ''}
           </div>
         </li>`;
       }).join('')}
@@ -303,6 +304,13 @@ async function telaMissa(id) {
     const act = t.dataset.act;
     if (act === 'pdf') return dialogoPDF(m, lit);
     if (act === 'editar') return editarMissa(m);
+    if (act === 'padroes') {
+      try {
+        const n = await incluirPadroes(m, { soFaltantes: true });
+        toast(n ? `${n} música(s) padrão(ões) adicionada(s)` : 'As músicas padrões já estão nesta missa');
+        return rotear();
+      } catch (err) { return toast(erroMsg(err), 'erro'); }
+    }
     if (act === 'clonar') return clonarDialogo(m);
     if (act === 'excluir' && (await confirmar('Excluir esta missa e o repertório dela? As músicas continuam no acervo.', { ok: 'Excluir', perigo: true }))) {
       await store.excluirMissa(m.id);
@@ -334,16 +342,47 @@ async function telaMissa(id) {
   cleanup.push(off);
 }
 
-function linhaItem(m, it, ed) {
+function linhaItem(m, it, ed, indiceNoMomento = 0) {
   const s = it.musica;
   if (!s) return `<div class="canto orfao">Música removida do acervo ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover">${icon('trash')}</button>` : ''}</div>`;
   const tom = it.tom || s.tom || detectKey(s.conteudo) || '';
+  // A primeira música de cada momento é a oficial; as demais são opcionais.
+  const selo = indiceNoMomento === 0
+    ? '<span class="selo oficial">Oficial</span>'
+    : '<span class="selo opcional">Opcional</span>';
   return `<div class="canto">
     <a href="#/missa/${m.id}/canto/${it.id}"><b>${esc(s.titulo)}</b>${s.autor ? `<small>${esc(s.autor)}</small>` : ''}</a>
+    ${selo}
     ${s.youtube_url ? `<a class="ouvir" href="${esc(s.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}
     <span class="tom" title="Tom da banda">${esc(tom)}${it.capo ? `<small>capo ${it.capo}</small>` : ''}</span>
     ${ed ? `<button class="icon-btn" data-del-item="${it.id}" aria-label="Remover ${esc(s.titulo)} da missa">${icon('trash')}</button>` : ''}
   </div>`;
+}
+
+// ------------------------------------------------------------------ músicas padrões
+// Cantos fixos que quase não mudam de missa para missa. Ao marcar uma missa
+// nova (ou pelo botão "Músicas padrões"), eles entram com as versões mais
+// usadas do acervo. O Glória só entra quando a liturgia do dia prevê.
+const PADROES = [
+  { momento: 'ato-penitencial', titulo: 'Senhor, Tende Piedade de Nós', autor: 'Míria' },
+  { momento: 'gloria', titulo: 'Glória a Deus nas Alturas', autor: 'Lindomar' },
+  { momento: 'santo', titulo: 'Santo, Senhor, Deus do Universo', autor: 'Acácio' },
+  { momento: 'cordeiro', titulo: 'Cordeiro de Deus', autor: 'Marcelo Oliveira' },
+];
+async function incluirPadroes(missa, { soFaltantes = false } = {}) {
+  const lit = diaLiturgico(missa.data);
+  let pos = Math.max(-1, ...missa.itens.map((i) => i.posicao)) + 1;
+  let n = 0;
+  for (const p of PADROES) {
+    if (p.momento === 'gloria' && !lit.gloria) continue;
+    if (soFaltantes && missa.itens.some((i) => i.momento === p.momento && i.musica)) continue;
+    const achadas = await store.musicas(p.titulo).catch(() => []);
+    const musica = achadas.find((x) => (x.autor || '').includes(p.autor)) || achadas[0];
+    if (!musica) continue;
+    await store.salvarItem({ missa_id: missa.id, momento: p.momento, posicao: pos++, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '' });
+    n++;
+  }
+  return n;
 }
 
 function htmlLeituras(api, compacto = false) {
@@ -367,6 +406,7 @@ function editarMissa(m) {
       <label>Cor litúrgica <small>(em branco usa a do dia)</small>
         <select name="cor"><option value="">Automática (${CORES[lit.cor].nome})</option>${Object.entries(CORES).map(([k, c]) => `<option value="${k}" ${m.cor === k ? 'selected' : ''}>${c.nome}</option>`).join('')}</select></label>
       <label>Observações para a banda<textarea name="observacoes" rows="3" placeholder="Ensaio, quem toca, avisos…">${esc(m.observacoes || '')}</textarea></label>
+      ${m.id ? '' : `<label class="check"><input type="checkbox" name="padroes" checked> Incluir músicas padrões <small>(Ato Penitencial, Santo e Cordeiro, e Glória quando a liturgia do dia prevê)</small></label>`}
       <button class="btn primary full">${m.id ? 'Salvar alterações' : 'Marcar missa'}</button>
     </form>`, { title: m.id ? 'Editar missa' : 'Marcar missa' });
   s.el.querySelector('form').addEventListener('submit', async (e) => {
@@ -375,7 +415,12 @@ function editarMissa(m) {
     try {
       const salvo = await store.salvarMissa({ ...(m.id ? { id: m.id } : {}), data: f.data, horario: f.horario || null, titulo: f.titulo.trim() || null, cor: f.cor || null, observacoes: f.observacoes.trim() || null });
       s.close();
-      toast(m.id ? 'Missa salva' : 'Missa marcada');
+      if (!m.id && f.padroes) {
+        const n = await incluirPadroes({ ...salvo, itens: [] });
+        toast(n ? `Missa marcada com ${n} música(s) padrão(ões)` : 'Missa marcada (músicas padrões não encontradas no acervo)');
+      } else {
+        toast(m.id ? 'Missa salva' : 'Missa marcada');
+      }
       location.hash = '#/missa/' + salvo.id;
       if (m.id) rotear();
     } catch (err) { toast(erroMsg(err), 'erro'); }

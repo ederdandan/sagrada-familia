@@ -336,6 +336,9 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .lista-acervo li { display: flex; align-items: center; gap: 8px; }
 .lista-acervo li > a:first-child { flex: 1; min-width: 0; }
 .lista-acervo a.ouvir { display: inline-flex; width: auto; border: 0; padding: 6px 2px; }
+.selo { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+.selo.oficial { background: var(--lit); color: var(--on-lit); }
+.selo.opcional { border: 1px solid var(--line-strong); color: var(--muted); }
 .ferramentas {
   position: sticky; top: calc(var(--topo) + env(safe-area-inset-top)); z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
