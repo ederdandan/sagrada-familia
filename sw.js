@@ -7,9 +7,12 @@
 //   plano. Por isso o index.html novo pode chegar com um js/app.js antigo:
 //   nunca deixe a inicialização quebrar por um botão que mudou de versão
 //   (use ?. nos botões do topo).
-const VERSAO = 'sf-v1.9.12';
+const VERSAO = 'sf-v1.9.13';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
+// Santos do dia: NUNCA pré-carregados; só a imagem do dia entra em cache,
+// na primeira vez que é vista (cache-first, ver o fetch abaixo).
+const SANTOS_CACHE = 'sf-santos-v1';
 // Leituras guardadas no aparelho, versionadas para não crescer sem fim.
 const DADOS = `sf-dados-${VERSAO}`;
 
@@ -18,7 +21,7 @@ const ARQUIVOS = [
   'index.html',
   'manifest.webmanifest',
   'css/app.css',
-  'js/app.js', 'js/util.js', 'js/config.js', 'js/liturgy.js', 'js/music.js',
+  'js/app.js', 'js/util.js', 'js/config.js', 'js/liturgy.js', 'js/santos.js', 'js/music.js',
   'js/instruments.js', 'js/store.js', 'js/fx.js', 'js/pdf.js',
   'assets/emblem-mask.png', 'assets/logo-mask.png',
   'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/maskable-512.png',
@@ -99,6 +102,11 @@ self.addEventListener('fetch', (e) => {
   if (url.hostname.endsWith('supabase.co') || url.hostname.endsWith('supabase.in')) return;
 
   if (url.origin === self.location.origin) {
+    // Imagem do santo do dia: cache-first em cache próprio, só quando vista.
+    if (url.pathname.includes('/assets/santos/web/')) {
+      e.respondWith(cachePrimeiro(req, SANTOS_CACHE));
+      return;
+    }
     if (req.mode === 'navigate') {
       e.respondWith(redePrimeiro(req, CASCA, 'index.html'));
     } else {

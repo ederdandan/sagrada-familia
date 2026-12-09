@@ -4,6 +4,7 @@
 // confirma o título, a cor e traz as leituras do dia.
 
 import { CONFIG } from './config.js';
+import { SANTOS } from './santos.js';
 
 const DAY = 86400000;
 const D = (y, m, d) => Date.UTC(y, m, d); // milissegundos UTC, evita horário de verão
@@ -205,6 +206,21 @@ export function solenidadeDoDia(iso) {
   const lit = diaLiturgico(iso);
   const hit = SOLENIDADES.find(([titulo]) => titulo === lit.titulo);
   return hit ? { slug: hit[1], nome: lit.titulo } : null;
+}
+
+/**
+ * Retorna { slug, nome } do santo do dia, ou null.
+ * Lê o mapa MM-DD em js/santos.js (só santos de data fixa). Nunca
+ * substitui uma solenidade, uma festa do Senhor nem um domingo: nesses
+ * dias o santo fica deslocado e a tela mostra a celebração do dia.
+ */
+export function santoDoDia(iso) {
+  const hit = SANTOS[iso.slice(5)];
+  if (!hit) return null;
+  if (solenidadeDoDia(iso)) return null;
+  const lit = diaLiturgico(iso);
+  if (lit.domingo || lit.rank === 'S' || lit.rank === 'FS' || lit.tempo === 'semana-santa') return null;
+  return { slug: hit[1], nome: hit[0] };
 }
 
 // ------------------------------------------------------------------ momentos da missa e rubricas
