@@ -209,7 +209,7 @@ function cartaoProxima(m, lit) {
     <h2 id="prox-t">${esc(fmt.long(m.data))}</h2>
     <p class="celeb" id="prox-celeb">${esc(m.titulo || lit.titulo)}</p>
     <p class="lit-linha"><i class="sw"></i>${CORES[m.cor || lit.cor].nome} · Ano ${lit.cicloDominical}${lit.especial ? ` · <em>${esc(lit.especial)}</em>` : ''}</p>
-    <div class="row gap wrap">
+    <div class="botoes">
       <a class="btn primary" href="#/missa/${m.id}">Abrir repertório</a>
       <a class="btn ghost" href="#/palco/${m.id}">${icon('stage')} Modo Palco</a>
     </div>
@@ -559,7 +559,7 @@ async function adicionarCanto(m, momento) {
   const s = sheet(`
     <div class="busca">${icon('search')}<input type="search" placeholder="Buscar no acervo" aria-label="Buscar no acervo" id="q"></div>
     <ul class="lista-acervo" id="res"></ul>
-    <div class="row gap wrap">
+    <div class="botoes">
       <a class="btn ghost" href="#/musica/nova?missa=${m.id}&momento=${momento}" data-close>${icon('plus')} Nova música</a>
       <a class="btn ghost" href="#/musica/nova?missa=${m.id}&momento=${momento}&pdf=1" data-close>${icon('upload')} Importar PDF</a>
     </div>`, { title: nomeMomento(momento, extras) });
@@ -865,7 +865,7 @@ async function telaEditorMusica(id) {
         <label>Tom original<input name="tom" list="tons" size="5" value="${esc(musica.tom || '')}" placeholder="auto"></label>
         <datalist id="tons">${ALL_KEYS.flatMap((k) => [k, k + 'm']).map((k) => `<option value="${k}">`).join('')}</datalist>
       </div>
-      <div class="row gap wrap">
+      <div class="row gap wrap linha-yt">
         <label class="grow">Ouvir no YouTube (link)<input name="youtube_url" type="url" value="${esc(musica.youtube_url || '')}" placeholder="https://www.youtube.com/watch?v=…"></label>
         <label>Origem <small>(tag)</small><select name="origem">
           <option value="manual" ${musica.origem === 'manual' ? 'selected' : ''}>Manual — digitada na mão</option>
@@ -882,7 +882,7 @@ async function telaEditorMusica(id) {
           <textarea name="conteudo" id="conteudo" rows="18" spellcheck="false" required>${esc(musica.conteudo)}</textarea></label>
         <div><span class="rot">Pré-visualização</span><div class="cifra prev" id="prev"></div></div>
       </div>
-      <div class="row gap wrap">
+      <div class="botoes">
         <button class="btn primary">${icon('book')} Salvar música</button>
         ${id ? `<button type="button" class="btn danger ghost" id="excluir">${icon('trash')} Excluir</button>` : ''}
       </div>
@@ -963,7 +963,7 @@ async function telaAcervo() {
   view.innerHTML = `
   <article class="acervo">
     <header class="pag-head"><h1>Acervo</h1>
-      ${ed ? `<div class="row gap wrap"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a><a class="btn ghost" href="#/momentos">Momentos</a></div>` : ''}
+      ${ed ? `<div class="botoes"><a class="btn primary" href="#/musica/nova">${icon('plus')} Nova música</a><a class="btn ghost" href="#/musica/nova?pdf=1">${icon('upload')} Importar PDF</a><a class="btn ghost" href="#/momentos">Momentos</a></div>` : ''}
     </header>
     <div class="busca">${icon('search')}<input type="search" id="q" placeholder="Buscar por título ou autor" aria-label="Buscar música"></div>
     <ul class="lista-acervo" id="lista"></ul>
@@ -1208,7 +1208,7 @@ async function telaConta() {
           <div><b>${esc(p.nome || p.email)}</b><small>${esc(p.email || '')}</small><span class="papel ${p.papel}">${papel[p.papel] || p.papel}</span></div>
         </div>
         ${p.papel === 'pendente' ? '<p class="dica">Um administrador precisa liberar seu acesso de edição. Enquanto isso, você vê tudo como visitante.</p>' : ''}
-        <div class="row gap wrap">${eAdmin() ? `<a class="btn primary" href="#/admin">${icon('shield')} Aprovar músicos</a>` : ''}<button class="btn ghost" id="sair">Sair</button></div>`
+        <div class="botoes">${eAdmin() ? `<a class="btn primary" href="#/admin">${icon('shield')} Aprovar músicos</a>` : ''}<button class="btn ghost" id="sair">Sair</button></div>`
       : `
         <h2>Músico da banda?</h2>
         <p>Entre com sua conta Google. Depois que um administrador aprovar, você poderá marcar missas, cadastrar cifras, salvar tons para a banda e reger o Modo Palco.</p>
@@ -1227,14 +1227,14 @@ async function telaConta() {
     <section class="bloco">
       <h2>Lembretes das missas</h2>
       <p id="push-estado" class="dica">Verificando…</p>
-      <div class="row gap wrap">
+      <div class="botoes">
         <button class="btn ghost" id="push-btn" disabled>Avisar das próximas missas</button>
       </div>
       <p class="dica">Você recebe um aviso na véspera às 18h e 2h antes de cada missa, com o repertório. O aviso chega neste aparelho, mesmo com o app fechado.</p>
     </section>
     <section class="bloco">
       <h2>Aplicativo</h2>
-      <div class="row gap wrap">
+      <div class="botoes">
         <button class="btn ghost" id="instalar">${icon('install')} Instalar no celular</button>
         <button class="btn ghost" id="limpar">Apagar cópias guardadas</button>
       </div>
