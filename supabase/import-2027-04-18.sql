@@ -620,7 +620,7 @@ PELOS TEMPOS INFI--NI--TOS.
 
 [Refrão] (2x)', '', 'Cifras Católicas', 'https://cifrascatolicas.com.br/frei-wanderson/eu-sou-o-bom-pastor-oficina-da-musica-liturgica', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('b5d51f00-6979-5c33-a0c8-5454f6f3bed2', '054f458c-fcc3-53fb-9708-ae8d53a6b7c8', 'comunhao', 10, 'b77108bc-7a17-54f3-820c-463f0e7b467e', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('513e3369-542c-5900-a65b-d95b4eb5680a', 'O Senhor é o meu pastor', 'Daiana Máximo — letra: Lecionário', 'G', 'Tom: G
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('22903bba-b482-581f-8ca9-c3d714f15931', 'O Senhor é o meu pastor', 'Daiana Máximo — letra: Lecionário', 'G', 'Tom: G
 
     G                         Em
 O SENHOR É O PASTOR QUE ME CONDUZ;
@@ -690,7 +690,7 @@ PELOS TEMPOS INFINITOS.
 O SENHOR É O PASTOR QUE ME CONDUZ;
         C9                       D
 PARA AS ÁGUAS REPOUSANTES ME ENCAMINHA. (BIS)', '', 'Músicas para Missa', 'https://musicasparamissa.com.br/musica/salmo-22-o-senhor-e-o-pastor/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('4bc994b3-dbbd-5c13-8ca7-642e52c0545d', '054f458c-fcc3-53fb-9708-ae8d53a6b7c8', 'comunhao', 11, '513e3369-542c-5900-a65b-d95b4eb5680a', 'G', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('4bc994b3-dbbd-5c13-8ca7-642e52c0545d', '054f458c-fcc3-53fb-9708-ae8d53a6b7c8', 'comunhao', 11, '22903bba-b482-581f-8ca9-c3d714f15931', 'G', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('3c81baae-826b-5bd0-b625-d23e6b304df0', 'Fica Conosco, Senhor', 'Pe. João Carlos', 'G', 'Tom: G
 
 [Intro] G7M  C9/G  G7M  C9/G

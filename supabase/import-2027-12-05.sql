@@ -1,4 +1,4 @@
--- Repertório 2027-12-05 — 2º Domingo do Advento (roxa) — 18 músicas
+-- Repertório 2027-12-05 — 2º Domingo do Advento (roxo) — 18 músicas
 -- Gerado de repertorio-2027/dezembro/2027-12-05.json. Idempotente: pode rodar de novo.
 begin;
 insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('2614623e-c447-52b9-a3cc-37b44819a644', '2027-12-05', '19:00', '2º Domingo do Advento', 'roxo', '1ª Leitura: Br 5,1-9 · Salmo: Sl 125(126) — refrão: Maravilhas fez conosco o Senhor, exultemos de alegria! · 2ª Leitura: Fl 1,4-6.8-11 · Evangelho: Lc 3,1-6') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;

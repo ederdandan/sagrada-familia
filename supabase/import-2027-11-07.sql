@@ -1,4 +1,4 @@
--- Repertório 2027-11-07 — Todos os Santos (branca) — 19 músicas
+-- Repertório 2027-11-07 — Todos os Santos (branco) — 19 músicas
 -- Gerado de repertorio-2027/novembro/2027-11-07.json. Idempotente: pode rodar de novo.
 begin;
 insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('6594f353-b3eb-53f3-86d7-708bde26e05f', '2027-11-07', '19:00', 'Todos os Santos', 'branco', '1ª Leitura: Ap 7, 2-4. 9-14 · Salmo: Sl 23(24) — refrão: É assim a geração dos que procuram o Senhor! · 2ª Leitura: 1Jo 3, 1-3 · Evangelho: Mt 5, 1-12a') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
@@ -91,7 +91,7 @@ C7               F     G             Em  Am
               Dm     G         C
  O Espírito Santo inunda meu ser', 'https://www.youtube.com/watch?v=LrA4JDvoU9g', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/senhor-quem-entrara/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('42331d76-c6f1-5599-9ab0-11ae80df9ec0', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'entrada', 1, '2206db6a-23fd-5b49-a480-e37bc9faabc6', 'C', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('8ec0ac27-1723-5608-bc34-180aac4859d2', 'O Povo de Deus', 'Pe. Zezinho', 'Bb', 'Tom: Bb
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('bca067db-7be9-5f6a-ab3f-5f7981575aa3', 'O Povo de Deus', 'Pe. Zezinho', 'Bb', 'Tom: Bb
 
 [Estrofe 1]
            Bb                F7              Cm   F7           Bb   F7
@@ -140,7 +140,7 @@ Bb7                 Eb         F7                Dm
 Também sou teu povo, Senhor, estou nessa estrada
 Gm                Cm    F7         Bb
 Cada dia mais perto da terra esperada! (3x)', 'https://www.youtube.com/watch?v=CtVUwNdbaKQ', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/o-povo-de-deus/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('569c8811-de92-51f3-b78b-c76642d230ee', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'entrada', 2, '8ec0ac27-1723-5608-bc34-180aac4859d2', 'Bb', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('569c8811-de92-51f3-b78b-c76642d230ee', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'entrada', 2, 'bca067db-7be9-5f6a-ab3f-5f7981575aa3', 'Bb', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('37425b2b-96eb-5c57-bc4b-070e4d7db9af', 'Senhor, Tende Piedade de Nós', 'Irmã Míria T. Kolling', 'C', 'Tom: C
 Intro: C  Am  Dm  G7  C
 
@@ -728,7 +728,7 @@ E vivei em conversão
     C            G     A7(4)      A   D   G  A
 Afastai de vós o medo, eu vos iluminarei', '', 'Cifra Club', 'https://www.cifraclub.com.br/grupo-chamas/vinde-a-mim/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('b5f55a4f-e250-58d8-9c2a-bb18ec5cd471', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'comunhao', 12, '7c991db7-9dbd-5f2f-b1bd-4c5d8ad72a7a', 'D', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('98178450-7dd3-5842-9f94-7f3c167afa0b', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('96dc710b-b147-5903-8e46-ee479d6d41a7', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
 
 Am
 Senhor
@@ -769,7 +769,7 @@ C       E    Am
 E é morrendo que se vive
 F     E7           Am
 Para a vida eterna', 'https://www.youtube.com/watch?v=7QVlNsODVkY', 'Cifra Club', 'https://www.cifraclub.com.br/cnbb/oracao-de-sao-francisco/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('77299e57-1580-5dd2-879c-de125ad1f8c8', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'pos-comunhao', 13, '98178450-7dd3-5842-9f94-7f3c167afa0b', 'Am', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('77299e57-1580-5dd2-879c-de125ad1f8c8', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'pos-comunhao', 13, '96dc710b-b147-5903-8e46-ee479d6d41a7', 'Am', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('75c6657f-cc43-5726-94d2-09ed3bf9703b', 'Cantarei Eternamente', 'Comunidade Católica Shalom', 'G', 'Tom: G
 
 [Intro] G  Bm7  C9  C/D
@@ -915,42 +915,52 @@ Da vida sem tempero muita gente sofre a dor
    C                                      G
 Existe escuridão porque ninguém acende o amor', 'https://www.youtube.com/watch?v=O5b1d0mHy7E', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/sal-da-terra/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('86982a50-4097-53af-a98d-11351f1ac3db', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'final', 16, '3d3554a8-2da7-56c5-ac13-2b41d7d7a95e', 'C', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('b8661f49-2b74-53ba-838e-f6ba5f689c8c', 'Brilhe a Vossa Luz', 'CNBB', 'C', 'Tom: C
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('fe348950-5bed-5045-9ff4-ac599bac8663', 'Estrela da Manhã', 'Melissa e Mateus', 'A', 'Tom: A
+Intro: F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#  A
+       F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   (D  D/A)
 
-[Refrão]
-C              G7
-Brilhe a vossa luz, brilhe para sempre
-C
-Sejam luminosas vossas mãos e as mentes
-F                C     Dm       G7     C
-Brilhe a vossa luz, brilhe a vossa luz!
-F                C     G7               C
-Brilhe a vossa luz, brilhe a vossa luz!
+A      D(add9)  F#m  E     A Bm7 D(add9) E
+Mãe do meu Senhor, Mãe do Amor
+A      D(add9)   F#m  E    A   Bm7 D(add9) E
+Mãe Rainha do Céu, Mãe da Igreja
+       F#m7                  E
+Ela é Maria, estrela da manhã
+     D(add9)          A  E/G#
+Maria, Virgem Mãe de Deus
+    F#m7            B7/F# A/C#
+Ela é Maria, porta do Céu
+    D    E           A
+Maria, Mãe do Redentor
 
-[Estrofe 1]
-G7                        C
-1. Vós sois a luz do mundo, a todos aclarai!
-G7                          C
-Afugentando as trevas, ao Pai glorificai!
+Passagem:  F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   (D  D/A)
 
-[Estrofe 2]
-G7                                   C
-2. A vossa Luz é o Cristo que dentro em vós está:
-G7                     C
-Via, Verdade e Vida, Ele vos guiará!
+A       D(add9)  F#m   E    A   Bm7   D(add9) E
+Mãe, senhora da Paz, consolo dos pobres
+A       D(add9)    F#m   E    A   Bm7 D(add9) E
+Mãe, primeiro sacrário, Ó Imaculada
+       F#m7                  E
+Ela é Maria, estrela da manhã
+     D(add9)          A  E/G#
+Maria, Virgem Mãe de Deus
+    F#m7            B7/F# A/C#
+Ela é Maria, porta do Céu
+    D    E           A
+Maria, Mãe do Redentor
+     E              D
+Em ti resplandece o Sol da Justiça
+    E              F#m  E   D  F#m E D
+Bem-Aventurada pra sempre Maria, Maria
+       F#m7                  E
+Ela é Maria, estrela da manhã
+     D(add9)          A  E/G#
+Maria, Virgem Mãe de Deus
+    F#m7            B7   A/C#
+Ela é Maria, porta do Céu
+    D    E           A
+Maria, Mãe do Redentor
 
-[Estrofe 3]
-G7                              C
-3. Rompendo o jugo iníquo, banindo a opressão,
-G7                           C
-A vossa luz rebrilha e as trevas fugirão!
-
-[Estrofe 4]
-G7                                 C
-4. Ninguém a luz acende deixando-a se esconder:
-G7                           C
-Vossa luz ilumine, faça a vida vencer!', 'https://www.youtube.com/watch?v=LyheFFaXtgU', 'Folhetos de Canto', 'https://www.folhetosdecanto.com/2019/12/brilhe-vossa-luz.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('d23eea54-a44a-51ed-816f-4dbbe9a48d93', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'final', 17, 'b8661f49-2b74-53ba-838e-f6ba5f689c8c', 'C', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+Passagem:  F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   D    A', 'https://www.youtube.com/watch?v=nbymKQN3F7U', 'Cifra Club', 'https://www.cifraclub.com.br/melissa-e-mateus/estrela-da-manha/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('d23eea54-a44a-51ed-816f-4dbbe9a48d93', '6594f353-b3eb-53f3-86d7-708bde26e05f', 'final', 17, 'fe348950-5bed-5045-9ff4-ac599bac8663', 'A', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a11cc5f5-f910-56b3-852e-1c9ccbe8b109', 'Ide por Todo o Mundo', 'Renato Caron', 'C', 'Tom: C
 [Estrofe 1]
    C                 Em        Am          G

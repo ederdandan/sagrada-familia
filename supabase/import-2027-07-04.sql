@@ -1,7 +1,7 @@
 -- Repertório 2027-07-04 — Santos Pedro e Paulo Apóstolos (vermelha) — 19 músicas
 -- Gerado de repertorio-2027/julho/2027-07-04.json. Idempotente: pode rodar de novo.
 begin;
-insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('c9d05f4a-96c2-502c-87af-8d5d9a3e35dd', '2027-07-04', '19:00', 'Santos Pedro e Paulo Apóstolos', 'vermelha', '1ª Leitura: At 12, 1-11 · Salmo: Sl 33 — refrão: De todos os temores me livrou o Senhor Deus. · 2ª Leitura: 2Tm 4, 6-8. 17-18 · Evangelho: Mt 16, 13-19') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
+insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('c9d05f4a-96c2-502c-87af-8d5d9a3e35dd', '2027-07-04', '19:00', 'Santos Pedro e Paulo Apóstolos', 'vermelho', '1ª Leitura: At 12, 1-11 · Salmo: Sl 33 — refrão: De todos os temores me livrou o Senhor Deus. · 2ª Leitura: 2Tm 4, 6-8. 17-18 · Evangelho: Mt 16, 13-19') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('3158c4e8-0b33-5d30-a6cf-b8fe3d29d7b0', 'Com Pedro e Com Paulo', 'Fr. José Moacyr Cadenassi (letra) / Pe. Ney Brasil Pereira (música)', 'D', 'Tom: D
 
 [Intro] D  G  D  A

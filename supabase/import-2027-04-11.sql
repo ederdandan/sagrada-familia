@@ -469,7 +469,7 @@ Tudo o que temos
  F        C        F
 Seja pra Ti, ó Senhor', 'https://www.youtube.com/watch?v=BPXOO7gPx4Y', 'Cifra Club', 'https://www.cifraclub.com.br/pe-jose-candido-da-silva/bendito-sejas-o-rei-da-gloria/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('2ca89d0a-3818-5392-9cf7-d2fa5ae91aaa', 'c8740fc0-825b-5a53-b4db-290ee82f63f5', 'oferendas', 6, 'f8981fa8-4b1d-5e9a-88a7-68ce615fb7f6', 'Fm', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2aae7606-9d97-529b-a825-bba076b4027b', 'De Mãos Estendidas', 'Coral Palestrina', 'Dm', 'Tom: Dm
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('00152014-fb58-5c06-aa26-718e57333542', 'De Mãos Estendidas', 'Coral Palestrina', 'Dm', 'Tom: Dm
 Forma de execução: Dm com capotraste na 1ª casa (soa Ebm)
 
 [Refrão]
@@ -497,7 +497,7 @@ D7             Gm        C         F
 Com o vinho e com o pão ofertemos ao Senhor
 Bb             Gm        A         Dm
 Nossa vida toda inteira, o louvor da criação', 'https://www.youtube.com/watch?v=wwgrRppuuP0', 'Universo Litúrgico', 'https://www.universoliturgico.com.br/2010/10/de-maos-estendidas-liturgicas.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('0873b24a-de89-5861-943a-aa2d39b7542c', 'c8740fc0-825b-5a53-b4db-290ee82f63f5', 'oferendas', 7, '2aae7606-9d97-529b-a825-bba076b4027b', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('0873b24a-de89-5861-943a-aa2d39b7542c', 'c8740fc0-825b-5a53-b4db-290ee82f63f5', 'oferendas', 7, '00152014-fb58-5c06-aa26-718e57333542', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f8eb5750-4dd9-5422-a19a-65985bbcb6c5', 'Santo, Senhor, Deus do Universo', 'José Acácio Santana', 'C', 'Tom: C
 
 C        G7    C             G7            C
@@ -931,7 +931,7 @@ Ele não está aqui
     E  B    E
 Ele ressuscitou (bis)', 'https://www.youtube.com/watch?v=ZwhKHu6dhJI', 'Cifra Club', 'https://www.cifraclub.com.br/pn-liturgia-catolica/pos-comunhao-para-vigilia-pascal-e-domingo-de-pascoa/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('f96e8e21-af48-5c52-be35-279a323dceaf', 'c8740fc0-825b-5a53-b4db-290ee82f63f5', 'pos-comunhao', 14, '2b276b84-294f-5102-9457-18541750e3b0', 'E', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('38c01635-a6ef-5913-8ed2-d36d9ffde64e', 'Dai graças ao Senhor, porque Ele é bom', 'Músicas Católicas', 'E', 'Tom: E
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('50b6b891-959c-56d9-bfc7-b82d705f3a52', 'Dai graças ao Senhor, porque Ele é bom', 'Músicas Católicas', 'E', 'Tom: E
 
      A          E                   B
 Dai graças ao Senhor, porque ele é bom!
@@ -959,7 +959,7 @@ A9   E       B               A9         E
 Vós sois meu Deus, eu vos bendigo e agradeço!
              F#m           B            C#m   B
 Vós sois meu Deus, eu vos exalto com louvores!', '', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/dai-gracas-ao-senhor-porque-ele-e-bom/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('b980957d-3646-5b49-a253-b1e39843f93b', 'c8740fc0-825b-5a53-b4db-290ee82f63f5', 'pos-comunhao', 15, '38c01635-a6ef-5913-8ed2-d36d9ffde64e', 'E', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('b980957d-3646-5b49-a253-b1e39843f93b', 'c8740fc0-825b-5a53-b4db-290ee82f63f5', 'pos-comunhao', 15, '50b6b891-959c-56d9-bfc7-b82d705f3a52', 'E', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('584afeb6-3fe6-5a0d-a9f9-8c6dc3572f33', 'Este é o Dia do Senhor', 'Pe. Geraldo Pennock', 'F', 'Tom: F
 
           F   C      F

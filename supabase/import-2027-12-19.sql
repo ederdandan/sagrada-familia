@@ -1,4 +1,4 @@
--- Repertório 2027-12-19 — 4º Domingo do Advento (roxa) — 18 músicas
+-- Repertório 2027-12-19 — 4º Domingo do Advento (roxo) — 18 músicas
 -- Gerado de repertorio-2027/dezembro/2027-12-19.json. Idempotente: pode rodar de novo.
 begin;
 insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('a2ac5068-14ea-5560-b758-9d58eb0504bf', '2027-12-19', '19:00', '4º Domingo do Advento', 'roxo', '1ª Leitura: Mq 5,1-4a · Salmo: Sl 79(80) — refrão: Iluminai a vossa face sobre nós, convertei-nos para que sejamos salvos! · 2ª Leitura: Hb 10,5-10 · Evangelho: Lc 1,39-45') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;

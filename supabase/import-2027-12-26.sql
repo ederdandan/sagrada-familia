@@ -1,4 +1,4 @@
--- Repertório 2027-12-26 — Sagrada Família de Jesus, Maria e José (branca) — 19 músicas
+-- Repertório 2027-12-26 — Sagrada Família de Jesus, Maria e José (branco) — 19 músicas
 -- Gerado de repertorio-2027/dezembro/2027-12-26.json. Idempotente: pode rodar de novo.
 begin;
 insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('7a2bce56-4ecf-57ea-8bdf-39410216d988', '2027-12-26', '19:00', 'Sagrada Família de Jesus, Maria e José', 'branco', '1ª Leitura: Eclo 3,3-7.14-17a · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: Cl 3,12-21 · Evangelho: Lc 2,41-52') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;

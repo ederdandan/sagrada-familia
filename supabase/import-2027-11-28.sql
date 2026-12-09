@@ -39,7 +39,7 @@ B7                  E
 A terra se enche de vida e paz
 
 B7                  E
-O Deus que nos ama, a nós virá', '', 'PDF do ministério (ENTRADA_-_VEM_SENHOR_NOSSA_ESPERANCA_12.pdf)', '', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
+O Deus que nos ama, a nós virá', '', 'PDF do ministério (ENTRADA_-_VEM_SENHOR_NOSSA_ESPERANCA_12.pdf)', '', 'pdf') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('d65ec0a8-2f9d-521e-ac26-efd57372ec5f', '352bf4aa-363d-5062-913c-b9933bf43891', 'entrada', 0, '09e14549-fe8e-5077-a5b9-9110ac290303', 'A', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('0c7813cc-eddd-5426-8a53-b3c04c59e047', 'Ó vem, Senhor, não tardes mais', 'Zé Vicente', 'Dm', 'Tom: Dm
 [Refrão]

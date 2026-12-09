@@ -2,7 +2,7 @@
 -- Gerado de repertorio-2027/agosto/2027-08-15.json. Idempotente: pode rodar de novo.
 begin;
 insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('e4ace613-6a4b-570c-978b-41de3fe259b4', '2027-08-15', '19:00', 'Assunção de Nossa Senhora', 'branco', '1ª Leitura: Ap 11,19a;12,1-6a.10ab · Salmo: Sl 44(45),10bc.11.12ab.16 (R. 10b) — refrão: À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir. · 2ª Leitura: 1Cor 15,20-27a · Evangelho: Lc 1,39-56 (Cântico de Maria)') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('af19bbeb-3d80-5e2c-a4a1-45ea51133169', 'Ó Mãe do Redentor', 'Pe. José Weber', 'D', 'Tom: D
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f7b7a6d4-b664-5351-8e4e-3181f782ec13', 'Ó Mãe do Redentor', 'Pe. José Weber', 'D', 'Tom: D
 [Intro] G  Bm  A9  D
 
 D              G         D         Bm
@@ -17,7 +17,7 @@ G              A         G         Bm        Em
 Tem piedade de nós e ouve, suave,
 G              Em        A7        D
 O anjo te saudando com seu Ave!', 'https://www.youtube.com/watch?v=sOrGvvEhbeM', 'Arquidiocese de Goiânia — Cifras do Folheto', 'https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/05-jan-2025-epifania-01847602.pdf', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ffbce40e-9b88-5e75-8520-de1d0a1936ba', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'entrada', 0, 'af19bbeb-3d80-5e2c-a4a1-45ea51133169', 'D', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ffbce40e-9b88-5e75-8520-de1d0a1936ba', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'entrada', 0, 'f7b7a6d4-b664-5351-8e4e-3181f782ec13', 'D', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('68880481-6769-5329-9945-b6a443edf46e', 'A Escolhida', 'Tradicional (DR)', 'D', 'Tom: D
 
 [Intro]
@@ -44,7 +44,7 @@ Mãe do meu Senhor
 E              A
 Mãe do meu salvador', 'https://www.youtube.com/watch?v=rR1r1G9TY8Q', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/a-escolhida/versao-3.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('952f3c40-5b70-5b2f-81f5-feb8d0f171d8', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'entrada', 1, '68880481-6769-5329-9945-b6a443edf46e', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('8678d1c6-5ed1-588b-8fde-db0f943cdbc8', 'Maria, Mãe da Igreja', 'Rafael Porto', 'G', 'Tom: G
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('e90e34d9-7378-553a-9e0f-282a5dc5b91b', 'Maria, Mãe da Igreja', 'Rafael Porto', 'G', 'Tom: G
 
 [Intro] G  D/F#  C  D
 
@@ -89,7 +89,7 @@ G                  D               C         G
 Jesus foi que nos disse: " Filho, eis a tua Mãe.
    C              G           Am             D
 Mulher eis o teu Filho, permanecei com esse Amor.', '', 'Cifra Club', 'https://www.cifraclub.com.br/rafael-porto/maria-mae-da-igreja/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('4e3c7b13-0135-5ed6-a64d-735f8dabae4f', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'entrada', 2, '8678d1c6-5ed1-588b-8fde-db0f943cdbc8', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('4e3c7b13-0135-5ed6-a64d-735f8dabae4f', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'entrada', 2, 'e90e34d9-7378-553a-9e0f-282a5dc5b91b', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('37425b2b-96eb-5c57-bc4b-070e4d7db9af', 'Senhor, Tende Piedade de Nós', 'Irmã Míria T. Kolling', 'C', 'Tom: C
 Intro: C  Am  Dm  G7  C
 
@@ -183,7 +183,7 @@ na glória de Deus Pai.
 G
 Amém.', 'https://www.youtube.com/watch?v=ToKDUSKmwY8', 'Universo Litúrgico', 'https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ba35a8be-a400-5dcf-aa12-cb7b6238ae9e', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'gloria', 4, '87ba10dc-6a30-5456-9dfe-be5e92ea95fb', 'G', 0, NULL) on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('955266ce-fbb9-502e-909d-7e47e1592f47', 'Minha Oferta', 'Elisabete do Prado', 'F', 'Tom: F
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('3047805f-afb7-544e-9b1d-caabc1a549db', 'Minha Oferta', 'Elisabete do Prado', 'F', 'Tom: F
 
  F        Bb       C       F           Dm           Bb         C    F
 No Teu altar, eu também farei, com o vinho e com o pão, minha oferta
@@ -199,8 +199,8 @@ A Palavra, a boa nova para amar e mais servir
 Os meus pais eu ofereço, neste altar com muito amor
        Dm            Bb               C      F
 A família que me destes, com ternura, ó meu Senhor', 'https://www.youtube.com/watch?v=xc4kY4ud97k', 'Cifra Club', 'https://www.cifraclub.com.br/paulus/minha-oferta/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('11de1e44-8417-57a0-82db-bd1a1cbab777', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'oferendas', 5, '955266ce-fbb9-502e-909d-7e47e1592f47', 'F', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('e6d66ad5-d62f-5784-9e38-3804df30ad7c', 'Nossa Oferta', 'Comunidade Católica Shalom', 'A', 'Tom: A
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('11de1e44-8417-57a0-82db-bd1a1cbab777', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'oferendas', 5, '3047805f-afb7-544e-9b1d-caabc1a549db', 'F', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('dbb465b2-19c0-5888-8491-5b6a064a84d1', 'Nossa Oferta', 'Comunidade Católica Shalom', 'A', 'Tom: A
 
 [Intro] A  E/G#  D  D7M(9)
         F#m  E  D  D7M(9)
@@ -257,8 +257,8 @@ Nossa vida entregamos, neste altar
 Hoje e sempre um novo sim
 
 [Final] A  D', 'https://www.youtube.com/watch?v=vXYw7juDkb4', 'Cifra Club', 'https://www.cifraclub.com.br/comunidade-catolica-shalom/nossa-oferta/principal.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('2095f827-81bf-5874-b6ec-8af587c55ad9', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'oferendas', 6, 'e6d66ad5-d62f-5784-9e38-3804df30ad7c', 'A', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('d27454ac-cc9f-5438-9729-3292d786edb6', 'Um Coração para Amar', 'Pe. Zezinho', 'G', 'Tom: G
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('2095f827-81bf-5874-b6ec-8af587c55ad9', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'oferendas', 6, 'dbb465b2-19c0-5888-8491-5b6a064a84d1', 'A', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('210f3b93-f0ca-5193-83c6-15feb9713a7c', 'Um Coração para Amar', 'Pe. Zezinho', 'G', 'Tom: G
 
 [Estrofe 1]
 G              Am
@@ -315,7 +315,7 @@ G7             C
 Toma Senhor que ele é teu
 D              E
 Meu coração não é meu (bis)', 'https://www.youtube.com/watch?v=LadrZqwfq3A', 'Cantemos a Missa', 'https://www.cantemosamissa.com/musica/157-um-coracao-para-amar', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('21785980-ac1d-5967-b6b8-b86c9876a2d5', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'oferendas', 7, 'd27454ac-cc9f-5438-9729-3292d786edb6', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('21785980-ac1d-5967-b6b8-b86c9876a2d5', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'oferendas', 7, '210f3b93-f0ca-5193-83c6-15feb9713a7c', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f8eb5750-4dd9-5422-a19a-65985bbcb6c5', 'Santo, Senhor, Deus do Universo', 'José Acácio Santana', 'C', 'Tom: C
 
 C        G7    C             G7            C
@@ -527,7 +527,7 @@ Santa Maria, ouve o que eu te digo
                 E                  A
 Na Santa Eucaristia, Jesus ficou comigo', 'https://www.youtube.com/watch?v=syMrwve_vF0', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/santa-maria-eu-quero-te-agradecer-acao-de-gracas/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('deed56aa-dcb7-506f-9ca2-d33a544b17dc', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'pos-comunhao', 13, '27d6268e-ee8c-5a5c-9e7c-f7c810e5a817', 'A', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2a980f46-d62f-5599-abb9-b4093f46f0ee', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('96dc710b-b147-5903-8e46-ee479d6d41a7', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
 
 Am
 Senhor
@@ -568,7 +568,7 @@ C       E    Am
 E é morrendo que se vive
 F     E7           Am
 Para a vida eterna', 'https://www.youtube.com/watch?v=7QVlNsODVkY', 'Cifra Club', 'https://www.cifraclub.com.br/cnbb/oracao-de-sao-francisco/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('5b1e26ef-5a2a-5ca6-880a-3ba202e89ee1', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'pos-comunhao', 14, '2a980f46-d62f-5599-abb9-b4093f46f0ee', 'Am', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('5b1e26ef-5a2a-5ca6-880a-3ba202e89ee1', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'pos-comunhao', 14, '96dc710b-b147-5903-8e46-ee479d6d41a7', 'Am', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('9f411dec-19f4-5beb-83ed-0d2598aa2b7f', 'Sempre Te Darei Graças', 'Coral Pequenos Cantores de Curitiba', 'B', 'Tom: B
 
 [Intro] B  F#  G#m
@@ -622,7 +622,7 @@ Luz que ilumina os caminhos e conduz a tua igreja
     C#m         F#                E   B/D#
 Com fé e confiança, te louvo, Jesus', 'https://www.youtube.com/watch?v=UPKQKcmTKJI', 'Cifra Club', 'https://www.cifraclub.com.br/grupo-de-canto-dalbergia/sempre-te-darei-gracas/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('92e21753-c7ac-5677-8f76-4ce1c87e9738', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'pos-comunhao', 15, '9f411dec-19f4-5beb-83ed-0d2598aa2b7f', 'B', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a4ef8698-ff58-5d99-8cd9-bfec4d0f0f46', 'À Senhora Aparecida', 'Pe. Zezinho', 'G', 'Tom: G
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('8f6d059f-4ffd-5c2c-a4a1-b721a90a9098', 'À Senhora Aparecida', 'Pe. Zezinho', 'G', 'Tom: G
 [Intro] G  D7  G  D7   G
 
 [Refrão]
@@ -703,8 +703,8 @@ E, no meu jeito simples de entender esta devoção
 C                G                 D              G
 Virgem morena eu disse: conduz meu povo à libertação
 ( C  G  D7  G  C  G )', 'https://www.youtube.com/watch?v=oxtflFnXPTk', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/-senhora-aparecida/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('7cd0cd02-5b5c-5d30-9da8-89784e24273b', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'final', 16, 'a4ef8698-ff58-5d99-8cd9-bfec4d0f0f46', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('c72f74e5-15bb-554e-8210-29798f8412b0', 'Mãe do Céu Morena', 'Pe. Zezinho', 'D', 'Tom: D
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('7cd0cd02-5b5c-5d30-9da8-89784e24273b', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'final', 16, '8f6d059f-4ffd-5c2c-a4a1-b721a90a9098', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('259aa271-ec23-54c2-8045-8023949177b1', 'Mãe do Céu Morena', 'Pe. Zezinho', 'D', 'Tom: D
 
 [Intro]  D  A7/C#  Bm  Bm/A  G  G/F#  Em  Em7  A  A7  G  D
 
@@ -782,7 +782,7 @@ De construir um mundo mais irmão
 E faz o nosso povo
       G  A7  D  G  Gm  D
 Conhecer Je-sus', 'https://www.youtube.com/watch?v=ckyMMXD8Jqc', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/mae-do-ceu-morena/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('0aec115f-0dbe-5e1b-9e72-cc0c0cd66849', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'final', 17, 'c72f74e5-15bb-554e-8210-29798f8412b0', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('0aec115f-0dbe-5e1b-9e72-cc0c0cd66849', 'e4ace613-6a4b-570c-978b-41de3fe259b4', 'final', 17, '259aa271-ec23-54c2-8045-8023949177b1', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('ae7a3f7a-48c2-5793-99d6-9851912f1e5c', 'Imaculada, Maria de Deus', 'Frei Fabreti — letra: José Thomaz Filho', 'G', 'Tom: G
 Intro: G  C  D
        G  C  G

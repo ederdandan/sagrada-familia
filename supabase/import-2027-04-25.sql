@@ -140,7 +140,7 @@ Imolado por nós, aleluia, aleluia!
                 Gm        Fm        Gm      Ab Eb
 É o Cristo, o Senhor, ele vive e venceu, aleluia!', 'https://www.youtube.com/watch?v=mKb86inKMyA', 'Cifra Club', 'https://www.cifraclub.com/cnbb/o-senhor-ressurgiu/stspzhp.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('c59f79ab-5b80-58d7-950d-a9367456de78', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'entrada', 1, 'f42e18db-02f9-5c5d-8bc5-957edab95038', 'Eb', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('30f06c8a-5170-5ef7-9780-d0087840e12f', 'Cantai ao Senhor um Cântico Novo', 'Pe. Jonas Abib', 'Gm', 'Tom: Gm
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('0278f711-89a8-5393-92e0-44e5c415e2cc', 'Cantai ao Senhor um Cântico Novo', 'Pe. Jonas Abib', 'Gm', 'Tom: Gm
 [Intro] Gm  Dm  A7  Dm
 
 [Estrofe 1]
@@ -198,7 +198,7 @@ Dm             A7        Dm
 Louvai o Senhor! Louvai o Senhor!
 Dm             A7        Dm        A7        Dm
 Louvai o Senhor! Louvai o Senhor!', 'https://www.youtube.com/watch?v=R1_smH9qX7o', 'Cantemos a Missa', 'https://cantemosamissa.com/musica/1560-cantai-ao-senhor-um-cantico-novo-pe-jonas-abib', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('8899533a-837c-5a59-8ad1-eb3246f03ede', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'entrada', 2, '30f06c8a-5170-5ef7-9780-d0087840e12f', 'Gm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('8899533a-837c-5a59-8ad1-eb3246f03ede', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'entrada', 2, '0278f711-89a8-5393-92e0-44e5c415e2cc', 'Gm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('37425b2b-96eb-5c57-bc4b-070e4d7db9af', 'Senhor, Tende Piedade de Nós', 'Irmã Míria T. Kolling', 'C', 'Tom: C
 Intro: C  Am  Dm  G7  C
 
@@ -458,7 +458,7 @@ Tudo o que temos
  F        C        F
 Seja pra Ti, ó Senhor', 'https://www.youtube.com/watch?v=BPXOO7gPx4Y', 'Cifra Club', 'https://www.cifraclub.com.br/pe-jose-candido-da-silva/bendito-sejas-o-rei-da-gloria/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('a86e38d1-fa3e-56e9-ba36-4cc61607eb32', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'oferendas', 6, 'f8981fa8-4b1d-5e9a-88a7-68ce615fb7f6', 'Fm', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('c721cc8f-c5bf-5620-a6a6-532b8637e52b', 'De mãos estendidas', 'Coral Palestrina', 'Dm', 'Tom: Dm
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('1475c9dd-fd10-52f2-9871-aa15c808a948', 'De mãos estendidas', 'Coral Palestrina', 'Dm', 'Tom: Dm
 [Intro] Dm  Gm  A7  Dm  Gm  Dm
 
    Dm        Gm     A7  Dm
@@ -521,7 +521,7 @@ O que de graça recebemos
 De mãos estendidas, ofertamos
          Gm    A7  Dm
 O que de graça recebemos', 'https://www.youtube.com/watch?v=wwgrRppuuP0', 'Cifra Club', 'https://www.cifraclub.com.br/coral-palestrina/de-maos-estendidas-oferendas/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('9751f77f-ab3c-5366-8a93-bfcf9af345c9', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'oferendas', 7, 'c721cc8f-c5bf-5620-a6a6-532b8637e52b', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('9751f77f-ab3c-5366-8a93-bfcf9af345c9', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'oferendas', 7, '1475c9dd-fd10-52f2-9871-aa15c808a948', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f8eb5750-4dd9-5422-a19a-65985bbcb6c5', 'Santo, Senhor, Deus do Universo', 'José Acácio Santana', 'C', 'Tom: C
 
 C        G7    C             G7            C
@@ -1191,7 +1191,7 @@ Eu creio num mundo novo  pois Cristo ressuscitou!
 E                                      B              E
 Eu vejo  sua  luz  no  povo    por  isso  alegre  estou!', 'https://www.youtube.com/watch?v=8SwkZ_1DYJ4', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/eu-creio-num-mundo-novo/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('60331ac6-d38c-58db-8e1a-11806b4c3b4e', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'final', 17, '8704f379-152e-501d-8889-7ddcef422c33', 'E', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('b71e3393-4ee2-5e02-ba87-82d29df161b2', 'Ide, Anunciai', 'Eliana Ribeiro', 'Dm', 'Tom: Dm
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('50a84740-7bf8-55e8-87df-86847a174a48', 'Ide, Anunciai', 'Eliana Ribeiro', 'Dm', 'Tom: Dm
 
 Intr: Dm  Bb9  C  Am (2x)
 
@@ -1243,6 +1243,6 @@ Bb9                C9            Bb9   C9         Bb9
 pelo poder do meu santo espírito       Ide  anunciai!
   Dm          F       C          Dm     Bb9    G              Dm
   (Ide  Anunciai)     Ide  Anunciai   OOOOOooooo   Ide  Anunciai', 'https://www.youtube.com/watch?v=QB5RcU9d1Dw', 'Cifra Club', 'https://www.cifraclub.com.br/eliana-ribeiro/ide-anunciai/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('232047a8-4d98-5b61-8384-00930c4a205f', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'final', 18, 'b71e3393-4ee2-5e02-ba87-82d29df161b2', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('232047a8-4d98-5b61-8384-00930c4a205f', '66266d8a-8b4f-5af3-99e2-a9cf520ad20b', 'final', 18, '50a84740-7bf8-55e8-87df-86847a174a48', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 commit;
 -- verificação: select count(*) from public.missa_itens where missa_id = '66266d8a-8b4f-5af3-99e2-a9cf520ad20b'; -- deve dar 19

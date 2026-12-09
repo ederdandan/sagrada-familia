@@ -715,7 +715,7 @@ Louvarei a Deus, à vida nos conduz
 Louvarei a Deus, seu nome bendizendo
 Louvarei a Deus, à vida nos conduz', 'https://www.youtube.com/watch?v=fKn9hNCTkx4', 'Cifra Club', 'https://www.cifraclub.com.br/taize/louvarei-a-deus/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('db5b14a1-15fe-5db2-90d1-4e988e1871b9', 'cbb0b853-d6ba-5a13-89c9-b11746279dfb', 'pos-comunhao', 13, '0d105e7a-04b7-5ccb-a5e3-1a25937933f3', 'Am', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2a980f46-d62f-5599-abb9-b4093f46f0ee', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('96dc710b-b147-5903-8e46-ee479d6d41a7', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
 
 Am
 Senhor
@@ -756,7 +756,7 @@ C       E    Am
 E é morrendo que se vive
 F     E7           Am
 Para a vida eterna', 'https://www.youtube.com/watch?v=7QVlNsODVkY', 'Cifra Club', 'https://www.cifraclub.com.br/cnbb/oracao-de-sao-francisco/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('aa945b73-fea8-59d6-ac01-f7703e4ad288', 'cbb0b853-d6ba-5a13-89c9-b11746279dfb', 'pos-comunhao', 14, '2a980f46-d62f-5599-abb9-b4093f46f0ee', 'Am', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('aa945b73-fea8-59d6-ac01-f7703e4ad288', 'cbb0b853-d6ba-5a13-89c9-b11746279dfb', 'pos-comunhao', 14, '96dc710b-b147-5903-8e46-ee479d6d41a7', 'Am', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2b7a9d86-beb4-5e9e-9de6-354e78f97db7', 'Peregrinos de Esperança (Hino Oficial do Jubileu 2025)', 'Antonio Cartageno / Pierangelo Sequeri / Francesco Meneghello', 'F', 'Tom: F
 [Intro] F
 
@@ -818,7 +818,7 @@ Seio eterno de infinita vida
       G/B  Am7    D      G9(11)  G
 No caminho eu confio em Ti!', 'https://www.youtube.com/watch?v=bSq86Vs_9aA', 'Cifra Club', 'https://www.cifraclub.com.br/cnbb/hino-oficial-do-jubileu-2025-peregrinos-de-esperanca/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('02dde630-ad03-5004-bc33-523174f613de', 'cbb0b853-d6ba-5a13-89c9-b11746279dfb', 'final', 15, '2b7a9d86-beb4-5e9e-9de6-354e78f97db7', 'F', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a4ef8698-ff58-5d99-8cd9-bfec4d0f0f46', 'À Senhora Aparecida', 'Pe. Zezinho', 'G', 'Tom: G
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('8f6d059f-4ffd-5c2c-a4a1-b721a90a9098', 'À Senhora Aparecida', 'Pe. Zezinho', 'G', 'Tom: G
 [Intro] G  D7  G  D7   G
 
 [Refrão]
@@ -899,7 +899,7 @@ E, no meu jeito simples de entender esta devoção
 C                G                 D              G
 Virgem morena eu disse: conduz meu povo à libertação
 ( C  G  D7  G  C  G )', 'https://www.youtube.com/watch?v=oxtflFnXPTk', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/-senhora-aparecida/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('cf64dac2-33c3-53b0-acd3-0dbfa5eed7f0', 'cbb0b853-d6ba-5a13-89c9-b11746279dfb', 'final', 16, 'a4ef8698-ff58-5d99-8cd9-bfec4d0f0f46', 'G', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('cf64dac2-33c3-53b0-acd3-0dbfa5eed7f0', 'cbb0b853-d6ba-5a13-89c9-b11746279dfb', 'final', 16, '8f6d059f-4ffd-5c2c-a4a1-b721a90a9098', 'G', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('73a7066b-a26e-5e5d-ae44-f31a6116c9ec', 'Ide por Todo o Mundo', 'Músicas Católicas', 'C', 'Tom: C
 [Estrofe 1]
    C                 Em        Am          G

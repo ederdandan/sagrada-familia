@@ -826,7 +826,7 @@ Quem perde sua vida por mim, a encontrará, a encontrará, a
  D    A/C# Bm A G A
 encontrará', 'https://www.youtube.com/watch?v=pdXzQkXibl0', 'Cifra Club', 'https://www.cifraclub.com.br/adriana/quem-perde-sua-vida-encontrara/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('5a4162a5-ded3-508c-91fc-09a07b76c031', '8f0d4971-c0e5-59a8-a58e-24cc64977753', 'pos-comunhao', 15, '0a80b37b-d5fc-57d2-9a43-e9dea5ae24b7', 'D', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('98178450-7dd3-5842-9f94-7f3c167afa0b', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('96dc710b-b147-5903-8e46-ee479d6d41a7', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
 
 Am
 Senhor
@@ -867,7 +867,7 @@ C       E    Am
 E é morrendo que se vive
 F     E7           Am
 Para a vida eterna', 'https://www.youtube.com/watch?v=7QVlNsODVkY', 'Cifra Club', 'https://www.cifraclub.com.br/cnbb/oracao-de-sao-francisco/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('009b9a13-435f-5d05-a1a5-36d40598160d', '8f0d4971-c0e5-59a8-a58e-24cc64977753', 'final', 16, '98178450-7dd3-5842-9f94-7f3c167afa0b', 'Am', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('009b9a13-435f-5d05-a1a5-36d40598160d', '8f0d4971-c0e5-59a8-a58e-24cc64977753', 'final', 16, '96dc710b-b147-5903-8e46-ee479d6d41a7', 'Am', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('50a84740-7bf8-55e8-87df-86847a174a48', 'Ide, Anunciai', 'Eliana Ribeiro', 'Dm', 'Tom: Dm
 
 Intr: Dm  Bb9  C  Am (2x)

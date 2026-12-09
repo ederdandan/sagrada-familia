@@ -135,7 +135,7 @@ Alegria ao coração
 F#m     A   D   B
 Alegria ao coração', '', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/salmo-18-a-lei-do-senhor-deus-e-perfeita/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('c10942d1-b767-5ca3-92b0-6e378de13a6c', '96ac507b-3df5-5697-aeb2-95322396dd00', 'entrada', 1, '7f5e26ed-3677-5e1d-ba85-3c485cc70a84', 'E', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a8628c57-793a-53d7-80de-e9aa68a81eef', 'Vem, Vem, Vem, Espírito Santo', 'Lara Gaya', 'G', 'Tom: G
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('926a760c-fa44-518c-bf2c-2f2f7fa69841', 'Vem, Vem, Vem, Espírito Santo', 'Lara Gaya', 'G', 'Tom: G
 
 [Primeira Parte]
  G         Em7           C
@@ -170,7 +170,7 @@ G7              C              D/C
 Encharcar-me em seus rios, Senhor
       C            D7             G  D7
 Derrubar as barreiras em meu coração', 'https://www.youtube.com/watch?v=GCSBX4PDTAA', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/vem-vem-vem-espirito-santo/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ea2ed804-2a9a-5270-9583-f5baef2a8ab0', '96ac507b-3df5-5697-aeb2-95322396dd00', 'entrada', 2, 'a8628c57-793a-53d7-80de-e9aa68a81eef', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ea2ed804-2a9a-5270-9583-f5baef2a8ab0', '96ac507b-3df5-5697-aeb2-95322396dd00', 'entrada', 2, '926a760c-fa44-518c-bf2c-2f2f7fa69841', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('37425b2b-96eb-5c57-bc4b-070e4d7db9af', 'Senhor, Tende Piedade de Nós', 'Irmã Míria T. Kolling', 'C', 'Tom: C
 Intro: C  Am  Dm  G7  C
 

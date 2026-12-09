@@ -812,7 +812,7 @@ E habitarei no Senhor
 A           D
 Para Sempre Amém', '', 'Cifra Club', 'https://www.cifraclub.com.br/chamados-a-viver/o-senhor--meu-pastor-salmo-23/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('763046c1-3a4e-535f-b208-dbd302572ba3', '9b95f7a6-18bf-5784-81a6-8a6a17f1f85d', 'pos-comunhao', 14, '28ac643a-e6d3-5b23-9e5e-d7c490704eba', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('98178450-7dd3-5842-9f94-7f3c167afa0b', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('96dc710b-b147-5903-8e46-ee479d6d41a7', 'Oração de São Francisco', 'Pe. Irala', 'Am', 'Tom: Am
 
 Am
 Senhor
@@ -853,7 +853,7 @@ C       E    Am
 E é morrendo que se vive
 F     E7           Am
 Para a vida eterna', 'https://www.youtube.com/watch?v=7QVlNsODVkY', 'Cifra Club', 'https://www.cifraclub.com.br/cnbb/oracao-de-sao-francisco/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('59b8f50c-2f8a-5bf4-ad3e-d7722c7fb845', '9b95f7a6-18bf-5784-81a6-8a6a17f1f85d', 'pos-comunhao', 15, '98178450-7dd3-5842-9f94-7f3c167afa0b', 'Am', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('59b8f50c-2f8a-5bf4-ad3e-d7722c7fb845', '9b95f7a6-18bf-5784-81a6-8a6a17f1f85d', 'pos-comunhao', 15, '96dc710b-b147-5903-8e46-ee479d6d41a7', 'Am', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('5527bd6e-919c-5dc1-91fb-d5be8f8a6aef', 'Nossa Glória é a Cruz', 'Pe. José Weber', 'Am', 'Tom: Am
 
 [Intro] Am  Dm  E

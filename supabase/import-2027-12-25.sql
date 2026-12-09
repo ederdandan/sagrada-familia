@@ -1,4 +1,4 @@
--- Repertório 2027-12-25 — Natal do Senhor (branca) — 19 músicas
+-- Repertório 2027-12-25 — Natal do Senhor (branco) — 19 músicas
 -- Gerado de repertorio-2027/dezembro/2027-12-25.json. Idempotente: pode rodar de novo.
 begin;
 insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('8433a540-031b-5cbb-a337-26d4287b89a1', '2027-12-25', '19:00', 'Natal do Senhor', 'branco', '1ª Leitura: Is 52,7-10 · Salmo: Sl 97(98) — refrão: Os confins do universo contemplaram a salvação do nosso Deus. · 2ª Leitura: Hb 1,1-6 · Evangelho: Jo 1,1-18') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;

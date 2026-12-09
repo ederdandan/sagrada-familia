@@ -422,7 +422,7 @@ Tudo o que temos
  F        C        F
 Seja pra Ti, ó Senhor', 'https://www.youtube.com/watch?v=BPXOO7gPx4Y', 'Cifra Club', 'https://www.cifraclub.com.br/pe-jose-candido-da-silva/bendito-sejas-o-rei-da-gloria/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('73ca9bf7-cbb1-51d7-a651-2fe59669b1d4', '14c62bb3-664e-5829-9e90-7e0fe1fc7435', 'oferendas', 6, 'f8981fa8-4b1d-5e9a-88a7-68ce615fb7f6', 'Fm', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('3c07bb3b-a34a-5012-862b-d26918faa922', 'Recebe, Senhor, nossos dons', 'Leandro Dim', 'E', 'Tom: E
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('b08a23c4-b927-59e5-9001-a99ff9855e23', 'Recebe, Senhor, nossos dons', 'Leandro Dim', 'E', 'Tom: E
 [Intro] E  F#m7  G#m7
         A9  C#m  B  E
         F#m7  G#m7  A  Am
@@ -474,7 +474,7 @@ Nossas vidas ofertamos no altar
 Nossa oferta se transformará
         A9       E/G#     B
 Nossa oferta se transformará', '', 'Cifra Club', 'https://www.cifraclub.com.br/leandro-dim/recebe-senhor-nossos-dons/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('2a1fc341-28a5-5aae-b113-c64f7dcccd76', '14c62bb3-664e-5829-9e90-7e0fe1fc7435', 'oferendas', 7, '3c07bb3b-a34a-5012-862b-d26918faa922', 'E', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('2a1fc341-28a5-5aae-b113-c64f7dcccd76', '14c62bb3-664e-5829-9e90-7e0fe1fc7435', 'oferendas', 7, 'b08a23c4-b927-59e5-9001-a99ff9855e23', 'E', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f8eb5750-4dd9-5422-a19a-65985bbcb6c5', 'Santo, Senhor, Deus do Universo', 'José Acácio Santana', 'C', 'Tom: C
 
 C        G7    C             G7            C
@@ -782,7 +782,7 @@ Eu sou o pão da vida
 B7                 Em
 Deus fiel, Deus Amor!', '', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/eis-jesus-o-pao-da-vida/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('171062ef-77c7-51bb-8491-95b7ac91115a', '14c62bb3-664e-5829-9e90-7e0fe1fc7435', 'comunhao', 12, 'd5c71ab0-80fe-521f-a60c-b56f0587be18', 'Em', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('12333454-e25f-5063-8082-e19d13471823', 'Meu Senhor e Meu Deus', 'Eugênio Jorge', 'D', 'Tom: D
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2eefa6e3-eb9d-50a4-bd1d-5ec40b8b4fad', 'Meu Senhor e Meu Deus', 'Eugênio Jorge', 'D', 'Tom: D
 
 D          G7+        A/B     Em7       A7
 Meu Senhor e meu Deus (3x)
@@ -792,7 +792,7 @@ G          D/F#       G         D/F#
 Dá-me uma fé viva, dá-me uma fé nova
 G          D/F#       Em7       A7
 Traduzida na vida, testemunhada no amor pelos irmãos (2x)', '', 'Caderno de Cifras 445 — Cantos e Louvores (Magnificat)', 'https://pt.scribd.com/doc/62639665/Caderno-de-Cifras-445-Cantos-e-Louvores-Para-Grupos-de-Oracao-MAGNIFICAT-2008', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('b7aa2a1e-1b59-55a7-acda-0f550717029f', '14c62bb3-664e-5829-9e90-7e0fe1fc7435', 'pos-comunhao', 13, '12333454-e25f-5063-8082-e19d13471823', 'D', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('b7aa2a1e-1b59-55a7-acda-0f550717029f', '14c62bb3-664e-5829-9e90-7e0fe1fc7435', 'pos-comunhao', 13, '2eefa6e3-eb9d-50a4-bd1d-5ec40b8b4fad', 'D', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2b276b84-294f-5102-9457-18541750e3b0', 'Procurais a Jesus de Nazaré?', 'Paulo Neto', 'E', 'Tom: E
 
 [Intro] E  C#m  A  B

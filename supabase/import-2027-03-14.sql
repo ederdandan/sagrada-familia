@@ -82,7 +82,7 @@ Ao Pai voltemos, juntos andemos
 D      G        A7    D
 Eis o tempo de conversão!', 'https://www.youtube.com/watch?v=oRXYKTxPSnw', 'Cifra Club', 'https://www.cifraclub.com.br/cnbb/eis-o-tempo-de-conversao/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ca22a48e-7da5-5570-bd2d-c9feb28a7d98', '6bef3327-3a88-5745-9fa8-4a0d09ade655', 'entrada', 0, '0d2a7852-93b2-509f-a385-20d0cb718969', 'D', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('138dc3a6-fda0-5a8f-96f8-c69e2ed03311', 'Convertei-vos e Crede no Evangelho', 'Fr. Luiz Turra', 'D', 'Tom: D
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('fb8c4d8a-2948-5b31-8020-d97017c136e6', 'Convertei-vos e Crede no Evangelho', 'Fr. Luiz Turra', 'D', 'Tom: D
 
 [Refrão]
        D          Bm          Em
@@ -125,7 +125,7 @@ Porque Deus é compassivo e indulgente!
 Convertei-vos e crede no Evangelho
        D     G   A  D
 Eis o tempo favorável', 'https://www.youtube.com/watch?v=HoNai8K4jGE', 'Cifra Club', 'https://www.cifraclub.com.br/catolicas/convertei-vos-e-crede-no-evangelho/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('eeacb26d-88f5-5712-a04d-9e1bbafa4d89', '6bef3327-3a88-5745-9fa8-4a0d09ade655', 'entrada', 1, '138dc3a6-fda0-5a8f-96f8-c69e2ed03311', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('eeacb26d-88f5-5712-a04d-9e1bbafa4d89', '6bef3327-3a88-5745-9fa8-4a0d09ade655', 'entrada', 1, 'fb8c4d8a-2948-5b31-8020-d97017c136e6', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('daf32ec9-b60b-5c7a-b1dc-2f2fe36d7cbc', 'Convertei-vos, Voltai a Mim!', 'Pe. Ney Brasil Pereira', 'D', 'Tom: D
 
 [Refrão]
@@ -304,7 +304,7 @@ Toma ó Pai minha vida, está segura em tuas mãos
 C                    G/B   Am7                 F7+
 Cumpra a tua vontade e faça o que está em teu coração.', 'https://www.youtube.com/watch?v=SRo89IHRyKk', 'Universo Litúrgico', 'https://www.universoliturgico.com.br/2010/07/em-suas-maos-com-palavra-viva.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('e3d5d28b-4cb1-5294-95e5-6f19d2bf2974', '6bef3327-3a88-5745-9fa8-4a0d09ade655', 'oferendas', 5, 'ed71a4d6-3e7e-587a-808c-bd1ee664ed12', 'C', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('66f8b2bf-eeb4-5a01-bb6f-c16f727f0994', 'Minha Oferta', 'Voz de Deus', 'A', 'Tom: A
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('bea7c2ca-55df-5101-a3b8-d7a93d3261f5', 'Minha Oferta', 'Voz de Deus', 'A', 'Tom: A
 Intro: G5(9)   F#m7   E/G#   A9   A/B
 
     E
@@ -349,7 +349,7 @@ Recebe Senhor em teu santo altar e dá-nos sempre a tua paz
 Solo:
 E   E7/9+   E7/9-   A7+/9   F#m4/7   C#m7   D7+
 D#m5-/7   G#4+/7   G#7/9   C#7+   F#m7/9   A/B   E', 'https://www.youtube.com/watch?v=K4L8PdZaQiI', 'Universo Litúrgico', 'https://www.universoliturgico.com.br/2011/07/minha-oferta-voz-de-deus.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('3e14ba21-ca9f-5f71-8693-be257e7e6274', '6bef3327-3a88-5745-9fa8-4a0d09ade655', 'oferendas', 6, '66f8b2bf-eeb4-5a01-bb6f-c16f727f0994', 'A', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('3e14ba21-ca9f-5f71-8693-be257e7e6274', '6bef3327-3a88-5745-9fa8-4a0d09ade655', 'oferendas', 6, 'bea7c2ca-55df-5101-a3b8-d7a93d3261f5', 'A', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f8eb5750-4dd9-5422-a19a-65985bbcb6c5', 'Santo, Senhor, Deus do Universo', 'José Acácio Santana', 'C', 'Tom: C
 
 C        G7    C             G7            C

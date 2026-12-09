@@ -2,7 +2,7 @@
 -- Gerado de repertorio-2027/agosto/2027-08-01.json. Idempotente: pode rodar de novo.
 begin;
 insert into public.missas (id, data, horario, titulo, cor, observacoes) values ('ddd8dca8-32ac-5c3b-87f3-19e668041a6c', '2027-08-01', '19:00', '18º Domingo do Tempo Comum', 'verde', '1ª Leitura: Ex 16, 2-4. 12-15 · Salmo: Sl 77 — refrão: O Senhor deu a comer o pão do céu. · 2ª Leitura: Ef 4, 17. 20-24 · Evangelho: Jo 6, 24-35') on conflict (id) do update set horario = excluded.horario, titulo = excluded.titulo, cor = excluded.cor, observacoes = excluded.observacoes;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('7978e43e-e5c4-5cbc-8596-957e55ff02db', 'Reunidos Aqui', 'Católica Jovem', 'E', 'Tom: E
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('5a5cdb9b-6960-56c4-8acf-7d03c05f9109', 'Reunidos Aqui', 'Católica Jovem', 'E', 'Tom: E
 
 E
 Reunidos aqui
@@ -37,7 +37,7 @@ E
 Só pra louvar ao Senhor!
 A E A E
 (Só pra louvar ao Senhor)', 'https://www.youtube.com/watch?v=rjGUnw7Nruk', 'Cifra Club', 'https://www.cifraclub.com.br/catolica-jovem/reunidos-aqui/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('80113186-edca-57fb-965c-59b92a8eba3e', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'entrada', 0, '7978e43e-e5c4-5cbc-8596-957e55ff02db', 'E', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('80113186-edca-57fb-965c-59b92a8eba3e', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'entrada', 0, '5a5cdb9b-6960-56c4-8acf-7d03c05f9109', 'E', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('1a6db1db-bdf7-508d-82b7-6a68f98fb9a4', 'Alegres vamos à casa do Pai', 'Ir. Míria T. Kolling', 'D', 'Tom: D
 
 [Refrão]
@@ -109,7 +109,7 @@ Em sua casa, somos felizes:  participamos
     A7      D
 Da ceia do amor', 'https://www.youtube.com/watch?v=vkMUftMaGs8', 'Cifra Club — Alegres Vamos à Casa do Pai, CNBB', 'https://www.cifraclub.com.br/cnbb/alegres-vamos-casa-do-pai/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ee460cd4-b290-5fa9-b6a7-1b999cadcb9b', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'entrada', 1, '1a6db1db-bdf7-508d-82b7-6a68f98fb9a4', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('aff397cd-c0db-5f36-960b-78d099f4b0e1', 'Tua Palavra', 'Pe. Zezinho, SCJ', 'F', 'Tom: F
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('c198f8a8-44b1-5b85-8fb2-99c20f367204', 'Tua Palavra', 'Pe. Zezinho, SCJ', 'F', 'Tom: F
 
    Dm       A   Dm
 Eu vim para escutar
@@ -138,7 +138,7 @@ D7    Gm     C     F      Bb    A          Dm
 Tua palavra, tua palavra, tua palavra de amor.
 D7    Gm     C     F      Bb    A          Dm
 Tua palavra, tua palavra, tua palavra de amor.', 'https://www.youtube.com/watch?v=orXD8NT0SUE', 'Cifra Club', 'https://www.cifraclub.com.br/liturgia-em-cancao/tua-palavra-senhor-eu-vim-para-escutar/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('06966f00-9dd7-55fd-a32d-d69fbaafb182', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'entrada', 2, 'aff397cd-c0db-5f36-960b-78d099f4b0e1', 'F', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('06966f00-9dd7-55fd-a32d-d69fbaafb182', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'entrada', 2, 'c198f8a8-44b1-5b85-8fb2-99c20f367204', 'F', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('37425b2b-96eb-5c57-bc4b-070e4d7db9af', 'Senhor, Tende Piedade de Nós', 'Irmã Míria T. Kolling', 'C', 'Tom: C
 Intro: C  Am  Dm  G7  C
 
@@ -505,7 +505,7 @@ Eu sou o amor de Deus revelado
             C9 D        G   C9  G
 Dou-me para que sejas curado', '', 'Cifra Club', 'https://www.cifraclub.com.br/padre-cicero-roberto-vieira/eu-sou-o-pao-da-vida/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('529a8ddf-7000-5efb-a9c6-b700b2a032ca', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'comunhao', 10, '3b6a9804-ffa4-5071-92c4-42be953a5e65', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('c43ffae6-805d-55bb-8d25-daefe9f2c1fb', 'Eu Sou o Pão Vivo Descido do Céu', 'Carlos Silva', 'F', 'Tom: F
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2071b859-4fa3-5a39-9a9e-19232d6720d1', 'Eu Sou o Pão Vivo Descido do Céu', 'Carlos Silva', 'F', 'Tom: F
 
 [Refrão]
 F              Dm        Bb        C         F
@@ -591,7 +591,7 @@ Eu sou o Pão vivo descido do Céu;
 C              Dm        Gm        C         Bb        C7        F
 Quem dele comer viverá eternamente:
 Tomai e comei.', 'https://www.youtube.com/watch?v=fT-qf_Z2h6c', 'Arquidiocese de Goiânia — Cifras do Folheto', 'https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/06/38_16o_D.T.C._Ano_C_20-jul-2025.pdf', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('23cfd3bb-cdc4-5eac-93bd-a7fdf8b5a9a5', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'comunhao', 11, 'c43ffae6-805d-55bb-8d25-daefe9f2c1fb', 'F', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('23cfd3bb-cdc4-5eac-93bd-a7fdf8b5a9a5', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'comunhao', 11, '2071b859-4fa3-5a39-9a9e-19232d6720d1', 'F', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('6b3bab1d-5665-536b-96e3-a1b6b12795bd', 'Pão da Vida', 'Eliana Ribeiro', 'D', 'Tom: D
 
 [Intro] D  G/D  Gm/D
@@ -689,7 +689,7 @@ Obrigado Senhor...
          Am7   G/B   C9 C/D       F7+  Cm7        G9
 O sol cada manhã brilha mais, brilha mais.', 'https://www.youtube.com/watch?v=tsap8J8mNzI', 'Música Católica (musicacatolica.com.br)', 'https://www.musicacatolica.com.br/martinvalverde/cifra/martin-valverde-obrigado-senhor/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('24342f3f-f66d-586f-b980-2172682f7d18', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'pos-comunhao', 13, '28e1cec2-a548-581b-8ffe-e340e7d573ad', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('52394178-949e-5139-a33b-3de1c48647a6', 'Em Tudo Dai Graças', 'Ministério Santo Sopro', 'G', 'Tom: G
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a6c286e3-58f0-56e6-bfac-d68865d4c8bc', 'Em Tudo Dai Graças', 'Ministério Santo Sopro', 'G', 'Tom: G
 [Intro] G  D9  Em  C
 
 [Primeira Parte]
@@ -814,8 +814,8 @@ F#m7           D9
 Dai graças, dai graças
 
 [Final] A  E  F#m7  D9', '', 'Cifra Club', 'https://www.cifraclub.com.br/ministerio-santo-sopro/em-tudo-dai-gracas/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('a8296c0a-6b15-56fe-9394-d9daa14f432c', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'pos-comunhao', 14, '52394178-949e-5139-a33b-3de1c48647a6', 'G', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('2910760a-5003-5ec5-ae24-32df3d4ae2ef', 'Te Amarei, Senhor', 'Pe. Zezinho', 'G', 'Tom: G
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('a8296c0a-6b15-56fe-9394-d9daa14f432c', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'pos-comunhao', 14, 'a6c286e3-58f0-56e6-bfac-d68865d4c8bc', 'G', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('6a74511c-b14f-5283-978e-49f820d68835', 'Te Amarei, Senhor', 'Pe. Zezinho', 'G', 'Tom: G
 
 [Intro] G
 
@@ -866,8 +866,8 @@ Te amarei Senhor, Te amarei Senhor
    Eu só encontro a paz e a
    D                  G
 Alegria bem perto de ti', 'https://www.youtube.com/watch?v=R5qCVNHXqiQ', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/te-amarei-senhor/?instrument=guitar', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('25dca080-835a-5f2d-9f2a-89a56cd47427', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'pos-comunhao', 15, '2910760a-5003-5ec5-ae24-32df3d4ae2ef', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('7f508382-454a-5f1f-9168-6e27f4fff741', 'Um Novo Caminho', 'Adair Bertoni', 'A', 'Tom: A
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('25dca080-835a-5f2d-9f2a-89a56cd47427', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'pos-comunhao', 15, '6a74511c-b14f-5283-978e-49f820d68835', 'G', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('a3ec8474-edc2-550f-ab2f-ec987fdcb1e5', 'Um Novo Caminho', 'Adair Bertoni', 'A', 'Tom: A
 
 E              A         E         A
 Hoje o mundo oferece caminhos demais
@@ -933,8 +933,8 @@ E              A         E
 Entregue seu caminho a Deus
 B              A         E         A         E         A
 Laialalalalalalalah tirurirurirurirurah', 'https://www.youtube.com/watch?v=cCAByGND4Pg', 'Cantemos a Missa', 'https://www.cantemosamissa.com/musica/1593-um-novo-caminho', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('6ab65957-920d-5689-a40e-9c2526f5ba72', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'final', 16, '7f508382-454a-5f1f-9168-6e27f4fff741', 'A', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('e5f756ba-fdd5-5410-8db7-e788dac4bf8e', 'Sal da Terra', 'Pe. Zezinho', 'C', 'Tom: C
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('6ab65957-920d-5689-a40e-9c2526f5ba72', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'final', 16, 'a3ec8474-edc2-550f-ab2f-ec987fdcb1e5', 'A', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('3d3554a8-2da7-56c5-ac13-2b41d7d7a95e', 'Sal da Terra', 'Pe. Zezinho', 'C', 'Tom: C
 
 [Solo] C  G  C  G  C
        F  C  G  C
@@ -975,8 +975,8 @@ Vós sois a luz do mundo
 Da vida sem tempero muita gente sofre a dor
    C                                      G
 Existe escuridão porque ninguém acende o amor', 'https://www.youtube.com/watch?v=O5b1d0mHy7E', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/sal-da-terra/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('3f57bb73-5ed6-563e-ba97-e2066334a56d', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'final', 17, 'e5f756ba-fdd5-5410-8db7-e788dac4bf8e', 'C', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('b71e3393-4ee2-5e02-ba87-82d29df161b2', 'Ide, Anunciai', 'Eliana Ribeiro', 'Dm', 'Tom: Dm
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('3f57bb73-5ed6-563e-ba97-e2066334a56d', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'final', 17, '3d3554a8-2da7-56c5-ac13-2b41d7d7a95e', 'C', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('50a84740-7bf8-55e8-87df-86847a174a48', 'Ide, Anunciai', 'Eliana Ribeiro', 'Dm', 'Tom: Dm
 
 Intr: Dm  Bb9  C  Am (2x)
 
@@ -1028,6 +1028,6 @@ Bb9                C9            Bb9   C9         Bb9
 pelo poder do meu santo espírito       Ide  anunciai!
   Dm          F       C          Dm     Bb9    G              Dm
   (Ide  Anunciai)     Ide  Anunciai   OOOOOooooo   Ide  Anunciai', 'https://www.youtube.com/watch?v=QB5RcU9d1Dw', 'Cifra Club', 'https://www.cifraclub.com.br/eliana-ribeiro/ide-anunciai/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('75d02a94-9094-5cd4-b206-0470d12eafc9', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'final', 18, 'b71e3393-4ee2-5e02-ba87-82d29df161b2', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('75d02a94-9094-5cd4-b206-0470d12eafc9', 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c', 'final', 18, '50a84740-7bf8-55e8-87df-86847a174a48', 'Dm', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 commit;
 -- verificação: select count(*) from public.missa_itens where missa_id = 'ddd8dca8-32ac-5c3b-87f3-19e668041a6c'; -- deve dar 19

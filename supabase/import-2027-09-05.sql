@@ -320,7 +320,7 @@ Com o vinho e com o pão ofertemos ao Senhor
 Bb             Gm        A         Dm
 Nossa vida toda inteira, o louvor da criação', 'https://www.youtube.com/watch?v=wwgrRppuuP0', 'Universo Litúrgico', 'https://www.universoliturgico.com.br/2010/10/de-maos-estendidas-liturgicas.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('c9ce10dc-a9e6-5999-a533-6a5c9fcf1060', 'b469afc6-0af4-5a1e-a7a0-f15f1c89350e', 'oferendas', 5, '00152014-fb58-5c06-aa26-718e57333542', 'Dm', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('1e2e8929-f740-5a61-b8b9-8586f6bbd44f', 'Nossa Oferta de Amor', 'Comunidade Católica Shalom', 'D', 'Tom: D
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('4a2238ec-f448-5952-967f-94c20c6bccb4', 'Nossa Oferta de Amor', 'Comunidade Católica Shalom', 'D', 'Tom: D
 
 [Intro] Bm G/B   D A/C#   Bm G/B   D A/C#   Em   D/F#   G
 
@@ -369,7 +369,7 @@ De amor (Ô...Ô...Ô) de amor (Ô....Ô...Ô)
 De amor (Ô...Ô...Ô) de amor (Ô...Ô...Ô)
 
 [Final] Em   D/F#   G', 'https://www.youtube.com/watch?v=JRq3SiX2yt0', 'Palco Católico', 'https://www.palcocatolico.com.br/cifra/missionario-shalom-nossa-oferta-de-amor.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('8571d9ed-4557-563a-a98f-ab7c1ad4d744', 'b469afc6-0af4-5a1e-a7a0-f15f1c89350e', 'oferendas', 6, '1e2e8929-f740-5a61-b8b9-8586f6bbd44f', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('8571d9ed-4557-563a-a98f-ab7c1ad4d744', 'b469afc6-0af4-5a1e-a7a0-f15f1c89350e', 'oferendas', 6, '4a2238ec-f448-5952-967f-94c20c6bccb4', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('f5b4ad7d-8d58-57f4-9f17-a5e8dd2e62f2', 'Tudo é Teu, Senhor', 'Fr. Luiz Turra', 'G', 'Tom: G
 
 G        D        G

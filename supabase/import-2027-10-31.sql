@@ -293,7 +293,7 @@ Toma Senhor que ele é teu
 D              E
 Meu coração não é meu (bis)', 'https://www.youtube.com/watch?v=LadrZqwfq3A', 'Cantemos a Missa', 'https://www.cantemosamissa.com/musica/157-um-coracao-para-amar', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('79a04d7f-8247-5bd0-b11e-f6201e2069e5', 'ca9b96dd-ec6f-5ce9-9685-7ab729d72195', 'oferendas', 5, '210f3b93-f0ca-5193-83c6-15feb9713a7c', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('1e2e8929-f740-5a61-b8b9-8586f6bbd44f', 'Nossa Oferta de Amor', 'Comunidade Católica Shalom', 'D', 'Tom: D
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('4a2238ec-f448-5952-967f-94c20c6bccb4', 'Nossa Oferta de Amor', 'Comunidade Católica Shalom', 'D', 'Tom: D
 
 [Intro] Bm G/B   D A/C#   Bm G/B   D A/C#   Em   D/F#   G
 
@@ -342,7 +342,7 @@ De amor (Ô...Ô...Ô) de amor (Ô....Ô...Ô)
 De amor (Ô...Ô...Ô) de amor (Ô...Ô...Ô)
 
 [Final] Em   D/F#   G', 'https://www.youtube.com/watch?v=JRq3SiX2yt0', 'Palco Católico', 'https://www.palcocatolico.com.br/cifra/missionario-shalom-nossa-oferta-de-amor.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ca501d43-5ecb-58e2-b9cf-170c3b278084', 'ca9b96dd-ec6f-5ce9-9685-7ab729d72195', 'oferendas', 6, '1e2e8929-f740-5a61-b8b9-8586f6bbd44f', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('ca501d43-5ecb-58e2-b9cf-170c3b278084', 'ca9b96dd-ec6f-5ce9-9685-7ab729d72195', 'oferendas', 6, '4a2238ec-f448-5952-967f-94c20c6bccb4', 'D', 0, 'Opção 2') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('d70878f2-cd5c-5b22-8695-c692b0ce0e1c', 'Recebe, Senhor, Nossa Vida', 'Eliana Ribeiro (Ofertório JMJ Rio 2013)', 'C', 'Tom: C
 Intro: C  Am7  Dm7  G7
 
@@ -795,7 +795,7 @@ E habitarei no Senhor
 A           D
 Para Sempre Amém', '', 'Cifra Club', 'https://www.cifraclub.com.br/chamados-a-viver/o-senhor--meu-pastor-salmo-23/', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
 insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('2760fad8-bf49-5962-aca3-fe9ef68c2522', 'ca9b96dd-ec6f-5ce9-9685-7ab729d72195', 'pos-comunhao', 15, '28ac643a-e6d3-5b23-9e5e-d7c490704eba', 'D', 0, 'Opção 3') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
-insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('42e1590f-2f2e-553d-ae3d-fe7e131aa3d6', 'À Senhora Aparecida', 'Pe. Zezinho', 'G', 'Tom: G
+insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('8f6d059f-4ffd-5c2c-a4a1-b721a90a9098', 'À Senhora Aparecida', 'Pe. Zezinho', 'G', 'Tom: G
 [Intro] G  D7  G  D7   G
 
 [Refrão]
@@ -876,7 +876,7 @@ E, no meu jeito simples de entender esta devoção
 C                G                 D              G
 Virgem morena eu disse: conduz meu povo à libertação
 ( C  G  D7  G  C  G )', 'https://www.youtube.com/watch?v=oxtflFnXPTk', 'Cifra Club', 'https://www.cifraclub.com.br/padre-zezinho/-senhora-aparecida/imprimir.html', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('19f340c0-e834-5f85-aed2-9d05d3ded410', 'ca9b96dd-ec6f-5ce9-9685-7ab729d72195', 'final', 16, '42e1590f-2f2e-553d-ae3d-fe7e131aa3d6', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('19f340c0-e834-5f85-aed2-9d05d3ded410', 'ca9b96dd-ec6f-5ce9-9685-7ab729d72195', 'final', 16, '8f6d059f-4ffd-5c2c-a4a1-b721a90a9098', 'G', 0, 'Opção 1') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 insert into public.musicas (id, titulo, autor, tom, conteudo, youtube_url, fonte, fonte_url, origem) values ('0d1a6af5-f511-56ab-b3c0-d11de32935c6', 'Ide Pelo Mundo', 'Pe. José Cândido da Silva', 'A', 'Tom: A
 
 [Refrão]
