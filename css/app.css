@@ -328,6 +328,8 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .canto-head { padding: 0 0 4px; }
 .canto-head h1 { margin-bottom: 2px; }
 .autor { color: var(--muted); font-style: italic; font-family: var(--f-read); font-size: 1.15rem; }
+.links-canto { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 6px 0 0; font-size: 0.95rem; }
+.links-canto a:not(.btn) { color: var(--accent); }
 .ferramentas {
   position: sticky; top: calc(var(--topo) + env(safe-area-inset-top)); z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;

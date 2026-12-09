@@ -1,0 +1,311 @@
+{
+  "data": "2026-12-25",
+  "titulo": "Natal do Senhor",
+  "cor": "branco",
+  "horario": "19:00",
+  "leituras": "1ª leitura: Is 52,7-10; Salmo 97 (98) — refrão: 'Os confins do universo contemplaram a salvação do nosso Deus'; 2ª leitura: Hb 1,1-6; Evangelho: Jo 1,1-18. Antífona de entrada: 'Nasceu para nós um menino, foi nos dado um filho...' (Is 9,5); Antífona de comunhão: 'Os confins do universo contemplaram a salvação do nosso Deus' (Sl 97,3).",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Is 52, 7-10",
+      "titulo": "Livro do Livro do Profeta Isaías",
+      "texto": "Como são belos, andando sobre os montes, os pés de quem anuncia e prega a paz, de quem anuncia o bem e prega a salvação, e diz a Sião: “Reina teu Deus!” 8Ouve-se a voz de teus vigias, eles levantam a voz, estão exultantes de alegria, sabem que verão com os próprios olhos o Senhor voltar a Sião. 9Alegrai-vos e exultai ao mesmo tempo, ó ruínas de Jerusalém, o Senhor consolou seu povo e resgatou Jerusalém.\n10O Senhor desnudou seu santo braço aos olhos de todas as nações; todos os confins da terra hão de ver a salvação que vem do nosso Deus."
+    },
+    "salmo": {
+      "referencia": "Sl 97(98)",
+      "refrao": "Os confins do universo contemplaram a salvação do nosso Deus.",
+      "texto": "— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\n— Cantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!\n"
+    },
+    "segunda_leitura": {
+      "referencia": "Hb 1, 1-6",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "texto": "Muitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas; 2nestes dias, que são os últimos, ele nos falou por meio do Filho, a quem ele constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo.\n3Este é o esplendor da glória do Pai, a expressão do seu ser. Ele sustenta o universo com o poder de sua palavra. Tendo feito a purificação dos pecados, ele sentou-se à direita da majestade divina, nas alturas. 4Ele foi colocado tanto acima dos anjos quanto o nome que ele herdou supera o nome deles.\n5De fato, a qual dos anjos Deus disse alguma vez: “Tu és o meu Filho, eu hoje te gerei?” Ou ainda: “Eu serei para ele um Pai e ele será para mim um filho?” 6Mas, quando faz entrar o Primogênito no mundo, Deus diz: “Todos os anjos devem adorá-lo!”"
+    },
+    "evangelho": {
+      "referencia": "Jo 1, 1-18",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+      "texto": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2No princípio estava ela com Deus. 3Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito. 4Nela estava a vida, e a vida era a luz dos homens. 5E a luz brilha nas trevas, e as trevas não conseguiram dominá-la. 6Surgiu um homem enviado por Deus; seu nome era João. 7Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8Ele não era a luz, mas veio para dar testemunho da luz: 9daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano. 10A Palavra estava no mundo — e o mundo foi feito por meio dela — mas o mundo não quis conhecê-la. 11Veio para o que era seu, e os seus não a acolheram. 12Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que acreditam em seu nome, 13pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo. 14E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade. 15Dele, João dá testemunho, clamando: “Este é aquele de quem eu disse: O que vem depois de mim passou à minha frente, porque ele existia antes de mim”. 16De sua plenitude todos nós recebemos graça por graça. 17Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Ó Vinde, Adoremos",
+      "autor": "John Francis Wade (Adeste Fideles); versão em português tradicional",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=zPApR0lvIXE",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/projeto-sola/o-vinde-adoremos/",
+      "conteudo": "Tom: G\nIntro: G\n\n[Primeira Parte]\n    G/B    D          G         D\nÓ! Vinde fiéis, triunfantes e alegres\n      Em        D\nSim, vinde a Belém,\nJá movidos de amor!\n      D\nNasceu vosso Rei, o Messias prometido\n\n[Refrão]\n    G       C  G\nÓ! Vinde, adoremos!\n    G       C  D\nÓ! Vinde, adoremos!\n    Am  G     D/F#  Em  D  C  G/B\nÓ! Vinde, adoremos\nAm  G  D     G\nAo nosso Senhor!\n\n[Segunda Parte]\n   G        D        G        D\nOlhai, admirados, a sua humildade\n   Em       D\nOs anjos o louvam com grande fervor!\n      D\nPois veio conosco habitar, encarnado\n\n[Refrão]\n    G       C  G\nÓ! Vinde, adoremos!\n    G       C  D\nÓ! Vinde, adoremos!\n    Am  G     D/F#  Em  D  C  G/B\nÓ! Vinde, adoremos\nAm  G  D     G\nAo nosso Senhor!\n\n[Terceira Parte]\n     G          D       G         D\nPor nós, das alturas celestes baixando\n    Em       D\nEm forma de servo se fez, por amor!\n    D\nE em glórias a vida nos dá, sempiterna\n\n[Refrão]\n    G       C  G\nÓ! Vinde, adoremos!\n    G       C  D\nÓ! Vinde, adoremos!\n    Am  G     D/F#  Em  D  C  G/B\nÓ! Vinde, adoremos\nAm  G  D     G\nAo nosso Senhor!\n\n( C  Em  C )\n\n[Quarta Parte]\n     G\nNos céus adorai-o, vós anjos, em coro\nE todos na terra lhe rendam louvor!\n       D\nA Deus honra e glória\nContentes rendamos\n\n[Refrão]\n    G       C  G\nÓ! Vinde, adoremos!\n    G       C  D\nÓ! Vinde, adoremos!\n    Am  G     D/F#  Em  D  C  G/B\nÓ! Vinde, adoremos\nAm  G  D     G\nAo nosso Senhor!\n\n[Final]\nG  C  Em  C\nG  C  Em  C\nG  C  Em  C"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Nasceu-nos hoje um menino",
+      "autor": "Reginaldo Veloso (letra) / Silvio Milanez (música)",
+      "tom": "Bm",
+      "youtube": "https://www.youtube.com/watch?v=ICZ4zkwoneg",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/nasceu-nos-hoje-um-menino/",
+      "conteudo": "Tom: Bm\nIntro: Bm  Bm/A  G  F#m7  Em7  F#7  Bm\n\n[Refrão]\nBm                 Em        A              D\nNasceu-nos hoje um menino / E um filho nos foi dado\n           Bm        Em           F#          Bm\nGrande é este pequenino / Rei da paz será chamado\n    Em       Bm      F#        Bm\nAleluia, aleluia / Aleluia, aleluia (bis)\n\n[Estrofe 1]\n               F#        Bm   Em        F#          Bm\n1. Cantai, cantai ao Senhor / Um canto novo, um louvor!\n         F#         Bm   Em        F#          Bm\nPor maravilha tão grande / Um canto novo, um louvor!\n Em                Bm    G        C#          F#\nPor tal vitória e poder / Um canto novo, um louvor!\nEm                Bm    G        F#          Bm\nPor um amor tão fiel / Um canto novo, um louvor!\n\n[Refrão]\n\n[Estrofe 2]\n             F#      Bm   Em        F#          Bm\n2. A salvação resplendeu / Um canto novo, um louvor!\n         F#   Bm   Em        F#          Bm\nJustiça, apareceu / Um canto novo, um louvor!\nEm                   Bm   G        C#          F#\nToda a terra contemplou / Um canto novo, um louvor!\nEm              Bm   G        F#          Bm\nCom alegria aplaudi / Um canto novo, um louvor!\n\n[Refrão]\n\n[Estrofe 3]\n             F#       Bm   Em          F#         Bm\n3. Clarins, violões tocai / Um canto novo, um louvor!\n           F#      Bm   Em        F#          Bm\nAo Rei Senhor aclamai / Um canto novo, um louvor!\nEm                 Bm    G        C#          F#\nCante o mar, o universo / Um canto novo, um louvor!\nEm                Bm   G          F#          Bm\nNa presença do Senhor / Um canto novo, um louvor!\n\n[Refrão]\n\n[Estrofe 4]\n             F#      Bm   Em          F#         Bm\n4. Ao justo juiz que vem / Um canto novo, um louvor!\n          F#      Bm   Em        F#          Bm\nPor todo sempre amém / Um canto novo, um louvor!\nEm                      Bm   G        C#          F#\nGlória ao Pai por seu Filho / Um canto novo, um louvor!\nEm                  Bm   G          F#          Bm\nA quem no Espírito vem / Um canto novo, um louvor!\n\n[Refrão]"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Hoje a Luz visita o mundo",
+      "autor": "Fr. Telles Ramon, O. de M. (letra) / Daniel De Angeles (música)",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=6sM8ga5ahzI",
+      "fonte": "Arquidiocese de Goiânia — folheto Comunhão e Participação, Natal, Missa do Dia, 25/12/2022",
+      "fonte_url": "https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/25-dez-2022-natal-missa-do-dia-04537461.pdf",
+      "conteudo": "Tom: D\nIntro: Bm  F#m  G  D  G  Em  A  /  Bm  F#m  G  D  G  A  D\n\n[Estrofe 1]\nD  A  D  G  A  G/A  A  D  G  A\nHoje a Luz visita o mundo. É a luz que traz alegria.\nF#7  Bm  A/C#  D  G  D  Em7  A  D\nTudo por ela reviverá, ó noite, que hoje é dia!\n\n[Refrão]\nBm  F#m  G  D\nEis o Filho de Deus.\nG  A  D  Em7  A\nEis o Verbo encarnado.\nBm  F#m  G  A\nO Filho muito amado.\nG  D  Bm  G7+  A  D\nSenhor da Luz: Cristo Jesus!\n\n[Estrofe 2]\nD  A  D  G  A  G/A  A  D  G  A\nHoje, as trevas fogem pra longe ao contemplar a Luz radiante.\nF#7  Bm  A/C#  D  G  D  Em7  A  D\nNuma só voz a criação entoa um canto exultante.\n\n[Refrão]\n\n[Estrofe 3]\nD  A  D  G  A  G/A  A  D  G  A\nHoje, o Verbo, a Luz verdadeira, o mundo inteiro ele recria.\nF#7  Bm  A/C#  D  G  D  Em7  A  D\nVinde, cantemos ao grande Sol que vindo a nós se inclina.\n\n[Refrão]\n\n[Estrofe 4]\nD  A  D  G  A  G/A  A  D  G  A\nHoje se cumpre a grande promessa: \"Enfim, chegou a Luz-Redenção!\"\nF#7  Bm  A/C#  D  G  D  Em7  A  D\nEntre acordes, cantos e festa fazemos a louvação!\n\n[Refrão]\n\n[Estrofe 5]\nD  A  D  G  A  G/A  A  D  G  A\nHoje nasceu Jesus de Maria, o Clarão que envolve o Universo.\nF#7  Bm  A/C#  D  G  D  Em7  A  D\nVinde, prostremo-nos a adorar o Senhor que se faz servo.\n\n[Refrão]\n\n[Estrofe 6]\nD  A  D  G  A  G/A  A  D  G  A\nHoje os céus se unem à terra cantando à Luz que brilha e fulgura.\nF#7  Bm  A/C#  D  G  D  Em7  A  D\nE nós cantamos ao que nos vem: Glória a Deus nas alturas.\n\n[Refrão]\n\n[Interlúdio]\nBm  F#m  G  A7  D"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Nas Terras do Oriente",
+      "autor": "Maria de Fátima de Oliveira e Pe. José Weber, SVD",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=pRHRBWwi4yk",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2012/01/nas-terras-do-oriente.html",
+      "conteudo": "Tom: E\nIntro: A  E  B7  E  E7\n       A  E  B7  E\n\n[Primeira parte]\n      E             A\nNas terras do oriente\n    F#m      B7       E\nSurgiu dos céus uma luz\n     A                 E\nQue vem brilhar sobre o mundo\n   B7                E  E7\nE para Deus nos conduz\n     A                 E\nQue vem brilhar sobre o mundo\n   B7                E\nE para Deus nos conduz\n\n[Refrão]\n    A              E\nNasceu Jesus salvador\n    B7         E  E7\nAleluia, aleluia!\n  A                 E\nÉ ele o Cristo Senhor\n    B7         E\nAleluia, aleluia!\n(A  B7  E)\n\n[Segunda parte]\n    E                  A\nNasceu-nos hoje um menino\n    F#m     B7         E\nUm filho que nos foi dado\n    A                E\nÉ grande e tão pequenino\n      B7             E  E7\nDeus forte é ele chamado\n    A                E\nÉ grande e tão pequenino\n      B7             E\nDeus forte é ele chamado\n\n[Refrão]\n\n[Terceira parte]\n    E                  A\nCantai com muita alegria\n      F#m     B7          E\nQue grande amor Deus nos tem!\n    A                 E\nPequeno, pobre, escondido\n    B7                E  E7\nNasceu por nós em Belém\n    A                 E\nPequeno, pobre, escondido\n    B7                E\nNasceu por nós em Belém\n\n[Refrão]\n\n[Final]\nA  B7  E"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Nasceu o Salvador",
+      "autor": "Marcus Lima",
+      "tom": "F#",
+      "youtube": "https://www.youtube.com/watch?v=nfH6XhsSRl4",
+      "fonte": "Som e Liturgia",
+      "fonte_url": "https://www.someliturgia.com.br/marcus-lima/nasceu-o-salvador/1439/cifra/imprimir",
+      "conteudo": "Tom: F#\nIntro: F#  G#  A#m  F#  C#/F  D#m  A#m  F#  G#\n       F#  G#  A#m  F#  C#/F\n\n[Estrofe 1]\nF#  G#  A#m  F#  C#/F\nEm meio à escuridão, nos veio a grande luz\nD#m  A#m  F#  G#  C#/F\nA morte não será o fim!\nF#  C#/F\nSe perdemos a esperança,\nG/B  A#m  A#m/G#\no horizonte se findou:\nF#  C#/F  D#m  B  C#\nDo alto, um novo amanhecer enfim nos visitou!\n\n[Refrão]\nC#  F#  A#m  G#/C  C#/F\nÉ Natal, Deus conosco aqui está\nF#  C#/F  A#m  G#  C#/F\nO Grande Emanuel nos trouxe a Salvação!\nF#  C#/F  F/A  A#m  A#m/G#\nUma grande alegria para todos nós:\nF#  C#/F  C#/G#  G#  A#m\nNasceu o Salvador, o Messias e Senhor!\n\n[Solo]\nD#m  G#\n\n[Estrofe 2]\nF#  G#  A#m  F#  C#/F\nA paz será caminho, o perdão será anúncio:\nD#m  A#m  F#  G#  C#/F\nNosso Deus misericórdia é amor!\nF#  C#/F\nA tristeza enxugará,\nG/B  A#m  A#m/G#\no amor vem renovar\nF#  C#/F  D#m  B  C#\nOnde as trevas existiam, o sol irá brilhar!\n\n[Refrão]\nC#  F#  A#m  G#/C  C#/F\nÉ Natal, Deus conosco aqui está\nF#  C#/F  A#m  G#  C#/F\nO Grande Emanuel nos trouxe a Salvação!\nF#  C#/F  G/B  Cm\nUma grande alegria para todos nós:\nF#  C#/F  C#/G#  G#  C#  Eb\nNasceu o Salvador, o Messias e Senhor!\n\n[Refrão final — modulação]\nEb  Ab  Cm  Bb/D  Eb/G\nÉ Natal, Deus conosco aqui está\nAb  Eb/G  Cm  Bb  Eb/G\nO Grande Emanuel nos trouxe a Salvação!\nAb  Eb/G  G/B  Cm\nUma grande alegria para todos nós:\nAb  Eb/G  Eb/G  Bb  Cm\nNasceu o Salvador, o Messias e Senhor!\nAb  Eb/G  G/B  Cm  Cm/Bb  Aº7\nUma grande alegria para todos nós:\nAb  Eb/G  Eb/G  Bb  B  Db  Eb\nNasceu o Salvador, o Messias e Senhor!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "A Festa dos Dons",
+      "autor": "João de Araújo (letra) / André J. Zamur (música)",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=fBZ-wFG0Wgg",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/joao-de-araujo/a-festa-dos-dons-part-andre-zamur-e-coral-imaculada-conceicao/",
+      "conteudo": "Tom: C\n\n[Estrofe 1]\nC         G               Am\nNo templo santo, a te ofertar\n           F                 G\nUm dom sublime, ó Deus de amor\n    F       F#º   Em       A7\nTeu filho infante a nos salvar\nDm        G        F    C\nDa vida escrava, libertador!\n\n[Refrão]\n   Dm   G7              C\nNatal! Festa de harmonia\n   Dm  G7              C\nO amor veio nos libertar\n     Gm        C7       F\nE Deus na feliz liturgia\n                C    G7      C\nNos faz também dons neste altar!\n     F          C    G7      C   G7  C\nNos faz também dons neste altar!\n\n[Estrofe 2]\nC        G            Am\nRepica o sino lá em Belém\n           F              G\nE gente simples vem adorar\n    F      F#º   Em         A7\nÉ o Deus menino, salvar-nos vem\nDm         G          F     C\nDo mal, da morte, vem nos livrar\n\n[Refrão]\n   Dm   G7              C\nNatal! Festa de harmonia\n   Dm  G7              C\nO amor veio nos libertar\n     Gm        C7       F\nE Deus na feliz liturgia\n                C    G7      C\nNos faz também dons neste altar!\n     F          C    G7      C   G7  C\nNos faz também dons neste altar!\n\n[Estrofe 3]\nC      G                Am\nMãe oferente, mãe tão feliz\n           F             G\nQue tudo guarda no coração\n    F         F#º   Em       A7\nAssim, por todos o céu bendiz\nDm       G        F   C\nE dá seu filho em oblação\n\n[Refrão]\n   Dm   G7              C\nNatal! Festa de harmonia\n   Dm  G7              C\nO amor veio nos libertar\n     Gm        C7       F\nE Deus na feliz liturgia\n                C    G7      C\nNos faz também dons neste altar!\n     F          C    G7      C   G7  C\nNos faz também dons neste altar!"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Senhor, Aceita Nosso Vinho e Nosso Pão",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=IvqaG4xs3T4",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/12/senhor-aceita-nosso-vinho-e-nosso-pao.html",
+      "conteudo": "Tom: C\nIntro: C  G  F  C\n       Dm  G  C  F  C\n\n[Refrão]\n    C           G       F      C   Am\nSenhor, aceita nosso vinho e nosso pão\n    F             C       G7    C   G7  C\nQue eles mereçam teu amor e salvação\n    C           G       F      C   Am\nSenhor, aceita nosso vinho e nosso pão\n    F             C       G7    C   G7  C\nQue eles mereçam teu amor e salvação\n\n[Estrofe 1]\n    C              F       G7       C\nPai Eterno, as oferendas do teu povo\n    Em      (Am)    D7       G\nSua vida colocada em tuas mãos\n    C                 F\nQue por elas venha ao mundo\n    C\nUm tempo novo\n    C            G7             C   G7\nOnde todos sejam vistos como irmãos\n\n[Interlúdio]\nC  G  F  C  Dm\nG  C  F  C\n\n[Refrão]\n\n[Estrofe 2]\n    C              F       G7       C\nTu serás o bom pastor à nossa frente\n    Em       (Am)   D7       G\nDando rumo à caminhada dos irmãos\n    C            F             C\nQue teu reino seja verdadeiramente\n    C             G7              C   G7\nDe justiça, de verdade e salvação\n\n[Refrão]\n\n[Final]\nB  C"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Ofertas Singelas",
+      "autor": "Pe. Silvino Turco",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=1qqsZr-PTsk",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/05/sugestao-de-musica-liturgica-ofertorio.html",
+      "conteudo": "Tom: D\n\n[Estrofe 1]\nD D#º\nOfertas singelas, pão e vinho\nEm\nSobre a mesa colocamos\nA\nSinais do trabalho que fizemos\nD\nE aqui depositamos\nG A\nÉ teu também nosso coração\n\n[Refrão]\nG\nAceita, Senhor, a nossa oferta\nA/G\nQue será depois, na certa\nF#m7(11) Bm7\nO teu próprio ser\nB7 Em7\nAceita, Senhor, a nossa oferta\nA\nQue será depois, na certa\nA7 D\nO teu próprio ser\n\n[Estrofe 2]\nD D#º\nRecebe, Senhor, da natureza\nEm\nTodo fruto que colhemos\nA\nRecebe o louvor de nossas obras\nD\nE o progresso que fizemos\nG A\nÉ teu também nosso coração\n\n[Refrão]\n\n[Estrofe 3]\nD D#º\nSabemos que tudo tem valor\nEm\nDepois que a terra visitaste\nA\nEmbora tivéssemos pecado\nD\nFoi bem mais o que pagaste\nG A\nÉ teu também nosso coração\n\n[Refrão]"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Muitos Grãos de Trigo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=RD6UG3Mlg64",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/muitos-graos-de-trigo/principal.html",
+      "conteudo": "Tom: C\nIntro: C  G  C\n\n[Primeira Parte]\n C       G7       C C7 F     G     C\nMuitos grãos de trigo se tornaram pão\n Am           Dm     G          C\nHoje são teu Corpo, ceia e comunhão\n Am              Dm   G7           C\nMuitos grãos de trigo se tornaram pão\n\n[Refrão]\n C      C7           F\nToma, Senhor, nossa vida em ação\n G               C         G\nPara mudá-la em fruto e missão!\n C       C7          F\nToma, senhor, nossa vida em ação\n G      G7          C\nPara mudá-la em missão\n\n[Segunda Parte]\n C      G7       C C7 F     G     C\nMuitos cachos de uva se tornaram vinho\n Am           Dm      G          C\nHoje são teu Sangue, força no caminho\n Am              Dm  G7           C\nMuitos cachos de uva se tornaram vinho\n\n[Refrão]\n\n[Terceira Parte]\n C      G7     C C7  F      G   C\nMuitas são as vidas feitas vocação\n Am        Dm   G          C\nHoje oferecidas em consagração\n Am           Dm    G7         C\nMuitas são as vidas feitas vocação\n\n[Refrão]"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Pão e Vinho",
+      "autor": "Carlos Tocco e Thiago Tomé",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=m_piMLNVbVE",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/ministerio-amor-e-adoracao/pao-e-vinho/",
+      "conteudo": "Tom: A\nIntro: D9  C#m7  Bm7\n\n[Primeira Parte]\nA9             E/G#          F#m7\nPão e vinho Te apresentamos nesse altar\n     C#m7        D9            C#m7\nComo sinal que Tu recolhes nossa oferta\n          Bm7      Bm7/A   E\nTudo o que somos deixamos aqui\nA9             E/G#          F#m7\nPão e vinho Te apresentamos nesse altar\n     C#m7        D9            C#m7\nComo sinal que Tu recolhes nossa oferta\n          Bm7                  E\nTudo o que somos deixamos aqui\n\n[Refrão]\nA/C#       D9          A/C#\nÉ um milagre que se dá\n          D9       F°       F#m7\nO pão e o vinho em corpo e sangue\n        Bm         E\nVão se transformar\nA/C#        D9           A/C#\nNão há limites para o amor\n          D9                 F#m7\nVem transformar também minha vida\n      Bm7    E                  A4  A9\nOh Senhor, é Teu esse milagre de amor\n\n[Segunda Parte — em D]\nD9             A             Bm7\nPão e vinho Te apresentamos nesse altar\n     F#m7        G9            F#m7\nComo sinal que Tu recolhes nossa oferta\n          Em7                  A\nTudo o que somos deixamos aqui\nD9             A             Bm7\nPão e vinho Te apresentamos nesse altar\n     F#m7        G9            F#m7\nComo sinal que Tu recolhes nossa oferta\n          Em7                  A\nTudo o que somos deixamos aqui\n\n[Refrão — em D]\nD/F#       G9          F#m7\nÉ um milagre que se dá\n          G9                 Bm7\nO pão e o vinho em corpo e sangue\n        Em7       A\nVão se transformar\nD/F#        G9           F#m7\nNão há limites para o amor\n          G9                 Bm7\nVem transformar também minha vida\n      Em7    A                  D9  Bm7  Em7\nOh Senhor, é Teu esse milagre de amor\n\n[Final]\nA                         D9  Bm7  Em7\nÉ Teu esse milagre de amor\nA                         D9\nÉ Teu esse milagre de amor"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Santo, Santo, Senhor Deus do Universo",
+      "autor": "Missal Romano (texto litúrgico)",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=ysj8Sub2q2A",
+      "fonte": "Cantai ao Senhor",
+      "fonte_url": "https://www.cantaiaosenhor.com.br/cifra/santo-santo-santo-senhor-deus-do-universo",
+      "conteudo": "Tom: C\n\nC       Am      Dm      G7\nSanto, Santo, Santo, Senhor Deus do universo,\nC       Am      F       G\nO céu e a terra proclamam a vossa glória.\nC       F       C       F       G\nHosana nas alturas!\nC       Am      Dm      G7\nBendito o que vem em nome do Senhor.\nC       Am      F       G\nHosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com/catolicas/cordeiro-de-deus/missa.html",
+      "conteudo": "Tom: G\n\n            G        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n      Am7       D        G    D\nTende piedade, piedade de nós\n            G        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n      Am7       D        G    D\nTende piedade, piedade de nós\n            G        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n        Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Noite Feliz",
+      "autor": "Franz Xaver Gruber (música) / Joseph Mohr (letra); versão brasileira tradicional",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=k-CbWRKvxEg",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/borges-da-viola/noite-feliz/",
+      "conteudo": "Tom: G\nIntro: D7  Em  Em/C#  G  D7  G\n\nG\nNoite feliz, noite feliz\nD7             G\nÓ Senhor, Deus de amor\nC              G\nPobrezinho nasceu em Belém\nC              G\nEis na lapa Jesus, nosso bem\nD7        Em       Em/C#\nDorme em paz, ó Jesus\nG         D7       G\nDorme em paz, ó Jesus\n\nG\nNoite feliz, noite feliz\nD7             G\nÓ Jesus, Deus da luz\nC              G\nQuão afável é teu coração\nC              G\nQue quiseste nascer nosso irmão\nD7        Em       Em/C#\nE a nós todos salvar\nG         D7       G\nE a nós todos salvar\n\nG\nNoite feliz, noite feliz\nD7             G\nEis que no ar vem cantar\nC              G\nAos pastores, seus anjos no céu\nC              G\nAnunciando a chegada de Deus\nD7        Em       Em/C#\nDe Jesus Salvador\nG         D7       G\nDe Jesus Salvador"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Pão da Vida",
+      "autor": "Não confirmado",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=268BLTGA-ZA",
+      "fonte": "Cantar a Missa",
+      "fonte_url": "https://www.cantaramissa.com.br/cantos-missa/ver/o-pao-da-vida/cifra/",
+      "conteudo": "Tom: G\n\nG        C9     G           C9\nNa comunhão, Jesus Se dá no pão\n     G          C9        D  (C  D)\nO Cordeiro imolado é refeição\nG           C9      G          C9\nNosso alimento de amor e salvação\n   G              C9           D  (C  D)\nEm torno deste altar somos irmãos\n\n          G           C9             G  (C  D)\nO pão da vida és Tu Jesus, o Pão do Céu\n    G            C9           G\nO Caminho, a Verdade, via de amor\n         F     D          G  (C  D)\nDom de Deus, nosso Redentor\n\nG       C9        G         C9\nToma e come, isto é o meu Corpo\n        G            C9         D   (C  D)\nQue do trigo se faz pão, é refeição\nG          C9     G              C9\nNa Eucaristia, o vinho se torna Sangue\n      G      C9                D  (C  D)\nVerdadeira bebida, nossa alegria\n\n          G           C9             G  (C  D)\nO pão da vida és Tu Jesus, o Pão do Céu\n    G            C9           G\nO Caminho, a Verdade, via de amor\n         F      D         G  (C  D)\nDom de Deus, nosso Redentor"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu Não Sou Digno",
+      "autor": "Pe. Zezinho, SCJ",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=iY1Rddu_tj8",
+      "fonte": "Conexão+",
+      "fonte_url": "https://conexao-catolica.vercel.app/musicas/eu-nao-sou-digno",
+      "conteudo": "Tom: G\nIntro: Am7 D7 C#º G\n       E7 Am7 C G D7 G\n\nG Am7 D7\nEU NÃO SOU DIGNO, Ó MEU SENHOR.\nC G\nEU NÃO SOU DIGNO\nAm7 D7\nDE QUE TU ENTRES, Ó MEU SENHOR.\nC G\nNA MINHA CASA,\nDm7 G7 C C#º\nPORQUE ÉS TÃO SANTO E EU PECADOR.\nG Am D7 G\nEU NEM ME ATREVO A TE PEDIR ESTE FAVOR\n\nG Am7 D7\nEU NÃO SOU DIGNA, Ó MEU SENHOR.\nC G\nEU NÃO SOU DIGNA\nAm7 D7\nDE QUE TU ENTRES, Ó MEU SENHOR.\nC G\nNA MINHA CASA.\nDm7 G7 C C#º\nMEU CORAÇÃO É TÃO PECADOR\nG Am D7 G\nQUE NEM ME ATREVO A TE PEDIR ESTE FAVOR\n\nD7 G\nMAS SE DISSERES UMA PALAVRA,\nD Am7 D7 G\nA MINHA CASA SE TRANSFOR..MA....RÁ\nD7 G\nUMA PALAVRA É SUFICIENTE,\nAm D7 G\nSUAVEMENTE ELA NOS SALVARÁ."
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Vem Senhor Jesus / Canto Comunhão (pot-pourri)",
+      "autor": "Pe. Rafael, Wenderson Marques e Andreza Marques (letra); Banda Capella (intérprete)",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=_yNSxQYbARE",
+      "fonte": "Cifras.com.br",
+      "fonte_url": "https://www.cifras.com.br/teclado/banda-capella/vem-senhor-jesus-canto-comunhao-pot-pourri",
+      "conteudo": "Tom: D\nIntro: D  A  Bm  A  G\n\nD        F#m     Bm                 D\nA espera aqui estou  Cheio de esperança\nG        D         E                    A\nO amor vence o mal  Se faz Eterna aliança\nG        D         Em    A           D\nO amor vence o mal  Se faz Eterna aliança\n\n[Refrão]\nD              A\nVem Senhor Jesus\nBm       A   G\nVem Oh Senhor Jesus\nEm                Bm\nNossa vida Iluminar\nE  A              G   A\nA eucaristia nos conduz\n\n[Estrofe 1]\n D        F#m     Bm                 A\nFicai atentos  Vigiai pois não sabeis\nG        D                E                          A\nA hora que o dono da casa vem Atento quer te encontrar\nG       D           Em        A                   D\nA hora que o dono da casa vem  Atento quer te encontrar\n\n[Estrofe 2]\nD     F#m              Bm              A\nJoão Batista é a voz que Clama no deserto\nG         D             E                        A\nPreparai o caminho do senhor  Endireitai suas veredas\nG       D                     Em    A               D\nPreparai o caminho do senhor  Endireitai suas veredas\n\n[Estrofe 3]\nD       F#m          Bm                D\nJoao enviado por Deus  Ele não era a luz\nG       D         E                     A\nMas veio para dar, sim testemunho da luz\nG       D            Em  A             D\nMas veio para dar, sim testemunho da luz\n\n[Estrofe 4]\nD         F#m           Bm                  A\nO anjo anuncia a Maria  De ti virá o Salvador\nG        D       E                        A\nSerá chamado de Jesus Deus conosco Emanuel\nG        D         Em      A           D    Am\nSerá chamado de Jesus Deus conosco Emanuel"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Nasceu o Salvador",
+      "autor": "Não confirmado",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/aline-venturi/nasceu-o-salvador/",
+      "conteudo": "Tom: D\nIntro: Bm - D/A - G - D/F# - Em9 - D/F# - Gm6\n\nD       D7M   G           Bm               F#m7\nO meu Senhor hoje nasceu, veio para nos salvar\nG            D/F#\nFez este dia especial,\nC9               G/A\nQue alegria! É Natal!\nD       D7M   G               Bm                A\nFoi visitado pelos Três Reis, uma estrela os guiou\nG        G#°      D      Bm\nE aos pastores o anjo anunciou:\nE/G#                G/A\n\"Hoje nasceu o Salvador!\"\n\n[Refrão]\n     D D7M             A/B Bm\nÉ Natal!     Noite tão linda!\n      G       A        D\nRecordamos o sim de Maria!\nD/F# G            A/B  Bm\nÉ Natal! Tudo se iluminou!\n        C7M                 G/A\nO Nosso Rei veio a nós por amor\n\nSolo Sax: ( G7M - D/F# - Bm - Em79 - Gm6/A )\n\nD       D7M   G           Bm              F#m7\nO meu Senhor hoje nasceu, veio para nos salvar\nG            D/F#\nFez este dia especial,\nC7M              G/A\nQue alegria! É Natal!\nD            D/F#  G               Bm                A\nFoi visitado      pelos Três Reis, uma estrela os guiou\nG        G#°     D      Bm\nE aos pastores o anjo anunciou:\nE/G#                G/A\n\"Hoje nasceu o Salvador!\"\n\n[Refrão]\n   D   D7M         A/B Bm\nÉ Natal! Noite tão linda!\n      G       A       D\nRecordamos o sim de Maria!\nD/F# G            A/B  Bm\nÉ Natal! Tudo se iluminou!\n        C7M                 G/A\nO Nosso Rei veio a nós por amor\n\n   D D7M           A/B Bm\nÉ Natal! Noite tão linda!\n      G       A        D\nRecordamos o sim de Maria!\nG#m7 5b Gm6       F#m7 Bm7\nÉ Natal! Tudo se iluminou!\n        C7M                G/A\nO Nosso Rei veio a nós por amor\n\nFinal: ( G7M - D/F# - Em9 - G/A - A7 - D7M )"
+    },
+    {
+      "momento": "pos_comunhao",
+      "titulo": "Obrigado, Senhor",
+      "autor": "Eugênio Jorge",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=u_Zes9EW4m4",
+      "fonte": "Tom Católico",
+      "fonte_url": "https://www.tomcatolico.com.br/cifra/obrigado-senhor-eugenio-jorge-57180ba6/",
+      "conteudo": "Tom: C\nIntro: C  Dm7  C/E  F (bis)\n\n    C       C/E\nObrigado, Senhor\n           F       Dm\nPorque és meu amigo\n            G       G/B\nPorque sempre comigo\n         C   C/E  F\nTu estás a falar\n           C       C/E\nNo perfume das flores\n           F       Dm\nNa harmonia das cores\n           G       G/B\nE no mar que murmura\n         C   C/E  F\nO teu nome a rezar\n\nC        C7\nEscondido tu estás\nF           G\nNo verde das florestas\nEm          Am\nNas aves em festa\nDm          G7\nE no sol a brilhar\nC           F\nNa sombra que abriga\n    G7\nNa brisa amiga\nEm          Am\nNa fonte que corre\nDm          G7\nLigeira a cantar\n\nC           F       C\nTe agradeço ainda\nC           F       C\nPorque na alegria\nDm\nOu na dor de cada dia\nG\nEu posso te encontrar\nC           F\nQuando a dor me consome\n    G\nMurmuro teu nome\nDm\nE mesmo sofrendo\nG\nEu posso cantar\nC\nObrigado, meu Senhor\nObrigado, meu Senhor\nObrigado, meu Senhor"
+    },
+    {
+      "momento": "pos_comunhao",
+      "titulo": "Nasceu o Salvador",
+      "autor": "Marcus Lima",
+      "tom": "F#",
+      "youtube": "https://www.youtube.com/watch?v=nfH6XhsSRl4",
+      "fonte": "Som e Liturgia",
+      "fonte_url": "https://www.someliturgia.com.br/marcus-lima/nasceu-o-salvador/1439/cifra",
+      "conteudo": "Tom: F#\nIntro: F#  G#  A#m  F#  C#/F  D#m  A#m  F#  G#\n\nF#        G#       A#m     F#     C#/F\nEm meio à escuridão, nos veio a grande luz\nD#m       A#m      F#      G#     C#/F\nA morte não será o fim!\n\nF#       C#/F\nSe perdemos a esperança,\nG/B      A#m      A#m/G#\no horizonte se findou:\nF#       C#/F     D#m      B      C#\nDo alto, um novo amanhecer enfim nos visitou!\n\n[Refrão]\nC#       F#       A#m      G#/C    C#/F\nÉ Natal, Deus conosco aqui está\nF#       C#/F     A#m      G#      C#/F\nO Grande Emanuel nos trouxe a Salvação!\nF#       C#/F     F/A      A#m      A#m/G#\nUma grande alegria para todos nós:\nF#       C#/F     C#/G#    G#      A#m\nNasceu o Salvador, o Messias e Senhor!\n\nSolo: D#m  G#\n\nF#        G#       A#m     F#     C#/F\nA paz será caminho, o perdão será anúncio:\nD#m       A#m      F#      G#     C#/F\nNosso Deus misericórdia é amor!\n\nF#       C#/F\nA tristeza enxugará,\nG/B      A#m      A#m/G#\no amor vem renovar\nF#       C#/F     D#m      B      C#\nOnde as trevas existiam, o sol irá brilhar!\n\n[Refrão]\nC#       F#       A#m      G#/C    C#/F\nÉ Natal, Deus conosco aqui está\nF#       C#/F     A#m      G#      C#/F\nO Grande Emanuel nos trouxe a Salvação!\nF#       C#/F     G/B      Cm\nUma grande alegria para todos nós:\nF#       C#/F     C#/G#    G#      C#      Eb\nNasceu o Salvador, o Messias e Senhor!\n\n[Refrão final — modulação]\nEb       Ab       Cm       Bb/D     Eb/G\nÉ Natal, Deus conosco aqui está\nAb       Eb/G     Cm       Bb       Eb/G\nO Grande Emanuel nos trouxe a Salvação!\nAb       Eb/G     G/B      Cm\nUma grande alegria para todos nós:\nAb       Eb/G     Eb/G     Bb       Cm\nNasceu o Salvador, o Messias e Senhor!\n\nAb       Eb/G     G/B      Cm       Cm/Bb   Aº7\nUma grande alegria para todos nós:\nAb       Eb/G     Eb/G     Bb       B       Db      Eb\nNasceu o Salvador, o Messias e Senhor!"
+    },
+    {
+      "momento": "pos_comunhao",
+      "titulo": "Tudo Posso",
+      "autor": "Celina Borges",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=nTTeSKlR_ew",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/10/tudo-posso-celina-borges.html",
+      "conteudo": "Tom: G\nIntro: Em  D  C  Am  G  D4  D\n       C  G/B  Am  D  C  G/B  Am  Am/G  D\n\nG           D/F#     C                Em  D\nPosso, tudo posso Naquele que me fortalece\nC                 G/B                Am   D\nNada e ninguém no mundo vai me fazer desistir\n\nG             D/F#     C                     Em   D\nQuero, tudo quero sem medo entregar meus projetos\nC                  G/B\nDeixar-me guiar nos caminhos\nAm      D\nQue Deus desejou pra mim e ali está\n\nG          D/F#                  C/E        D\nVou perseguir tudo aquilo que Deus já escolheu pra mim\nG     D/F#                C\nVou persistir e mesmo nas marcas daquela dor\nG/B                  Am  D\nDo que ficou, vou me lembrar\nG     D/F#                  C/E        D\nE realizar o sonho mais lindo que Deus sonhou\nEb°       Em             Bm                  C\nEm meu lugar estar na espera de um novo que vai chegar\nG/B           Am           D  Em7  D/F#  D\nVou persistir, continuar a esperar e crer\nC           G/B         Am        D/F#  D       C\nMesmo quando a visão se turva e o coração só chora\nG/B          Am        D\nMas na alma, há certeza da vitória\n\nG           D/F#     C                Em  D\nPosso, tudo posso Naquele que me fortalece\nC                 G/B                Am   D\nNada e ninguém no mundo vai me fazer desistir\nG          D/F#                  C/E        D\nVou perseguir tudo aquilo que Deus já escolheu pra mim\nG     D/F#                C\nVou persistir e mesmo nas marcas daquela dor\nG/B                  Am  D\nDo que ficou, vou me lembrar\nG     D/F#                  C/E        D\nE realizar o sonho mais lindo que Deus sonhou\nEb°       Em             Bm                  C\nEm meu lugar estar na espera de um novo que vai chegar\nG/B           Am           D  Em7  D/F#  D\nVou persistir, continuar a esperar e crer\nC           G/B         Am        D/F#  D       C\nE mesmo quando a visão se turva e o coração só chora\nG/B          Am        D\nMas na alma, há certeza da vitória\n\n(Eb  F  G)\n(Eb  F  D4  D)\n\nC           G/B         Am        D/F#  D       C\nMesmo quando a visão se turva e o coração só chora\nG/B          Am        D\nMas na alma, há certeza da vitória\n\nC             G/B            Am\nEu vou sofrendo, mas seguindo enquanto tantos\nD/F#   D      C\nNão entendem vou cantando\nG/B          Am            D\nMinha história profetizando, que eu posso\nC    G/B  Am\nEu tudo posso\nD     C  G/B  Am  D/F#  G\nEm Jesus"
+    },
+    {
+      "momento": "pos_comunhao",
+      "titulo": "Sacrário Teu",
+      "autor": "Ministério Eterna Aliança (letra: Rita Cristine Volcan)",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=NwrjxMKVZxE",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/01/sacrario-teu-eterna-alianca.html",
+      "conteudo": "Tom: E\nIntro: A  E/G#  F#m7  B4  B\n\nE9             G#             C#m7  Bm7  E/G#\nVem Jesus morar em meu coração\nA9                    B9/A          G#m7     B\nDesce do alto do Trono do céu em forma de Pão\nE9              G#            C#m7\nOh hóstia consagrada, fonte de ternura\nA9                   A#°           B     B9   B\nTu dás força a minha alma, És meu escudo e fortaleza\n\nE9                A9             B9       C#m7      B9\nÓh Deus Eterno, encerrado em meu peito dou-te glória\nA9                  B9          C#m7     B9\nHóstia Santa em Ti encontro a vitória\nA9                E/G#    F#m7         B\nFaça em mim tua morada, sacrário teu Senhor\n\n( E9  G#  C#m7  A9  B/A  G#m7 )\n( F#m7  G#m7  A9  F#/A#  B )\n( C )\n\n[Modulação para F]\nF9            A7   Bb9          C9          Dm7     C9\nÓh Deus Eterno, encerrado em meu peito dou-te glória\nBb9                 C9          Dm7     C9\nHóstia Santa em Ti encontro a vitória\nBb9                F/A   Gm7          (Csus)\nFaça em mim tua morada, sacrário teu Senhor\nBb9                F/A   Gm7          (Csus)\nFaça em mim tua morada, sacrário teu Senhor"
+    },
+    {
+      "momento": "pos_comunhao",
+      "titulo": "Amar-Te Mais",
+      "autor": "Nicodemos Costa (intérprete: Davidson Silva)",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=GoI8gCk7cv4",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/07/amar-te-mais-nicodemos-costa.html",
+      "conteudo": "Tom: G\nIntro: G  D9/F#  Em7  C9\n\nG          D9/F#  C9\nAmar-te mais, que a mim mesmo\nG          D9/F#  C9\nAmar-te mais, que tudo que há aqui\nG          D9/F#  C9\nAmar-te mais, que aos mais queridos\nAm         D9             C9\nAmar-te, e dar a vida só por Ti\n\nG          D9/F#  C9\nAmar-te mais, que a mim mesmo\nG          D9/F#  C9\nAmar-te mais, que tudo que há aqui\nG          D9/F#  C9\nAmar-te mais, que aos mais queridos\nAm         D9             C9  G\nAmar-te, e dar a vida só por Ti\n\nG           D9/F#  C9          G/B\nCom minhas forças, com minha alma\nC9          G  D9/F#    Em\nDe todo coração, viverei eu, só pra Te amar\nC9          G\nAmar-te... Amar-Te\nC9             D9           G\nAmar-te, e dar a vida só por Ti\n\n(G  D9/F#  Em7  C9)\n(G  D9/F#  Em7  C9)\n\nG          D9/F#  C9\nAmar-te mais, que a mim mesmo\nG          D9/F#  C9\nAmar-te mais, que tudo que há aqui\nG          D9/F#  C9\nAmar-te mais, que aos mais queridos\nAm         D9              C9  G\nAmar-te, e dar a vida só por Ti\n\nG           D9/F#  C9          G/B\nCom minhas forças, com minha alma\nC9          G  D9/F#    Em\nDe todo coração, viverei eu, só pra Te amar\nC9          D9           G\nAmar-te, e dar a vida só por Ti\n\nG           D9/F#  C9          G/B\nCom minhas forças, com minha alma\nC9          G  D9/F#    Em\nDe todo coração, viverei eu, só pra Te amar\nC9          G/B\nAmar-te... Amar-Te\nC9             D9           G\nAmar-te, e dar a vida só por Ti\n\n[Final]\nG  D9/F#  Em7  C9"
+    },
+    {
+      "momento": "final",
+      "titulo": "Bate o Sino",
+      "autor": "James Lord Pierpont (música); versão brasileira de Evaldo Rui",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=jiS7Zq9qtXI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/natal/bate-sino/",
+      "conteudo": "Tom: D\n\n[Refrão]\n D\nBate o sino pequenino\nSino de Belém\n G           D\nJá nasceu o Deus menino\n E7          A\nPara o nosso bem\n D\nPaz na Terra pede o sino\nAlegre a cantar\nG        D\nAbençoe Deus menino\nA             D\nEste o nosso lar\n\n[Primeira Parte]\nHoje a noite é bela\n            G\nJuntos eu e ela\n         A\nVamos à capela\n            D\nFelizes a rezar\nD\nAo soar o sino\n           G\nSino pequenino\n              A\nVai o Deus menino\n          D\nNos abençoar"
+    },
+    {
+      "momento": "final",
+      "titulo": "Nasceu o Salvador",
+      "autor": "Ernani Luís",
+      "tom": "G",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/ernani-luis/nasceu-o-salvador/",
+      "conteudo": "Tom: G\n\n[Primeira Parte]\nG  Em        G        A      D     G\nNa noite distante em que nasceu Jesus\n   Em     G        A            D\nUm coro celeste encheu o céu de luz\n                               G\nA sua melodia de paz se revestia\n                     D               G\nTrazendo à noite fria, calor e alegria\n\n[Refrão]\n     C        D          G\nÉ Natal, nasceu o Salvador\n    Em           D                G\nE Deus se fez amor no berço de Belém\n          C    D            G\nQue ele faça com minha canção\n     Em       D                   G\nEm cada coração nascer a paz também\n\n[Segunda Parte]\n   Em       G        A     D      G\nEstou recordando o tempo que passou\n   Em       G        A            D\nRelembro o Natal que tanto me marcou\nG               E\nE nesta noite mansa tão cheia de esperança\nD               G\nRetoma a confiança e eu volto a ser criança\n\n[Refrão]\n     C        D          G\nÉ Natal, nasceu o Salvador\n    Em           D                G\nE Deus se fez amor no berço de Belém\n          C    D            G\nQue ele faça com minha canção\n     Em       D                   G\nEm cada coração nascer a paz também"
+    },
+    {
+      "momento": "final",
+      "titulo": "É Natal",
+      "autor": "Renato Borges Neto (Comunidade Católica Shalom)",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=pOxmjCJsfGw",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/comunidade-catolica-shalom/e-natal/",
+      "conteudo": "Tom: E\nIntro: E  A  E  A  E  A  F#m  D  Bsus\n       E  A  E  A  E  A  Bsus  E  A\n\n[Primeira Parte]\n     E        A                                E\nÉ Natal!      Um menino nos foi dado\nA                    E            A                        D       Bsus\n   E a nós foi revelado o plano de amor    do Pai.\n     E      A                      E\nÉ Natal!      E Jesus se faz criança,\nA                             E            A             Bsus       E            A\n   E em nós nasce a esperança de reaprender        a amar. (bis)\n\n[Segunda Parte]\n      E        A                   C#m\nÉ Jesus,        o Príncipe da Paz,\n A                         E        A                           D     Bsus\nSinal para os perdidos,      astro que brilha mais.\n            E    A                   C#m\nÉ Jesus,         mão forte do Senhor,\nA                E          A        B          E      A\nConsolo e ternura do Pai, olhar de amor. (bis)\n\n[Última parte]\nE       A\nHa, ha, iê-iê, iê-iê\nE       A\nHa, ha, iê-iê, iê-iê\nE       A\nHa, ha, iê-iê, iê-iê\n    D    B  E\nHa, ha, Ha"
+    },
+    {
+      "momento": "final",
+      "titulo": "Cristãos, Vinde Todos (Adeste Fideles)",
+      "autor": "Melodia tradicional Adeste Fideles (séc. XVIII); adaptação da letra em português: Frei Emílio Scheid, OFM; versão cifrada: Eliana Ribeiro / Maikel Marques",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=jc4_w2yIUqc",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/eliana-ribeiro-maikel-marques/cristaos-vinde-todos-adeste-fideles/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  C  D\n\n[Primeira Parte]\nG               D     G              D\nCristãos, vinde todos com alegres cantos\nEm        A   D     A      D\nÓ, vinde, ó, vinde até Belém\nG    C    G\nVede nascido\nD        Em   D\nVosso Rei eterno\n\n[Refrão]\nG\nÓ, vinde, adoremos\n                 D\nÓ, vinde, adoremos\n     C  G/B Am  D Em   G   D  G\nÓ, vinde, adoremos o Salvador\n\n[Segunda Parte]\nG          D      G             D\nHumildes pastores deixam seu rebanho\nEm   A    D          A       D\nE alegres acorrem ao Rei do céu\nG     C     G\nNós, igualmente\nD     Em       D\nCheios de alegria\n\n[Refrão]\nG\nÓ, vinde, adoremos\n                 D\nÓ, vinde, adoremos\n     C    Am     D   Em   G   D\nÓ, vinde, adoremos o Salvador\n\n[Interlúdio]\nAm  Em  D\nAm  Em  D\nAm  G  C\n\n[Terceira Parte]\nG         D   G                   D\nO Deus invisível de eterna grandeza\nEm     A     D         A          D\nSob o véu de humildade, podemos ver\nG    C    G\nDeus pequenino\nD     Em   D\nDeus envolto em faixas\n\n[Refrão]\nG\nÓ, vinde, adoremos\n                 D\nÓ, vinde, adoremos\n     C  Am  D  Em  G  D  G\nÓ, vinde, adoremos o Salvador\n\n[Final]\nC  D  G\nO Salvador\nO Salvador\nVinde e adoremos, ohh ohhhh ohhhh\nEle chegou\nO Salvador\n\n[Quarta estrofe — letra verificada, acordes não verificados]\nNasceu em pobreza, repousando em palhas.\nO nosso afeto lhe vamos dar.\nTanto amou-nos! Quem não há de amá-lo?"
+    },
+    {
+      "momento": "final",
+      "titulo": "É Natal de Jesus",
+      "autor": "Pe. Sílvio Mori",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=5sNwUM4uBao",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/silvio-mori/e-natal-de-jesus/",
+      "conteudo": "Tom: D\n\n[Refrão]\nD   F#m Bm   F#m   G           D/F#    Em           D\nÉ Natal de Jesus! Festa de alegria, de esperança e luz!\nD   F#m Bm   F#m   G           D/F#    Em           D\nÉ Natal de Jesus! Festa de alegria, de esperança e luz!\n\n[1ª estrofe]\nF#m                    Bm         G          A\n1. Toda terra canta um hino bendizendo o salvador,\nF#m                   Bm    G                 A\nQue em Belém se fez menino dando exemplo de amor.\n\n[Refrão]\nD   F#m Bm   F#m   G           D/F#    Em           D\nÉ Natal de Jesus! Festa de alegria, de esperança e luz!\n\n[2ª estrofe]\nF#m                    Bm         G          A\n2. Uma estrela diferente toda a terra iluminou:\nF#m                   Bm    G                 A\nFoi Jesus que humanamente a nós todos se igualou.\n\n[Refrão]\nD   F#m Bm   F#m   G           D/F#    Em           D\nÉ Natal de Jesus! Festa de alegria, de esperança e luz!\n\n[3ª estrofe]\nF#m                    Bm         G          A\n3. Nasceu pobre e sem palácio este rei que trouxe o bem,\nF#m             Bm            G         A\nQuis apenas ensinar-nos a mensagem de Belém.\n\n[Refrão]\nD   F#m Bm   F#m   G           D/F#    Em           D\nÉ Natal de Jesus! Festa de alegria, de esperança e luz!"
+    }
+  ]
+}

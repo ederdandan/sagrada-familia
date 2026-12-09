@@ -30,9 +30,17 @@ create table if not exists public.musicas (
   autor          text,
   tom            text check (tom is null or char_length(tom) <= 8),
   conteudo       text not null default '' check (char_length(conteudo) <= 40000),
+  youtube_url    text,
+  fonte          text,
+  fonte_url      text,
   criado_por     uuid references auth.users (id) on delete set null default auth.uid(),
   atualizado_em  timestamptz not null default now()
 );
+-- Campos adicionados em 09/12/2026 (repertório de dezembro): link para ouvir no
+-- YouTube e referência de onde a cifra foi conferida. Idempotente.
+alter table public.musicas add column if not exists youtube_url text;
+alter table public.musicas add column if not exists fonte text;
+alter table public.musicas add column if not exists fonte_url text;
 
 create table if not exists public.missas (
   id             uuid primary key default gen_random_uuid(),

@@ -460,6 +460,10 @@ async function telaCanto({ missaId, itemId, musicaId }) {
       ${missa ? `<a class="voltar" href="#/missa/${missa.id}">${icon('left')} ${esc(nomeMomento(item.momento))}</a>` : `<a class="voltar" href="#/acervo">${icon('left')} Acervo</a>`}
       <h1>${esc(musica.titulo)}</h1>
       ${musica.autor ? `<p class="autor">${esc(musica.autor)}</p>` : ''}
+      ${(musica.youtube_url || musica.fonte_url) ? `<p class="links-canto">
+        ${musica.youtube_url ? `<a class="btn ghost" href="${esc(musica.youtube_url)}" target="_blank" rel="noopener">${icon('play')} Ouvir no YouTube</a>` : ''}
+        ${musica.fonte_url ? `<a href="${esc(musica.fonte_url)}" target="_blank" rel="noopener">Fonte da cifra: ${esc(musica.fonte || 'ver fonte')}</a>` : (musica.fonte ? `<span>Fonte da cifra: ${esc(musica.fonte)}</span>` : '')}
+      </p>` : ''}
     </header>
     <div class="ferramentas" role="toolbar" aria-label="Ajustes da cifra">
       <div class="grupo tom-ctl">
@@ -605,7 +609,7 @@ function mostrarAcorde(nome, instId) {
 async function telaEditorMusica(id) {
   if (!podeEditar()) throw new Error('Somente músicos aprovados podem editar músicas.');
   const q = new URLSearchParams(location.hash.split('?')[1] || '');
-  const musica = id ? await store.musica(id) : { titulo: '', autor: '', tom: '', conteudo: '' };
+  const musica = id ? await store.musica(id) : { titulo: '', autor: '', tom: '', conteudo: '', youtube_url: '', fonte: '', fonte_url: '' };
   view.innerHTML = `
   <article class="editor">
     <header class="canto-head">
@@ -623,6 +627,13 @@ async function telaEditorMusica(id) {
         <label class="grow">Autor / fonte<input name="autor" value="${esc(musica.autor || '')}"></label>
         <label>Tom original<input name="tom" list="tons" size="5" value="${esc(musica.tom || '')}" placeholder="auto"></label>
         <datalist id="tons">${ALL_KEYS.flatMap((k) => [k, k + 'm']).map((k) => `<option value="${k}">`).join('')}</datalist>
+      </div>
+      <div class="row gap">
+        <label class="grow">Ouvir no YouTube (link)<input name="youtube_url" type="url" value="${esc(musica.youtube_url || '')}" placeholder="https://www.youtube.com/watch?v=…"></label>
+      </div>
+      <div class="row gap">
+        <label class="grow">Fonte da cifra<input name="fonte" value="${esc(musica.fonte || '')}" placeholder="Ex.: Cifra Club, folheto da arquidiocese"></label>
+        <label class="grow">Link da fonte<input name="fonte_url" type="url" value="${esc(musica.fonte_url || '')}" placeholder="https://…"></label>
       </div>
       <div class="editor-split">
         <label>Cifra <small>(acordes na linha de cima, letra embaixo)</small>
@@ -665,7 +676,7 @@ async function telaEditorMusica(id) {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(e.target));
     try {
-      const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo });
+      const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo, youtube_url: (f.youtube_url || '').trim() || null, fonte: (f.fonte || '').trim() || null, fonte_url: (f.fonte_url || '').trim() || null });
       toast('Música salva');
       if (q.get('missa')) {
         const m = await store.missa(q.get('missa'));

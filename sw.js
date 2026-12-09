@@ -5,7 +5,7 @@
 // • Supabase: não passa pelo cache (o app guarda as cópias dos dados no aparelho).
 // Ao publicar mudanças, aumente VERSAO para os aparelhos baixarem a nova casca.
 
-const VERSAO = 'sf-v1.1.0';
+const VERSAO = 'sf-v1.2.0';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 const DADOS = 'sf-dados-v1';
