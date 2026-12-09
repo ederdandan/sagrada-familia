@@ -102,6 +102,7 @@ function limparImportado(t) {
 const HEX = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
 const CAFE = HEX('#6B4423');
 const TINTA = HEX('#2B1D12');
+const MARCA = HEX('#EFE7D5'); // marca d'água bem clara, não atrapalha a leitura
 
 async function logoDataURL() {
   try {
@@ -109,6 +110,26 @@ async function logoDataURL() {
     const b = await r.blob();
     return await new Promise((res) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.readAsDataURL(b); });
   } catch { return null; }
+}
+
+/**
+ * Nova página de canto: faixa na cor litúrgica no topo, marca d'água com o nome
+ * do ministério no meio da folha e rodapé com o logo. Retorna o y inicial.
+ */
+function paginaCanto(doc, { cor, logo, W, H }) {
+  doc.addPage();
+  doc.setFillColor(...cor);
+  doc.rect(0, 0, W, 3, 'F');
+  doc.setFont('times', 'bold');
+  doc.setFontSize(30);
+  doc.setTextColor(...MARCA);
+  doc.text('SAGRADA FAMÍLIA', W / 2, H / 2, { align: 'center', angle: 45 });
+  if (logo) doc.addImage(logo, 'PNG', W - 16 - 8, H - 12, 8, 8);
+  doc.setFont('times', 'italic');
+  doc.setFontSize(8);
+  doc.setTextColor(...CAFE);
+  doc.text('Ministério de Música Sagrada Família', W / 2, H - 8, { align: 'center' });
+  return 18;
 }
 
 /**
@@ -163,10 +184,7 @@ export async function exportarMissaPDF(missa, { diagramas = false, instrumento =
   // Uma música por página (ou continua, se couber)
   for (const it of missa.itens) {
     if (!it.musica) continue;
-    doc.addPage();
-    doc.setFillColor(...cor);
-    doc.rect(0, 0, W, 3, 'F');
-    let yy = 18;
+    let yy = paginaCanto(doc, { cor, logo, W, H });
     doc.setFont('times', 'normal');
     doc.setFontSize(10);
     doc.setTextColor(...CAFE);
@@ -192,10 +210,7 @@ export async function exportarMissaPDF(missa, { diagramas = false, instrumento =
     const lh = fs * 0.43;
     for (const l of linhas) {
       if (yy > H - 16) {
-        doc.addPage();
-        doc.setFillColor(...cor);
-        doc.rect(0, 0, W, 3, 'F');
-        yy = 18;
+        yy = paginaCanto(doc, { cor, logo, W, H });
       }
       if (!l.text.trim()) { yy += lh * 0.7; continue; }
       if (l.chord) { doc.setFont('courier', 'bold'); doc.setTextColor(...cor); }
@@ -212,7 +227,7 @@ export async function exportarMissaPDF(missa, { diagramas = false, instrumento =
       const cw = 24, ch = 34;
       const porLinha = Math.floor((W - 2 * M) / cw);
       const linhasD = Math.ceil(acordes.length / porLinha);
-      if (yy + linhasD * ch + 10 > H - 12) { doc.addPage(); yy = 20; }
+      if (yy + linhasD * ch + 10 > H - 12) { paginaCanto(doc, { cor, logo, W, H }); yy = 20; }
       yy += 6;
       doc.setFont('times', 'italic');
       doc.setFontSize(9.5);

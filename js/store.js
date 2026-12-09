@@ -52,6 +52,16 @@ async function client() {
 }
 const ok = ({ data, error }) => { if (error) throw new Error(error.message); return data; };
 
+// Busca sem acento e sem maiúscula/minúscula: "cancao", "canção" e "CANÇÃO" acham o mesmo.
+// O ilike do banco ignora maiúscula, mas não acento — por isso a busca é filtrada
+// aqui no aparelho, com o texto normalizado (NFD sem diacríticos).
+const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const casaBusca = (lista, busca) => {
+  const b = norm(busca).trim();
+  if (!b) return lista;
+  return lista.filter((x) => norm(x.titulo).includes(b) || norm(x.autor).includes(b));
+};
+
 const supa = {
   async init() {
     const c = await client();
@@ -96,9 +106,8 @@ const supa = {
 
   async musicas(busca = '') {
     return comCopia('musicas:' + busca, async () => {
-      let q = (await client()).from('musicas').select('id,titulo,autor,tom,youtube_url,atualizado_em').order('titulo').limit(500);
-      if (busca) q = q.or(`titulo.ilike.%${busca.replace(/[%,()]/g, ' ')}%,autor.ilike.%${busca.replace(/[%,()]/g, ' ')}%`);
-      return ok(await q);
+      const todas = ok(await (await client()).from('musicas').select('id,titulo,autor,tom,youtube_url,atualizado_em').order('titulo').limit(500));
+      return casaBusca(todas, busca);
     });
   },
   async musica(id) { return comCopia('musica:' + id, async () => ok(await (await client()).from('musicas').select('*').eq('id', id).single())); },
@@ -198,8 +207,7 @@ const local = {
   },
   async excluirMissa(id) { const d = db(); d.missas = d.missas.filter((x) => x.id !== id); d.itens = d.itens.filter((i) => i.missa_id !== id); save(d); },
   async musicas(busca = '') {
-    const b = busca.toLowerCase();
-    return db().musicas.filter((s) => !b || s.titulo.toLowerCase().includes(b) || (s.autor || '').toLowerCase().includes(b)).sort((a, b2) => a.titulo.localeCompare(b2.titulo));
+    return casaBusca(db().musicas, busca).sort((a, b2) => a.titulo.localeCompare(b2.titulo));
   },
   async musica(id) { const s = db().musicas.find((x) => x.id === id); if (!s) throw new Error('Música não encontrada'); return s; },
   async salvarMusica(m) {
