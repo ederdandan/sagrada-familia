@@ -75,6 +75,7 @@ const FIXAS = {
   '11-09': ['Dedicação da Basílica do Latrão', 'branco', 'FS'],
   '11-30': ['Santo André, Apóstolo', 'vermelho', 'F'],
   '12-08': ['Imaculada Conceição da Virgem Maria', 'branco', 'S'],
+  '12-12': ['Bem-aventurada Virgem Maria de Guadalupe', 'branco', 'F'],
   '12-25': ['Natal do Senhor', 'branco', 'S'],
   '12-26': ['Santo Estêvão, Primeiro Mártir', 'vermelho', 'F'],
   '12-27': ['São João, Apóstolo e Evangelista', 'branco', 'F'],
