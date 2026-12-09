@@ -58,6 +58,8 @@ create table if not exists public.missas (
   atualizado_em  timestamptz not null default now()
 );
 create index if not exists missas_data_idx on public.missas (data);
+create index if not exists missas_data_horario_idx on public.missas (data, horario);
+create index if not exists musicas_titulo_idx on public.musicas (titulo);
 
 create table if not exists public.missa_itens (
   id             uuid primary key default gen_random_uuid(),
@@ -73,6 +75,7 @@ create table if not exists public.missa_itens (
 );
 create index if not exists missa_itens_missa_idx on public.missa_itens (missa_id, posicao);
 create index if not exists missa_itens_musica_idx on public.missa_itens (musica_id);
+create index if not exists missa_itens_momento_idx on public.missa_itens (momento);
 -- Para bancos criados antes da coluna existir:
 alter table public.missa_itens add column if not exists oficial boolean not null default false;
 

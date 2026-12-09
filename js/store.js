@@ -116,7 +116,18 @@ const supa = {
 
   async musicas(busca = '') {
     return comCopia('musicas:' + busca, async () => {
-      const todas = ok(await (await client()).from('musicas').select('id,titulo,autor,tom,conteudo,youtube_url,origem,atualizado_em').order('titulo').limit(500));
+      // Carrega sob demanda, em colunas leves: a cifra (conteudo) só vem
+      // ao abrir a música (store.musica). O limite antigo de 500 linhas
+      // escondia metade do acervo quando ele passou de 500 músicas.
+      // Pagina de 1000 em 1000 para não bater no teto de linhas por resposta.
+      const c = await client();
+      const todas = [];
+      const PAGE = 1000;
+      for (;;) {
+        const page = ok(await c.from('musicas').select('id,titulo,autor,tom,youtube_url,origem').order('titulo').range(todas.length, todas.length + PAGE - 1));
+        todas.push(...page);
+        if (page.length < PAGE) break;
+      }
       return casaBusca(todas, busca);
     });
   },

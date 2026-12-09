@@ -470,8 +470,10 @@ async function incluirPadroes(missa, { soFaltantes = false } = {}) {
     const achadas = await store.musicas(p.titulo).catch(() => []);
     const musica = achadas.find((x) => (x.autor || '').includes(p.autor)) || achadas[0];
     if (!musica) continue;
+    // A lista é leve (sem conteudo): se o tom não veio, busca a cifra.
+    const tom = musica.tom || detectKey((await store.musica(musica.id).catch(() => ({}))).conteudo);
     try {
-      await store.salvarItem({ missa_id: missa.id, momento: p.momento, posicao: pos++, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '' });
+      await store.salvarItem({ missa_id: missa.id, momento: p.momento, posicao: pos++, musica_id: musica.id, tom, capo: 0, observacao: '' });
       n++;
     } catch { falhas++; }
   }
@@ -568,7 +570,8 @@ async function adicionarCanto(m, momento) {
   const buscar = async (q) => {
     let lista, erroBusca = false;
     try { lista = await store.musicas(q); } catch { lista = []; erroBusca = true; }
-    res.innerHTML = erroBusca ? '<li class="nada">Não foi possível buscar — verifique a conexão.</li>' : lista.length ? lista.map((x) => `<li><button data-id="${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</button></li>`).join('') : '<li class="nada">Nada encontrado. Cadastre uma nova música.</li>';
+    if (erroBusca) { res.innerHTML = '<li class="nada">Não foi possível buscar — verifique a conexão.</li>'; return; }
+    listarComMais(res, lista, (x) => `<li><button data-id="${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</button></li>`, '<li class="nada">Nada encontrado. Cadastre uma nova música.</li>');
   };
   let tmr;
   s.el.querySelector('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
@@ -959,6 +962,28 @@ async function telaEditorMusica(id) {
 }
 
 // ================================================================== ACERVO + HISTÓRICO
+// Renderiza uma lista longa em páginas de 60, com "Carregar mais".
+// Sem isso, o Acervo com milhares de músicas montava milhares de <li>
+// de uma vez e travava a rolagem no celular.
+function listarComMais(ul, items, renderItem, vazioHtml) {
+  const PAGE = 60;
+  let n = 0;
+  const mais = () => {
+    const btn = ul.querySelector('#mais-itens');
+    if (btn) btn.closest('li').remove();
+    const fatia = items.slice(n, n + PAGE);
+    n += fatia.length;
+    ul.insertAdjacentHTML('beforeend', fatia.map(renderItem).join(''));
+    if (n < items.length) {
+      ul.insertAdjacentHTML('beforeend', `<li><button class="btn ghost" id="mais-itens" type="button">Carregar mais (${items.length - n} restantes)</button></li>`);
+      ul.querySelector('#mais-itens').addEventListener('click', mais);
+    }
+  };
+  if (!items.length) { ul.innerHTML = vazioHtml; return; }
+  ul.innerHTML = '';
+  mais();
+}
+
 async function telaAcervo() {
   const ed = podeEditar();
   const hoje = isoDate();
@@ -982,7 +1007,8 @@ async function telaAcervo() {
   const buscar = async (q) => {
     let ms, erroBusca = false;
     try { ms = await store.musicas(q); } catch { ms = []; erroBusca = true; }
-    lista.innerHTML = erroBusca ? '<li class="nada">Não foi possível buscar — verifique a conexão e tente de novo.</li>' : ms.length ? ms.map((x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`).join('') : `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`;
+    if (erroBusca) { lista.innerHTML = '<li class="nada">Não foi possível buscar — verifique a conexão e tente de novo.</li>'; return; }
+    listarComMais(lista, ms, (x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`, `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`);
   };
   let tmr;
   $('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
