@@ -393,6 +393,15 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .canto a.ouvir { flex: none; display: inline-flex; }
 .lista-acervo li { display: flex; align-items: center; gap: 8px; }
 .lista-acervo li > a:first-child { flex: 1; min-width: 0; }
+/* Momentos personalizados: o nome ocupa a largura livre e a lixeira fica à direita.
+   O span precisa de min-width:0 + coluna minmax(0,1fr): sem isso, o grid sem
+   template + overflow-wrap:anywhere no <b> encolhe o span para 1 letra de largura
+   e o nome quebra letra por letra. */
+.lista-acervo li > .mom-nome { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); }
+.lista-acervo li > .mom-nome b, .lista-acervo li > .mom-nome small { display: block; min-width: 0; }
+/* A regra geral .lista-acervo button (linha inteira, width:100%) não vale para a
+   lixeira dentro do <li>: ela volta a ser só um botão de ícone à direita. */
+.lista-acervo li > .icon-btn { display: inline-grid; width: auto; min-width: 44px; padding: 0 8px; border: 0; }
 .lista-acervo a.ouvir { display: inline-flex; width: auto; border: 0; padding: 10px 6px; }
 .etiqueta { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
 .etiqueta.oficial { background: var(--lit); color: var(--on-lit); }

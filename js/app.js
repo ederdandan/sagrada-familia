@@ -746,7 +746,7 @@ async function telaMomentos() {
     </header>
     ${ed ? `<p><button class="btn primary" id="novo-mom">${icon('plus')} Nova categoria</button></p>` : ''}
     <ul class="lista-acervo">
-      ${extras.length ? extras.map((x) => `<li><span style="flex:1;display:grid"><b>${esc(x.nome)}</b><small>Depois de ${esc(nomeMomento(x.apos_momento))}</small></span>${ed ? `<button class="icon-btn" data-del-mom="${x.id}" data-slug="${esc(x.slug)}" aria-label="Excluir ${esc(x.nome)}">${icon('trash')}</button>` : ''}</li>`).join('') : '<li class="nada">Nenhuma categoria cadastrada ainda.</li>'}
+      ${extras.length ? extras.map((x) => `<li><span class="mom-nome"><b>${esc(x.nome)}</b><small>Depois de ${esc(nomeMomento(x.apos_momento))}</small></span>${ed ? `<button class="icon-btn" data-del-mom="${x.id}" data-slug="${esc(x.slug)}" aria-label="Excluir ${esc(x.nome)}">${icon('trash')}</button>` : ''}</li>`).join('') : '<li class="nada">Nenhuma categoria cadastrada ainda.</li>'}
     </ul>
   </article>`;
   $('#novo-mom')?.addEventListener('click', dialogoNovoMomento);
