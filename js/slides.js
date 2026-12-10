@@ -18,7 +18,7 @@ const TOM = /^\s*(tom|tonalidade|capo)\s*[:\-]/i;
 const SO_TRACOS = /^[-–—_.\s]+$/;
 const REP_FIM = /\(\s*([2-9]\s*x|x\s*[2-9]|bis)\s*\)\s*[.!]?\s*$/i;
 const CREDITO = /^(banda|monsenhor|pe\.|padre|frei)\b/i;
-const ROTULO_SOLTO = /^[A-ZÀ-Ú0-9ºª][A-ZÀ-Ú0-9ºª .,'-]{1,30}:$/;
+const ROTULO_SOLTO = /^[A-ZÀ-Ú0-9ºª][A-ZÀ-Ú0-9ºª .,'-]{1,18}:$/; // rótulo solto curto (≤20 caracteres no total): "3º DOMINGO:", "INTRO:", "Oração Eucarística:". Linhas de letra longas terminadas em ":" ("NO DESERTO, UMA VOZ ESCUTEMOS:", 30 caracteres) NÃO são rótulo — são verso cantado e não podem ser descartadas.
 const CLITICO = /\s+-\s+(me|te|se|nos|vos|lhe|o|a|os|as|lo|la|los|las)\b/gi;
 
 // Ajustes que a pessoa escolhe antes de exportar. O que NÃO muda: o refrão
