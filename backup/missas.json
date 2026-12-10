@@ -1,5 +1,15 @@
 [
   {
+    "id": "027ea645-c2fa-552b-b835-de5e3937bff7",
+    "data": "2029-03-18",
+    "horario": "19:00",
+    "titulo": "5º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Ez 37,12-14 · Salmo: Sl 129(130) — refrão: No Senhor, toda graça e redenção! · 2ª Leitura: Rm 8,8-11 · Evangelho: Jo 11,1-45",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:03:14.234325+00:00"
+  },
+  {
     "id": "054f458c-fcc3-53fb-9708-ae8d53a6b7c8",
     "data": "2027-04-18",
     "horario": "19:00",
@@ -8,6 +18,86 @@
     "observacoes": "1ª Leitura: At 4,8-12 · Salmo: Sl 117 — refrão: A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. · 2ª Leitura: 1Jo 3,1-2 · Evangelho: Jo 10,11-18",
     "criado_por": null,
     "atualizado_em": "2026-12-09T20:16:25.186886+00:00"
+  },
+  {
+    "id": "079bae00-8c24-5b53-9f4a-928a4f9966b9",
+    "data": "2028-01-30",
+    "horario": "19:00",
+    "titulo": "4º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Jr 1,4-5.17-19 · Salmo: Sl 70(71) — refrão: Minha boca anunciará todos os dias vossas graças incontáveis, ó Senhor. · 2ª Leitura: 1Cor 12,31-13,13 · Evangelho: Lc 4,21-30",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:46:14.302309+00:00"
+  },
+  {
+    "id": "09bb38bc-c206-5b35-9a41-2fb317bbac49",
+    "data": "2028-09-10",
+    "horario": "19:00",
+    "titulo": "23º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sb 9,13-18 · Salmo: Sl 89(90) — refrão: Vós fostes, ó Senhor, um refúgio para nós. · 2ª Leitura: Fm 9-10.12-17 · Evangelho: Lc 14,25-33",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:30:07.742875+00:00"
+  },
+  {
+    "id": "0a4ede61-70e9-51fc-9d95-3c8111e10be0",
+    "data": "2029-03-11",
+    "horario": "19:00",
+    "titulo": "4º Domingo da Quaresma",
+    "cor": "rosa",
+    "observacoes": "1ª Leitura: 1Sm 16,1.6-7.10-13 · Salmo: Sl 22(23) — refrão: O Senhor é o pastor que me conduz; não me falta coisa alguma. · 2ª Leitura: Ef 5,8-14 · Evangelho: Jo 9,1-41",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:02:11.765728+00:00"
+  },
+  {
+    "id": "0cdc9b20-63e7-5cce-8701-92ae44447b71",
+    "data": "2029-10-07",
+    "horario": "19:00",
+    "titulo": "27º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 5,1-7 · Salmo: Sl 79(80) — refrão: A vinha do Senhor é a casa de Israel. · 2ª Leitura: Fl 4,6-9 · Evangelho: Mt 21,33-43",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:42:38.938097+00:00"
+  },
+  {
+    "id": "0f993966-b55c-56b9-975b-4c4c8660c970",
+    "data": "2028-09-03",
+    "horario": "19:00",
+    "titulo": "22º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Eclo 3,19-21.30-31 · Salmo: Sl 67(68) — refrão: Com carinho preparastes uma mesa para o pobre. · 2ª Leitura: Hb 12,18-19.22-24 · Evangelho: Lc 14,1.7-14",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:28:32.503914+00:00"
+  },
+  {
+    "id": "0fb99593-fbf6-57d6-b796-540d2d0751a7",
+    "data": "2029-11-04",
+    "horario": "19:00",
+    "titulo": "Todos os Santos",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ap 7,2-4.9-14 · Salmo: Sl 23(24) — refrão: É assim a geração dos que procuram o Senhor! · 2ª Leitura: 1Jo 3,1-3 · Evangelho: Mt 5,1-12a",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:48:38.185328+00:00"
+  },
+  {
+    "id": "13c00b34-ba5e-5059-844a-415ecba99c57",
+    "data": "2028-05-07",
+    "horario": "19:00",
+    "titulo": "4º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 13,14.43-52 · Salmo: Sl 99(100) — refrão: Sabei que o Senhor, só ele, é Deus, nós somos seu povo e seu rebanho. · 2ª Leitura: Ap 7,9.14-17 · Evangelho: Jo 10,27-30",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:06:38.834417+00:00"
+  },
+  {
+    "id": "143b4afd-4281-5318-b3a2-fd0dd0b7036c",
+    "data": "2029-01-07",
+    "horario": "19:00",
+    "titulo": "Epifania do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Is 60,1-6 · Salmo: Sl 71 — refrão: As nações de toda a terra hão de adorar-vos, ó Senhor! · 2ª Leitura: Ef 3,2-3a.5-6 · Evangelho: Mt 2,1-12",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:51:21.164491+00:00"
   },
   {
     "id": "14c62bb3-664e-5829-9e90-7e0fe1fc7435",
@@ -30,6 +120,126 @@
     "atualizado_em": "2026-12-09T19:46:59.385065+00:00"
   },
   {
+    "id": "160f2160-67e2-5413-aae2-1a6ca2ca7f53",
+    "data": "2028-03-05",
+    "horario": "19:00",
+    "titulo": "1º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Dt 26,4-10 · Salmo: Sl 90(91) — refrão: Em minhas dores, ó Senhor, permanecei junto de mim! · 2ª Leitura: Rm 10,8-13 · Evangelho: Lc 4,1-13",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:53:47.928883+00:00"
+  },
+  {
+    "id": "18477b17-bbf3-507e-9b77-e57dfc177b09",
+    "data": "2029-07-01",
+    "horario": "19:00",
+    "titulo": "São Pedro e São Paulo, Apóstolos",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: At 12,1-11 · Salmo: Sl 33(34) — refrão: De todos os temores me livrou o Senhor Deus. · 2ª Leitura: 2Tm 4,6-8.17-18 · Evangelho: Mt 16,13-19",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:27:31.779941+00:00"
+  },
+  {
+    "id": "18bbac8b-9f33-5447-ab6f-3d08862c8f1f",
+    "data": "2028-03-12",
+    "horario": "19:00",
+    "titulo": "2º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Gn 15,5-12.17-18 · Salmo: Sl 26(27) — refrão: O Senhor é minha luz e salvação. · 2ª Leitura: Fl 3,17-4,1 ou mais breve 20-4,1 · Evangelho: Lc 9,28-36",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:54:46.863065+00:00"
+  },
+  {
+    "id": "18e9e4a4-c5ab-5a6d-9f9b-0aa6aefc5e82",
+    "data": "2027-10-03",
+    "horario": "19:00",
+    "titulo": "27º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Gn 2,18-24 · Salmo: Sl 127 — refrão: O Senhor te abençoe de Sião, cada dia de tua vida. · 2ª Leitura: Hb 2,9-11 · Evangelho: Mc 10,2-16",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:23:26.289956+00:00"
+  },
+  {
+    "id": "1902f82e-6819-5390-8863-a08e3ff3bf17",
+    "data": "2029-06-03",
+    "horario": "19:00",
+    "titulo": "9º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Dt 11,18.26-28.32 · Salmo: Sl 30(31) — refrão: Sede o meu refúgio, Senhor. · 2ª Leitura: Rm 3,21-25a.28 · Evangelho: Mt 7,21-27",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:15:25.68992+00:00"
+  },
+  {
+    "id": "1969e705-0696-5047-bd39-904cbad663a4",
+    "data": "2029-11-25",
+    "horario": "19:00",
+    "titulo": "Nosso Senhor Jesus Cristo, Rei do Universo",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ez 34,11-12.15-17 · Salmo: Sl 22(23) — refrão: O Senhor é o pastor que me conduz; não me falta coisa alguma. · 2ª Leitura: 1Cor 15,20-26.28 · Evangelho: Mt 25,31-46",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:54:29.641936+00:00"
+  },
+  {
+    "id": "1995fd39-e181-5845-b46a-551b922d086f",
+    "data": "2029-08-26",
+    "horario": "19:00",
+    "titulo": "21º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Js 24,1-2a.15-17.18b · Salmo: Sl 33(34) (R. 9a) — refrão: Provai e vede quão suave é o Senhor! · 2ª Leitura: Ef 5,21-32 · Evangelho: Jo 6,60-69",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:36:02.140237+00:00"
+  },
+  {
+    "id": "1b7106c8-f173-5569-8ecf-70c6cc3771ac",
+    "data": "2029-02-11",
+    "horario": "19:00",
+    "titulo": "6º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Eclo 15,16-21 · Salmo: Sl 118(119) — refrão: Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo! · 2ª Leitura: 1Cor 2,6-10 · Evangelho: Mt 5,17-37",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:55:47.661048+00:00"
+  },
+  {
+    "id": "1c7c3353-2e32-5a18-bd18-831c4777409b",
+    "data": "2028-06-18",
+    "horario": "19:00",
+    "titulo": "11º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 2Sm 12,7-10.13 · Salmo: Sl 31(32) — refrão: Eu confessei, afinal, meu pecado e perdoastes, Senhor, minha falta. · 2ª Leitura: Gl 2,16.19-21 · Evangelho: Lc 7,36-8,3",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:13:57.075191+00:00"
+  },
+  {
+    "id": "1d84ec40-2318-51f4-92db-2c6155306c19",
+    "data": "2027-10-24",
+    "horario": "19:00",
+    "titulo": "30º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Jr 31,7-9 · Salmo: Sl 125 — refrão: Maravilhas fez conosco o Senhor, exultemos de alegria! · 2ª Leitura: Hb 5,1-6 · Evangelho: Mc 10,46-52",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:27:23.109183+00:00"
+  },
+  {
+    "id": "1dd3c0ce-916b-5ef7-af70-e8520caafc6a",
+    "data": "2028-01-09",
+    "horario": "19:00",
+    "titulo": "Batismo do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Is 42,1-4.6-7 · Salmo: Sl 28(29) — refrão: Que o Senhor abençoe, com a paz, o seu povo! · 2ª Leitura: At 10,34-38 · Evangelho: Lc 3,15-16.21-22",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:43:10.216379+00:00"
+  },
+  {
+    "id": "207555ed-8b2a-5cfd-ab61-629c17fa694c",
+    "data": "2027-07-18",
+    "horario": "19:00",
+    "titulo": "16º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Jr 23, 1-6 · Salmo: Sl 22 — refrão: O Senhor é o pastor que me conduz: felicidade e todo bem hão de seguir-me! · 2ª Leitura: Ef 2, 13-18 · Evangelho: Mc 6, 30-34",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:07:01.102292+00:00"
+  },
+  {
     "id": "20a0ca9f-63c3-5e48-8082-8e59c2e14c38",
     "data": "2027-01-24",
     "horario": "19:00",
@@ -38,6 +248,206 @@
     "observacoes": "1ª Leitura: Jn 3,1-5.10 · Salmo: Sl 24 — refrão: Mostrai-me, ó Senhor, vossos caminhos, vossa verdade me oriente e me conduza! · 2ª Leitura: 1Cor 7,29-31 · Evangelho: Mc 1,14-20",
     "criado_por": null,
     "atualizado_em": "2026-12-09T19:53:27.718778+00:00"
+  },
+  {
+    "id": "22a93758-52af-5a8c-ac8e-803bac997e2e",
+    "data": "2028-09-17",
+    "horario": "19:00",
+    "titulo": "24º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ex 32,7-11.13-14 · Salmo: Sl 50(51) — refrão: Vou agora, levantar-me, volto à casa do meu pai. · 2ª Leitura: 1Tm 1,12-17 · Evangelho: Lc 15,1-32 ou 1-10",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:31:25.321647+00:00"
+  },
+  {
+    "id": "2614623e-c447-52b9-a3cc-37b44819a644",
+    "data": "2027-12-05",
+    "horario": "19:00",
+    "titulo": "2º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Br 5,1-9 · Salmo: Sl 125(126) — refrão: Maravilhas fez conosco o Senhor, exultemos de alegria! · 2ª Leitura: Fl 1,4-6.8-11 · Evangelho: Lc 3,1-6",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:35:36.408538+00:00"
+  },
+  {
+    "id": "27848f4b-683c-59b8-9485-306e05b6b59f",
+    "data": "2029-06-24",
+    "horario": "19:00",
+    "titulo": "Natividade de São João Batista",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Is 49,1-6 · Salmo: Sl 138(139) — refrão: Eu vos louvo e vos dou graças, ó Senhor, porque de modo admirável me formastes! · 2ª Leitura: At 13,22-26 · Evangelho: Lc 1,57-66.80",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:17:59.836959+00:00"
+  },
+  {
+    "id": "2a903e37-67bc-5d2d-a93c-4dd2e4be31ef",
+    "data": "2029-04-08",
+    "horario": "19:00",
+    "titulo": "2º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 2,42-47 · Salmo: Sl 117(118) — refrão: Dai graças ao Senhor, porque ele é bom; eterna é a sua misericórdia! · 2ª Leitura: 1Pd 1,3-9 · Evangelho: Jo 20,19-31",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:06:21.812698+00:00"
+  },
+  {
+    "id": "2bf959bf-ec57-548f-9d63-5d81058b5f41",
+    "data": "2027-12-12",
+    "horario": "19:00",
+    "titulo": "3º Domingo do Advento",
+    "cor": "rosa",
+    "observacoes": "1ª Leitura: Sf 3,14-18a · Salmo: Is 12 — refrão: Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel! · 2ª Leitura: Fl 4,4-7 · Evangelho: Lc 3,10-18",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:36:23.807538+00:00"
+  },
+  {
+    "id": "2f17a01f-2940-535c-9060-8635ec6455b8",
+    "data": "2028-08-27",
+    "horario": "19:00",
+    "titulo": "21º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 66,18-21 · Salmo: Sl 116(117) — refrão: Proclamai o evangelho a toda criatura! · 2ª Leitura: Hb 12,5-7.11-13 · Evangelho: Lc 13,22-30",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:24:52.449962+00:00"
+  },
+  {
+    "id": "33d6b2fd-dc43-5d65-8732-e7532cef8e27",
+    "data": "2028-10-01",
+    "horario": "19:00",
+    "titulo": "26º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Am 6,1.4-7 · Salmo: Sl 145(146) — refrão: Bendize, minha alma, e louva ao Senhor! · 2ª Leitura: 1Tm 6,11-16 · Evangelho: Lc 16,19-31",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:34:05.762603+00:00"
+  },
+  {
+    "id": "352bf4aa-363d-5062-913c-b9933bf43891",
+    "data": "2027-11-28",
+    "horario": "19:00",
+    "titulo": "1º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Jr 33, 14-16 · Salmo: Sl 24(25) — refrão: Senhor meu Deus, a vós elevo a minha alma! · 2ª Leitura: 1Ts 3, 12-4, 2 · Evangelho: Lc 21, 25-28. 34-36",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:34:43.417981+00:00"
+  },
+  {
+    "id": "3534f789-b6a6-5aa5-83b3-166eec272b1f",
+    "data": "2029-10-21",
+    "horario": "19:00",
+    "titulo": "29º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 45,1.4-6 · Salmo: Sl 95(96) — refrão: Ó família das nações, dai ao Senhor poder e glória! · 2ª Leitura: 1Ts 1,1-5 · Evangelho: Mt 22,15-21",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:44:06.535508+00:00"
+  },
+  {
+    "id": "37965d2d-75b3-5be2-b0a6-856a1a444bc0",
+    "data": "2027-06-13",
+    "horario": "19:00",
+    "titulo": "11º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ez 17,22-24 · Salmo: Sl 91 — refrão: Como é bom agradecermos ao Senhor · 2ª Leitura: 2Cor 5,6-10 · Evangelho: Mc 4,26-34",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:47:59.663099+00:00"
+  },
+  {
+    "id": "3ad2a88e-1e29-5bfd-aee0-ac2053b1bbd7",
+    "data": "2029-08-05",
+    "horario": "19:00",
+    "titulo": "18º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ex 16, 2-4. 12-15 · Salmo: Sl 77 — refrão: O Senhor deu a comer o pão do céu. · 2ª Leitura: Ef 4, 17. 20-24 · Evangelho: Jo 6, 24-35",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:32:46.060697+00:00"
+  },
+  {
+    "id": "3f455c03-0110-5822-8bf1-c0b3b7a1436c",
+    "data": "2029-10-28",
+    "horario": "19:00",
+    "titulo": "30º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ex 22,20-26 · Salmo: Sl 17(18) — refrão: Eu vos amo, ó Senhor, sois minha força e salvação. · 2ª Leitura: 1Ts 1,5-10 · Evangelho: Mt 22,34-40",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:44:54.720004+00:00"
+  },
+  {
+    "id": "3f9465d1-a345-53c5-9729-9643d74f68d7",
+    "data": "2027-10-10",
+    "horario": "19:00",
+    "titulo": "28º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sb 7,7-11 · Salmo: Sl 89 — refrão: Saciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria! · 2ª Leitura: Hb 4,12-13 · Evangelho: Mc 10,17-30",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:24:42.891546+00:00"
+  },
+  {
+    "id": "41545870-52a7-5bcf-8166-9cce915abd87",
+    "data": "2028-10-15",
+    "horario": "19:00",
+    "titulo": "28º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 2Rs 5,14-17 · Salmo: Sl 97(98),1.2-3ab.3cd-4 — refrão: O Senhor fez conhecer a salvação e às nações revelou sua justiça. · 2ª Leitura: 2Tm 2,8-13 · Evangelho: Lc 17,11-19",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:36:43.552641+00:00"
+  },
+  {
+    "id": "42593a8e-80e5-506a-9d08-740473ccbe3c",
+    "data": "2029-12-02",
+    "horario": "19:00",
+    "titulo": "1º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Is 63,16-17.19; 64,2-7 · Salmo: Sl 79(80) — refrão: Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos! · 2ª Leitura: 1Cor 1,3-9 · Evangelho: Mc 13,33-37",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:56:13.686043+00:00"
+  },
+  {
+    "id": "45457ce0-1a06-5e7c-b139-13aafb8a8992",
+    "data": "2028-01-23",
+    "horario": "19:00",
+    "titulo": "3º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ne 8,2-4a.5-6.8-10 · Salmo: Sl 18B(19) — refrão: Vossas palavras, Senhor, são espírito e vida! · 2ª Leitura: 1Cor 12,12-30 · Evangelho: Lc 1,1-4.4,14-21",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:45:13.609699+00:00"
+  },
+  {
+    "id": "454f6252-9261-5e48-b7dc-e30fc76f514b",
+    "data": "2027-06-20",
+    "horario": "19:00",
+    "titulo": "12º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Jó 38,1.8-11 · Salmo: Sl 106 — refrão: Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia! · 2ª Leitura: 2Cor 5,14-17 · Evangelho: Mc 4,35-41",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:50:18.297103+00:00"
+  },
+  {
+    "id": "47e108d7-8ccd-5601-b09b-db06476e7fc3",
+    "data": "2027-05-23",
+    "horario": "19:00",
+    "titulo": "Santíssima Trindade",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Dt 4,32-34.39-40 · Salmo: Sl 32 — refrão: Feliz o povo que o Senhor escolheu por sua herança. · 2ª Leitura: Rm 8,14-17 · Evangelho: Mt 28,16-20",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:36:55.849442+00:00"
+  },
+  {
+    "id": "47e3c102-71d9-5aae-99cf-b155cb08dac5",
+    "data": "2029-11-11",
+    "horario": "19:00",
+    "titulo": "32º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sb 6,12-16 · Salmo: Sl 62(63) — refrão: A minha alma tem sede de vós e vos deseja, ó Senhor. · 2ª Leitura: 1Ts 4,13-18 · Evangelho: Mt 25,1-13",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:50:58.83095+00:00"
+  },
+  {
+    "id": "49087ed4-653a-576e-9aef-93bec6bc5f14",
+    "data": "2027-07-25",
+    "horario": "19:00",
+    "titulo": "17º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 2Rs 4, 42-44 · Salmo: Sl 144 — refrão: Saciai os vossos filhos, ó Senhor! · 2ª Leitura: Ef 4, 1-6 · Evangelho: Jo 6, 1-15",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:07:52.103713+00:00"
   },
   {
     "id": "49e7f520-0a99-5b6a-b515-ca85703f6483",
@@ -50,6 +460,16 @@
     "atualizado_em": "2026-12-09T17:07:41.681756+00:00"
   },
   {
+    "id": "4e2ff081-cd72-5614-ad19-09b87f828ab3",
+    "data": "2029-05-13",
+    "horario": "19:00",
+    "titulo": "Ascensão do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 1,1-11 · Salmo: Sl 46(47) — refrão: Por entre aclamações, Deus se elevou, o Senhor subiu ao toque da trombeta. · 2ª Leitura: Ef 1,17-23 · Evangelho: Mt 28,16-20",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:13:03.304522+00:00"
+  },
+  {
     "id": "4f282944-76fd-5b62-a999-3224005c13bd",
     "data": "2027-02-28",
     "horario": "19:00",
@@ -58,6 +478,86 @@
     "observacoes": "1ª Leitura: Ex 20, 1-17 · Salmo: Sl 18 — refrão: Senhor, tens palavras de vida eterna. · 2ª Leitura: 1Cor 1, 22-25 · Evangelho: Jo 2, 13-25",
     "criado_por": null,
     "atualizado_em": "2026-12-09T20:13:18.977667+00:00"
+  },
+  {
+    "id": "509a0d82-f59e-5cab-a775-93bb1e34ce77",
+    "data": "2029-04-29",
+    "horario": "19:00",
+    "titulo": "5º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 6,1-7 · Salmo: Sl 32(33) — refrão: Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos! · 2ª Leitura: 1Pd 2,4-9 · Evangelho: Jo 14,1-12",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:09:30.731532+00:00"
+  },
+  {
+    "id": "51700547-f35c-559e-a1c5-3af6cc50b4de",
+    "data": "2028-12-17",
+    "horario": "19:00",
+    "titulo": "3º Domingo do Advento",
+    "cor": "rosa",
+    "observacoes": "1ª Leitura: Is 35,1-6.10 · Salmo: Sl 145(146) — refrão: Vinde, Senhor, para salvar o vosso povo! · 2ª Leitura: Tg 5,7-10 · Evangelho: Mt 11,2-11",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:47:19.710485+00:00"
+  },
+  {
+    "id": "51ea63e3-16a2-5021-8f07-b3b71f76f203",
+    "data": "2028-06-04",
+    "horario": "19:00",
+    "titulo": "Domingo de Pentecostes",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: At 2,1-11 · Salmo: Sl 103 — refrão: Enviai o vosso Espírito, Senhor, e da terra toda a face renovai. · 2ª Leitura: 1Cor 12,3b-7.12-13 · Evangelho: Jo 20,19-23 · Sequência de Pentecostes (Veni Sancte Spiritus)",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:11:32.979445+00:00"
+  },
+  {
+    "id": "52dbc0b0-da06-5b52-83ad-2f347002b779",
+    "data": "2029-07-08",
+    "horario": "19:00",
+    "titulo": "14º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Zc 9,9-10 · Salmo: Sl 144(145) — refrão: Bendirei, eternamente, vosso nome, ó Senhor! · 2ª Leitura: Rm 8,9.11-13 · Evangelho: Mt 11,25-30",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:28:37.808543+00:00"
+  },
+  {
+    "id": "5788d20f-2553-55b1-9de5-a90df8de0f4c",
+    "data": "2028-10-22",
+    "horario": "19:00",
+    "titulo": "29º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ex 17,8-13 · Salmo: Sl 120(121) — refrão: Do Senhor é que me vem o meu socorro, do Senhor que fez o céu e fez a terra. · 2ª Leitura: 2Tm 3,14-4,2 · Evangelho: Lc 18,1-8",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:38:01.047002+00:00"
+  },
+  {
+    "id": "5b2a4234-4b2e-57f2-a65e-3bf683506e07",
+    "data": "2029-09-23",
+    "horario": "19:00",
+    "titulo": "25º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 55,6-9 · Salmo: Sl 144(145) — refrão: O Senhor está perto da pessoa que o invoca! · 2ª Leitura: Fl 1,20-24.27 · Evangelho: Mt 20,1-16",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:41:09.636142+00:00"
+  },
+  {
+    "id": "60a1af56-8d7c-572e-8a00-b9f6ccabec3a",
+    "data": "2029-03-04",
+    "horario": "19:00",
+    "titulo": "3º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Ex 17,3-7 · Salmo: Sl 94(95) — refrão: Hoje não fecheis o vosso coração, mas ouvi a voz do Senhor! · 2ª Leitura: Rm 5,1-2.5-8 · Evangelho: Jo 4,5-42",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:01:08.853663+00:00"
+  },
+  {
+    "id": "6117f383-4ca3-5974-854b-ff8256654517",
+    "data": "2029-06-10",
+    "horario": "19:00",
+    "titulo": "10º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Os 6,3-6 · Salmo: Sl 49(50) — refrão: A todo homem que procede retamente eu mostrarei a salvação que vem de Deus. · 2ª Leitura: Rm 4,18-25 · Evangelho: Mt 9,9-13",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:16:13.556694+00:00"
   },
   {
     "id": "63e70e1b-65e5-5d2d-b489-b9b660ee6d1d",
@@ -70,6 +570,26 @@
     "atualizado_em": "2026-12-09T20:08:38.400795+00:00"
   },
   {
+    "id": "6594f353-b3eb-53f3-86d7-708bde26e05f",
+    "data": "2027-11-07",
+    "horario": "19:00",
+    "titulo": "Todos os Santos",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ap 7, 2-4. 9-14 · Salmo: Sl 23(24) — refrão: É assim a geração dos que procuram o Senhor! · 2ª Leitura: 1Jo 3, 1-3 · Evangelho: Mt 5, 1-12a",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:32:07.458613+00:00"
+  },
+  {
+    "id": "65d3947d-a815-53f4-a409-7322b775fab3",
+    "data": "2029-04-22",
+    "horario": "19:00",
+    "titulo": "4º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 2,14.36-41 · Salmo: Sl 22(23) — refrão: O Senhor é o pastor que me conduz; para as águas repousantes me encaminha. · 2ª Leitura: 1Pd 2,20-25 · Evangelho: Jo 10,1-10",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:08:26.177364+00:00"
+  },
+  {
     "id": "66266d8a-8b4f-5af3-99e2-a9cf520ad20b",
     "data": "2027-04-25",
     "horario": "19:00",
@@ -78,6 +598,46 @@
     "observacoes": "1ª Leitura: At 9,26-31 · Salmo: Sl 21 — refrão: Senhor, sois meu louvor em meio à grande assembleia! · 2ª Leitura: 1Jo 3,18-24 · Evangelho: Jo 15,1-8",
     "criado_por": null,
     "atualizado_em": "2026-12-09T20:17:27.708178+00:00"
+  },
+  {
+    "id": "67dd2fa1-5384-524c-817f-23e7a60cd7e6",
+    "data": "2028-03-19",
+    "horario": "19:00",
+    "titulo": "3º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Ex 3,1-8.13-15 · Salmo: Sl 102(103) — refrão: O Senhor é bondoso e compassivo. · 2ª Leitura: 1 Cor 10,1-6.10.12 · Evangelho: Lc 13,1-9",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:55:46.250738+00:00"
+  },
+  {
+    "id": "685dd3a6-2f21-52a4-8a82-29c6b457ebe9",
+    "data": "2028-04-16",
+    "horario": "19:00",
+    "titulo": "Domingo da Páscoa na Ressurreição do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 10,34a.37-43 · Salmo: Sl 117(118) — refrão: Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos! · 2ª Leitura: 1Cor 5,6b-8 · Evangelho: Jo 20,1-9",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:00:45.15216+00:00"
+  },
+  {
+    "id": "69141f2b-e0b5-57a3-9a9e-2bd335e116ce",
+    "data": "2029-05-20",
+    "horario": "19:00",
+    "titulo": "Domingo de Pentecostes",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: At 2,1-11 · Salmo: Sl 103 — refrão: Enviai o vosso Espírito, Senhor, e da terra toda a face renovai. · 2ª Leitura: 1Cor 12,3b-7.12-13 · Evangelho: Jo 20,19-23 · Sequência de Pentecostes (Veni Sancte Spiritus)",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:13:50.223217+00:00"
+  },
+  {
+    "id": "6b034989-5648-505e-892d-166bc0b5685c",
+    "data": "2028-02-06",
+    "horario": "19:00",
+    "titulo": "5º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 6, 1-2a.3-8 · Salmo: Sl 137(138) — refrão: Vou cantar-vos, ante os anjos, ó Senhor, e ante o vosso templo vou prostrar-me. · 2ª Leitura: 1Cor 15, 1-11 · Evangelho: Lc 5, 1-11",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:47:19.959473+00:00"
   },
   {
     "id": "6bef3327-3a88-5745-9fa8-4a0d09ade655",
@@ -90,6 +650,26 @@
     "atualizado_em": "2026-12-09T19:59:28.711125+00:00"
   },
   {
+    "id": "6c80f577-4ecb-566f-b95d-768a8dc674f5",
+    "data": "2028-08-20",
+    "horario": "19:00",
+    "titulo": "Assunção de Nossa Senhora",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ap 11,19a;12,1-6a.10ab · Salmo: Sl 44(45),10bc.11.12ab.16 (R. 10b) — refrão: À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir. · 2ª Leitura: 1Cor 15,20-27a · Evangelho: Lc 1,39-56",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:24:04.192178+00:00"
+  },
+  {
+    "id": "6d0e0259-63db-5f35-861a-1925f058898f",
+    "data": "2029-04-01",
+    "horario": "19:00",
+    "titulo": "Domingo da Páscoa na Ressurreição do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 10,34.37-43 · Salmo: Sl 117(118) — refrão: Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos! · 2ª Leitura: Cl 3,1-4 · Evangelho: Jo 20,1-9",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:05:18.783622+00:00"
+  },
+  {
     "id": "6dddc9d4-43c5-5612-8a86-7a9537a91353",
     "data": "2027-01-31",
     "horario": "19:00",
@@ -98,6 +678,326 @@
     "observacoes": "1ª Leitura: Dt 18,15-20 · Salmo: Sl 94 — refrão: Não fecheis o coração, ouvi hoje a voz de Deus! · 2ª Leitura: 1Cor 7,32-35 · Evangelho: Mc 1,21-28",
     "criado_por": null,
     "atualizado_em": "2026-12-09T19:55:26.873894+00:00"
+  },
+  {
+    "id": "6e429ce6-01c6-5f9b-bf35-025631a29962",
+    "data": "2027-11-14",
+    "horario": "19:00",
+    "titulo": "33º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Dn 12, 1-3 · Salmo: Sl 15 — refrão: Guardai-me, ó Deus, porque em vós me refugio! · 2ª Leitura: Hb 10, 11-14. 18 · Evangelho: Mc 13, 24-32",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:32:59.693808+00:00"
+  },
+  {
+    "id": "6e4d29f5-dbd0-5986-89c0-70e68e6a98d2",
+    "data": "2028-11-05",
+    "horario": "19:00",
+    "titulo": "Todos os Santos",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ap 7, 2-4. 9-14 · Salmo: Sl 23(24) — refrão: É assim a geração dos que procuram o Senhor! · 2ª Leitura: 1Jo 3, 1-3 · Evangelho: Mt 5, 1-12a",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:43:21.422123+00:00"
+  },
+  {
+    "id": "703434d8-def6-54c0-91d4-fcf9c9e1c65b",
+    "data": "2029-03-25",
+    "horario": "19:00",
+    "titulo": "Domingo de Ramos da Paixão do Senhor",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: Is 50,4-7 · Salmo: Sl 21 — refrão: Meu Deus, meu Deus, por que me abandonastes? · 2ª Leitura: Fl 2,6-11 · Evangelho (Paixão): Mt 26,14–27,66 · Procissão: Mt 21,1-11",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:04:17.33418+00:00"
+  },
+  {
+    "id": "74405907-5820-5312-9ff6-ddcfba5f9464",
+    "data": "2028-10-08",
+    "horario": "19:00",
+    "titulo": "27º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Hab 1,2-3; 2,2-4 · Salmo: Sl 94(95) — refrão: Não fecheis o coração; ouvi vosso Deus! · 2ª Leitura: 2Tm 1,6-8.13-14 · Evangelho: Lc 17,5-10",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:35:24.877839+00:00"
+  },
+  {
+    "id": "752e5b13-2d70-5442-b4f2-672b97ba18bb",
+    "data": "2029-12-16",
+    "horario": "19:00",
+    "titulo": "3º Domingo do Advento",
+    "cor": "rosa",
+    "observacoes": "1ª Leitura: Is 61,1-2.10-11 · Salmo: Sl Lc 1 — refrão: A minha alma se alegra no meu Deus. · 2ª Leitura: 1Ts 5,16-24 · Evangelho: Jo 1,6-8.19-28",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:59:37.213242+00:00"
+  },
+  {
+    "id": "7722cf05-a014-5b6e-8e85-7a3011eca281",
+    "data": "2029-02-04",
+    "horario": "19:00",
+    "titulo": "5º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 58,7-10 · Salmo: Sl 111(112) — refrão: Uma luz brilha nas trevas para o justo, permanece para sempre o bem que fez. · 2ª Leitura: 1Cor 2,1-5 · Evangelho: Mt 5,13-16",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:54:54.875123+00:00"
+  },
+  {
+    "id": "78b6b828-09d6-55f6-b668-cf4a022b91ab",
+    "data": "2028-10-29",
+    "horario": "19:00",
+    "titulo": "30º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Eclo 35,15-17.20-22 · Salmo: Sl 33(34) — refrão: O pobre clama a Deus e ele escuta: o Senhor liberta a vida dos seus servos. · 2ª Leitura: 2Tm 4,6-8.16-18 · Evangelho: Lc 18,9-14",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:39:22.714956+00:00"
+  },
+  {
+    "id": "7a2bce56-4ecf-57ea-8bdf-39410216d988",
+    "data": "2027-12-26",
+    "horario": "19:00",
+    "titulo": "Sagrada Família de Jesus, Maria e José",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Eclo 3,3-7.14-17a · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: Cl 3,12-21 · Evangelho: Lc 2,41-52",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:38:59.149732+00:00"
+  },
+  {
+    "id": "7a40485b-b213-5434-b19e-7cbe98d42d45",
+    "data": "2029-01-14",
+    "horario": "19:00",
+    "titulo": "2º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 49,3.5-6 · Salmo: Sl 39(40) — refrão: Eu disse: eis que venho, Senhor, com prazer faço a vossa vontade! · 2ª Leitura: 1Cor 1,1-3 · Evangelho: Jo 1,29-34",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:52:14.366826+00:00"
+  },
+  {
+    "id": "7abe501e-80a5-58ba-8ec5-398f8c38c06f",
+    "data": "2029-10-14",
+    "horario": "19:00",
+    "titulo": "28º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 25,6-10 · Salmo: Sl 22(23) — refrão: Na casa do Senhor habitarei eternamente. · 2ª Leitura: Fl 4,12-14.19-20 · Evangelho: Mt 22,1-14",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:43:20.756011+00:00"
+  },
+  {
+    "id": "7af1508f-ac22-5914-b5be-c72cdf0b8933",
+    "data": "2027-11-21",
+    "horario": "19:00",
+    "titulo": "Nosso Senhor Jesus Cristo, Rei do Universo",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Dn 7, 13-14 · Salmo: Sl 92 — refrão: Deus é Rei e se vestiu de majestade, glória ao Senhor! · 2ª Leitura: Ap 1, 5-8 · Evangelho: Jo 18, 33b-37",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:33:51.492871+00:00"
+  },
+  {
+    "id": "7aff4774-f5c3-5d55-a0d3-bbb1e459c2f0",
+    "data": "2028-11-19",
+    "horario": "19:00",
+    "titulo": "33º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ml 3,19-20a · Salmo: Sl 97(98) — refrão: O Senhor virá julgar a terra inteira; com justiça julgará. · 2ª Leitura: 2Ts 3,7-12 · Evangelho: Lc 21,5-19",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:44:43.820647+00:00"
+  },
+  {
+    "id": "7bd50bf6-6855-56c5-9d89-e5cb323e3f23",
+    "data": "2028-04-23",
+    "horario": "19:00",
+    "titulo": "2º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 5,12-16 · Salmo: Sl 117(118) — refrão: Dai graças ao Senhor porque ele é bom! “Eterna é a sua misericórdia!” · 2ª Leitura: Ap 1,9-11a.12-13.17-19 · Evangelho: Jo 20,19-31",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:01:43.917079+00:00"
+  },
+  {
+    "id": "7bf86c85-79e6-5d25-bfd8-26a8c874cea9",
+    "data": "2028-05-28",
+    "horario": "19:00",
+    "titulo": "Ascensão do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 1,1-11 · Salmo: Sl 46 — refrão: Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta. · 2ª Leitura: Ef 1,17-23 · Evangelho: Lc 24,46-53",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:10:21.176608+00:00"
+  },
+  {
+    "id": "7c1197e6-8fe9-5a27-a39f-3ba126c262cf",
+    "data": "2027-09-19",
+    "horario": "19:00",
+    "titulo": "25º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sb 2,12.17-20 · Salmo: Sl 53 — refrão: É o Senhor quem sustenta minha vida! · 2ª Leitura: Tg 3,16-4,3 · Evangelho: Mc 9,30-37",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:20:55.649304+00:00"
+  },
+  {
+    "id": "7c7eb62c-3a88-5955-8370-89f548998d01",
+    "data": "2029-09-16",
+    "horario": "19:00",
+    "titulo": "24º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Eclo 27,33-28,9 · Salmo: Sl 102(103) — refrão: O Senhor é bondoso, compassivo e carinhoso. · 2ª Leitura: Rm 14,7-9 · Evangelho: Mt 18,21-35",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:40:24.765403+00:00"
+  },
+  {
+    "id": "7cddf941-736f-5a3a-94a3-20b5f878bee7",
+    "data": "2029-12-30",
+    "horario": "19:00",
+    "titulo": "Sagrada Família de Jesus, Maria e José",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Eclo 3,3-7.14-17a · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: Cl 3,12-21 · Evangelho: Lc 2,22-40 (Apresentação no Templo)",
+    "criado_por": null,
+    "atualizado_em": "2026-12-10T00:03:02.339597+00:00"
+  },
+  {
+    "id": "7f5cf654-b11a-5e51-872e-68eccaf648c6",
+    "data": "2029-07-15",
+    "horario": "19:00",
+    "titulo": "15º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 55,10-11 · Salmo: Sl 64(65) — refrão: A semente caiu em terra boa e deu fruto. · 2ª Leitura: Rm 8,18-23 · Evangelho: Mt 13,1-23",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:29:40.470795+00:00"
+  },
+  {
+    "id": "7ff47cb2-8550-551b-9a1e-52f62e10a236",
+    "data": "2029-05-06",
+    "horario": "19:00",
+    "titulo": "6º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 8,5-8.14-17 · Salmo: Sl 65(66) — refrão: Aclamai o Senhor Deus, ó terra inteira, cantai salmos a seu nome glorioso! · 2ª Leitura: 1Pd 3,15-18 · Evangelho: Jo 14,15-21",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:12:13.529102+00:00"
+  },
+  {
+    "id": "8033ccf3-e9fe-57ed-a936-1ccec68aa3d6",
+    "data": "2029-09-02",
+    "horario": "19:00",
+    "titulo": "22º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Jr 20,7-9 · Salmo: Sl 62(63) — refrão: A minha alma tem sede de vós como a terra sedenta, ó meu Deus! · 2ª Leitura: Rm 12,1-2 · Evangelho: Mt 16,21-27",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:38:48.52123+00:00"
+  },
+  {
+    "id": "80bbbbb0-2d40-57f6-bedc-225da052024a",
+    "data": "2029-09-30",
+    "horario": "19:00",
+    "titulo": "26º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ez 18,25-28 · Salmo: Sl 24(25) — refrão: Recordai, Senhor meu Deus, vossa ternura e compaixão! · 2ª Leitura: Fl 2,1-11 ou 1-5 · Evangelho: Mt 21,28-32",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:41:54.714203+00:00"
+  },
+  {
+    "id": "8164fea0-e155-50ac-881c-bb1ab6814019",
+    "data": "2028-09-24",
+    "horario": "19:00",
+    "titulo": "25º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Am 8,4-7 · Salmo: Sl 112(113) — refrão: Louvai o Senhor, que eleva os pobres! · 2ª Leitura: 1Tm 2,1-8 · Evangelho: Lc 16,1-13 ou 10-13",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:32:49.403253+00:00"
+  },
+  {
+    "id": "8433a540-031b-5cbb-a337-26d4287b89a1",
+    "data": "2027-12-25",
+    "horario": "19:00",
+    "titulo": "Natal do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Is 52,7-10 · Salmo: Sl 97(98) — refrão: Os confins do universo contemplaram a salvação do nosso Deus. · 2ª Leitura: Hb 1,1-6 · Evangelho: Jo 1,1-18",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:38:06.218835+00:00"
+  },
+  {
+    "id": "84ab9ee6-064d-5445-a07f-b591255fcfd3",
+    "data": "2028-06-25",
+    "horario": "19:00",
+    "titulo": "12º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Zc 12,10-11; 13,1 · Salmo: Sl 62(63) — refrão: A minha alma tem sede de vós, como a terra sedenta, ó meu Deus! · 2ª Leitura: Gl 3,26-29 · Evangelho: Lc 9,18-24",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:15:06.460722+00:00"
+  },
+  {
+    "id": "85083a63-6f2f-55e5-a0eb-3df9628d2d71",
+    "data": "2028-07-23",
+    "horario": "19:00",
+    "titulo": "16º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Gn 18,1-10 · Salmo: Sl 14(15) — refrão: Senhor, quem morará em vossa casa? · 2ª Leitura: Cl 1,24-28 · Evangelho: Lc 10,38-42",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:20:46.803207+00:00"
+  },
+  {
+    "id": "8f0d4971-c0e5-59a8-a58e-24cc64977753",
+    "data": "2027-10-17",
+    "horario": "19:00",
+    "titulo": "29º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 53,10-11 · Salmo: Sl 32 — refrão: Sobre nós venha, Senhor, a vossa graça, pois, em vós, nós esperamos! · 2ª Leitura: Hb 4,14-16 · Evangelho: Mc 10,35-45",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:26:02.927013+00:00"
+  },
+  {
+    "id": "911f6464-e6fb-553b-aed0-f916289620a8",
+    "data": "2028-12-24",
+    "horario": "19:00",
+    "titulo": "4º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Is 7,10-14 · Salmo: Sl 23(24) — refrão: O rei da glória é o Senhor onipotente; abri as portas para que ele possa entrar! · 2ª Leitura: Rm 1,1-7 · Evangelho: Mt 1,18-24",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:47:58.292515+00:00"
+  },
+  {
+    "id": "91e2a58b-fd14-5f74-b967-f42a133b3c70",
+    "data": "2027-05-16",
+    "horario": "19:00",
+    "titulo": "Domingo de Pentecostes",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: At 2,1-11 · Salmo: Sl 103 — refrão: Enviai o vosso Espírito, Senhor, e da terra toda a face renovai. · 2ª Leitura: 1Cor 12,3b-7.12-13 · Evangelho: Jo 20,19-23 · Sequência de Pentecostes (Veni Sancte Spiritus)",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:32:32.83583+00:00"
+  },
+  {
+    "id": "92563078-57bf-5282-b55d-91f1957acc68",
+    "data": "2028-04-30",
+    "horario": "19:00",
+    "titulo": "3º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 5,27b-32.40b-41 · Salmo: Sl 29(30) — refrão: Eu vos exalto, ó Senhor, porque vós me livrastes. · 2ª Leitura: Ap 5,11-14 · Evangelho: Jo 21,1-19",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:02:40.466963+00:00"
+  },
+  {
+    "id": "930b629b-a633-5ba1-9ae8-2d24fc3bb999",
+    "data": "2027-05-30",
+    "horario": "19:00",
+    "titulo": "9º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Dt 5,12-15 · Salmo: Sl 80(81) — refrão: Exultai no Senhor, nossa força. · 2ª Leitura: 2Cor 4,6-11 · Evangelho: Mc 2,23-3,6",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:40:52.919033+00:00"
+  },
+  {
+    "id": "95af8d1b-b293-5278-81f1-f404997913b9",
+    "data": "2029-02-25",
+    "horario": "19:00",
+    "titulo": "2º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Gn 12,1-4 · Salmo: Sl 32(33) — refrão: Sobre nós venha, Senhor, a vossa graça, venha a vossa salvação! · 2ª Leitura: 2Tm 1,8-10 · Evangelho: Mt 17,1-9",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:57:35.756939+00:00"
+  },
+  {
+    "id": "96ac507b-3df5-5697-aeb2-95322396dd00",
+    "data": "2027-09-26",
+    "horario": "19:00",
+    "titulo": "26º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Nm 11,25-29 · Salmo: Sl 18 — refrão: A lei do Senhor Deus é perfeita, alegria ao coração. · 2ª Leitura: Tg 5,1-6 · Evangelho: Mc 9,38-43.45.47-48",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:22:10.125214+00:00"
   },
   {
     "id": "99d9ce6a-03cf-5862-a4a8-c02b51152b99",
@@ -110,6 +1010,46 @@
     "atualizado_em": "2026-12-09T17:05:20.210149+00:00"
   },
   {
+    "id": "99de66db-0609-5eff-acb2-ae1b66bdff92",
+    "data": "2028-08-06",
+    "horario": "19:00",
+    "titulo": "Transfiguração do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Dn 7,9-10.13-14 · Salmo: Sl 96 — refrão: Deus é Rei, é o Altíssimo, muito acima do universo. · 2ª Leitura: 2Pd 1,16-19 · Evangelho: Lc 9,28b-36",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:22:24.435802+00:00"
+  },
+  {
+    "id": "9a4025b8-4677-5f28-9585-04ab3761578e",
+    "data": "2028-11-26",
+    "horario": "19:00",
+    "titulo": "Nosso Senhor Jesus Cristo, Rei do Universo",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: 2Sm 5,1-3 · Salmo: Sl 121(122) — refrão: Quanta alegria e felicidade: vamos à casa do Senhor! · 2ª Leitura: Cl 1,12-20 · Evangelho: Lc 23,35-43",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:45:22.113122+00:00"
+  },
+  {
+    "id": "9b95f7a6-18bf-5784-81a6-8a6a17f1f85d",
+    "data": "2027-09-12",
+    "horario": "19:00",
+    "titulo": "24º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 50,5-9a · Salmo: Sl 114 — refrão: Andarei na presença de Deus, junto a ele, na terra dos vivos. · 2ª Leitura: Tg 2,14-18 · Evangelho: Mc 8,27-35",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:19:40.68206+00:00"
+  },
+  {
+    "id": "9cf78763-9958-5c74-83b7-1dda048c3891",
+    "data": "2028-01-02",
+    "horario": "19:00",
+    "titulo": "Epifania do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Is 60,1-6 · Salmo: Sl 71 — refrão: As nações de toda a terra hão de adorar-vos, ó Senhor! · 2ª Leitura: Ef 3,2-3a.5-6 · Evangelho: Mt 2,1-12",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:42:03.39178+00:00"
+  },
+  {
     "id": "9f38da32-bcfa-5382-bdf2-3d516c09669d",
     "data": "2027-03-21",
     "horario": "19:00",
@@ -120,6 +1060,26 @@
     "atualizado_em": "2026-12-09T20:01:28.318693+00:00"
   },
   {
+    "id": "a1269906-85cb-5172-9f43-1a14a3e950f8",
+    "data": "2029-11-18",
+    "horario": "19:00",
+    "titulo": "33º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Pr 31,10-13.19-20.30-31 · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: 1Ts 5,1-6 · Evangelho: Mt 25,14-30",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:52:40.23847+00:00"
+  },
+  {
+    "id": "a2ac5068-14ea-5560-b758-9d58eb0504bf",
+    "data": "2027-12-19",
+    "horario": "19:00",
+    "titulo": "4º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Mq 5,1-4a · Salmo: Sl 79(80) — refrão: Iluminai a vossa face sobre nós, convertei-nos para que sejamos salvos! · 2ª Leitura: Hb 10,5-10 · Evangelho: Lc 1,39-45",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:37:12.69251+00:00"
+  },
+  {
     "id": "a62c699f-59e3-55b0-bdf2-74e91a2b3929",
     "data": "2027-03-28",
     "horario": "19:00",
@@ -128,6 +1088,56 @@
     "observacoes": "1ª Leitura: At 10,34.37-43 · Salmo: Sl 117(118) — refrão: Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos! · 2ª Leitura: Cl 3,1-4 · Evangelho: Jo 20,1-9",
     "criado_por": null,
     "atualizado_em": "2026-12-09T20:03:39.884986+00:00"
+  },
+  {
+    "id": "ab562a3e-153d-5fb5-bfae-3b6e619d8585",
+    "data": "2029-08-12",
+    "horario": "19:00",
+    "titulo": "19º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 1Rs 19, 4-8 · Salmo: Sl 33 — refrão: Provai e vede quão suave é o Senhor! · 2ª Leitura: Ef 4, 30-5, 2 · Evangelho: Jo 6, 41-51",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:33:52.118491+00:00"
+  },
+  {
+    "id": "ad50df48-8ff1-5e17-852e-e8f30115dce6",
+    "data": "2029-01-21",
+    "horario": "19:00",
+    "titulo": "3º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 8,23-9,3 · Salmo: Sl 26(27) — refrão: O Senhor é minha luz e salvação. O Senhor é a proteção da minha vida. · 2ª Leitura: 1Cor 1,10-13.17 · Evangelho: Mt 4,12-23",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:53:07.2368+00:00"
+  },
+  {
+    "id": "add2b3bf-7aec-5570-9609-c7cb0cc83813",
+    "data": "2028-11-12",
+    "horario": "19:00",
+    "titulo": "32º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 2Mc 7, 1-2. 9-14 · Salmo: Sl 16(17) — refrão: Ao despertar, me saciará vossa presença e verei a vossa face! · 2ª Leitura: 2Ts 2, 16-3, 5 · Evangelho: Lc 20, 27-38",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:44:06.197808+00:00"
+  },
+  {
+    "id": "ae2809b4-c2b7-5822-b857-3eff61b48e32",
+    "data": "2027-08-22",
+    "horario": "19:00",
+    "titulo": "21º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Js 24,1-2a.15-17.18b · Salmo: Sl 33(34) (R. 9a) — refrão: Provai e vede quão suave é o Senhor! · 2ª Leitura: Ef 5,21-32 · Evangelho: Jo 6,60-69",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:11:18.614777+00:00"
+  },
+  {
+    "id": "af1ad366-e0dd-50fa-8f7e-0beeeac9401d",
+    "data": "2029-07-22",
+    "horario": "19:00",
+    "titulo": "16º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sb 12,13.16-19 · Salmo: Sl 85(86) — refrão: Ó Senhor, vós sois bom, sois clemente e fiel! · 2ª Leitura: Rm 8,26-27 · Evangelho: Mt 13,24-43",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:30:41.885672+00:00"
   },
   {
     "id": "afaad74c-f837-55b6-b6b8-1338ee063290",
@@ -150,6 +1160,76 @@
     "atualizado_em": "2026-12-09T20:10:55.241952+00:00"
   },
   {
+    "id": "b469afc6-0af4-5a1e-a7a0-f15f1c89350e",
+    "data": "2027-09-05",
+    "horario": "19:00",
+    "titulo": "23º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 35,4-7a · Salmo: Sl 145 — refrão: Bendize, ó minha alma, ao Senhor. Bendirei ao Senhor toda a vida! · 2ª Leitura: Tg 2,1-5 · Evangelho: Mc 7,31-37",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:18:20.395224+00:00"
+  },
+  {
+    "id": "b74264fc-0465-5578-b711-ed06ae702815",
+    "data": "2028-12-31",
+    "horario": "19:00",
+    "titulo": "Sagrada Família de Jesus, Maria e José",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Eclo 3,3-7.14-17a · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: Cl 3,12-21 · Evangelho: Lc 2,41-52",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:48:36.359394+00:00"
+  },
+  {
+    "id": "b79283e1-d4e2-5797-96ba-f4df134bfb7d",
+    "data": "2028-04-09",
+    "horario": "19:00",
+    "titulo": "Domingo de Ramos e da Paixão do Senhor",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: Is 50,4-7 · Salmo: Sl 21 — refrão: Meu Deus, meu Deus, por que me abandonastes? · 2ª Leitura: Fl 2,6-11 · Evangelho (Paixão): Lc 22,14–23,56 · Procissão: Lc 19,28-40",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:59:40.989948+00:00"
+  },
+  {
+    "id": "bb125cbd-1ad1-5b80-a006-73a9cac6d89c",
+    "data": "2027-08-29",
+    "horario": "19:00",
+    "titulo": "22º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Dt 4, 1-2. 6-8 · Salmo: Sl 14 — refrão: Senhor, quem morará em vossa casa e no vosso monte santo habitará? · 2ª Leitura: Tg 1, 17-18. 21b-22. 27 · Evangelho: Mc 7, 1-8. 14-15. 21-23",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:12:10.212759+00:00"
+  },
+  {
+    "id": "bb351df1-83b8-5618-b78b-1f85cf1774fe",
+    "data": "2028-12-03",
+    "horario": "19:00",
+    "titulo": "1º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Is 2,1-5 · Salmo: Sl 121(122) — refrão: Que alegria quando me disseram: “Vamos à casa do Senhor!” · 2ª Leitura: Rm 13,11-14 · Evangelho: Mt 24,37-44",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:45:59.937313+00:00"
+  },
+  {
+    "id": "bc3ea7cc-276e-518d-9243-93f8937b1022",
+    "data": "2029-05-27",
+    "horario": "19:00",
+    "titulo": "Santíssima Trindade",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ex 34,4-6.8-9 · Salmo: Dn 3 — refrão: A vós louvor, honra e glória eternamente! · 2ª Leitura: 2Cor 13,11-13 · Evangelho: Jo 3,16-18",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:14:37.467801+00:00"
+  },
+  {
+    "id": "bd8e15a2-11be-54f8-ab0a-6097be6e9326",
+    "data": "2028-08-13",
+    "horario": "19:00",
+    "titulo": "19º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sb 18,6-9 · Salmo: Sl 32(33) — refrão: Feliz o povo que o Senhor escolheu por sua herança! · 2ª Leitura: Hb 11,1-2.8-19 · Evangelho: Lc 12,32-48",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:23:15.0823+00:00"
+  },
+  {
     "id": "bf15bb9f-9b24-5720-b8fc-9d66c54fc550",
     "data": "2026-12-27",
     "horario": "19:00",
@@ -158,6 +1238,56 @@
     "observacoes": "1ª leitura: Eclo 3,3-7.14-17a; Salmo 127(128) — Felizes os que temem o Senhor e trilham seus caminhos!; 2ª leitura: Cl 3,12-21; Evangelho: Lc 2,22-40 (Apresentação no Templo)",
     "criado_por": null,
     "atualizado_em": "2026-12-09T17:12:07.187309+00:00"
+  },
+  {
+    "id": "c1f414c9-07ef-5d59-9fa9-851bd6b69e0b",
+    "data": "2028-07-02",
+    "horario": "19:00",
+    "titulo": "São Pedro e São Paulo, Apóstolos",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: At 12, 1-11 · Salmo: Sl 33 — refrão: De todos os temores me livrou o Senhor Deus. · 2ª Leitura: 2Tm 4, 6-8. 17-18 · Evangelho: Mt 16, 13-19",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:18:15.465949+00:00"
+  },
+  {
+    "id": "c3414d36-410f-5cb4-a528-a05f83e539c6",
+    "data": "2029-12-23",
+    "horario": "19:00",
+    "titulo": "4º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: 2Sm 7,1-5.8-12.14.16 · Salmo: Sl 88(89) — refrão: Ó Senhor, eu cantarei eternamente o vosso amor! · 2ª Leitura: Rm 16,25-27 · Evangelho: Lc 1,26-38",
+    "criado_por": null,
+    "atualizado_em": "2026-12-10T00:01:20.1458+00:00"
+  },
+  {
+    "id": "c52aadad-5ee8-596a-9426-b43e32f820f5",
+    "data": "2027-06-27",
+    "horario": "19:00",
+    "titulo": "13º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sb 1,13-15.2,23-24 · Salmo: Sl 29(30) — refrão: Eu vos exalto, ó Senhor, pois me livrastes e preservastes minha vida da morte! · 2ª Leitura: 2Cor 8,7-15 · Evangelho: Mc 5,21-43",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:52:32.030322+00:00"
+  },
+  {
+    "id": "c6ae4a1c-e0b0-5c99-9cc6-7f049cc90d9e",
+    "data": "2029-06-17",
+    "horario": "19:00",
+    "titulo": "11º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ex 19,2-6 · Salmo: Sl 99(100) — refrão: Nós somos o povo e o rebanho do Senhor. · 2ª Leitura: Rm 5,6-11 · Evangelho: Mt 9,36-10,8",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:17:09.320552+00:00"
+  },
+  {
+    "id": "c6fe130c-4fd4-53e4-96e0-7449997ac7c4",
+    "data": "2029-02-18",
+    "horario": "19:00",
+    "titulo": "1º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Gn 2,7-9; 3,1-7 · Salmo: Sl 50(51) — refrão: Piedade, ó Senhor, tende piedade, pois pecamos contra vós. · 2ª Leitura: Rm 5,12-19 · Evangelho: Mt 4,1-11",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:56:38.603093+00:00"
   },
   {
     "id": "c8740fc0-825b-5a53-b4db-290ee82f63f5",
@@ -170,6 +1300,46 @@
     "atualizado_em": "2026-12-09T20:15:22.79257+00:00"
   },
   {
+    "id": "c9d05f4a-96c2-502c-87af-8d5d9a3e35dd",
+    "data": "2027-07-04",
+    "horario": "19:00",
+    "titulo": "Santos Pedro e Paulo Apóstolos",
+    "cor": "vermelho",
+    "observacoes": "1ª Leitura: At 12, 1-11 · Salmo: Sl 33 — refrão: De todos os temores me livrou o Senhor Deus. · 2ª Leitura: 2Tm 4, 6-8. 17-18 · Evangelho: Mt 16, 13-19",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:05:12.467926+00:00"
+  },
+  {
+    "id": "ca9b96dd-ec6f-5ce9-9685-7ab729d72195",
+    "data": "2027-10-31",
+    "horario": "19:00",
+    "titulo": "31º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Dt 6,2-6 · Salmo: Sl 17(18),2-3a.3bc-4.47.51ab — refrão: Eu vos amo, ó Senhor, porque sois minha força! · 2ª Leitura: Hb 7,23-28 · Evangelho: Mc 12,28b-34",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:28:47.098864+00:00"
+  },
+  {
+    "id": "cb809ed2-38ad-5c33-bffc-9f43bb883b99",
+    "data": "2029-08-19",
+    "horario": "19:00",
+    "titulo": "Assunção de Nossa Senhora",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ap 11,19a;12,1-6a.10ab · Salmo: Sl 44(45),10bc.11.12ab.16 (R. 10b) — refrão: À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir. · 2ª Leitura: 1Cor 15,20-27a · Evangelho: Lc 1,39-56 (Cântico de Maria)",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:34:54.558473+00:00"
+  },
+  {
+    "id": "cbacfb44-5118-5732-8e39-6b7234c57372",
+    "data": "2028-05-21",
+    "horario": "19:00",
+    "titulo": "6º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 15,1-2.22-29 · Salmo: Sl 66(67) — refrão: Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem! · 2ª Leitura: Ap 21,10-14.22-23 · Evangelho: Jo 14,23-29",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:09:09.671544+00:00"
+  },
+  {
     "id": "cbb0b853-d6ba-5a13-89c9-b11746279dfb",
     "data": "2027-03-07",
     "horario": "19:00",
@@ -178,6 +1348,116 @@
     "observacoes": "1ª Leitura: 2Cr 36,14-16.19-23 · Salmo: Sl 136 — refrão: Que se prenda a minha língua ao céu da boca, se de ti, Jerusalém, eu me esquecer! · 2ª Leitura: Ef 2,4-10 · Evangelho: Jo 3,14-21",
     "criado_por": null,
     "atualizado_em": "2026-12-09T19:57:25.864199+00:00"
+  },
+  {
+    "id": "cc1c0279-cbc4-543b-8154-e086b3301fc4",
+    "data": "2028-07-16",
+    "horario": "19:00",
+    "titulo": "15º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Dt 30,10-14 · Salmo: Sl 68(69) — refrão: Humildes, buscai a Deus e alegrai-vos: o vosso coração reviverá! · 2ª Leitura: Cl 1,15-20 · Evangelho: Lc 10,25-37",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:19:56.679572+00:00"
+  },
+  {
+    "id": "cc68ae35-50c6-5d20-a185-257967924c81",
+    "data": "2029-07-29",
+    "horario": "19:00",
+    "titulo": "17º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 1Rs 3,5.7-12 · Salmo: Sl 118(119) — refrão: Como eu amo, Senhor, a vossa lei, vossa palavra! · 2ª Leitura: Rm 8,28-30 · Evangelho: Mt 13,44-52",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:31:43.916344+00:00"
+  },
+  {
+    "id": "cdbddc70-e141-531c-b8c9-ffa076f17cd6",
+    "data": "2028-05-14",
+    "horario": "19:00",
+    "titulo": "5º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 14,21-27 · Salmo: Sl 144(145) — refrão: Bendirei o vosso nome, ó meu Deus, meu Senhor e meu rei para sempre. · 2ª Leitura: Ap 21,1-5 · Evangelho: Jo 13,31-35",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:07:55.701827+00:00"
+  },
+  {
+    "id": "cdd67257-4c56-5e26-958f-580b6e5ff31a",
+    "data": "2028-12-10",
+    "horario": "19:00",
+    "titulo": "2º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Is 11,1-10 · Salmo: Sl 71(72) — refrão: Nos seus dias, a justiça florirá. · 2ª Leitura: Rm 15,4-9 · Evangelho: Mt 3,1-12",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:46:40.202327+00:00"
+  },
+  {
+    "id": "ce6177b3-a1e7-581d-beec-b42fc415e02d",
+    "data": "2029-01-28",
+    "horario": "19:00",
+    "titulo": "4º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Sf 2,3; 3,12-13 · Salmo: Sl 145(146) — refrão: Felizes os pobres em espírito, porque deles é o Reino dos Céus. · 2ª Leitura: 1Cor 1,26-31 · Evangelho: Mt 5,1-12",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:54:02.346884+00:00"
+  },
+  {
+    "id": "d1ad601e-8a39-5577-86e9-32609b5be515",
+    "data": "2028-02-20",
+    "horario": "19:00",
+    "titulo": "7º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 1Sm 26,2.7-9.12-13.22-23 · Salmo: Sl 102(103) — refrão: O Senhor é bondoso e compassivo. · 2ª Leitura: 1 Cor 15,45-49 · Evangelho: Lc 6,27-38",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:49:27.365787+00:00"
+  },
+  {
+    "id": "d3a26001-d185-5532-80ca-9340873867fb",
+    "data": "2027-08-08",
+    "horario": "19:00",
+    "titulo": "19º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: 1Rs 19, 4-8 · Salmo: Sl 33 — refrão: Provai e vede quão suave é o Senhor! · 2ª Leitura: Ef 4, 30-5, 2 · Evangelho: Jo 6, 41-51",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:09:35.893779+00:00"
+  },
+  {
+    "id": "d4ad861e-663b-50d3-85aa-7d7f234a3038",
+    "data": "2028-02-13",
+    "horario": "19:00",
+    "titulo": "6º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Jr 17, 5-8 · Salmo: Sl 1 — refrão: É feliz quem a Deus se confia! · 2ª Leitura: 1Cor 15,12.16-20 · Evangelho: Lc 6,17.20-26",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:48:25.480683+00:00"
+  },
+  {
+    "id": "d5f1744a-5dff-5f4e-b6f0-cb27e88023e5",
+    "data": "2028-02-27",
+    "horario": "19:00",
+    "titulo": "8º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Eclo 27,5-8 · Salmo: Sl 91(92) — refrão: Como é bom agradecermos ao Senhor. · 2ª Leitura: 1 Cor 15,54-58 · Evangelho: Lc 6,39-45",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:50:29.650469+00:00"
+  },
+  {
+    "id": "d969c20a-4e2e-50ed-8886-c29d082636ab",
+    "data": "2027-05-02",
+    "horario": "19:00",
+    "titulo": "6º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 10,25-26.34-35.44-48 · Salmo: Sl 97(98) — refrão: O Senhor fez conhecer a salvação e revelou sua justiça às nações. · 2ª Leitura: 1Jo 4,7-10 · Evangelho: Jo 15,9-17",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:24:54.892863+00:00"
+  },
+  {
+    "id": "d9a395cb-318e-5ca9-b21b-718dea30b7de",
+    "data": "2028-01-16",
+    "horario": "19:00",
+    "titulo": "2º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 62,1-5 · Salmo: Sl 95(96) — refrão: Cantai ao Senhor Deus um canto novo, manifestai os seus prodígios entre os povos! · 2ª Leitura: 1Cor 12,4-11 · Evangelho: Jo 2,1-11",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:44:10.936038+00:00"
   },
   {
     "id": "db0e9c5b-f94b-5147-9be4-7bb672c45900",
@@ -200,6 +1480,56 @@
     "atualizado_em": "2026-12-09T20:12:14.152033+00:00"
   },
   {
+    "id": "ddd8dca8-32ac-5c3b-87f3-19e668041a6c",
+    "data": "2027-08-01",
+    "horario": "19:00",
+    "titulo": "18º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ex 16, 2-4. 12-15 · Salmo: Sl 77 — refrão: O Senhor deu a comer o pão do céu. · 2ª Leitura: Ef 4, 17. 20-24 · Evangelho: Jo 6, 24-35",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:08:43.641897+00:00"
+  },
+  {
+    "id": "ddfb7b0e-dad8-538d-88c4-bae1939f1847",
+    "data": "2027-06-06",
+    "horario": "19:00",
+    "titulo": "10º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Gn 3,9-15 · Salmo: Sl 129(130) — refrão: No Senhor toda graça e redenção! · 2ª Leitura: 2Cor 4,13-18.5,1 · Evangelho: Mc 3,20-35",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:45:12.71336+00:00"
+  },
+  {
+    "id": "e17a8c83-a22f-5fa2-801f-df5c305c4fa1",
+    "data": "2027-07-11",
+    "horario": "19:00",
+    "titulo": "15º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Am 7, 12-15 · Salmo: Sl 84 — refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! · 2ª Leitura: Ef 1, 3-14 · Evangelho: Mc 6, 7-13",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:06:10.027083+00:00"
+  },
+  {
+    "id": "e4ace613-6a4b-570c-978b-41de3fe259b4",
+    "data": "2027-08-15",
+    "horario": "19:00",
+    "titulo": "Assunção de Nossa Senhora",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Ap 11,19a;12,1-6a.10ab · Salmo: Sl 44(45),10bc.11.12ab.16 (R. 10b) — refrão: À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir. · 2ª Leitura: 1Cor 15,20-27a · Evangelho: Lc 1,39-56 (Cântico de Maria)",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:10:27.821314+00:00"
+  },
+  {
+    "id": "e5005b34-46d9-52c9-a837-d3cecda21245",
+    "data": "2029-12-09",
+    "horario": "19:00",
+    "titulo": "2º Domingo do Advento",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Is 40,1-5.9-11 · Salmo: Sl 84(85) — refrão: Mostrai-nos, ó Senhor, vossa bondade e a vossa salvação nos concedei! · 2ª Leitura: 2Pd 3,8-14 · Evangelho: Mc 1,1-8",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:57:57.084024+00:00"
+  },
+  {
     "id": "e816b192-57f1-4dd6-a238-bcb63e0af2df",
     "data": "2026-12-12",
     "horario": "19:00",
@@ -208,5 +1538,85 @@
     "observacoes": null,
     "criado_por": "0addaf09-afb7-461f-8547-2f95706360e0",
     "atualizado_em": "2026-12-09T18:29:57.068294+00:00"
+  },
+  {
+    "id": "e94d6cfe-d8bc-5d1b-bb00-ab5defc13a3e",
+    "data": "2028-06-11",
+    "horario": "19:00",
+    "titulo": "Santíssima Trindade",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: Pr 8,22-31 · Salmo: Sl 8 — refrão: Ó Senhor, nosso Deus, como é grande vosso nome por todo o universo! · 2ª Leitura: Rm 5,1-5 · Evangelho: Jo 16,12-15",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:12:47.082668+00:00"
+  },
+  {
+    "id": "ec6f23af-fca4-5f34-adcd-a22a7a6a93ec",
+    "data": "2029-04-15",
+    "horario": "19:00",
+    "titulo": "3º Domingo da Páscoa",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 2,14.22-33 · Salmo: Sl 15(16) — refrão: Vós me ensinais vosso caminho para a vida; junto de vós, felicidade sem limites! · 2ª Leitura: 1Pd 1,17-21 · Evangelho: Lc 24,13-35",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:07:23.73523+00:00"
+  },
+  {
+    "id": "f30ca31f-63b9-5766-9bb5-9d5b21a3d273",
+    "data": "2029-09-09",
+    "horario": "19:00",
+    "titulo": "23º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Ez 33,7-9 · Salmo: Sl 94(95) — refrão: Não fecheis o coração; ouvi hoje a voz de Deus! · 2ª Leitura: Rm 13,8-10 · Evangelho: Mt 18,15-20",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T23:39:36.681585+00:00"
+  },
+  {
+    "id": "f8e84dc5-5cc0-53cc-98ca-045a8c583520",
+    "data": "2028-07-30",
+    "horario": "19:00",
+    "titulo": "17º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Gn 18,20-32 · Salmo: Sl 137(138) — refrão: Naquele dia em que gritei, vós me escutastes, ó Senhor! · 2ª Leitura: Cl 2,12-14 · Evangelho: Lc 11,1-13",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:21:34.126806+00:00"
+  },
+  {
+    "id": "fa0943aa-fdf9-57cd-8d05-61e9f5c3f0c9",
+    "data": "2028-04-02",
+    "horario": "19:00",
+    "titulo": "5º Domingo da Quaresma",
+    "cor": "roxo",
+    "observacoes": "1ª Leitura: Is 43,16-21 · Salmo: Sl 125(126) — refrão: Maravilhas fez conosco o Senhor, exultemos de alegria! · 2ª Leitura: Fl 3,8-14 · Evangelho: Jo 8,1-11",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:58:46.012992+00:00"
+  },
+  {
+    "id": "fbfcb71b-91ba-5000-8d3d-c4516b4b34bf",
+    "data": "2028-07-09",
+    "horario": "19:00",
+    "titulo": "14º Domingo do Tempo Comum",
+    "cor": "verde",
+    "observacoes": "1ª Leitura: Is 66,10-14 · Salmo: Sl 65(66) — refrão: Aclamai o Senhor Deus, ó terra inteira. · 2ª Leitura: Gl 6,14-18 · Evangelho: Lc 10,1-12.17-20",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T22:19:04.275649+00:00"
+  },
+  {
+    "id": "fe1c335f-345a-51c1-8e8c-cee47b9df0ec",
+    "data": "2027-05-09",
+    "horario": "19:00",
+    "titulo": "Ascensão do Senhor",
+    "cor": "branco",
+    "observacoes": "1ª Leitura: At 1,1-11 · Salmo: Sl 46 — refrão: Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta. · 2ª Leitura: Ef 1,17-23 · Evangelho: Mc 16,15-20",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T20:28:43.145657+00:00"
+  },
+  {
+    "id": "ff129091-a08b-5236-adb4-c7674c0bb29e",
+    "data": "2028-03-26",
+    "horario": "19:00",
+    "titulo": "4º Domingo da Quaresma",
+    "cor": "rosa",
+    "observacoes": "1ª Leitura: Js 5,9-12 · Salmo: Sl 33(34) — refrão: Provai e vede quão suave é o Senhor! · 2ª Leitura: 2 Cor 5,17-21 · Evangelho: Lc 15,1-3.11-32",
+    "criado_por": null,
+    "atualizado_em": "2026-12-09T21:56:40.739866+00:00"
   }
 ]

@@ -1,11 +1,11 @@
 {
   "projeto": "Ministério de Música Sagrada Família",
   "origem": "https://dserlvoczufaiiapixst.supabase.co",
-  "exportado_em": "2026-12-09T20:23:49+00:00",
+  "exportado_em": "2026-12-10T00:04:07+00:00",
   "tabelas": {
-    "musicas": 308,
-    "missas": 21,
-    "missa_itens": 402,
+    "musicas": 449,
+    "missas": 162,
+    "missa_itens": 3057,
     "momentos_personalizados": 2
   },
   "excluidas": {
