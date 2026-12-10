@@ -1,0 +1,29 @@
+{
+  "data": "2027-08-08",
+  "titulo": "19º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: 1Rs 19, 4-8 · Salmo: Sl 33 — refrão: Provai e vede quão suave é o Senhor! · 2ª Leitura: Ef 4, 30-5, 2 · Evangelho: Jo 6, 41-51",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 33",
+      "refrao": "Provai e vede quão suave é o Senhor!",
+      "texto": "— Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n— Comigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\n— Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\n— O anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 33 — Provai e vede quão suave é o Senhor! (19º Domingo do Tempo Comum)",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 33\n\n[Refrão]\nProvai e vede quão suave é o Senhor!\n\n[Estrofe 1]\n— Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n\n[Refrão]\n\n[Estrofe 2]\n— Comigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\n\n[Refrão]\n\n[Estrofe 3]\n— Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\n\n[Refrão]\n\n[Estrofe 4]\n— O anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=8&mes=8&ano=2027",
+      "origem": "web",
+      "musica_id": "ce112f1c-785f-5c79-870d-9059d4b6e99c",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

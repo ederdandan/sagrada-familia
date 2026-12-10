@@ -1,0 +1,29 @@
+{
+  "data": "2027-07-11",
+  "titulo": "15º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Am 7, 12-15 · Salmo: Sl 84 — refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! · 2ª Leitura: Ef 1, 3-14 · Evangelho: Mc 6, 7-13",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "Ef 1,17-18",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "Que o Pai do Senhor Jesus Cristo nos dê do saber o Espírito; conheçamos, assim, a esperança à qual nos chamou como herança."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — Que o Pai do Senhor Jesus Cristo nos dê do saber",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: Ef 1,17-18\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nQue o Pai do Senhor Jesus Cristo nos dê do saber o Espírito; conheçamos, assim, a esperança à qual nos chamou como herança.",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/11-07-2027/",
+      "origem": "web",
+      "musica_id": "810f976a-c6a5-5bf3-88b0-575762c3ef8f",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

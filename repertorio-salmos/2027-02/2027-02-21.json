@@ -1,0 +1,29 @@
+{
+  "data": "2027-02-21",
+  "titulo": "2º Domingo da Quaresma",
+  "cor": "roxo",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Gn 22,1-2.9a.10-13.15-18 · Salmo: Sl 115(116B),10.15.16-17.18-19 (R. Sl 114,9) — refrão: Andarei na presença de Deus, junto a ele na terra dos vivos. · 2ª Leitura: Rm 8,31b-34 · Evangelho: Mc 9,2-10",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 115(116B),10.15.16-17.18-19 (R. Sl 114,9)",
+      "refrao": "Andarei na presença de Deus, junto a ele na terra dos vivos.",
+      "texto": "— Guardei a minha fé, mesmo dizendo: “É demais o sofrimento em minha vida!” É sentida por demais pelo Senhor a morte de seus santos, seus amigos.\n— Eis que sou o vosso servo, ó Senhor, † vosso servo que nasceu de vossa serva; mas me quebrastes os grilhões da escravidão! Por isso oferto um sacrifício de louvor, invocando o nome santo do Senhor.\n— Vou cumprir minhas promessas ao Senhor na presença de seu povo reunido; nos átrios da casa do Senhor, em teu meio, ó cidade de Sião!."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 115 — Andarei na presença de Deus, junto a ele na terra dos vivos.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 115(116B),10.15.16-17.18-19 (R. Sl 114,9)\n\n[Refrão]\nAndarei na presença de Deus, junto a ele na terra dos vivos.\n\n[Estrofe 1]\n— Guardei a minha fé, mesmo dizendo: “É demais o sofrimento em minha vida!” É sentida por demais pelo Senhor a morte de seus santos, seus amigos.\n\n[Refrão]\n\n[Estrofe 2]\n— Eis que sou o vosso servo, ó Senhor, † vosso servo que nasceu de vossa serva; mas me quebrastes os grilhões da escravidão! Por isso oferto um sacrifício de louvor, invocando o nome santo do Senhor.\n\n[Refrão]\n\n[Estrofe 3]\n— Vou cumprir minhas promessas ao Senhor na presença de seu povo reunido; nos átrios da casa do Senhor, em teu meio, ó cidade de Sião!.",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=21&mes=2&ano=2027",
+      "origem": "web",
+      "musica_id": "b0b0dd3f-0fdd-5473-b2eb-36cbd15608f5",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

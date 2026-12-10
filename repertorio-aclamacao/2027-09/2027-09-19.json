@@ -1,0 +1,29 @@
+{
+  "data": "2027-09-19",
+  "titulo": "25º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sb 2,12.17-20 · Salmo: Sl 53 — refrão: É o Senhor quem sustenta minha vida! · 2ª Leitura: Tg 3,16-4,3 · Evangelho: Mc 9,30-37",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "2Ts 2,14",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "Pelo Evangelho o Pai nos chamou, a fim de alcançarmos a glória de Nosso Senhor Jesus Cristo."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — Pelo Evangelho o Pai nos chamou, a fim de alcançarmos",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: 2Ts 2,14\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nPelo Evangelho o Pai nos chamou, a fim de alcançarmos a glória de Nosso Senhor Jesus Cristo.",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/19-09-2027/",
+      "origem": "web",
+      "musica_id": "48984409-b64c-52d8-bde5-c4c3a3347028",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

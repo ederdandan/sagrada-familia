@@ -1,0 +1,46 @@
+{
+ "data": "17/01/2027",
+ "liturgia": "2º Domingo do Tempo Comum",
+ "cor": "Verde",
+ "oracoes": {
+  "coleta": "Deus eterno e todo-poderoso, que governais o céu e a terra, escutai clemente as súplicas do vosso povo e dai ao nosso tempo a vossa paz. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Concedei-nos, Senhor, a graça de participar dignamente destes mistérios, pois todas as vezes que celebramos o memorial do sacrifício do vosso Filho, realiza-se em nós a obra da redenção. Por Cristo, nosso Senhor.",
+  "comunhao": "Infundi em nós, Senhor, o Espírito do vosso amor, e fazei que vivam sempre unidos os que saciastes com o único pão do céu. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "1Sm 3, 3b-10. 19",
+    "titulo": "Leitura do Primeiro Livro de Samuel",
+    "texto": "Naqueles dias, 3bSamuel estava dormindo no templo do Senhor, onde se encontrava a arca de Deus. 4Então o Senhor chamou: “Samuel, Samuel!” Ele respondeu: “Estou aqui”. 5E correu para junto de Eli e disse: “Tu me chamaste, aqui estou”. Eli respondeu: “Eu não te chamei. Volta a dormir!” E ele foi deitar-se. 6O Senhor chamou de novo: “Samuel, Samuel!” E Samuel levantou-se, foi ter com Eli e disse: “Tu me chamaste, aqui estou”. Ele respondeu: “Não te chamei, meu filho. Volta a dormir!”,7Samuel ainda não conhecia o Senhor, pois, até então, a palavra do Senhor não se lhe tinha manifestado. 8O Senhor chamou pela terceira vez: “Samuel, Samuel!” Ele levantou-se, foi para junto de Eli e disse: “Tu me chamaste, aqui estou”. Eli compreendeu que era o Senhor que estava chamando o menino. 9Então disse a Samuel: “Volta a deitar-te e, se alguém te chamar, responderás: ‘Senhor, fala, que teu servo escuta!’” E Samuel voltou ao seu lugar para dormir. 10O Senhor veio, pôs-se junto dele e chamou-o como das outras vezes: “Samuel! Samuel!” E ele respondeu: “Fala, que teu servo escuta”. 19Samuel crescia, e o Senhor estava com ele. E não deixava cair por terra nenhuma de suas palavras."
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 39",
+    "refrao": "Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade.",
+    "texto": "— Esperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. Canto novo ele pôs em meus lábios, um poema em louvor ao Senhor.\n— Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados.\n— E então eu vos disse: “Eis que venho!” Sobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!”\n— Boas-novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios"
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "1Cor 6, 13c-15a. 17-20",
+    "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+    "texto": "Irmãos: 13cO corpo não é para a imoralidade, mas para o Senhor, e o Senhor é para o corpo; 14e Deus, que ressuscitou o Senhor, nos ressuscitará também a nós, pelo seu poder. 15aPorventura ignorais que vossos corpos são membros de Cristo?,17Quem adere ao Senhor torna-se com ele um só espírito. 18Fugi da imoralidade. Em geral, qualquer pecado que uma pessoa venha a cometer fica fora do seu corpo. Mas o fornicador peca contra o seu próprio corpo. 19Ou ignorais que o vosso corpo é santuário do Espírito Santo, que mora em vós e que vos é dado por Deus? E, portanto, ignorais também que vós não pertenceis a vós mesmos?,20De fato, fostes comprados, e por preço muito alto. Então, glorificai a Deus com o vosso corpo."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Jo 1, 35-42",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+    "texto": "Naquele tempo, 35João estava de novo com dois de seus discípulos 36e, vendo Jesus passar, disse: “Eis o Cordeiro de Deus!” 37Ouvindo essas palavras, os dois discípulos seguiram Jesus.38Voltando-se para eles e vendo que o estavam seguindo, Jesus perguntou: “O que estais procurando?” Eles disseram: “Rabi (que quer dizer: Mestre), onde moras?”39Jesus respondeu: “Vinde ver”. Foram pois ver onde ele morava e, nesse dia, permaneceram com ele. Era por volta das quatro da tarde.40André, irmão de Simão Pedro, era um dos dois que ouviram as palavras de João e seguiram Jesus. 41Ele foi encontrar primeiro seu irmão Simão e lhe disse: “Encontramos o Messias” (que quer dizer: Cristo).42Então André conduziu Simão a Jesus. Jesus olhou bem para ele e disse: “Tu és Simão, filho de João; tu serás chamado Cefas” (que quer dizer: Pedra)."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Toda a terra vos adore com respeito, e proclame o louvor do vosso nome, ó Altíssimo. (Cf. Sl 65, 4)",
+  "comunhao": "Preparastes à minha frente uma mesa, o meu cálice transborda! (Cf. Sl 22, 5)"
+ }
+}

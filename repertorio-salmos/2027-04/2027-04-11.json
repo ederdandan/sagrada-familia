@@ -1,0 +1,29 @@
+{
+  "data": "2027-04-11",
+  "titulo": "3º Domingo da Páscoa",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 3,13-15.17-19 · Salmo: Sl 4 — refrão: Sobre nós fazei brilhar o esplendor de vossa face! · 2ª Leitura: 1Jo 2,1-5a · Evangelho: Lc 24,35-48",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 4",
+      "refrao": "Sobre nós fazei brilhar o esplendor de vossa face!",
+      "texto": "— Quando eu chamo, respondei-me, ó meu Deus, minha justiça! Vós, que soubestes aliviar-me nos momentos de aflição, atendei-me por piedade e escutai minha oração!\n— Compreendei que nosso Deus faz maravilhas por seu servo, e que o Senhor me ouvirá quando lhe faço a minha prece!\n— Muitos há que se perguntam: “Quem nos dá felicidade?” Sobre nós fazei brilhar o esplendor de vossa face!\n— Eu tranquilo vou deitar-me e na paz logo adormeço, pois só vós, ó Senhor Deus, dais segurança à minha vida!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 4 — Sobre nós fazei brilhar o esplendor de vossa face!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 4\n\n[Refrão]\nSobre nós fazei brilhar o esplendor de vossa face!\n\n[Estrofe 1]\n— Quando eu chamo, respondei-me, ó meu Deus, minha justiça! Vós, que soubestes aliviar-me nos momentos de aflição, atendei-me por piedade e escutai minha oração!\n\n[Refrão]\n\n[Estrofe 2]\n— Compreendei que nosso Deus faz maravilhas por seu servo, e que o Senhor me ouvirá quando lhe faço a minha prece!\n\n[Refrão]\n\n[Estrofe 3]\n— Muitos há que se perguntam: “Quem nos dá felicidade?” Sobre nós fazei brilhar o esplendor de vossa face!\n\n[Refrão]\n\n[Estrofe 4]\n— Eu tranquilo vou deitar-me e na paz logo adormeço, pois só vós, ó Senhor Deus, dais segurança à minha vida!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=11&mes=4&ano=2027",
+      "origem": "web",
+      "musica_id": "3a3cefc6-8d43-50a4-aaec-1df4e2dadb19",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

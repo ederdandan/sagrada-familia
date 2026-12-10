@@ -1,0 +1,29 @@
+{
+  "data": "2027-10-17",
+  "titulo": "29º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Is 53,10-11 · Salmo: Sl 32 — refrão: Sobre nós venha, Senhor, a vossa graça, pois, em vós, nós esperamos! · 2ª Leitura: Hb 4,14-16 · Evangelho: Mc 10,35-45",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 32",
+      "refrao": "Sobre nós venha, Senhor, a vossa graça, pois, em vós, nós esperamos!",
+      "texto": "— Pois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\n— Mas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\n— No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 32 — Sobre nós venha, Senhor, a vossa graça, pois, em vós, nós esperamos!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 32\n\n[Refrão]\nSobre nós venha, Senhor, a vossa graça, pois, em vós, nós esperamos!\n\n[Estrofe 1]\n— Pois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\n\n[Refrão]\n\n[Estrofe 2]\n— Mas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\n\n[Refrão]\n\n[Estrofe 3]\n— No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=17&mes=10&ano=2027",
+      "origem": "web",
+      "musica_id": "d1e3fb21-ff9f-5ad5-95fd-041d84bfe294",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "data": "2027-01-03",
+  "titulo": "Epifania do Senhor",
+  "cor": "Branco",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Is 60,1-6 · Salmo: Sl 71 — refrão: As nações de toda a terra hão de adorar-vos, ó Senhor! · 2ª Leitura: Ef 3,2-3a.5-6 · Evangelho: Mt 2,1-12",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 71",
+      "refrao": "As nações de toda a terra hão de adorar-vos, ó Senhor!",
+      "texto": "— Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n— Nos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!\n— Os reis de Társis e das ilhas hão de vir e oferecer-lhe seus presentes e seus dons; e também os reis de Seba e de Sabá hão de trazer-lhe oferendas e tributos. Os reis de toda a terra hão de adorá-lo, e todas as nações hão de servi-lo.\n— Libertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 71 — As nações de toda a terra hão de adorar-vos, ó Senhor!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 71\n\n[Refrão]\nAs nações de toda a terra hão de adorar-vos, ó Senhor!\n\n[Estrofe 1]\n— Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n\n[Refrão]\n\n[Estrofe 2]\n— Nos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!\n\n[Refrão]\n\n[Estrofe 3]\n— Os reis de Társis e das ilhas hão de vir e oferecer-lhe seus presentes e seus dons; e também os reis de Seba e de Sabá hão de trazer-lhe oferendas e tributos. Os reis de toda a terra hão de adorá-lo, e todas as nações hão de servi-lo.\n\n[Refrão]\n\n[Estrofe 4]\n— Libertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=3&mes=1&ano=2027",
+      "origem": "web",
+      "musica_id": "502ba406-9163-5e74-a222-4b757ba1b03c",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

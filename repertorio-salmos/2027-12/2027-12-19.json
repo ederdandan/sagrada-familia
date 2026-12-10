@@ -1,0 +1,29 @@
+{
+  "data": "2027-12-19",
+  "titulo": "4º Domingo do Advento",
+  "cor": "roxa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Mq 5,1-4a · Salmo: Sl 79(80) — refrão: Iluminai a vossa face sobre nós, convertei-nos para que sejamos salvos! · 2ª Leitura: Hb 10,5-10 · Evangelho: Lc 1,39-45",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 79",
+      "refrao": "Iluminai a vossa face sobre nós, convertei-nos para que sejamos salvos!",
+      "texto": "— Ó Pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais, aparecei cheio de glória e esplendor! Despertai vosso poder, ó nosso Deus e vinde logo nos trazer a salvação!\n— Voltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a e ao rebento que firmastes!\n— Pousai a mão por sobre o vosso Protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida e louvaremos vosso nome!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 79 — Iluminai a vossa face sobre nós, convertei-nos para que sejamos salvos!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 79\n\n[Refrão]\nIluminai a vossa face sobre nós, convertei-nos para que sejamos salvos!\n\n[Estrofe 1]\n— Ó Pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais, aparecei cheio de glória e esplendor! Despertai vosso poder, ó nosso Deus e vinde logo nos trazer a salvação!\n\n[Refrão]\n\n[Estrofe 2]\n— Voltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a e ao rebento que firmastes!\n\n[Refrão]\n\n[Estrofe 3]\n— Pousai a mão por sobre o vosso Protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida e louvaremos vosso nome!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=19&mes=12&ano=2027",
+      "origem": "web",
+      "musica_id": "ade77dfc-9f27-5229-ae05-c2489d23e014",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

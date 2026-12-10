@@ -1,0 +1,46 @@
+{
+ "data": "31/01/2027",
+ "liturgia": "4º Domingo do Tempo Comum",
+ "cor": "Verde",
+ "oracoes": {
+  "coleta": "Concedei-nos, Senhor nosso Deus, adorar-vos de coração sincero e amar todas as pessoas com verdadeira caridade. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Apresentamos, Senhor, no vosso altar os dons do nosso serviço. Acolhei-os com bondade e transformai-os em sacramento da nossa redenção. Por Cristo, nosso Senhor.",
+  "comunhao": "Alimentados com o sacramento da nossa redenção, nós vos pedimos, Senhor, que, com este auxílio de salvação eterna, cresça sempre mais a verdadeira fé. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "Dt 18, 15-20",
+    "titulo": "Leitura do Livro do Deuteronômio",
+    "texto": "Moisés falou ao povo dizendo: 15“O Senhor teu Deus fará surgir para ti, da tua nação e do meio de teus irmãos, um profeta como eu: a ele deverás escutar. 16Foi exatamente o que pediste ao Senhor teu Deus, no monte Horeb, quando todo o povo estava reunido, dizendo: ‘Não quero mais escutar a voz do Senhor meu Deus, nem ver este grande fogo, para não acabar morrendo’. 17Então o Senhor me disse: ‘Está bem o que disseram. 18Farei surgir para eles, do meio de seus irmãos, um profeta semelhante a ti. Porei em sua boca as minhas palavras e ele lhes comunicará tudo o que eu lhe mandar. 19Eu mesmo pedirei contas a quem não escutar as minhas palavras que ele pronunciar em meu nome. 20Mas o profeta que tiver a ousadia de dizer em meu nome alguma coisa que não lhe mandei ou se falar em nome de outros deuses, esse profeta deverá morrer’”."
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 94",
+    "refrao": "Não fecheis o coração, ouvi hoje a voz de Deus!",
+    "texto": "— Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\n— Vinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\n— Oxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”"
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "1Cor 7, 32-35",
+    "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+    "texto": "Irmãos: 32Eu gostaria que estivésseis livres de preocupações. O homem não casado é solícito pelas coisas do Senhor e procura agradar ao Senhor. 33O casado preocupa-se com as coisas do mundo e procura agradar à sua mulher 34e, assim, está dividido. Do mesmo modo, a mulher não casada e a jovem solteira têm zelo pelas coisas do Senhor e procuram ser santas de corpo e espírito. Mas a que se casou preocupa-se com as coisas do mundo e procura agradar ao seu marido. 35Digo isto para o vosso próprio bem e não para vos armar um laço. O que eu desejo é levar-vos ao que é melhor, permanecendo junto ao Senhor, sem outras preocupações."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Mc 1, 21-28",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Marcos",
+    "texto": "Na cidade de Cafarnaum, num dia de sábado, Jesus entrou na sinagoga e começou a ensinar.22Todos ficavam admirados com o seu ensinamento, pois ensinava como quem tem autoridade, não como os mestres da Lei.23Estava então na sinagoga um homem possuído por um espírito mau. Ele gritou: 24“Que queres de nós, Jesus Nazareno? Vieste para nos destruir? Eu sei quem tu és: tu és o Santo de Deus”.25Jesus o intimou: “Cala-te e sai dele!”26Então o espírito mau sacudiu o homem com violência, deu um grande grito e saiu. 27E todos ficaram muito espantados e perguntavam uns aos outros: “O que é isto? Um ensinamento novo dado com autoridade: Ele manda até nos espíritos maus, e eles obedecem!”28E a fama de Jesus logo se espalhou por toda a parte, em toda a região da Galileia."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Salvai-nos, Senhor nosso Deus, e do meio das nações nos congregai, para ao vosso nome agradecer e para termos nossa glória em vos louvar! (Cf. Sl 105, 47)",
+  "comunhao": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei. (Cf. Sl 30, 17-18)"
+ }
+}

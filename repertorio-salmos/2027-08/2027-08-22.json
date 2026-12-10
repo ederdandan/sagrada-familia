@@ -1,0 +1,29 @@
+{
+  "data": "2027-08-22",
+  "titulo": "21º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Js 24,1-2a.15-17.18b · Salmo: Sl 33(34) (R. 9a) — refrão: Provai e vede quão suave é o Senhor! · 2ª Leitura: Ef 5,21-32 · Evangelho: Jo 6,60-69",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 33(34) (R. 9a)",
+      "refrao": "Provai e vede quão suave é o Senhor!",
+      "texto": "— Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n— O Senhor pousa seus olhos sobre os justos, e seu ouvido está atento ao seu chamado; mas ele volta a sua face contra os maus, para da terra apagar sua lembrança.\n— Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta. Do coração atribulado ele está perto e conforta os de espírito abatido.\n— Muitos males se abatem sobre os justos, mas o Senhor de todos eles os liberta. Mesmo os seus ossos ele os guarda e os protege, e nenhum deles haverá de se quebrar.\n— A malícia do iníquo leva à morte, e quem odeia o justo é castigado. Mas o Senhor liberta a vida dos seus servos, e castigado não será quem nele espera."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 33(34) — Provai e vede quão suave é o Senhor! (21º Domingo do Tempo Comum)",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 33(34) (R. 9a)\n\n[Refrão]\nProvai e vede quão suave é o Senhor!\n\n[Estrofe 1]\n— Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n\n[Refrão]\n\n[Estrofe 2]\n— O Senhor pousa seus olhos sobre os justos, e seu ouvido está atento ao seu chamado; mas ele volta a sua face contra os maus, para da terra apagar sua lembrança.\n\n[Refrão]\n\n[Estrofe 3]\n— Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta. Do coração atribulado ele está perto e conforta os de espírito abatido.\n\n[Refrão]\n\n[Estrofe 4]\n— Muitos males se abatem sobre os justos, mas o Senhor de todos eles os liberta. Mesmo os seus ossos ele os guarda e os protege, e nenhum deles haverá de se quebrar.\n\n[Refrão]\n\n[Estrofe 5]\n— A malícia do iníquo leva à morte, e quem odeia o justo é castigado. Mas o Senhor liberta a vida dos seus servos, e castigado não será quem nele espera.",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=22&mes=8&ano=2027",
+      "origem": "web",
+      "musica_id": "cdf86ec7-4618-574f-92dc-52abeb063d52",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

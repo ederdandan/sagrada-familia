@@ -1,0 +1,29 @@
+{
+  "data": "2027-03-07",
+  "titulo": "4º Domingo da Quaresma",
+  "cor": "rosa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: 2Cr 36,14-16.19-23 · Salmo: Sl 136 — refrão: Que se prenda a minha língua ao céu da boca, se de ti, Jerusalém, eu me esquecer! · 2ª Leitura: Ef 2,4-10 · Evangelho: Jo 3,14-21",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 136",
+      "refrao": "Que se prenda a minha língua ao céu da boca, se de ti, Jerusalém, eu me esquecer!",
+      "texto": "— Junto aos rios da Babilônia nos sentávamos chorando, com saudades de Sião. Nos salgueiros por ali penduramos nossas harpas.\n— Pois foi lá que os opressores nos pediram nossos cânticos; nossos guardas exigiam alegria na tristeza: “Cantai hoje para nós algum canto de Sião!”\n— Como havemos de cantar os cantares do Senhor numa terra estrangeira? Se de ti, Jerusalém, algum dia eu me esquecer, que resseque a minha mão!\n— Que se cole a minha língua e se prenda ao céu da boca, se de ti não me lembrar! Se não for Jerusalém minha grande alegria!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 136 — Que se prenda a minha língua ao céu da boca, se de ti, Jerusalém, eu me esquecer!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 136\n\n[Refrão]\nQue se prenda a minha língua ao céu da boca, se de ti, Jerusalém, eu me esquecer!\n\n[Estrofe 1]\n— Junto aos rios da Babilônia nos sentávamos chorando, com saudades de Sião. Nos salgueiros por ali penduramos nossas harpas.\n\n[Refrão]\n\n[Estrofe 2]\n— Pois foi lá que os opressores nos pediram nossos cânticos; nossos guardas exigiam alegria na tristeza: “Cantai hoje para nós algum canto de Sião!”\n\n[Refrão]\n\n[Estrofe 3]\n— Como havemos de cantar os cantares do Senhor numa terra estrangeira? Se de ti, Jerusalém, algum dia eu me esquecer, que resseque a minha mão!\n\n[Refrão]\n\n[Estrofe 4]\n— Que se cole a minha língua e se prenda ao céu da boca, se de ti não me lembrar! Se não for Jerusalém minha grande alegria!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=7&mes=3&ano=2027",
+      "origem": "web",
+      "musica_id": "92a0134d-7bf3-5b05-8723-9ac0e1cd895e",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

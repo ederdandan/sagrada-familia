@@ -1,0 +1,29 @@
+{
+  "data": "2027-07-18",
+  "titulo": "16º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jr 23, 1-6 · Salmo: Sl 22 — refrão: O Senhor é o pastor que me conduz: felicidade e todo bem hão de seguir-me! · 2ª Leitura: Ef 2, 13-18 · Evangelho: Mc 6, 30-34",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 22",
+      "refrao": "O Senhor é o pastor que me conduz: felicidade e todo bem hão de seguir-me!",
+      "texto": "— O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\n— Ele me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei; estais comigo com bastão e com cajado; eles me dão a segurança!\n— Preparais à minha frente uma mesa, bem à vista do inimigo, e com óleo vós ungis minha cabeça; o meu cálice transborda.\n— Felicidade e todo bem hão de seguir-me por toda a minha vida; e na casa do Senhor habitarei pelos tempos infinitos"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 22 — O Senhor é o pastor que me conduz: felicidade e todo bem hão de seguir-me!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 22\n\n[Refrão]\nO Senhor é o pastor que me conduz: felicidade e todo bem hão de seguir-me!\n\n[Estrofe 1]\n— O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\n\n[Refrão]\n\n[Estrofe 2]\n— Ele me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei; estais comigo com bastão e com cajado; eles me dão a segurança!\n\n[Refrão]\n\n[Estrofe 3]\n— Preparais à minha frente uma mesa, bem à vista do inimigo, e com óleo vós ungis minha cabeça; o meu cálice transborda.\n\n[Refrão]\n\n[Estrofe 4]\n— Felicidade e todo bem hão de seguir-me por toda a minha vida; e na casa do Senhor habitarei pelos tempos infinitos",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=18&mes=7&ano=2027",
+      "origem": "web",
+      "musica_id": "24c4a00f-c03a-5c57-8ffc-2c43972d9db6",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

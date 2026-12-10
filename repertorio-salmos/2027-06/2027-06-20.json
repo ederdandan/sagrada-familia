@@ -1,0 +1,29 @@
+{
+  "data": "2027-06-20",
+  "titulo": "12º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jó 38,1.8-11 · Salmo: Sl 106 — refrão: Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia! · 2ª Leitura: 2Cor 5,14-17 · Evangelho: Mc 4,35-41",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 106",
+      "refrao": "Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia!",
+      "texto": "— Os que sulcam o alto-mar com seus navios, para ir comerciar nas grandes águas, testemunharam os prodígios do Senhor e as suas maravilhas no alto-mar.\n— Ele ordenou, e levantou-se o furacão, arremessando grandes ondas para o alto; aos céus subiam e desciam aos abismos, seus corações desfaleciam de pavor.\n— Mas gritaram ao Senhor na aflição, e ele os libertou daquela angústia. Transformou a tempestade em bonança, e as ondas do oceano se calaram.\n— Alegraram-se ao ver o mar tranquilo, e ao porto desejado os conduziu. Agradeçam ao Senhor por seu amor e por suas maravilhas entre os homens"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 106 — Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 106\n\n[Refrão]\nDai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia!\n\n[Estrofe 1]\n— Os que sulcam o alto-mar com seus navios, para ir comerciar nas grandes águas, testemunharam os prodígios do Senhor e as suas maravilhas no alto-mar.\n\n[Refrão]\n\n[Estrofe 2]\n— Ele ordenou, e levantou-se o furacão, arremessando grandes ondas para o alto; aos céus subiam e desciam aos abismos, seus corações desfaleciam de pavor.\n\n[Refrão]\n\n[Estrofe 3]\n— Mas gritaram ao Senhor na aflição, e ele os libertou daquela angústia. Transformou a tempestade em bonança, e as ondas do oceano se calaram.\n\n[Refrão]\n\n[Estrofe 4]\n— Alegraram-se ao ver o mar tranquilo, e ao porto desejado os conduziu. Agradeçam ao Senhor por seu amor e por suas maravilhas entre os homens",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=20&mes=6&ano=2027",
+      "origem": "web",
+      "musica_id": "df419798-bc97-5b4e-a5b8-30a98a3ade70",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

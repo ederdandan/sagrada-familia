@@ -1,0 +1,29 @@
+{
+  "data": "2027-09-26",
+  "titulo": "26º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Nm 11,25-29 · Salmo: Sl 18 — refrão: A lei do Senhor Deus é perfeita, alegria ao coração. · 2ª Leitura: Tg 5,1-6 · Evangelho: Mc 9,38-43.45.47-48",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 18",
+      "refrao": "A lei do Senhor Deus é perfeita, alegria ao coração.",
+      "texto": "— A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\n— É puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\n— E vosso servo, instruído por elas, se empenha em guardá-las. Mas quem pode perceber suas faltas? Perdoai as que não vejo!\n— E preservai o vosso servo do orgulho: não domine sobre mim! E assim puro, eu serei preservado dos delitos mais perversos"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 18 — A lei do Senhor Deus é perfeita, alegria ao coração.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 18\n\n[Refrão]\nA lei do Senhor Deus é perfeita, alegria ao coração.\n\n[Estrofe 1]\n— A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\n\n[Refrão]\n\n[Estrofe 2]\n— É puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\n\n[Refrão]\n\n[Estrofe 3]\n— E vosso servo, instruído por elas, se empenha em guardá-las. Mas quem pode perceber suas faltas? Perdoai as que não vejo!\n\n[Refrão]\n\n[Estrofe 4]\n— E preservai o vosso servo do orgulho: não domine sobre mim! E assim puro, eu serei preservado dos delitos mais perversos",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=26&mes=9&ano=2027",
+      "origem": "web",
+      "musica_id": "6718e339-3481-58aa-8378-c6540037858f",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

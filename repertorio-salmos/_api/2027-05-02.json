@@ -1,0 +1,46 @@
+{
+ "data": "02/05/2027",
+ "liturgia": "6º Domingo da Páscoa",
+ "cor": "Branco",
+ "oracoes": {
+  "coleta": "Deus todo-poderoso, dai-nos viver com ardor estes dias de júbilo em honra do Senhor ressuscitado, para que sempre manifestemos com nossas obras o mistério que celebramos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Subam até vós, Senhor, nossas preces com as oferendas para o sacrifício, a fim de que, purificados por vossa graça, sejamos dignos dos sacramentos do vosso grande amor. Por Cristo, nosso Senhor.",
+  "comunhao": "Deus eterno e todo-poderoso, pela ressurreição de Cristo nos recriais para a vida eterna: fazei frutificar em nós o sacramento pascal e infundi em nossos corações a força deste alimento salutar. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "At 10, 25-26. 34-35. 44-48",
+    "titulo": "Leitura dos Atos dos Apóstolos",
+    "texto": "Quando Pedro estava para entrar em casa, Cornélio saiu-lhe ao encontro, caiu a seus pés e se prostrou. 26Mas Pedro levantou-o, dizendo: “Levanta-te. Eu também sou apenas um homem”. 34Então, Pedro tomou a palavra e disse: “De fato, estou compreendendo que Deus não faz distinção entre as pessoas. 35Pelo contrário, ele aceita quem o teme e pratica a justiça, qualquer que seja a nação a que pertença”. 44Pedro estava ainda falando, quando o Espírito Santo desceu sobre todos os que ouviam a palavra. 45Os fiéis de origem judaica, que tinham vindo com Pedro, ficaram admirados de que o dom do Espírito Santo fosse derramado também sobre os pagãos. 46Pois eles os ouviam falar e louvar a grandeza de Deus em línguas estranhas. Então Pedro falou: 47“Podemos, por acaso, negar a água do batismo a estas pessoas que receberam, como nós, o Espírito Santo?”,48E mandou que fossem batizados em nome de Jesus Cristo. Eles pediram, então, que Pedro ficasse alguns dias com eles."
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 97",
+    "refrao": "O Senhor fez conhecer a salvação e revelou sua justiça às nações.",
+    "texto": "— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai"
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "1Jo 4, 7-10",
+    "titulo": "Leitura da Primeira Carta de São João",
+    "texto": "Caríssimos: 7Amemo-nos uns aos outros, porque o amor vem de Deus e todo aquele que ama nasceu de Deus e conhece Deus. 8Quem não ama, não chegou a conhecer a Deus, pois Deus é amor. 9Foi assim que o amor de Deus se manifestou entre nós: Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele. 10Nisto consiste o amor: não fomos nós que amamos a Deus, mas foi ele que nos amou e enviou o seu Filho como vítima de reparação pelos nossos pecados."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Jo 15, 9-17",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+    "texto": "Naquele tempo, disse Jesus a seus discípulos: 9“Como meu Pai me amou, assim também eu vos amei. Permanecei no meu amor. 10Se guardardes os meus mandamentos, permanecereis no meu amor, assim como eu guardei os mandamentos do meu Pai e permaneço no seu amor. 11Eu vos disse isso, para que a minha alegria esteja em vós e a vossa alegria seja plena.12Este é o meu mandamento: amai-vos uns aos outros, assim como eu vos amei. 13Ninguém tem amor maior do que aquele que dá sua vida pelos amigos. 14Vós sois meus amigos, se fizerdes o que eu vos mando. 15Já não vos chamo servos, pois o servo não sabe o que faz o seu senhor. Eu vos chamo amigos, porque vos dei a conhecer tudo o que ouvi de meu Pai.16Não fostes vós que me escolhestes, mas fui eu que vos escolhi e vos designei para irdes e para que produzais fruto e o vosso fruto permaneça. O que então pedirdes ao Pai em meu nome, ele vo-lo concederá. 17Isto é o que vos ordeno: amai-vos uns aos outros”."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Anunciai com gritos de alegria, proclamai até os confins da terra: O Senhor libertou o seu povo, aleluia! (Cf. Is 48,20)",
+  "comunhao": "Se me amais, guardareis os meus mandamentos, diz o Senhor. E eu rogarei ao Pai, e ele vos dará um outro Defensor, para que permaneça sempre convosco, aleluia. (Cf. Jo 14.15-16)"
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "data": "2027-04-18",
+  "titulo": "4º Domingo da Páscoa",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 4,8-12 · Salmo: Sl 117 — refrão: A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. · 2ª Leitura: 1Jo 3,1-2 · Evangelho: Jo 10,11-18",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 117",
+      "refrao": "A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular.",
+      "texto": "— Dai graças ao Senhor, porque ele é bom! “Eterna é a sua misericórdia!” É melhor buscar refúgio no Senhor, do que pôr no ser humano a esperança; é melhor buscar refúgio no Senhor, do que contar com os poderosos deste mundo!\n— Dou-vos graças, ó Senhor, porque me ouvistes e vos tornastes para mim o Salvador! A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: que maravilhas ele fez a nossos olhos!\n— Bendito seja, em nome do Senhor, aquele que em seus átrios vai entrando! Vós sois meu Deus, eu vos bendigo e agradeço! Vós sois meu Deus, eu vos exalto com louvores! Dai graças ao Senhor, porque ele é bom! “Eterna é a sua misericórdia!”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 117 — A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 117\n\n[Refrão]\nA pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular.\n\n[Estrofe 1]\n— Dai graças ao Senhor, porque ele é bom! “Eterna é a sua misericórdia!” É melhor buscar refúgio no Senhor, do que pôr no ser humano a esperança; é melhor buscar refúgio no Senhor, do que contar com os poderosos deste mundo!\n\n[Refrão]\n\n[Estrofe 2]\n— Dou-vos graças, ó Senhor, porque me ouvistes e vos tornastes para mim o Salvador! A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: que maravilhas ele fez a nossos olhos!\n\n[Refrão]\n\n[Estrofe 3]\n— Bendito seja, em nome do Senhor, aquele que em seus átrios vai entrando! Vós sois meu Deus, eu vos bendigo e agradeço! Vós sois meu Deus, eu vos exalto com louvores! Dai graças ao Senhor, porque ele é bom! “Eterna é a sua misericórdia!”",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=18&mes=4&ano=2027",
+      "origem": "web",
+      "musica_id": "dae7025b-25be-566a-b1a7-ab20d8cd4366",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

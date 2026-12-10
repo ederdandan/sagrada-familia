@@ -1,0 +1,29 @@
+{
+  "data": "2027-06-13",
+  "titulo": "11º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Ez 17,22-24 · Salmo: Sl 91 — refrão: Como é bom agradecermos ao Senhor · 2ª Leitura: 2Cor 5,6-10 · Evangelho: Mc 4,26-34",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 91",
+      "refrao": "Como é bom agradecermos ao Senhor.",
+      "texto": "— Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo! Anunciar pela manhã vossa bondade, e o vosso amor fiel, a noite inteira.\n— O justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano; na casa do Senhor estão plantados, nos átrios de meu Deus florescerão.\n— Mesmo no tempo da velhice darão frutos, cheios de seiva e de folhas verdejantes; e dirão: “É justo mesmo o Senhor Deus: meu Rochedo, não existe nele o mal!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 91 — Como é bom agradecermos ao Senhor.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 91\n\n[Refrão]\nComo é bom agradecermos ao Senhor.\n\n[Estrofe 1]\n— Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo! Anunciar pela manhã vossa bondade, e o vosso amor fiel, a noite inteira.\n\n[Refrão]\n\n[Estrofe 2]\n— O justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano; na casa do Senhor estão plantados, nos átrios de meu Deus florescerão.\n\n[Refrão]\n\n[Estrofe 3]\n— Mesmo no tempo da velhice darão frutos, cheios de seiva e de folhas verdejantes; e dirão: “É justo mesmo o Senhor Deus: meu Rochedo, não existe nele o mal!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=13&mes=6&ano=2027",
+      "origem": "web",
+      "musica_id": "2bb148aa-28e3-5dcf-a071-f49eed2d7348",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

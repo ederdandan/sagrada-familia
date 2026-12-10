@@ -1,0 +1,29 @@
+{
+  "data": "2027-06-27",
+  "titulo": "13º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sb 1,13-15.2,23-24 · Salmo: Sl 29(30) — refrão: Eu vos exalto, ó Senhor, pois me livrastes e preservastes minha vida da morte! · 2ª Leitura: 2Cor 8,7-15 · Evangelho: Mc 5,21-43",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 29(30),2.4.5-6.11.12a.13b (R. 2a.4b)",
+      "refrao": "Eu vos exalto, ó Senhor, pois me livrastes e preservastes minha vida da morte!",
+      "texto": "— Eu vos exalto, ó Senhor, pois me livrastes e não deixastes rir de mim meus inimigos! Vós tirastes minha alma dos abismos e me salvastes quando estava já morrendo!\n— Cantai salmos ao Senhor, povo fiel, dai-lhe graças e invocai seu santo nome! Pois sua ira dura apenas um momento, mas sua bondade permanece a vida inteira; se à tarde vem o pranto visitar-nos, de manhã vem saudar-nos a alegria.\n— Escutai-me, Senhor Deus, tende piedade! Sede, Senhor, o meu abrigo protetor! Transformastes o meu pranto em uma festa, Senhor meu Deus, eternamente hei de louvar-vos!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 29(30) — Eu vos exalto, ó Senhor, pois me livrastes e preservastes minha vida da morte!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 29(30),2.4.5-6.11.12a.13b (R. 2a.4b)\n\n[Refrão]\nEu vos exalto, ó Senhor, pois me livrastes e preservastes minha vida da morte!\n\n[Estrofe 1]\n— Eu vos exalto, ó Senhor, pois me livrastes e não deixastes rir de mim meus inimigos! Vós tirastes minha alma dos abismos e me salvastes quando estava já morrendo!\n\n[Refrão]\n\n[Estrofe 2]\n— Cantai salmos ao Senhor, povo fiel, dai-lhe graças e invocai seu santo nome! Pois sua ira dura apenas um momento, mas sua bondade permanece a vida inteira; se à tarde vem o pranto visitar-nos, de manhã vem saudar-nos a alegria.\n\n[Refrão]\n\n[Estrofe 3]\n— Escutai-me, Senhor Deus, tende piedade! Sede, Senhor, o meu abrigo protetor! Transformastes o meu pranto em uma festa, Senhor meu Deus, eternamente hei de louvar-vos!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=27&mes=6&ano=2027",
+      "origem": "web",
+      "musica_id": "56eae30b-4c08-59d5-bcb8-cf658d0bec38",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

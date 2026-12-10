@@ -1,0 +1,29 @@
+{
+  "data": "2027-06-06",
+  "titulo": "10º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Gn 3,9-15 · Salmo: Sl 129(130) — refrão: No Senhor toda graça e redenção! · 2ª Leitura: 2Cor 4,13-18.5,1 · Evangelho: Mc 3,20-35",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 129(130),1-2.3-4ab.4c-6.7-8 (R. 7)",
+      "refrao": "No Senhor toda graça e redenção!",
+      "texto": "— Das profundezas eu clamo a vós, Senhor, escutai a minha voz! Vossos ouvidos estejam bem atentos ao clamor da minha prece!\n— Se levardes em conta nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão, eu vos temo e em vós espero.\n— No Senhor ponho a minha esperança, espero em sua palavra. A minh’alma espera no Senhor mais que o vigia pela aurora.\n— Espere Israel pelo Senhor, mais que o vigia pela aurora! Pois no Senhor se encontra toda graça e copiosa redenção. Ele vem libertar a Israel de toda a sua culpa"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 129(130) — No Senhor toda graça e redenção!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 129(130),1-2.3-4ab.4c-6.7-8 (R. 7)\n\n[Refrão]\nNo Senhor toda graça e redenção!\n\n[Estrofe 1]\n— Das profundezas eu clamo a vós, Senhor, escutai a minha voz! Vossos ouvidos estejam bem atentos ao clamor da minha prece!\n\n[Refrão]\n\n[Estrofe 2]\n— Se levardes em conta nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão, eu vos temo e em vós espero.\n\n[Refrão]\n\n[Estrofe 3]\n— No Senhor ponho a minha esperança, espero em sua palavra. A minh’alma espera no Senhor mais que o vigia pela aurora.\n\n[Refrão]\n\n[Estrofe 4]\n— Espere Israel pelo Senhor, mais que o vigia pela aurora! Pois no Senhor se encontra toda graça e copiosa redenção. Ele vem libertar a Israel de toda a sua culpa",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=6&mes=6&ano=2027",
+      "origem": "web",
+      "musica_id": "c0e44848-bae5-58e3-aa6c-9fe4c96f73e6",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

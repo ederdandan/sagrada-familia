@@ -1,0 +1,29 @@
+{
+  "data": "2027-07-04",
+  "titulo": "Santos Pedro e Paulo Apóstolos",
+  "cor": "vermelha",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 12, 1-11 · Salmo: Sl 33 — refrão: De todos os temores me livrou o Senhor Deus. · 2ª Leitura: 2Tm 4, 6-8. 17-18 · Evangelho: Mt 16, 13-19",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 33",
+      "refrao": "De todos os temores me livrou o Senhor Deus.",
+      "texto": "— Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n— Comigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\n— Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\n— O anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 33 — De todos os temores me livrou o Senhor Deus.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 33\n\n[Refrão]\nDe todos os temores me livrou o Senhor Deus.\n\n[Estrofe 1]\n— Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n\n[Refrão]\n\n[Estrofe 2]\n— Comigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\n\n[Refrão]\n\n[Estrofe 3]\n— Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\n\n[Refrão]\n\n[Estrofe 4]\n— O anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=4&mes=7&ano=2027",
+      "origem": "web",
+      "musica_id": "c5dd8656-b152-5ba3-b992-ad71dbcd19fa",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

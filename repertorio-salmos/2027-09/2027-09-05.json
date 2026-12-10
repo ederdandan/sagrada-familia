@@ -1,0 +1,29 @@
+{
+  "data": "2027-09-05",
+  "titulo": "23º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Is 35,4-7a · Salmo: Sl 145 — refrão: Bendize, ó minha alma, ao Senhor. Bendirei ao Senhor toda a vida! · 2ª Leitura: Tg 2,1-5 · Evangelho: Mc 7,31-37",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 145",
+      "refrao": "Bendize, ó minha alma, ao Senhor. Bendirei ao Senhor toda a vida!",
+      "texto": "— O Senhor é fiel para sempre, faz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\n— O Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído; o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro.\n— Ele ampara a viúva e o órfão, mas confunde os caminhos dos maus. O Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 145 — Bendize, ó minha alma, ao Senhor. Bendirei ao Senhor toda a vida!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 145\n\n[Refrão]\nBendize, ó minha alma, ao Senhor. Bendirei ao Senhor toda a vida!\n\n[Estrofe 1]\n— O Senhor é fiel para sempre, faz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\n\n[Refrão]\n\n[Estrofe 2]\n— O Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído; o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro.\n\n[Refrão]\n\n[Estrofe 3]\n— Ele ampara a viúva e o órfão, mas confunde os caminhos dos maus. O Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=5&mes=9&ano=2027",
+      "origem": "web",
+      "musica_id": "3d242492-b6d5-5496-9fda-c4ed92d1455a",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

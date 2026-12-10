@@ -1,0 +1,29 @@
+{
+  "data": "2027-01-31",
+  "titulo": "4º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Dt 18,15-20 · Salmo: Sl 94 — refrão: Não fecheis o coração, ouvi hoje a voz de Deus! · 2ª Leitura: 1Cor 7,32-35 · Evangelho: Mc 1,21-28",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 94",
+      "refrao": "Não fecheis o coração, ouvi hoje a voz de Deus!",
+      "texto": "— Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\n— Vinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\n— Oxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 94 — Não fecheis o coração, ouvi hoje a voz de Deus!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 94\n\n[Refrão]\nNão fecheis o coração, ouvi hoje a voz de Deus!\n\n[Estrofe 1]\n— Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\n\n[Refrão]\n\n[Estrofe 2]\n— Vinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\n\n[Refrão]\n\n[Estrofe 3]\n— Oxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=31&mes=1&ano=2027",
+      "origem": "web",
+      "musica_id": "2dc2c8c7-2bb1-5a98-9197-44c6deaab01e",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

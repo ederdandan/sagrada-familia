@@ -1,0 +1,29 @@
+{
+  "data": "2027-12-12",
+  "titulo": "3º Domingo do Advento",
+  "cor": "rosa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sf 3,14-18a · Salmo: Is 12 — refrão: Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel! · 2ª Leitura: Fl 4,4-7 · Evangelho: Lc 3,10-18",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "Is 61,1",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "O Espírito do Senhor sobre mim fez a sua unção; enviou-me aos empobrecidos a fazer feliz proclamação!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — O Espírito do Senhor sobre mim fez a sua unção",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: Is 61,1 (Lc 4,18)\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nO Espírito do Senhor sobre mim fez a sua unção, enviou-me aos empobrecidos a fazer feliz proclamação.",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/12-12-2027/",
+      "origem": "web",
+      "musica_id": "65fe088f-f76d-5829-aaf1-251800ab71be",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

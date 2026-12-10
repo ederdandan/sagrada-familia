@@ -1,0 +1,29 @@
+{
+  "data": "2027-11-14",
+  "titulo": "33º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Dn 12, 1-3 · Salmo: Sl 15 — refrão: Guardai-me, ó Deus, porque em vós me refugio! · 2ª Leitura: Hb 10, 11-14. 18 · Evangelho: Mc 13, 24-32",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 15",
+      "refrao": "Guardai-me, ó Deus, porque em vós me refugio!",
+      "texto": "— Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos! Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.\n— Eis porque meu coração está em festa, minha alma rejubila de alegria, e até meu corpo no repouso está tranquilo; pois não haveis de me deixar entregue à morte, nem vosso amigo conhecer a corrupção.\n— Vós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 15 — Guardai-me, ó Deus, porque em vós me refugio!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 15\n\n[Refrão]\nGuardai-me, ó Deus, porque em vós me refugio!\n\n[Estrofe 1]\n— Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos! Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.\n\n[Refrão]\n\n[Estrofe 2]\n— Eis porque meu coração está em festa, minha alma rejubila de alegria, e até meu corpo no repouso está tranquilo; pois não haveis de me deixar entregue à morte, nem vosso amigo conhecer a corrupção.\n\n[Refrão]\n\n[Estrofe 3]\n— Vós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=14&mes=11&ano=2027",
+      "origem": "web",
+      "musica_id": "5cb097f5-8912-5ee9-ae2f-74c835d4ba2a",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

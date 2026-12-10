@@ -1,0 +1,29 @@
+{
+  "data": "2027-01-17",
+  "titulo": "2º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: 1Sm 3,3b-10.19 · Salmo: Sl 39 — refrão: Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade · 2ª Leitura: 1Cor 6,13c-15a.17-20 · Evangelho: Jo 1,35-42",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "Jo 1,41.17b",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "Encontramos o Messias, Jesus Cristo, de graça e verdade ele é pleno; de sua imensa riqueza graças, sem fim, recebemos."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — Encontramos o Messias, Jesus Cristo, de graça",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: Jo 1,41.17b\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nEncontramos o Messias, Jesus Cristo, de graça e verdade ele é pleno; de sua imensa riqueza graças, sem fim, recebemos.",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/17-01-2027/",
+      "origem": "web",
+      "musica_id": "fcb526c5-e925-5c6a-afca-18838a82a6b9",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

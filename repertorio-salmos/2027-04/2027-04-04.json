@@ -1,0 +1,29 @@
+{
+  "data": "2027-04-04",
+  "titulo": "2º Domingo da Páscoa",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 4,32-35 · Salmo: Sl 117 — refrão: Dai graças ao Senhor, porque ele é bom; “eterna é a sua misericórdia!” · 2ª Leitura: 1Jo 5,1-6 · Evangelho: Jo 20,19-31",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 117",
+      "refrao": "Dai graças ao Senhor, porque ele é bom; “eterna é a sua misericórdia!”",
+      "texto": "— A casa de Israel agora o diga: “Eterna é a sua misericórdia!” A casa de Aarão agora o diga: “Eterna é a sua misericórdia!” Os que temem o Senhor agora o digam: “Eterna é a sua misericórdia!”\n— A mão direita do Senhor fez maravilhas, a mão direita do Senhor me levantou, a mão direita do Senhor fez maravilhas! Não morrerei, mas, ao contrário, viverei para cantar as grandes obras do Senhor! O Senhor severamente me provou, mas não me abandonou às mãos da morte.\n— A pedra que os pedreiros rejeitaram tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: que maravilhas ele fez a nossos olhos! Este é o dia que o Senhor fez para nós, alegremo-nos e nele exultemos!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 117 — Dai graças ao Senhor, porque ele é bom; “eterna é a sua misericórdia!”",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 117\n\n[Refrão]\nDai graças ao Senhor, porque ele é bom; “eterna é a sua misericórdia!”\n\n[Estrofe 1]\n— A casa de Israel agora o diga: “Eterna é a sua misericórdia!” A casa de Aarão agora o diga: “Eterna é a sua misericórdia!” Os que temem o Senhor agora o digam: “Eterna é a sua misericórdia!”\n\n[Refrão]\n\n[Estrofe 2]\n— A mão direita do Senhor fez maravilhas, a mão direita do Senhor me levantou, a mão direita do Senhor fez maravilhas! Não morrerei, mas, ao contrário, viverei para cantar as grandes obras do Senhor! O Senhor severamente me provou, mas não me abandonou às mãos da morte.\n\n[Refrão]\n\n[Estrofe 3]\n— A pedra que os pedreiros rejeitaram tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: que maravilhas ele fez a nossos olhos! Este é o dia que o Senhor fez para nós, alegremo-nos e nele exultemos!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=4&mes=4&ano=2027",
+      "origem": "web",
+      "musica_id": "c14acab1-63d6-590b-bbb5-ee507428f1f3",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

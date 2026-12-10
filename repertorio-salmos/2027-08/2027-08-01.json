@@ -1,0 +1,29 @@
+{
+  "data": "2027-08-01",
+  "titulo": "18º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Ex 16, 2-4. 12-15 · Salmo: Sl 77 — refrão: O Senhor deu a comer o pão do céu. · 2ª Leitura: Ef 4, 17. 20-24 · Evangelho: Jo 6, 24-35",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 77",
+      "refrao": "O Senhor deu a comer o pão do céu.",
+      "texto": "— Tudo aquilo que ouvimos e aprendemos, e transmitiram para nós os nossos pais, não haveremos de ocultar a nossos filhos, mas à nova geração nós contaremos: as grandezas do Senhor e seu poder.\n— Ordenou, então, às nuvens lá dos céus, e as comportas das alturas fez abrir; fez chover-lhes o maná e alimentou-os, e lhes deu para comer o pão do céu.\n— O homem se nutriu do pão dos anjos, e mandou-lhes alimento em abundância; conduziu-os para a Terra Prometida, para o Monte que seu braço conquistou"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 77 — O Senhor deu a comer o pão do céu.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 77\n\n[Refrão]\nO Senhor deu a comer o pão do céu.\n\n[Estrofe 1]\n— Tudo aquilo que ouvimos e aprendemos, e transmitiram para nós os nossos pais, não haveremos de ocultar a nossos filhos, mas à nova geração nós contaremos: as grandezas do Senhor e seu poder.\n\n[Refrão]\n\n[Estrofe 2]\n— Ordenou, então, às nuvens lá dos céus, e as comportas das alturas fez abrir; fez chover-lhes o maná e alimentou-os, e lhes deu para comer o pão do céu.\n\n[Refrão]\n\n[Estrofe 3]\n— O homem se nutriu do pão dos anjos, e mandou-lhes alimento em abundância; conduziu-os para a Terra Prometida, para o Monte que seu braço conquistou",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=1&mes=8&ano=2027",
+      "origem": "web",
+      "musica_id": "c800178b-a8f5-5604-ab43-8a97fe09957a",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

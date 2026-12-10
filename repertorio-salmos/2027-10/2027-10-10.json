@@ -1,0 +1,29 @@
+{
+  "data": "2027-10-10",
+  "titulo": "28º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sb 7,7-11 · Salmo: Sl 89 — refrão: Saciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria! · 2ª Leitura: Hb 4,12-13 · Evangelho: Mc 10,17-30",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 89",
+      "refrao": "Saciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria!",
+      "texto": "— Ensinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\n— Saciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Alegrai-nos pelos dias que sofremos, pelos anos que passamos na desgraça!\n— Manifestai a vossa obra a vossos servos, e a seus filhos revelai a vossa glória! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 89 — Saciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 89\n\n[Refrão]\nSaciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria!\n\n[Estrofe 1]\n— Ensinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\n\n[Refrão]\n\n[Estrofe 2]\n— Saciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Alegrai-nos pelos dias que sofremos, pelos anos que passamos na desgraça!\n\n[Refrão]\n\n[Estrofe 3]\n— Manifestai a vossa obra a vossos servos, e a seus filhos revelai a vossa glória! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=10&mes=10&ano=2027",
+      "origem": "web",
+      "musica_id": "7ee97f11-2249-5cbb-b791-a0bd9986ad60",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

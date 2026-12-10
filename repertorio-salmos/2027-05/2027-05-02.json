@@ -1,0 +1,29 @@
+{
+  "data": "2027-05-02",
+  "titulo": "6º Domingo da Páscoa",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 10,25-26.34-35.44-48 · Salmo: Sl 97(98) — refrão: O Senhor fez conhecer a salvação e revelou sua justiça às nações. · 2ª Leitura: 1Jo 4,7-10 · Evangelho: Jo 15,9-17",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 97",
+      "refrao": "O Senhor fez conhecer a salvação e revelou sua justiça às nações.",
+      "texto": "— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 97 — O Senhor fez conhecer a salvação e revelou sua justiça às nações.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 97\n\n[Refrão]\nO Senhor fez conhecer a salvação e revelou sua justiça às nações.\n\n[Estrofe 1]\n— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n\n[Refrão]\n\n[Estrofe 2]\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n\n[Refrão]\n\n[Estrofe 3]\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=2&mes=5&ano=2027",
+      "origem": "web",
+      "musica_id": "6ca80bbe-d78a-58f9-8f5c-6dc18a682de8",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

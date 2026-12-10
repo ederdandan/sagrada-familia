@@ -1,0 +1,29 @@
+{
+  "data": "2027-07-11",
+  "titulo": "15º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Am 7, 12-15 · Salmo: Sl 84 — refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! · 2ª Leitura: Ef 1, 3-14 · Evangelho: Mc 6, 7-13",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 84",
+      "refrao": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "texto": "— Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\n— A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\n— O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 84 — Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 84\n\n[Refrão]\nMostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!\n\n[Estrofe 1]\n— Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\n\n[Refrão]\n\n[Estrofe 2]\n— A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\n\n[Refrão]\n\n[Estrofe 3]\n— O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=11&mes=7&ano=2027",
+      "origem": "web",
+      "musica_id": "26d21421-9d3f-525f-b3fa-d385b3f791e0",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

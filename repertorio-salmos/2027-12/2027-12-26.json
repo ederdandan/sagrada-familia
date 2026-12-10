@@ -1,0 +1,29 @@
+{
+  "data": "2027-12-26",
+  "titulo": "Sagrada Família de Jesus, Maria e José",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Eclo 3,3-7.14-17a · Salmo: Sl 127(128) — refrão: Felizes os que temem o Senhor e trilham seus caminhos! · 2ª Leitura: Cl 3,12-21 · Evangelho: Lc 2,41-52",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 127(128)",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "texto": "— Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\n— A tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\n— Será assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 127(128) — Felizes os que temem o Senhor e trilham seus caminhos!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 127(128)\n\n[Refrão]\nFelizes os que temem o Senhor e trilham seus caminhos!\n\n[Estrofe 1]\n— Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\n\n[Refrão]\n\n[Estrofe 2]\n— A tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\n\n[Refrão]\n\n[Estrofe 3]\n— Será assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=26&mes=12&ano=2027",
+      "origem": "web",
+      "musica_id": "04f3d699-7ea1-5d70-b44f-0b0a4fabec0c",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

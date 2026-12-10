@@ -1,0 +1,29 @@
+{
+  "data": "2027-11-21",
+  "titulo": "Nosso Senhor Jesus Cristo, Rei do Universo",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Dn 7, 13-14 · Salmo: Sl 92 — refrão: Deus é Rei e se vestiu de majestade, glória ao Senhor! · 2ª Leitura: Ap 1, 5-8 · Evangelho: Jo 18, 33b-37",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 92",
+      "refrao": "Deus é Rei e se vestiu de majestade, glória ao Senhor!",
+      "texto": "— Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor!\n— Vós firmastes o universo inabalável, vós firmastes vosso trono desde a origem, desde sempre, ó Senhor, vós existis!\n— Verdadeiros são os vossos testemunhos, refulge a santidade em vossa casa, pelos séculos dos séculos, Senhor"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 92 — Deus é Rei e se vestiu de majestade, glória ao Senhor!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 92\n\n[Refrão]\nDeus é Rei e se vestiu de majestade, glória ao Senhor!\n\n[Estrofe 1]\n— Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor!\n\n[Refrão]\n\n[Estrofe 2]\n— Vós firmastes o universo inabalável, vós firmastes vosso trono desde a origem, desde sempre, ó Senhor, vós existis!\n\n[Refrão]\n\n[Estrofe 3]\n— Verdadeiros são os vossos testemunhos, refulge a santidade em vossa casa, pelos séculos dos séculos, Senhor",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=21&mes=11&ano=2027",
+      "origem": "web",
+      "musica_id": "19b59d90-6a4a-59d2-b164-6c8360602642",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

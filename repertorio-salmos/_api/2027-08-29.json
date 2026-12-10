@@ -1,0 +1,46 @@
+{
+ "data": "29/08/2027",
+ "liturgia": "22º Domingo do Tempo Comum",
+ "cor": "Verde",
+ "oracoes": {
+  "coleta": "Deus onipotente, fonte de todo dom perfeito, semeai em nossos corações o amor ao vosso nome e, estreitando os laços que nos unem convosco, fazei crescer em nós o que é bom e guardai com amorosa solicitude o que nos destes. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Este santo sacrifício, Senhor, nos traga a perene bênção da salvação e vosso poder leve à plenitude o que celebramos no sacramento. Por Cristo, nosso Senhor.",
+  "comunhao": "Revigorados pelo pão da mesa celeste nós vos pedimos, Senhor, que este alimento da caridade fortifique os nossos corações e nos leve a vos servir nos irmãos. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "Dt 4, 1-2. 6-8",
+    "titulo": "Leitura do Livro do Deuteronômio",
+    "texto": "Moisés falou ao povo, dizendo: “Agora, Israel, ouve as leis e os decretos que eu vos ensino a cumprir, para que, fazendo-o, vivais e entreis na posse da terra prometida pelo Senhor Deus de vossos pais. 2Nada acrescenteis, nada tireis à palavra que vos digo, mas guardai os mandamentos do Senhor, vosso Deus, que vos prescrevo. 6Vós os guardareis, pois, e os poreis em prática, porque neles está vossa sabedoria e inteligência perante os povos, para que, ouvindo todas estas leis, digam: ‘Na verdade, é sábia e inteligente esta grande nação!’ 7Pois, qual é a grande nação cujos deuses lhe são tão próximos, como o Senhor nosso Deus, sempre que o invocamos? 8E que nação haverá tão grande que tenha leis e decretos tão justos, como esta lei que hoje vos ponho diante dos olhos?”"
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 14",
+    "refrao": "Senhor, quem morará em vossa casa e no vosso monte santo habitará?",
+    "texto": "— É aquele que caminha sem pecado e pratica a justiça fielmente; que pensa a verdade no seu íntimo e não solta em calúnias sua língua.\n— Que em nada prejudica o seu irmão, nem cobre de insultos seu vizinho; que não dá valor algum ao homem ímpio, mas honra os que respeitam o Senhor.\n— Não empresta o seu dinheiro com usura, nem se deixa subornar contra o inocente. Jamais vacilará quem vive assim"
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "Tg 1, 17-18. 21b-22. 27",
+    "titulo": "Leitura da Carta de São Tiago",
+    "texto": "Irmãos bem-amados: 17Todo dom precioso e toda dádiva perfeita vêm do alto; descem do Pai das luzes, no qual não há mudança, nem sombra de variação. 18De livre vontade ele nos gerou, pela Palavra da verdade, a fim de sermos como que as primícias de suas criaturas. 21bRecebei com humildade a Palavra que em vós foi implantada, e que é capaz de salvar as vossas almas. 22Todavia, sede praticantes da Palavra e não meros ouvintes, enganando-vos a vós mesmos. 27Com efeito, a religião pura e sem mancha diante de Deus Pai, é esta: assistir os órfãos e as viúvas em suas tribulações e não se deixar contaminar pelo mundo."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Mc 7, 1-8. 14-15. 21-23",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Marcos",
+    "texto": "Naquele tempo, 1os fariseus e alguns mestres da Lei vieram de Jerusalém e se reuniram em torno de Jesus. 2Eles viam que alguns dos seus discípulos comiam o pão com as mãos impuras, isto é, sem as terem lavado. 3Com efeito, os fariseus e todos os judeus só comem depois de lavar bem as mãos, seguindo a tradição recebida dos antigos. 4Ao voltar da praça, eles não comem sem tomar banho. E seguem muitos outros costumes que receberam por tradição: a maneira certa de lavar copos, jarras e vasilhas de cobre.5Os fariseus e os mestres da Lei perguntaram então a Jesus: “Por que os teus discípulos não seguem a tradição dos antigos, mas comem o pão sem lavar as mãos?”6Jesus respondeu: “Bem profetizou Isaías a vosso respeito, hipócritas, como está escrito: ‘Este povo me honra com os lábios, mas seu coração está longe de mim. 7De nada adianta o culto que me prestam, pois as doutrinas que ensinam são preceitos humanos’. 8Vós abandonais o mandamento de Deus para seguir a tradição dos homens”.14Em seguida, Jesus chamou a multidão para perto de si e disse: “Escutai, todos, e compreendei: 15o que torna impuro o homem não é o que entra nele vindo de fora, mas o que sai do seu interior. 21Pois é de dentro do coração humano que saem as más intenções, imoralidades, roubos, assassínios, 22adultérios, ambições desmedidas, maldades, fraudes, devassidão, inveja, calúnia, orgulho, falta de juízo. 23Todas estas coisas más saem de dentro, e são elas que tornam impuro o homem”."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Piedade de mim, ó Senhor, porque clamo por vós todo o dia! Ó Senhor, vós sois bom e clemente, sois perdão para quem vos invoca. (Cf. Sl 85, 3. 5)",
+  "comunhao": "Como é grande, ó Senhor, a riqueza da vossa bondade, que reservais para aqueles que vos temem. (Cf. Sl 30, 20)"
+ }
+}

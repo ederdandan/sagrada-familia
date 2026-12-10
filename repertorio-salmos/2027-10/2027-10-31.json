@@ -1,0 +1,29 @@
+{
+  "data": "2027-10-31",
+  "titulo": "31º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Dt 6,2-6 · Salmo: Sl 17(18),2-3a.3bc-4.47.51ab — refrão: Eu vos amo, ó Senhor, porque sois minha força! · 2ª Leitura: Hb 7,23-28 · Evangelho: Mc 12,28b-34",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 17(18),2-.3a.3bc-4.47.51ab (R. 2)",
+      "refrao": "Eu vos amo, ó Senhor, porque sois minha força!",
+      "texto": "— Eu vos amo, ó Senhor! Sois minha força, minha rocha, meu refúgio e salvador! Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação.\n— Ó meu Deus, sois o rochedo que me abriga, sois meu escudo e proteção: em vós espero! Invocarei o meu Senhor: a ele a glória! E dos meus perseguidores serei salvo!\n— Viva o Senhor! Bendito seja o meu rochedo! E louvado seja Deus, meu salvador! Concedeis ao vosso rei grandes vitórias e mostrais misericórdia ao vosso ungido."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 17(18) — Eu vos amo, ó Senhor, porque sois minha força!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 17(18),2-.3a.3bc-4.47.51ab (R. 2)\n\n[Refrão]\nEu vos amo, ó Senhor, porque sois minha força!\n\n[Estrofe 1]\n— Eu vos amo, ó Senhor! Sois minha força, minha rocha, meu refúgio e salvador! Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação.\n\n[Refrão]\n\n[Estrofe 2]\n— Ó meu Deus, sois o rochedo que me abriga, sois meu escudo e proteção: em vós espero! Invocarei o meu Senhor: a ele a glória! E dos meus perseguidores serei salvo!\n\n[Refrão]\n\n[Estrofe 3]\n— Viva o Senhor! Bendito seja o meu rochedo! E louvado seja Deus, meu salvador! Concedeis ao vosso rei grandes vitórias e mostrais misericórdia ao vosso ungido.",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=31&mes=10&ano=2027",
+      "origem": "web",
+      "musica_id": "23a76f57-f274-5c83-9b7c-cb0364d942fe",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

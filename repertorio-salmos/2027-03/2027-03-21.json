@@ -1,0 +1,29 @@
+{
+  "data": "2027-03-21",
+  "titulo": "Domingo de Ramos da Paixão do Senhor",
+  "cor": "vermelha",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Is 50,4-7 · Salmo: Sl 21 — refrão: Meu Deus, meu Deus, por que me abandonastes? · 2ª Leitura: Fl 2,6-11 · Evangelho (Paixão): Mc 14,1–15,47 · Procissão: Mc 11,1-10",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 21",
+      "refrao": "Meu Deus, meu Deus, por que me abandonastes?",
+      "texto": "— Riem de mim todos aqueles que me veem, torcem os lábios e sacodem a cabeça: “Ao Senhor se confiou, ele o liberte e agora o salve, se é verdade que ele o ama!”\n— Cães numerosos me rodeiam furiosos, e por um bando de malvados fui cercado. Transpassaram minhas mãos e os meus pés e eu posso contar todos os meus ossos.\n— Eles repartem entre si as minhas vestes e sorteiam entre si a minha túnica. Vós, porém, ó meu Senhor, não fiqueis longe, ó minha força, vinde logo em meu socorro!\n— Anunciarei o vosso nome a meus irmãos e no meio da assembleia hei de louvar-vos! Vós que temeis ao Senhor Deus, dai-lhe louvores, glorificai-o, descendentes de Jacó, e respeitai-o, toda a raça de Israel!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 21 — Meu Deus, meu Deus, por que me abandonastes?",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 21\n\n[Refrão]\nMeu Deus, meu Deus, por que me abandonastes?\n\n[Estrofe 1]\n— Riem de mim todos aqueles que me veem, torcem os lábios e sacodem a cabeça: “Ao Senhor se confiou, ele o liberte e agora o salve, se é verdade que ele o ama!”\n\n[Refrão]\n\n[Estrofe 2]\n— Cães numerosos me rodeiam furiosos, e por um bando de malvados fui cercado. Transpassaram minhas mãos e os meus pés e eu posso contar todos os meus ossos.\n\n[Refrão]\n\n[Estrofe 3]\n— Eles repartem entre si as minhas vestes e sorteiam entre si a minha túnica. Vós, porém, ó meu Senhor, não fiqueis longe, ó minha força, vinde logo em meu socorro!\n\n[Refrão]\n\n[Estrofe 4]\n— Anunciarei o vosso nome a meus irmãos e no meio da assembleia hei de louvar-vos! Vós que temeis ao Senhor Deus, dai-lhe louvores, glorificai-o, descendentes de Jacó, e respeitai-o, toda a raça de Israel!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=21&mes=3&ano=2027",
+      "origem": "web",
+      "musica_id": "1d7eb141-0d85-5595-a4c4-2a5f9da34216",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

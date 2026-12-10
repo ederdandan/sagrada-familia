@@ -1,0 +1,29 @@
+{
+  "data": "2027-10-24",
+  "titulo": "30º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jr 31,7-9 · Salmo: Sl 125 — refrão: Maravilhas fez conosco o Senhor, exultemos de alegria! · 2ª Leitura: Hb 5,1-6 · Evangelho: Mc 10,46-52",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 125",
+      "refrao": "Maravilhas fez conosco o Senhor, exultemos de alegria!",
+      "texto": "— Quando o Senhor reconduziu nossos cativos, parecíamos sonhar; encheu-se de sorriso nossa boca, nossos lábios, de canções.\n— Entre os gentios se dizia: “Maravilhas fez com eles o Senhor!” Sim, maravilhas fez conosco o Senhor, exultemos de alegria!\n— Mudai a nossa sorte, ó Senhor, como torrentes no deserto. Os que lançam as sementes entre lágrimas, ceifarão com alegria.\n— Chorando de tristeza sairão, espalhando suas sementes; cantando de alegria voltarão, carregando os seus feixes"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 125 — Maravilhas fez conosco o Senhor, exultemos de alegria!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 125\n\n[Refrão]\nMaravilhas fez conosco o Senhor, exultemos de alegria!\n\n[Estrofe 1]\n— Quando o Senhor reconduziu nossos cativos, parecíamos sonhar; encheu-se de sorriso nossa boca, nossos lábios, de canções.\n\n[Refrão]\n\n[Estrofe 2]\n— Entre os gentios se dizia: “Maravilhas fez com eles o Senhor!” Sim, maravilhas fez conosco o Senhor, exultemos de alegria!\n\n[Refrão]\n\n[Estrofe 3]\n— Mudai a nossa sorte, ó Senhor, como torrentes no deserto. Os que lançam as sementes entre lágrimas, ceifarão com alegria.\n\n[Refrão]\n\n[Estrofe 4]\n— Chorando de tristeza sairão, espalhando suas sementes; cantando de alegria voltarão, carregando os seus feixes",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=24&mes=10&ano=2027",
+      "origem": "web",
+      "musica_id": "2f688c78-198d-517e-9d6f-380c459d5658",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

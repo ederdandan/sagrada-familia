@@ -1,0 +1,29 @@
+{
+  "data": "2027-05-30",
+  "titulo": "9º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Dt 5,12-15 · Salmo: Sl 80(81) — refrão: Exultai no Senhor, nossa força. · 2ª Leitura: 2Cor 4,6-11 · Evangelho: Mc 2,23-3,6",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 80(81),3-4.5-6ab.6c-8a.10-11b (R. 2a)",
+      "refrao": "Exultai no Senhor, nossa força.",
+      "texto": "— Cantai salmos, tocai tamborim, harpa e lira suaves tocai! Na lua nova tocai a trombeta, na lua cheia, na festa solene!\n— Porque isto é costume em Jacó, um preceito do Deus de Israel; uma lei que foi dada a José, quando o povo saiu do Egito.\n— Eis que ouço uma voz que não conheço: \"Aliviei as tuas costas de seu fardo, cestos pesados eu tirei de tuas mãos. Na angústia a mim clamaste, e te salvei.\n— Em teu meio não exista um deus estranho nem adores a um deus desconhecido! Porque eu sou o teu Deus e teu Senhor, que da terra do Egito te arranquei"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 80(81) — Exultai no Senhor, nossa força.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 80(81),3-4.5-6ab.6c-8a.10-11b (R. 2a)\n\n[Refrão]\nExultai no Senhor, nossa força.\n\n[Estrofe 1]\n— Cantai salmos, tocai tamborim, harpa e lira suaves tocai! Na lua nova tocai a trombeta, na lua cheia, na festa solene!\n\n[Refrão]\n\n[Estrofe 2]\n— Porque isto é costume em Jacó, um preceito do Deus de Israel; uma lei que foi dada a José, quando o povo saiu do Egito.\n\n[Refrão]\n\n[Estrofe 3]\n— Eis que ouço uma voz que não conheço: \"Aliviei as tuas costas de seu fardo, cestos pesados eu tirei de tuas mãos. Na angústia a mim clamaste, e te salvei.\n\n[Refrão]\n\n[Estrofe 4]\n— Em teu meio não exista um deus estranho nem adores a um deus desconhecido! Porque eu sou o teu Deus e teu Senhor, que da terra do Egito te arranquei",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=30&mes=5&ano=2027",
+      "origem": "web",
+      "musica_id": "17dddc3e-a0ff-577f-b178-0ecd81637ff9",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

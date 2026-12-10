@@ -1,0 +1,46 @@
+{
+ "data": "31/10/2027",
+ "liturgia": "31º Domingo do Tempo Comum",
+ "cor": "Verde",
+ "oracoes": {
+  "coleta": "Ó Deus de poder e misericórdia, que concedeis a vossos filhos e filhas o dom de vos servir como devem, fazei que corramos livremente ao encontro das vossas promessas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Seja este sacrifício para vós, Senhor, uma oferenda pura e, para nós, fonte generosa de vossa santa misericórdia. Por Cristo, nosso Senhor.",
+  "comunhao": "Cresça em nós, Senhor, a ação da vossa graça, para que, refeitos pelos vossos sacramentos, sejamos preparados para alcançar o que prometem. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "Dt 6,2-6",
+    "titulo": "Leitura do Livro do Deuteronômio",
+    "texto": "Moisés falou ao povo dizendo: 2“Temerás o Senhor teu Deus, observando durante toda a vida todas as suas leis e os seus mandamentos que te prescrevo, a ti, a teus filhos e netos, a fim de que se prolonguem os teus dias. 3Ouve, Israel, e cuida de os pôr em prática, para seres feliz e te multiplicares sempre mais, na terra onde corre leite e mel, como te prometeu o Senhor, o Deus de teus pais. 4Ouve, Israel, o Senhor, nosso Deus, é o único Senhor. 5Amarás o Senhor teu Deus com todo o teu coração, com toda a tua alma e com todas as tuas forças. 6E trarás gravadas em teu coração todas estas palavras que hoje te ordeno”."
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 17(18),2-.3a.3bc-4.47.51ab (R. 2)",
+    "refrao": "Eu vos amo, ó Senhor, porque sois minha força!",
+    "texto": "— Eu vos amo, ó Senhor! Sois minha força, minha rocha, meu refúgio e salvador! Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação.\n— Ó meu Deus, sois o rochedo que me abriga, sois meu escudo e proteção: em vós espero! Invocarei o meu Senhor: a ele a glória! E dos meus perseguidores serei salvo!\n— Viva o Senhor! Bendito seja o meu rochedo! E louvado seja Deus, meu salvador! Concedeis ao vosso rei grandes vitórias e mostrais misericórdia ao vosso ungido."
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "Hb 7,23-28",
+    "titulo": "Leitura da Carta aos Hebreus",
+    "texto": "Irmãos, 23os sacerdotes da Antiga Aliança sucediam-se em grande número, porque a morte os impedia de permanecer. 24Cristo, porém, uma vez que permanece para a eternidade, possui um sacerdócio que não muda. 25Por isso ele é capaz de salvar para sempre aqueles que, por seu intermédio, se aproximam de Deus. Ele está sempre vivo para interceder por eles. 26Tal é precisamente o sumo sacerdote que nos convinha: santo, inocente, sem mancha, separado dos pecadores e elevado acima dos céus. 27Ele não precisa, como os sumos sacerdotes, oferecer sacrifícios em cada dia, primeiro por seus próprios pecados e depois pelos do povo. Ele já o fez uma vez por todas, oferecendo-se a si mesmo. 28A Lei, com efeito, constituiu sumos sacerdotes sujeitos à fraqueza, enquanto a palavra do juramento, que veio depois da Lei, constituiu alguém que é Filho, perfeito para sempre."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Mc 12,28b-34",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Marcos",
+    "texto": "Naquele tempo, 28bum escriba aproximou-se de Jesus e perguntou: “Qual é o primeiro de todos os mandamentos?” 29Jesus respondeu: “O primeiro é este: Ouve, ó Israel! O Senhor nosso Deus é o único Senhor. 30Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, de todo o teu entendimento e com toda a tua força! 31O segundo mandamento é: Amarás o teu próximo como a ti mesmo! Não existe outro mandamento maior do que estes”.\n32O mestre da Lei disse a Jesus: “Muito bem, Mestre! Na verdade, é como disseste: Ele é o único Deus e não existe outro além dele. 33Amá-lo de todo o coração, de toda a mente, e com toda a força, e amar o próximo como a si mesmo é melhor do que todos os holocaustos e sacrifícios”.\n34Jesus viu que ele tinha respondido com inteligência, e disse: “Tu não estás longe do Reino de Deus”. E ninguém mais tinha coragem de fazer perguntas a Jesus."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Não me abandoneis, Senhor, meu Deus, nem fiqueis longe de mim! Vinde em meu auxílio, ó Senhor, força da minha salvação! (Cf. Sl 37, 22-23)",
+  "comunhao": "Vós me ensinastes o caminho para a vida, junto a vós, Senhor, felicidade sem limites. (Cf. Sl 15, 11)"
+ }
+}

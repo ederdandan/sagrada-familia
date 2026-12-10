@@ -1,0 +1,46 @@
+{
+ "data": "13/06/2027",
+ "liturgia": "11º Domingo do Tempo Comum",
+ "cor": "Verde",
+ "oracoes": {
+  "coleta": "Ó Deus, força daqueles que em vós esperam, sede favorável ao nosso apelo e, como nada podemos em nossa fraqueza, dai-nos sempre o socorro da vossa graça, para que possamos querer e agir conforme a vossa vontade, seguindo os vossos mandamentos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Ó Deus, com estes dons alimentais nossa vida e a renovais pelo sacramento. Concedei, nós vos pedimos, que nunca falte este auxílio ao nosso corpo e à nossa alma. Por Cristo, nosso Senhor.",
+  "comunhao": "Fazei, Senhor, que a sagrada comunhão nos vossos mistérios, sinal da nossa união convosco, realize a unidade na vossa Igreja. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "Ez 17, 22-24",
+    "titulo": "Leitura da Profecia de Ezequiel",
+    "texto": "Assim diz o Senhor Deus: “Eu mesmo tirarei um galho da copa do cedro, do mais alto de seus ramos arrancarei um broto e o plantarei sobre um monte alto e elevado. 23Vou plantá-lo sobre o alto monte de Israel. Ele produzirá folhagem, dará frutos e se tornará um cedro majestoso. Debaixo dele pousarão todos os pássaros, à sombra de sua ramagem as aves farão ninhos. 24E todas as árvores do campo saberão que eu sou o Senhor, que abaixo a árvore alta e elevo a árvore baixa; faço secar a árvore verde e brotar a árvore seca. Eu, o Senhor, digo e faço”."
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 91",
+    "refrao": "Como é bom agradecermos ao Senhor.",
+    "texto": "— Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo! Anunciar pela manhã vossa bondade, e o vosso amor fiel, a noite inteira.\n— O justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano; na casa do Senhor estão plantados, nos átrios de meu Deus florescerão.\n— Mesmo no tempo da velhice darão frutos, cheios de seiva e de folhas verdejantes; e dirão: “É justo mesmo o Senhor Deus: meu Rochedo, não existe nele o mal!"
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "2Cor 5, 6-10",
+    "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+    "texto": "Irmãos: 6Estamos sempre cheios de confiança e bem lembrados de que, enquanto moramos no corpo, somos peregrinos longe do Senhor; 7pois caminhamos na fé e não na visão clara. 8Mas estamos cheios de confiança e preferimos deixar a moradia do nosso corpo, para ir morar junto do Senhor. 9Por isso, também nos empenhamos em ser agradáveis a ele, quer estejamos no corpo, quer já tenhamos deixado essa morada. 10Aliás, todos nós temos de comparecer às claras perante o tribunal de Cristo, para cada um receber a devida recompensa – prêmio ou castigo – do que tiver feito ao longo de sua vida corporal."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Mc 4, 26-34",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Marcos",
+    "texto": "Naquele tempo, 26Jesus disse à multidão: “O Reino de Deus é como quando alguém espalha a semente na terra. 27Ele vai dormir e acorda, noite e dia, e a semente vai germinando e crescendo, mas ele não sabe como isso acontece. 28A terra, por si mesma, produz o fruto: primeiro aparecem as folhas, depois vem a espiga e, por fim, os grãos que enchem a espiga. 29Quando as espigas estão maduras, o homem mete logo a foice, porque o tempo da colheita chegou”.30E Jesus continuou: “Com que mais poderemos comparar o Reino de Deus? Que parábola usaremos para representá-lo? 31O Reino de Deus é como um grão de mostarda que, ao ser semeado na terra, é a menor de todas as sementes da terra. 32Quando é semeado, cresce e se torna maior do que todas as hortaliças, e estende ramos tão grandes, que os pássaros do céu podem abrigar-se à sua sombra”.33Jesus anunciava a Palavra usando muitas parábolas como estas, conforme eles podiam compreender. 34E só lhes falava por meio de parábolas, mas, quando estava sozinho com os discípulos, explicava tudo."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Escutai, Senhor, a voz do meu apelo. Sede meu amparo; não me rejeiteis, nem me abandoneis, o Deus meu Salvador. (Cf. Sl 26,7.9)",
+  "comunhao": "Ao Senhor eu peço apenas uma coisa, e só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida. Pai santo, guarda-os em teu nome, aqueles que me deste, para que sejam um como nos, diz o Senhor. (Cf Sl 26.4)"
+ }
+}

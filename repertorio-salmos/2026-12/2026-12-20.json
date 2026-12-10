@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-20",
+  "titulo": "4º Domingo do Advento",
+  "cor": "roxo",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: 2Sm 7,1-5.8b-12.14a.16 | Salmo 88(89) — refrão: Ó Senhor, eu cantarei eternamente o vosso amor! | 2ª Leitura: Rm 16,25-27 | Evangelho: Lc 1,26-38 (Anunciação)",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 88(89)",
+      "refrao": "Ó Senhor, eu cantarei eternamente o vosso amor!",
+      "texto": "– Ó Senhor, eu cantarei eternamente o vosso amor, de geração em geração eu cantarei vossa verdade! Porque dissestes: “O amor é garantido para sempre!” E a vossa lealdade é tão firme como os céus.\n– “Eu firmei uma aliança com meu servo, meu eleito, e eu fiz um juramento a Davi, meu servidor. Para sempre, no teu trono, firmarei tua linhagem, de geração em geração garantirei o teu reinado!\n– Ele, então, me invocará: ‘Ó Senhor, vós sois meu Pai, sois meu Deus, sois meu rochedo onde encontro a salvação!’ Guardarei eternamente para ele a minha graça e com ele firmarei minha aliança indissolúvel.”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 88(89) — Ó Senhor, eu cantarei eternamente o vosso amor!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 88(89)\n\n[Refrão]\nÓ Senhor, eu cantarei eternamente o vosso amor!\n\n[Estrofe 1]\n– Ó Senhor, eu cantarei eternamente o vosso amor, de geração em geração eu cantarei vossa verdade! Porque dissestes: “O amor é garantido para sempre!” E a vossa lealdade é tão firme como os céus.\n\n[Refrão]\n\n[Estrofe 2]\n– “Eu firmei uma aliança com meu servo, meu eleito, e eu fiz um juramento a Davi, meu servidor. Para sempre, no teu trono, firmarei tua linhagem, de geração em geração garantirei o teu reinado!\n\n[Refrão]\n\n[Estrofe 3]\n– Ele, então, me invocará: ‘Ó Senhor, vós sois meu Pai, sois meu Deus, sois meu rochedo onde encontro a salvação!’ Guardarei eternamente para ele a minha graça e com ele firmarei minha aliança indissolúvel.”",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=20&mes=12&ano=2026",
+      "origem": "web",
+      "musica_id": "b0b9b2f3-647a-55c9-81d9-f7ec62b86e11",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

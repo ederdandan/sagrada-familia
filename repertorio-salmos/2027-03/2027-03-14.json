@@ -1,0 +1,29 @@
+{
+  "data": "2027-03-14",
+  "titulo": "5º Domingo da Quaresma",
+  "cor": "roxa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jr 31,31-34 · Salmo: Sl 50 — refrão: Criai em mim um coração que seja puro! · 2ª Leitura: Hb 5,7-9 · Evangelho: Jo 12,20-33",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 50",
+      "refrao": "Criai em mim um coração que seja puro!",
+      "texto": "— Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\n— Criai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\n— Dai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Ensinarei vosso caminho aos pecadores, e para vós se voltarão os transviados."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 50 — Criai em mim um coração que seja puro!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 50\n\n[Refrão]\nCriai em mim um coração que seja puro!\n\n[Estrofe 1]\n— Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\n\n[Refrão]\n\n[Estrofe 2]\n— Criai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\n\n[Refrão]\n\n[Estrofe 3]\n— Dai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Ensinarei vosso caminho aos pecadores, e para vós se voltarão os transviados.",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=14&mes=3&ano=2027",
+      "origem": "web",
+      "musica_id": "0530728c-f906-5050-9968-24573a295109",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

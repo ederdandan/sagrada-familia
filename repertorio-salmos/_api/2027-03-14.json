@@ -1,0 +1,46 @@
+{
+ "data": "14/03/2027",
+ "liturgia": "5º Domingo da Quaresma",
+ "cor": "Roxo",
+ "oracoes": {
+  "coleta": "Senhor nosso Deus, dai-nos por vossa graça caminhar com alegria na mesma caridade que levou o vosso Filho a entregar-se à morte no seu amor pelo mundo. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Ouvi-nos, Deus todo-poderoso, e concedei que vossos fiéis, impregnados dos ensinamentos da fé cristã, sejam purificados pela ação deste sacrifício. Por Cristo, nosso Senhor.",
+  "comunhao": "Concedei, ó Deus todo-poderoso, que sejamos sempre contados entre os membros de Cristo, cujo Corpo e Sangue comungamos. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "Jr 31, 31-34",
+    "titulo": "Leitura do Livro do Profeta Jeremias",
+    "texto": "Eis que virão dias, diz o Senhor, em que concluirei com a casa de Israel e a casa de Judá uma nova aliança; 32não como a aliança que fiz com seus pais, quando os tomei pela mão para retirá-los da terra do Egito, e que eles a violaram, mas eu fiz valer a força sobre eles, diz o Senhor. 33“Esta será a aliança que concluirei com a casa de Israel, depois desses dias, — diz o Senhor: — imprimirei minha lei em suas entranhas, e hei de inscrevê-la em seu coração; serei seu Deus e eles serão meu povo. 34Não será mais necessário ensinar seu próximo ou seu irmão, dizendo: ‘Conhece o Senhor!’ Todos me reconhecerão, do menor ao maior deles, diz o Senhor, pois perdoarei sua maldade, e não mais lembrarei o seu pecado”."
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 50",
+    "refrao": "Criai em mim um coração que seja puro!",
+    "texto": "— Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\n— Criai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\n— Dai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Ensinarei vosso caminho aos pecadores, e para vós se voltarão os transviados."
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "Hb 5, 7-9",
+    "titulo": "Leitura da Carta aos Hebreus",
+    "texto": "risto, nos dias de sua vida terrestre, dirigiu preces e súplicas, com forte clamor e lágrimas, àquele que era capaz de salvá-lo da morte. E foi atendido, por causa de sua entrega a Deus. 8Mesmo sendo Filho, aprendeu o que significa a obediência a Deus por aquilo que ele sofreu. 9Mas, na consumação de sua vida, tornou-se causa de salvação eterna para todos os que lhe obedecem."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Jo 12, 20-33",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+    "texto": "Naquele tempo, 20havia alguns gregos entre os que tinham subido a Jerusalém, para adorar durante a festa. 21Aproximaram-se de Filipe, que era de Betsaida da Galileia, e disseram: “Senhor, gostaríamos de ver Jesus”.\n22Filipe combinou com André, e os dois foram falar com Jesus. 23Jesus respondeu-lhes: “Chegou a hora em que o Filho do Homem vai ser glorificado. 24Em verdade, em verdade vos digo: Se o grão de trigo que cai na terra não morre, ele continua só um grão de trigo; mas, se morre, então produz muito fruto. 25Quem se apega à sua vida, perde-a; mas quem faz pouca conta de sua vida neste mundo, conservá-la-á para a vida eterna. 26Se alguém me quer servir, siga-me, e onde eu estou estará também o meu servo. Se alguém me serve, meu Pai o honrará. 27Agora sinto-me angustiado. E que direi? ‘Pai, livra-me desta hora?’ Mas foi precisamente para esta hora que eu vim. 28Pai, glorifica o teu nome!” Então, veio uma voz do céu: “Eu o glorifiquei e o glorificarei de novo!”\n29A multidão que aí estava e ouviu, dizia que tinha sido um trovão. Outros afirmavam: “Foi um anjo que falou com ele”.\n30Jesus respondeu e disse: “Essa voz que ouvistes não foi por causa de mim, mas por causa de vós. 31É agora o julgamento deste mundo. Agora o chefe deste mundo vai ser expulso, 32e eu, quando for elevado da terra, atrairei todos a mim”. 33Jesus falava assim para indicar de que morte iria morrer."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Fazei justiça, ó Deus, e defendei-me contra a gente impiedosa; do homem perverso e mentiroso libertai-me, ó Senhor! Sois vós o meu Deus e meu refúgio. (Cf. Sl 42, 1-2)",
+  "comunhao": "Em verdade, em verdade, vos digo: se o grão de trigo que cai na terra não morre, fica só; mas, se morre, produz muito fruto. (Cf. Jo 12, 24)"
+ }
+}

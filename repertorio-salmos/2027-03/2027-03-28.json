@@ -1,0 +1,29 @@
+{
+  "data": "2027-03-28",
+  "titulo": "Domingo da Páscoa na Ressurreição do Senhor",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 10,34.37-43 · Salmo: Sl 117(118) — refrão: Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos! · 2ª Leitura: Cl 3,1-4 · Evangelho: Jo 20,1-9",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 117(118)",
+      "refrao": "Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos!",
+      "texto": "— Dai graças ao Senhor, porque ele é bom! “Eterna é a sua misericórdia!” A casa de Israel agora o diga: “Eterna é a sua misericórdia!”\n— A mão direita do Senhor fez maravilhas, a mão direita do Senhor me levantou. Não morrerei, mas, ao contrário, viverei para cantar as grandes obras do Senhor!\n— A pedra que os pedreiros rejeitaram tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: que maravilhas ele fez a nossos olhos!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 117(118) — Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 117(118)\n\n[Refrão]\nEste é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos!\n\n[Estrofe 1]\n— Dai graças ao Senhor, porque ele é bom! “Eterna é a sua misericórdia!” A casa de Israel agora o diga: “Eterna é a sua misericórdia!”\n\n[Refrão]\n\n[Estrofe 2]\n— A mão direita do Senhor fez maravilhas, a mão direita do Senhor me levantou. Não morrerei, mas, ao contrário, viverei para cantar as grandes obras do Senhor!\n\n[Refrão]\n\n[Estrofe 3]\n— A pedra que os pedreiros rejeitaram tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: que maravilhas ele fez a nossos olhos!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=28&mes=3&ano=2027",
+      "origem": "web",
+      "musica_id": "d8715840-99d7-5346-b0fb-6fef10e7e6d3",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

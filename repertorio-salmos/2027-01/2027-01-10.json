@@ -1,0 +1,29 @@
+{
+  "data": "2027-01-10",
+  "titulo": "Batismo do Senhor",
+  "cor": "Branco",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Is 42,1-4.6-7 · Salmo: Sl 28 — refrão: Que o Senhor abençoe, com a paz, o seu povo! · 2ª Leitura: At 10,34-38 · Evangelho: Mc 1,7-11",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)",
+      "refrao": "Que o Senhor abençoe, com a paz, o seu povo!",
+      "texto": "— Filhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento!\n— Eis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa.\n— Sua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 28(29) — Que o Senhor abençoe, com a paz, o seu povo!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 28(29),1a.2.3ac-4.3b.9b-10 (R. 11b)\n\n[Refrão]\nQue o Senhor abençoe, com a paz, o seu povo!\n\n[Estrofe 1]\n— Filhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento!\n\n[Refrão]\n\n[Estrofe 2]\n— Eis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa.\n\n[Refrão]\n\n[Estrofe 3]\n— Sua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre!",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=10&mes=1&ano=2027",
+      "origem": "web",
+      "musica_id": "09049742-c149-5483-91f8-a5a2c2a0078b",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

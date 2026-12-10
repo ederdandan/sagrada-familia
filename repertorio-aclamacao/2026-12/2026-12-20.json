@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-20",
+  "titulo": "4º Domingo do Advento",
+  "cor": "roxo",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: 2Sm 7,1-5.8b-12.14a.16 | Salmo 88(89) — refrão: Ó Senhor, eu cantarei eternamente o vosso amor! | 2ª Leitura: Rm 16,25-27 | Evangelho: Lc 1,26-38 (Anunciação)",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "Lc 1,38",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "Eis a serva do Senhor; cumpra-se em mim a tua palavra!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — Eis a serva do Senhor; cumpra-se em mim a tua palavra",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: Lc 1,38\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nEis a serva do Senhor; cumpra-se em mim a tua palavra!",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/20-12-2026/",
+      "origem": "web",
+      "musica_id": "0dbc8ea9-4823-5f77-a6c1-2d9387b2fc78",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

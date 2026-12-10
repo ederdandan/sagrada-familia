@@ -1,0 +1,29 @@
+{
+  "data": "2027-02-07",
+  "titulo": "5º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jó 7, 1-4. 6-7 · Salmo: Sl 146 — refrão: Louvai a Deus, porque ele é bom e conforta os corações. · 2ª Leitura: 1Cor 9, 16-19. 22-23 · Evangelho: Mc 1, 29-39",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 146",
+      "refrao": "Louvai a Deus, porque ele é bom e conforta os corações.",
+      "texto": "— Louvai o Senhor Deus, porque ele é bom, cantai ao nosso Deus, porque é suave: ele é digno de louvor, ele o merece! O Senhor reconstruiu Jerusalém, e os dispersos de Israel juntou de novo.\n— Ele conforta os corações despedaçados, ele enfaixa suas feridas e as cura; fixa o número de todas as estrelas e chama a cada uma por seu nome.\n— É grande e onipotente o nosso Deus, seu saber não tem medida nem limites. O Senhor Deus é o amparo dos humildes, mas dobra até o chão os que são ímpios"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 146 — Louvai a Deus, porque ele é bom e conforta os corações.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 146\n\n[Refrão]\nLouvai a Deus, porque ele é bom e conforta os corações.\n\n[Estrofe 1]\n— Louvai o Senhor Deus, porque ele é bom, cantai ao nosso Deus, porque é suave: ele é digno de louvor, ele o merece! O Senhor reconstruiu Jerusalém, e os dispersos de Israel juntou de novo.\n\n[Refrão]\n\n[Estrofe 2]\n— Ele conforta os corações despedaçados, ele enfaixa suas feridas e as cura; fixa o número de todas as estrelas e chama a cada uma por seu nome.\n\n[Refrão]\n\n[Estrofe 3]\n— É grande e onipotente o nosso Deus, seu saber não tem medida nem limites. O Senhor Deus é o amparo dos humildes, mas dobra até o chão os que são ímpios",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=7&mes=2&ano=2027",
+      "origem": "web",
+      "musica_id": "83f19b9a-7eac-5bb4-ad9c-69aea9d2a3f2",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

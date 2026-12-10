@@ -1,0 +1,29 @@
+{
+  "data": "2027-04-25",
+  "titulo": "5º Domingo da Páscoa",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 9,26-31 · Salmo: Sl 21 — refrão: Senhor, sois meu louvor em meio à grande assembleia! · 2ª Leitura: 1Jo 3,18-24 · Evangelho: Jo 15,1-8",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 21",
+      "refrao": "Senhor, sois meu louvor em meio à grande assembleia!",
+      "texto": "— Sois meu louvor em meio à grande assembleia; cumpro meus votos ante aqueles que vos temem! Vossos pobres vão comer e saciar-se, e os que procuram o Senhor o louvarão: “Seus corações tenham a vida para sempre!”\n— Lembrem-se disso os confins de toda a terra, para que voltem ao Senhor e se convertam, e se prostrem, adorando, diante dele todos os povos e as famílias das nações. Somente a ele adorarão os poderosos, e os que voltam para o pó o louvarão.\n— Para ele há de viver a minha alma, toda a minha descendência há de servi-lo; às futuras gerações anunciará o poder e a justiça do Senhor; ao povo novo que há de vir, ela dirá: “Eis a obra que o Senhor realizou!”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 21 — Senhor, sois meu louvor em meio à grande assembleia!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 21\n\n[Refrão]\nSenhor, sois meu louvor em meio à grande assembleia!\n\n[Estrofe 1]\n— Sois meu louvor em meio à grande assembleia; cumpro meus votos ante aqueles que vos temem! Vossos pobres vão comer e saciar-se, e os que procuram o Senhor o louvarão: “Seus corações tenham a vida para sempre!”\n\n[Refrão]\n\n[Estrofe 2]\n— Lembrem-se disso os confins de toda a terra, para que voltem ao Senhor e se convertam, e se prostrem, adorando, diante dele todos os povos e as famílias das nações. Somente a ele adorarão os poderosos, e os que voltam para o pó o louvarão.\n\n[Refrão]\n\n[Estrofe 3]\n— Para ele há de viver a minha alma, toda a minha descendência há de servi-lo; às futuras gerações anunciará o poder e a justiça do Senhor; ao povo novo que há de vir, ela dirá: “Eis a obra que o Senhor realizou!”",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=25&mes=4&ano=2027",
+      "origem": "web",
+      "musica_id": "a521c478-081c-5ee6-8ee4-b445b82528d7",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

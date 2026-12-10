@@ -1,0 +1,29 @@
+{
+  "data": "2027-09-12",
+  "titulo": "24º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Is 50,5-9a · Salmo: Sl 114 — refrão: Andarei na presença de Deus, junto a ele, na terra dos vivos. · 2ª Leitura: Tg 2,14-18 · Evangelho: Mc 8,27-35",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 114",
+      "refrao": "Andarei na presença de Deus, junto a ele, na terra dos vivos.",
+      "texto": "— Eu amo o Senhor, porque ouve o grito da minha oração. Inclinou para mim seu ouvido, no dia em que eu o invoquei.\n— Prendiam-me as cordas da morte, apertavam-me os laços do abismo; invadiam-me angústia e tristeza: eu então invoquei o Senhor: “Salvai, ó Senhor, minha vida!”\n— O Senhor é justiça e bondade, nosso Deus é amor-compaixão. É o Senhor quem defende os humildes; eu estava oprimido, e salvou-me.\n— Libertou minha vida da morte, enxugou de meus olhos o pranto e livrou os meus pés do tropeço. Andarei na presença de Deus, junto a ele na terra dos vivos"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 114 — Andarei na presença de Deus, junto a ele, na terra dos vivos.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 114\n\n[Refrão]\nAndarei na presença de Deus, junto a ele, na terra dos vivos.\n\n[Estrofe 1]\n— Eu amo o Senhor, porque ouve o grito da minha oração. Inclinou para mim seu ouvido, no dia em que eu o invoquei.\n\n[Refrão]\n\n[Estrofe 2]\n— Prendiam-me as cordas da morte, apertavam-me os laços do abismo; invadiam-me angústia e tristeza: eu então invoquei o Senhor: “Salvai, ó Senhor, minha vida!”\n\n[Refrão]\n\n[Estrofe 3]\n— O Senhor é justiça e bondade, nosso Deus é amor-compaixão. É o Senhor quem defende os humildes; eu estava oprimido, e salvou-me.\n\n[Refrão]\n\n[Estrofe 4]\n— Libertou minha vida da morte, enxugou de meus olhos o pranto e livrou os meus pés do tropeço. Andarei na presença de Deus, junto a ele na terra dos vivos",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=12&mes=9&ano=2027",
+      "origem": "web",
+      "musica_id": "a56d9b10-dfa8-599f-b330-1f596f2f791d",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

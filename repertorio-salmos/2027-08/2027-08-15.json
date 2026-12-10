@@ -1,0 +1,29 @@
+{
+  "data": "2027-08-15",
+  "titulo": "Assunção de Nossa Senhora",
+  "cor": "branco",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Ap 11,19a;12,1-6a.10ab · Salmo: Sl 44(45),10bc.11.12ab.16 (R. 10b) — refrão: À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir. · 2ª Leitura: 1Cor 15,20-27a · Evangelho: Lc 1,39-56 (Cântico de Maria)",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 44(45),10bc.11.12ab.16 (R. 10b)",
+      "refrao": "À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir.",
+      "texto": "— As filhas de reis vêm ao vosso encontro, e à vossa direita se encontra a rainha com veste esplendente de ouro de Ofir.\n— Escutai, minha filha, olhai, ouvi isto: “Esquecei vosso povo e a casa paterna! Que o Rei se encante com vossa beleza! Prestai-lhe homenagem: é vosso Senhor!\n— Entre cantos de festa e com grande alegria, ingressam, então, no palácio real”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 44(45) — À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 44(45),10bc.11.12ab.16 (R. 10b)\n\n[Refrão]\nÀ vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir.\n\n[Estrofe 1]\n— As filhas de reis vêm ao vosso encontro, e à vossa direita se encontra a rainha com veste esplendente de ouro de Ofir.\n\n[Refrão]\n\n[Estrofe 2]\n— Escutai, minha filha, olhai, ouvi isto: “Esquecei vosso povo e a casa paterna! Que o Rei se encante com vossa beleza! Prestai-lhe homenagem: é vosso Senhor!\n\n[Refrão]\n\n[Estrofe 3]\n— Entre cantos de festa e com grande alegria, ingressam, então, no palácio real”",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=15&mes=8&ano=2027",
+      "origem": "web",
+      "musica_id": "f53213ea-875d-5d9d-a5c4-ce2b00bb7870",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

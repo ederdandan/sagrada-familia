@@ -1,0 +1,29 @@
+{
+  "data": "2027-11-28",
+  "titulo": "1º Domingo do Advento",
+  "cor": "roxa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jr 33, 14-16 · Salmo: Sl 24(25) — refrão: Senhor meu Deus, a vós elevo a minha alma! · 2ª Leitura: 1Ts 3, 12-4, 2 · Evangelho: Lc 21, 25-28. 34-36",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 24(25)",
+      "refrao": "Senhor meu Deus, a vós elevo a minha alma!",
+      "texto": "— Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação!\n— O Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.\n— Verdade e amor são os caminhos do Senhor para quem guarda sua Aliança e seus preceitos. O Senhor se torna íntimo aos que o temem e lhes dá a conhecer sua Aliança"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 24 — Senhor Meu Deus, a Vós Elevo a Minha Alma",
+      "autor": null,
+      "tom": "Am",
+      "conteudo": null,
+      "youtube": null,
+      "fonte": "Acervo (música existente)",
+      "fonte_url": null,
+      "origem": "web",
+      "musica_id": "6c638243-b688-5f01-afa3-23392056ec27",
+      "reutilizada_do_acervo": true
+    }
+  ]
+}

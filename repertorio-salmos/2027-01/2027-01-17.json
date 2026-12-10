@@ -1,0 +1,29 @@
+{
+  "data": "2027-01-17",
+  "titulo": "2º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: 1Sm 3,3b-10.19 · Salmo: Sl 39 — refrão: Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade · 2ª Leitura: 1Cor 6,13c-15a.17-20 · Evangelho: Jo 1,35-42",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 39",
+      "refrao": "Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade.",
+      "texto": "— Esperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. Canto novo ele pôs em meus lábios, um poema em louvor ao Senhor.\n— Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados.\n— E então eu vos disse: “Eis que venho!” Sobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!”\n— Boas-novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 39 — Eu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 39\n\n[Refrão]\nEu disse: “Eis que venho, Senhor!” Com prazer faço a vossa vontade.\n\n[Estrofe 1]\n— Esperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. Canto novo ele pôs em meus lábios, um poema em louvor ao Senhor.\n\n[Refrão]\n\n[Estrofe 2]\n— Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados.\n\n[Refrão]\n\n[Estrofe 3]\n— E então eu vos disse: “Eis que venho!” Sobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!”\n\n[Refrão]\n\n[Estrofe 4]\n— Boas-novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=17&mes=1&ano=2027",
+      "origem": "web",
+      "musica_id": "fd68af09-746f-5661-917f-1c71699d52dd",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

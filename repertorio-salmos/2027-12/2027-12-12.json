@@ -1,0 +1,29 @@
+{
+  "data": "2027-12-12",
+  "titulo": "3º Domingo do Advento",
+  "cor": "rosa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sf 3,14-18a · Salmo: Is 12 — refrão: Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel! · 2ª Leitura: Fl 4,4-7 · Evangelho: Lc 3,10-18",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Is 12,2-3.4bcd.5-6 (R. 6)",
+      "refrao": "Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel!",
+      "texto": "— Eis o Deus, meu Salvador, eu confio e nada temo; o Senhor é minha força, meu louvor e salvação. Com alegria bebereis no manancial da salvação, e direis naquele dia: “Dai louvores ao Senhor.\n— Invocai seu santo nome, anunciai suas maravilhas, entre os povos proclamai que seu nome é o mais sublime.\n— Louvai cantando ao nosso Deus, que fez prodígios e portentos, publicai em toda a terra suas grandes maravilhas! Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel!”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Cântico de Isaías (Is 12) — Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Is 12,2-3.4bcd.5-6 (R. 6)\n\n[Refrão]\nExultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel!\n\n[Estrofe 1]\n— Eis o Deus, meu Salvador, eu confio e nada temo; o Senhor é minha força, meu louvor e salvação. Com alegria bebereis no manancial da salvação, e direis naquele dia: “Dai louvores ao Senhor.\n\n[Refrão]\n\n[Estrofe 2]\n— Invocai seu santo nome, anunciai suas maravilhas, entre os povos proclamai que seu nome é o mais sublime.\n\n[Refrão]\n\n[Estrofe 3]\n— Louvai cantando ao nosso Deus, que fez prodígios e portentos, publicai em toda a terra suas grandes maravilhas! Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel!”",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=12&mes=12&ano=2027",
+      "origem": "web",
+      "musica_id": "c5551518-8c8d-5f20-a375-89d0d1e85490",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

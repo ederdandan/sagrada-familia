@@ -1,0 +1,29 @@
+{
+  "data": "2027-05-16",
+  "titulo": "Domingo de Pentecostes",
+  "cor": "vermelha",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 2,1-11 · Salmo: Sl 103 — refrão: Enviai o vosso Espírito, Senhor, e da terra toda a face renovai. · 2ª Leitura: 1Cor 12,3b-7.12-13 · Evangelho: Jo 20,19-23 · Sequência de Pentecostes (Veni Sancte Spiritus)",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 103",
+      "refrao": "Enviai o vosso Espírito, Senhor, e da terra toda a face renovai.",
+      "texto": "— Bendize, ó minha alma, ao Senhor! Ó meu Deus e meu Senhor, como sois grande! Quão numerosas, ó Senhor, são vossas obras! Encheu-se a terra com as vossas criaturas!\n— Se tirais o seu respiro, elas perecem e voltam para o pó de onde vieram. Enviais o vosso espírito e renascem e da terra toda a face renovais.\n— Que a glória do Senhor perdure sempre, e alegre-se o Senhor em suas obras! Hoje seja-lhe agradável o meu canto, pois o Senhor é a minha grande alegria"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 103 — Enviai o vosso Espírito, Senhor, e da terra toda a face renovai.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 103\n\n[Refrão]\nEnviai o vosso Espírito, Senhor, e da terra toda a face renovai.\n\n[Estrofe 1]\n— Bendize, ó minha alma, ao Senhor! Ó meu Deus e meu Senhor, como sois grande! Quão numerosas, ó Senhor, são vossas obras! Encheu-se a terra com as vossas criaturas!\n\n[Refrão]\n\n[Estrofe 2]\n— Se tirais o seu respiro, elas perecem e voltam para o pó de onde vieram. Enviais o vosso espírito e renascem e da terra toda a face renovais.\n\n[Refrão]\n\n[Estrofe 3]\n— Que a glória do Senhor perdure sempre, e alegre-se o Senhor em suas obras! Hoje seja-lhe agradável o meu canto, pois o Senhor é a minha grande alegria",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=16&mes=5&ano=2027",
+      "origem": "web",
+      "musica_id": "9aba4531-4ffe-5a5e-9df3-8745b3eb31ed",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

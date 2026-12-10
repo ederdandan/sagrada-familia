@@ -1,0 +1,29 @@
+{
+  "data": "2027-09-19",
+  "titulo": "25º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sb 2,12.17-20 · Salmo: Sl 53 — refrão: É o Senhor quem sustenta minha vida! · 2ª Leitura: Tg 3,16-4,3 · Evangelho: Mc 9,30-37",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 53",
+      "refrao": "É o Senhor quem sustenta minha vida!",
+      "texto": "— Por vosso nome, salvai-me, Senhor; e dai-me a vossa justiça! Ó meu Deus, atendei minha prece e escutai as palavras que eu digo!\n— Pois contra mim orgulhosos se insurgem, e violentos perseguem-me a vida: não há lugar para Deus aos seus olhos. Quem me protege e me ampara é meu Deus; é o Senhor quem sustenta minha vida!\n— Quero ofertar-vos o meu sacrifício, de coração e com muita alegria; quero louvar, ó Senhor, vosso nome, quero cantar vosso nome que é bom"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 53 — É o Senhor quem sustenta minha vida!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 53\n\n[Refrão]\nÉ o Senhor quem sustenta minha vida!\n\n[Estrofe 1]\n— Por vosso nome, salvai-me, Senhor; e dai-me a vossa justiça! Ó meu Deus, atendei minha prece e escutai as palavras que eu digo!\n\n[Refrão]\n\n[Estrofe 2]\n— Pois contra mim orgulhosos se insurgem, e violentos perseguem-me a vida: não há lugar para Deus aos seus olhos. Quem me protege e me ampara é meu Deus; é o Senhor quem sustenta minha vida!\n\n[Refrão]\n\n[Estrofe 3]\n— Quero ofertar-vos o meu sacrifício, de coração e com muita alegria; quero louvar, ó Senhor, vosso nome, quero cantar vosso nome que é bom",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=19&mes=9&ano=2027",
+      "origem": "web",
+      "musica_id": "2e11ff33-dce8-5133-98c2-7cd86b432274",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

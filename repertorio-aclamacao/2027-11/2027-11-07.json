@@ -1,0 +1,29 @@
+{
+  "data": "2027-11-07",
+  "titulo": "Todos os Santos",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Ap 7, 2-4. 9-14 · Salmo: Sl 23(24) — refrão: É assim a geração dos que procuram o Senhor! · 2ª Leitura: 1Jo 3, 1-3 · Evangelho: Mt 5, 1-12a",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "Mt 11,28",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "Vinde a mim, todos vós que estais cansados e penais a carregar pesado fardo, e descanso eu vos darei, diz o Senhor."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — Vinde a mim, todos vós que estais cansados e penais",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: Mt 11,28\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nVinde a mim, todos vós que estais cansados e penais a carregar pesado fardo, e descanso eu vos darei, diz o Senhor.",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/07-11-2027/",
+      "origem": "web",
+      "musica_id": "d100d2f3-5981-54fc-9286-3de8bcc6bfc4",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

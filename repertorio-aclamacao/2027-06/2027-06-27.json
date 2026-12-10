@@ -1,0 +1,29 @@
+{
+  "data": "2027-06-27",
+  "titulo": "13º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sb 1,13-15.2,23-24 · Salmo: Sl 29(30) — refrão: Eu vos exalto, ó Senhor, pois me livrastes e preservastes minha vida da morte! · 2ª Leitura: 2Cor 8,7-15 · Evangelho: Mc 5,21-43",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "Cf. 2Tm 1,10",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "Jesus Cristo, Salvador, destruiu o mal e a morte; fez brilhar, pelo Evangelho, a luz e a vida imperecíveis."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — Jesus Cristo, Salvador, destruiu o mal e a morte; fez",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: Cf. 2Tm 1,10\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nJesus Cristo, Salvador, destruiu o mal e a morte; fez brilhar, pelo Evangelho, a luz e a vida imperecíveis.",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/27-06-2027/",
+      "origem": "web",
+      "musica_id": "f34cfa72-f608-5719-9996-9683352a8110",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

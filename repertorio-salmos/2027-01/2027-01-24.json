@@ -1,0 +1,29 @@
+{
+  "data": "2027-01-24",
+  "titulo": "3º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Jn 3,1-5.10 · Salmo: Sl 24 — refrão: Mostrai-me, ó Senhor, vossos caminhos, vossa verdade me oriente e me conduza! · 2ª Leitura: 1Cor 7,29-31 · Evangelho: Mc 1,14-20",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 24",
+      "refrao": "Mostrai-me, ó Senhor, vossos caminhos, vossa verdade me oriente e me conduza!",
+      "texto": "— Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação.\n— Recordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!\n— O Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 24 — Mostrai-me, ó Senhor, vossos caminhos, vossa verdade me oriente e me conduza!",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 24\n\n[Refrão]\nMostrai-me, ó Senhor, vossos caminhos, vossa verdade me oriente e me conduza!\n\n[Estrofe 1]\n— Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação.\n\n[Refrão]\n\n[Estrofe 2]\n— Recordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!\n\n[Refrão]\n\n[Estrofe 3]\n— O Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=24&mes=1&ano=2027",
+      "origem": "web",
+      "musica_id": "14984c2c-8c2f-5390-855b-e6e3664076c7",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

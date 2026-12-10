@@ -1,0 +1,29 @@
+{
+  "data": "2027-05-09",
+  "titulo": "Ascensão do Senhor",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 1,1-11 · Salmo: Sl 46 — refrão: Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta. · 2ª Leitura: Ef 1,17-23 · Evangelho: Mc 16,15-20",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 46",
+      "refrao": "Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta.",
+      "texto": "— Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria! Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.\n— Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta. Salmodiai ao nosso Deus ao som da harpa, salmodiai ao som da harpa ao nosso Rei!\n— Porque Deus é o grande Rei de toda a terra, ao som da harpa acompanhai os seus louvores! Deus reina sobre todas as nações, está sentado no seu trono glorioso"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 46 — Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 46\n\n[Refrão]\nPor entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta.\n\n[Estrofe 1]\n— Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria! Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.\n\n[Refrão]\n\n[Estrofe 2]\n— Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta. Salmodiai ao nosso Deus ao som da harpa, salmodiai ao som da harpa ao nosso Rei!\n\n[Refrão]\n\n[Estrofe 3]\n— Porque Deus é o grande Rei de toda a terra, ao som da harpa acompanhai os seus louvores! Deus reina sobre todas as nações, está sentado no seu trono glorioso",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=9&mes=5&ano=2027",
+      "origem": "web",
+      "musica_id": "bde9014e-7745-50ce-be2b-0421d59f03dc",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

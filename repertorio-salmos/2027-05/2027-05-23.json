@@ -1,0 +1,29 @@
+{
+  "data": "2027-05-23",
+  "titulo": "Santíssima Trindade",
+  "cor": "branca",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Dt 4,32-34.39-40 · Salmo: Sl 32 — refrão: Feliz o povo que o Senhor escolheu por sua herança. · 2ª Leitura: Rm 8,14-17 · Evangelho: Mt 28,16-20",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 32",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança.",
+      "texto": "— Reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\n— A palavra do Senhor criou os céus, e o sopro de seus lábios, as estrelas. Ele falou e toda a terra foi criada, ele ordenou e as coisas todas existiram.\n— Mas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\n— No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 32 — Feliz o povo que o Senhor escolheu por sua herança.",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 32\n\n[Refrão]\nFeliz o povo que o Senhor escolheu por sua herança.\n\n[Estrofe 1]\n— Reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\n\n[Refrão]\n\n[Estrofe 2]\n— A palavra do Senhor criou os céus, e o sopro de seus lábios, as estrelas. Ele falou e toda a terra foi criada, ele ordenou e as coisas todas existiram.\n\n[Refrão]\n\n[Estrofe 3]\n— Mas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\n\n[Refrão]\n\n[Estrofe 4]\n— No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=23&mes=5&ano=2027",
+      "origem": "web",
+      "musica_id": "0e42afc6-d46f-5bcd-851f-e9bc8fb8b1ab",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

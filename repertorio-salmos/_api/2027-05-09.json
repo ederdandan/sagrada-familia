@@ -1,0 +1,51 @@
+{
+ "data": "09/05/2027",
+ "liturgia": "Ascensão do Senhor, Solenidade",
+ "cor": "Branco",
+ "oracoes": {
+  "coleta": "Deus todo-poderoso, fazei-nos exultar de santa alegria e fervorosa ação de graças, pois na ascensão de Cristo vosso Filho nossa humanidade foi elevada junto a vós e, tendo ele nos precedido como nossa cabeça, nos chama para a glória como membros do seu corpo. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+  "oferendas": "Senhor, na festa da venerável ascensão do vosso Filho nós vos apresentamos humildemente este sacrifício. Concedei que, por este intercâmbio de dons, sejamos elevados às realidades do céu. Por Cristo, nosso Senhor.",
+  "comunhao": "Deus eterno e todo-poderoso, que nos concedeis conviver na terra com os mistérios divinos, fazei que nossos corações se voltem com fervor para o alto, onde está, junto de vós, a nossa natureza humana. Por Cristo, nosso Senhor.",
+  "extras": []
+ },
+ "leituras": {
+  "primeiraLeitura": [
+   {
+    "referencia": "At 1, 1-11",
+    "titulo": "Leitura dos Atos dos Apóstolos",
+    "texto": "No meu primeiro livro, ó Teófilo, já tratei de tudo o que Jesus fez e ensinou, desde o começo, 2até ao dia em que foi levado para o céu, depois de ter dado instruções pelo Espírito Santo, aos apóstolos que tinha escolhido. 3Foi a eles que Jesus se mostrou vivo, depois da sua paixão, com numerosas provas. Durante quarenta dias, apareceu-lhes falando do Reino de Deus. 4Durante uma refeição, deu-lhes esta ordem: “Não vos afasteis de Jerusalém, mas esperai a realização da promessa do Pai, da qual vós me ouvistes falar: 5ʽJoão batizou com água; vós, porém, sereis batizados com o Espírito Santo, dentro de poucos dias’”. 6Então os que estavam reunidos perguntaram a Jesus: “Senhor, é agora que vais restaurar o Reino em Israel?”,7Jesus respondeu: “Não vos cabe saber os tempos e os momentos que o Pai determinou com a sua própria autoridade. 8Mas recebereis o poder do Espírito Santo que descerá sobre vós, para serdes minhas testemunhas em Jerusalém, em toda a Judeia e na Samaria, e até os confins da terra”. 9Depois de dizer isso, Jesus foi levado ao céu, à vista deles. Uma nuvem o encobriu, de forma que seus olhos não podiam mais vê-lo. 10Os apóstolos continuavam olhando para o céu, enquanto Jesus subia. Apareceram então dois homens vestidos de branco, 11que lhes disseram: “Homens da Galileia, por que ficais aqui, parados, olhando para o céu? Esse Jesus que vos foi levado para o céu, virá do mesmo modo como o vistes partir para o céu”."
+   }
+  ],
+  "salmo": [
+   {
+    "referencia": "Sl 46",
+    "refrao": "Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta.",
+    "texto": "— Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria! Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.\n— Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta. Salmodiai ao nosso Deus ao som da harpa, salmodiai ao som da harpa ao nosso Rei!\n— Porque Deus é o grande Rei de toda a terra, ao som da harpa acompanhai os seus louvores! Deus reina sobre todas as nações, está sentado no seu trono glorioso"
+   }
+  ],
+  "segundaLeitura": [
+   {
+    "referencia": "Ef 1, 17-23",
+    "titulo": "Leitura da Carta de São Paulo aos Efésios",
+    "texto": "Irmãos: 17O Deus de nosso Senhor Jesus Cristo, o Pai a quem pertence a glória, vos dê um espírito de sabedoria que vo-lo revele e faça verdadeiramente conhecer. 18Que ele abra o vosso coração à sua luz, para que saibais qual a esperança que o seu chamamento vos dá, qual a riqueza da glória que está na vossa herança com os santos, 19e que imenso poder ele exerceu em favor de nós que cremos, de acordo com a sua ação e força onipotente. 20Ele manifestou sua força em Cristo, quando o ressuscitou dos mortos e o fez sentar-se à sua direita nos céus, 21bem acima de toda a autoridade, poder, potência, soberania ou qualquer título que se possa nomear, não somente neste mundo, mas ainda no mundo futuro. 22Sim, ele pôs tudo sob os seus pés e fez dele, que está acima de tudo, a Cabeça da Igreja, 23que é o seu corpo, a plenitude daquele que possui a plenitude universal."
+   },
+   {
+    "referencia": "Ef 4, 1-7. 11-13",
+    "titulo": "Leitura da Carta de São Paulo aos Efésios",
+    "texto": "Irmãos, 1eu, prisioneiro no Senhor, vos exorto a caminhardes de acordo com a vocação que recebestes: 2com toda a humildade e mansidão, suportai-vos uns aos outros com paciência, no amor. 3Aplicai-vos a guardar a unidade do espírito pelo vínculo da paz. 4Há um só Corpo e um só Espírito, como também é uma só a esperança à qual fostes chamados. 5Há um só Senhor, uma só fé, um só batismo, 6um só Deus e Pai de todos, que reina sobre todos, age por meio de todos e permanece em todos. 7Cada um de nós recebeu a graça na medida em que Cristo lha deu. 11E foi ele quem instituiu alguns como apóstolos, outros como profetas, outros ainda como evangelistas, outros, enfim, como pastores e mestres. 12Assim, ele capacitou os santos para o ministério, para edificar o corpo de Cristo, 13até que cheguemos todos juntos à unidade da fé e do conhecimento do Filho de Deus, ao estado do homem perfeito e à estatura de Cristo em sua plenitude."
+   }
+  ],
+  "evangelho": [
+   {
+    "referencia": "Mc 16, 15-20",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Marcos",
+    "texto": "Naquele tempo, Jesus se manifestou aos onze discípulos, 15e disse-lhes: “Ide pelo mundo inteiro e anunciai o Evangelho a toda criatura! 16Quem crer e for batizado será salvo. Quem não crer será condenado. 17Os sinais que acompanharão aqueles que crerem serão estes: expulsarão demônios em meu nome, falarão novas línguas; 18se pegarem em serpentes ou beberem algum veneno mortal, não lhes fará mal algum; quando impuserem as mãos sobre os doentes, eles ficarão curados”.19Depois de falar com os discípulos, o Senhor Jesus foi levado ao céu, e sentou-se à direita de Deus.20Os discípulos então saíram e pregaram por toda parte. O Senhor os ajudava e confirmava sua palavra por meio dos sinais que a acompanhavam."
+   }
+  ],
+  "extras": []
+ },
+ "antifonas": {
+  "entrada": "Reinos da terra, celebrai o nosso Deus, cantai lhe salmos! Dai glória a Deus e exaltai o seu poder por sobre as nuvens, aleluia. (Cf. Sl 67,33.35)",
+  "comunhao": "Oferecendo um único sacrifício pelos pecados, Cristo está sentado para sempre à direita de Deus, aleluia. (Cf. Hb 10.12)"
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "data": "2027-05-16",
+  "titulo": "Domingo de Pentecostes",
+  "cor": "vermelha",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: At 2,1-11 · Salmo: Sl 103 — refrão: Enviai o vosso Espírito, Senhor, e da terra toda a face renovai. · 2ª Leitura: 1Cor 12,3b-7.12-13 · Evangelho: Jo 20,19-23 · Sequência de Pentecostes (Veni Sancte Spiritus)",
+  "leituras_completas": {
+    "aclamacao": {
+      "referencia": "",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "versiculo": "Vinde, Espírito Divino, e enchei com vossos dons os corações dos fiéis, e acendei neles o amor, como um fogo abrasador!"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "aclamacao",
+      "titulo": "Aclamação — Vinde, Espírito Divino, e enchei com vossos dons",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — versículo da aclamação ao Evangelho, aguardando cifragem.\nReferência: não informada na fonte\n\n[Refrão]\nAleluia, Aleluia, Aleluia.\n\n[Versículo]\nVinde, Espírito Divino, e enchei com vossos dons os corações dos fiéis, e acendei neles o amor, como um fogo abrasador!",
+      "youtube": null,
+      "fonte": "Escola de Liturgia (CNBB)",
+      "fonte_url": "https://escoladeliturgia.com.br/liturgia/16-05-2027/",
+      "origem": "web",
+      "musica_id": "5305d6c6-a074-5bae-84e5-0663ef512c27",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}

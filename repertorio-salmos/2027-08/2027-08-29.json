@@ -1,0 +1,29 @@
+{
+  "data": "2027-08-29",
+  "titulo": "22º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Dt 4, 1-2. 6-8 · Salmo: Sl 14 — refrão: Senhor, quem morará em vossa casa e no vosso monte santo habitará? · 2ª Leitura: Tg 1, 17-18. 21b-22. 27 · Evangelho: Mc 7, 1-8. 14-15. 21-23",
+  "leituras_completas": {
+    "salmo": {
+      "referencia": "Sl 14",
+      "refrao": "Senhor, quem morará em vossa casa e no vosso monte santo habitará?",
+      "texto": "— É aquele que caminha sem pecado e pratica a justiça fielmente; que pensa a verdade no seu íntimo e não solta em calúnias sua língua.\n— Que em nada prejudica o seu irmão, nem cobre de insultos seu vizinho; que não dá valor algum ao homem ímpio, mas honra os que respeitam o Senhor.\n— Não empresta o seu dinheiro com usura, nem se deixa subornar contra o inocente. Jamais vacilará quem vive assim"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "salmo",
+      "titulo": "Salmo 14 — Senhor, quem morará em vossa casa e no vosso monte santo habitará?",
+      "autor": null,
+      "tom": null,
+      "conteudo": "SEM CIFRA — letra do salmo responsorial, aguardando cifragem.\nReferência: Sl 14\n\n[Refrão]\nSenhor, quem morará em vossa casa e no vosso monte santo habitará?\n\n[Estrofe 1]\n— É aquele que caminha sem pecado e pratica a justiça fielmente; que pensa a verdade no seu íntimo e não solta em calúnias sua língua.\n\n[Refrão]\n\n[Estrofe 2]\n— Que em nada prejudica o seu irmão, nem cobre de insultos seu vizinho; que não dá valor algum ao homem ímpio, mas honra os que respeitam o Senhor.\n\n[Refrão]\n\n[Estrofe 3]\n— Não empresta o seu dinheiro com usura, nem se deixa subornar contra o inocente. Jamais vacilará quem vive assim",
+      "youtube": null,
+      "fonte": "Liturgia Diária (API)",
+      "fonte_url": "https://liturgia.up.railway.app/v2/?dia=29&mes=8&ano=2027",
+      "origem": "web",
+      "musica_id": "4d83a58f-be6d-53b8-a9fc-5438af6131c1",
+      "reutilizada_do_acervo": false
+    }
+  ]
+}
