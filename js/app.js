@@ -445,7 +445,7 @@ async function telaMissa(id) {
       ${m.observacoes ? `<p class="obs">${esc(m.observacoes)}</p>` : ''}
       <div class="acoes">
         <a class="btn primary" href="#/palco/${m.id}">${icon('stage')} Modo Palco</a>
-        <button class="btn ghost" data-act="pdf">${icon('pdf')} Baixar PDF</button>
+        ${eAdmin() ? `<button class="btn ghost" data-act="pdf">${icon('pdf')} Baixar PDF</button>` : '<span class="dica pdf-so-admin">Download do PDF só para administradores</span>'}
         ${ed ? `<button class="btn ghost" data-act="clonar">${icon('copy')} Clonar</button>
         <button class="btn ghost" data-act="padroes">${icon('plus')} Músicas padrões</button>
         <button class="btn ghost" data-act="avisar">${icon('bell')} Avisar a banda</button>
@@ -540,7 +540,7 @@ async function telaMissa(id) {
       return;
     }
     if (act === 'novo-momento') return dialogoNovoMomento();
-    if (act === 'pdf') return dialogoPDF(m, lit);
+    if (act === 'pdf') { if (!eAdmin()) { toast('Só administradores podem baixar o PDF das cifras.', 'erro'); return; } return dialogoPDF(m, lit); }
     if (act === 'editar') return editarMissa(m);
     if (act === 'padroes') {
       const fim = salvarComeco(t, { texto: 'Adicionando…', tela: 'Adicionando músicas padrões…' });
@@ -1713,6 +1713,7 @@ async function telaAdmin() {
 
 // ================================================================== PDF do repertório
 function dialogoPDF(m, lit) {
+  if (!eAdmin()) { toast('Só administradores podem baixar o PDF das cifras.', 'erro'); return; }
   const s = sheet(`
     <form class="form">
       <p>Gera um PDF A4 com capa e uma página por canto, já nos tons da banda.</p>

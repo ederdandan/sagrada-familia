@@ -1,0 +1,42 @@
+{
+  "ato-penitencial": {
+    "momento": "ato-penitencial",
+    "titulo": "Senhor, Tende Piedade de Nós",
+    "autor": "Irmã Míria T. Kolling",
+    "tom": "C",
+    "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+    "fonte": "Universo Litúrgico",
+    "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+    "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+  },
+  "gloria": {
+    "momento": "gloria",
+    "titulo": "Glória a Deus nas Alturas",
+    "autor": "Pe. Lindomar Lopes Silva",
+    "tom": "G",
+    "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+    "fonte": "Universo Litúrgico",
+    "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+    "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+  },
+  "santo": {
+    "momento": "santo",
+    "titulo": "Santo, Senhor, Deus do Universo",
+    "autor": "José Acácio Santana",
+    "tom": "C",
+    "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+    "fonte": "Universo Litúrgico",
+    "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+    "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+  },
+  "cordeiro": {
+    "momento": "cordeiro",
+    "titulo": "Cordeiro de Deus",
+    "autor": "Marcelo Oliveira — letra: Missal Romano",
+    "tom": "G",
+    "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+    "fonte": "Cifra Club",
+    "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+    "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+  }
+}

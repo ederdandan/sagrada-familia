@@ -1,0 +1,211 @@
+{
+  "data": "2027-02-28",
+  "titulo": "3º Domingo da Quaresma",
+  "cor": "roxo",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Ex 20, 1-17 · Salmo: Sl 18 — refrão: Senhor, tens palavras de vida eterna. · 2ª Leitura: 1Cor 1, 22-25 · Evangelho: Jo 2, 13-25",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Ex 20, 1-17",
+      "titulo": "Leitura do Livro do Êxodo",
+      "texto": "Naqueles dias, 1Deus pronunciou todas estas palavras: 2“Eu sou o Senhor teu Deus que te tirou do Egito, da casa da escravidão. 3Não terás outros deuses além de mim. 4Não farás para ti imagem esculpida, nem figura alguma do que existe em cima, nos céus, ou embaixo, na terra, ou do que existe nas águas, debaixo da terra. 5Não te prostrarás diante desses deuses nem lhes prestarás culto, pois eu sou o Senhor teu Deus, um Deus ciumento. Castigo a culpa dos pais nos filhos até à terceira e quarta geração dos que me odeiam, 6mas uso da misericórdia por mil gerações com aqueles que me amam e guardam os meus mandamentos. 7Não pronunciarás o nome do Senhor teu Deus em vão, porque o Senhor não deixará sem castigo quem pronunciar seu nome em vão. 8Lembra-te de santificar o dia de sábado. 9Trabalharás durante seis dias e farás todos os teus trabalhos, 10mas o sétimo dia é sábado dedicado ao Senhor teu Deus. Não farás trabalho algum, nem tu, nem teu filho, nem tua filha, nem teu escravo, nem tua escrava, nem teu gado, nem o estrangeiro que vive em tuas cidades. 11Porque o Senhor fez em seis dias o céu e a terra, o mar e tudo o que eles contêm; mas no sétimo dia descansou. Por isso o Senhor abençoou o dia do sábado e o santificou. 12Honra teu pai e tua mãe, para que vivas longos anos na terra que o Senhor teu Deus te dará. 13Não matarás. 14Não cometerás adultério. 15Não furtarás. 16Não levantarás falso testemunho contra o teu próximo. 17Não cobiçarás a casa do teu próximo. Não cobiçarás a mulher do teu próximo, nem seu escravo, nem sua escrava, nem seu boi, nem seu jumento, nem coisa alguma que lhe pertença”."
+    },
+    "salmo": {
+      "referencia": "Sl 18",
+      "refrao": "Senhor, tens palavras de vida eterna.",
+      "texto": "— A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\n— Os preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\n— É puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\n— Mais desejáveis do que o ouro são eles, do que o ouro refinado. Suas palavras são mais doces que o mel, que o mel que sai dos favos."
+    },
+    "segunda_leitura": {
+      "referencia": "1Cor 1, 22-25",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "texto": "Irmãos: 22Os judeus pedem sinais milagrosos, os gregos procuram sabedoria; 23nós, porém, pregamos Cristo crucificado, escândalo para os judeus e insensatez para os pagãos. 24Mas, para os que são chamados, tanto judeus como gregos, esse Cristo é poder de Deus e sabedoria de Deus. 25Pois o que é dito insensatez de Deus é mais sábio do que os homens, e o que é dito fraqueza de Deus é mais forte do que os homens."
+    },
+    "evangelho": {
+      "referencia": "Jo 2, 13-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+      "texto": "Estava próxima a Páscoa dos judeus e Jesus subiu a Jerusalém. 14No Templo, encontrou os vendedores de bois, ovelhas e pombas e os cambistas que estavam aí sentados. 15Fez então um chicote de cordas e expulsou todos do Templo, junto com as ovelhas e os bois; espalhou as moedas e derrubou as mesas dos cambistas. 16E disse aos que vendiam pombas: “Tirai isso daqui! Não façais da casa de meu Pai uma casa de comércio!”\n17Seus discípulos lembraram-se, mais tarde, que a Escritura diz: “O zelo por tua casa me consumirá”.\n18Então os judeus perguntaram a Jesus: “Que sinal nos mostras para agir assim?”\n19Ele respondeu: “Destruí este Templo, e em três dias eu o levantarei”.\n20Os judeus disseram: “Quarenta e seis anos foram precisos para a construção deste santuário e tu o levantarás em três dias?”\n21Mas Jesus estava falando do Templo do seu corpo. 22Quando Jesus ressuscitou, os discípulos lembraram-se do que ele tinha dito e acreditaram na Escritura e na palavra dele.\n23Jesus estava em Jerusalém durante a festa da Páscoa. Vendo os sinais que realizava, muitos creram no seu nome. 24Mas Jesus não lhes dava crédito, pois ele conhecia a todos; 25e não precisava do testemunho de ninguém acerca do ser humano, porque ele conhecia o homem por dentro."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "A lei do Senhor é perfeita",
+      "autor": "Músicas Católicas",
+      "tom": "E",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/salmo-18-a-lei-do-senhor-deus-e-perfeita/",
+      "conteudo": "Tom: E\n\n[Refrão]\nE                B         A\nA lei do Senhor Deus é perfeita\nC#m      B  A\nAlegria ao coração\nF#m     A   D   B\nAlegria ao coração\n\n[Estrofe 1]\nC           D               E\nA lei do Senhor Deus é perfeita\nC    D            E\nConforto para a alma\nA        B  G#m B C#m  B\nO testemunho do senhor é fiel\nA E       A      B\nSabedoria dos humildes\n\n[Refrão]\nE                B         A\nA lei do Senhor Deus é perfeita\nC#m      B  A\nAlegria ao coração\nF#m     A   D   B\nAlegria ao coração\n\n[Estrofe 2]\nC        D          E\nÉ puro o temor do senhor\nC   D          E\nImutável para sempre\nA            B          C#m   B\nOs julgamentos do Senhor são corretos\ne justos igualmente\n\n[Refrão]\nE                B         A\nA lei do Senhor Deus é perfeita\nC#m      B  A\nAlegria ao coração\nF#m     A   D   B\nAlegria ao coração\n\n[Estrofe 3]\nA         G#m  B    C#m\nMais desejáveis do que o ouro são eles,\ndo que o ouro refinado\nA              G#m    B     C#m  B\nSuas palavras são mais doces que o mel,\nque o mel que sai dos favos\n\n[Refrão]\nE                B         A\nA lei do Senhor Deus é perfeita\nC#m      B  A\nAlegria ao coração\nF#m     A   D   B\nAlegria ao coração"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Eis o tempo de conversão",
+      "autor": "Pe. José Weber",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=qswIiK_eTOQ",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/eis-o-tempo-de-conversao/imprimir.html",
+      "conteudo": "Tom: D\n\n[Intro] D  G  A7  D\n        Bm  Em7  A7  D\n        D7  G  G/A  D9/F#\n        Bm  A7(4/9)  A7(9)  D\n\n[Refrão]\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\nD/F#       G      A/G      D/F#\nAo Pai voltemos, juntos andemos\nBm     Em7      A7    D\nEis o tempo de conversão!\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\nD/F#       G      A/G      D/F#\nAo Pai voltemos, juntos andemos\nBm     Em7      A7    D\nEis o tempo de conversão!\n\n[Primeira Parte]\n      D/F#         Am\nOs caminhos do Senhor\n     B7            Em\nSão verdade, são amor\n     Em/D         A/C#\nDirigi os passos meus\n          A          D\nEm vós espero, ó Senhor!\n      D/F#         Dm7\nEle guia ao bom caminho\n        D#°           Em\nQuem errou e quer voltar\n       Em7         A/C#\nEle é bom, fiel e justo\n     A              D\nEle busca e vem salvar\n\n[Refrão]\nD/F#   Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D\nEis o dia da salvação\n D/F#      G      A4       Bm\nAo Pai voltemos, juntos andemos\nBm/E   A4       A7     D\nEis o tempo de conversão!\n\n[Segunda Parte]\n     D/F#\nViverei com o Senhor\n    B7          Em\nEle é o meu sustento\n       Em7         A/C#\nEu confio, mesmo quando\n       A              D\nMinha dor não mais aguento\n       D/F#          Cº\nTem valor aos olhos seus\n        B7           Em\nMeu sofrer e meu morrer\n      Em/D        A/C#\nLibertai o vosso servo\n     A         D\nE fazei-o reviver!\n\n[Refrão]\nD      Bm       A7    D\nEis o tempo de conversão\nBm     Em     A7   D/F#\nEis o dia da salvação\nD7         G      Em       A\nAo Pai voltemos, juntos andemos\nD      G        A7    D\nEis o tempo de conversão!"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Volta, meu povo, ao teu Senhor",
+      "autor": "Pe. José Weber",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=f2UU8uceGQo",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cf-2014/volta-meu-povo-ao-teu-senhor/imprimir.html",
+      "conteudo": "Tom: C\n[Intro] Am  Dm  G  C  Am  Dm  G\n\n[Refrão]\nC          F        G    C\nVolta, meu povo, ao teu Senhor\nEm    Am      B7  Em\nE exultará teu coração\nC     F      G    C\nEle será teu condutor\nAm     Dm        G7    C\nTua esperança de salvação (bis)\n( Dm  G7  C )\n\n[Estrofe 1]\nAm        Em Am\n1. Se confessas teu pecado\nG            Am\nEle é justo e compassivo\nF\nCantarás purificado\nDm                 G7\nOs louvores do Deus vivo\n\n[Refrão]\nC          F        G    C\nVolta, meu povo, ao teu Senhor\nEm    Am      B7  Em\nE exultará teu coração\nC     F      G    C\nEle será teu condutor\nAm     Dm        G7    C\nTua esperança de salvação (bis)\n\n[Estrofe 2]\nAm           Em  Am\n2. Nossas vidas tão dispersas\nG            Am\nNosso Deus as juntará\nF\nE seremos novo povo\nDm                 G7\nEle nos renovará\n\n[Refrão]\nC          F        G    C\nVolta, meu povo, ao teu Senhor\nEm    Am      B7  Em\nE exultará teu coração\nC     F      G    C\nEle será teu condutor\nAm     Dm        G7    C\nTua esperança de salvação (bis)\n\n[Estrofe 3]\nAm           Em  Am\n3. Se voltares ao Senhor\nG            Am\nEle a ti se voltará\nF\nPois imenso é seu amor\nDm                 G7\nE jamais se acabará\n\n[Refrão]\nC          F        G    C\nVolta, meu povo, ao teu Senhor\nEm    Am      B7  Em\nE exultará teu coração\nC     F      G    C\nEle será teu condutor\nAm     Dm        G7    C\nTua esperança de salvação (bis)"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Purifica-me, Senhor",
+      "autor": "Pe. João Carlos",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=LM9gl_SXO0M",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com/pe-joao-carlos/purifica-me/",
+      "conteudo": "Tom: C\n[Intro] C  F\n\nC           Am\nPurifica-me, Senhor\nDm\nNas tuas águas\nG       G7\nPurifica-me, Senhor\nC    G7\nCom o fogo santo\nC\nPara então cantar\nAm       Dm\nPara proclamar o teu louvor\nG          G7          C\nPara bendizer e engrandecer o teu amor\nC       C7         F\nPara publicar as tuas maravilhas\nG/C\nCom teu espírito\nG7        C\nPurifica-me, Senhor\n\nC           Am\nRenova-me, Senhor\nDm\nNas tuas águas\nG       G7\nRenova-me, Senhor\nC    G7\nCom o fogo santo\nC           C7    F       G/C\nPara então cantar, com teu espírito\nG7        C\nRenova-me, Senhor\n\n( G/A  A7 )\nD           Bm\nConsagra-me, Senhor\nEm\nNas tuas águas\nA      A7\nConsagra-me, Senhor\nD    A7\nCom o fogo santo\nD\nPara então cantar\nBm         Em\nPara proclamar o teu louvor\nA             A7       D\nPara bendizer e engrandecer o teu amor\nD7           G\nPara publicar as tuas maravilhas\nA/D       A       D    D/F#   G\nCom teu espírito   Consagra-me, Senhor\nA/D       A       D\nCom teu espírito   Consagra-me, Senhor"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Nossa Oferta na Trindade Santa",
+      "autor": "Coral Palestrina",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=Ws240tNo6Ks",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2011/06/nossa-oferta-na-trindade-coral.html",
+      "conteudo": "Tom: F\n\n[Estrofe 1]\nF                    Gm\nQuando esse tudo era nada\n     C            F\nSó três Pessoas havia\n  Dm         Gm\nNuma comunicação de amor\n     C7          F       F7\nEm total e perfeita harmonia\nBb                F\nUma doou-se na Criação\n   Gm                    F\nA outra doou-se na Encarnação\n     Bb          F                 Gm\nE a terceira se doa e trabalha na Igreja\n     C           F\nPor nossa santificação\n\n[Refrão]\n       Bb\nNossa oferta, na Trindade Santa\n                             F\nDe nossas vidas, talentos e bens\n   Dm                         C\nApresentemos, pra que as consagrem\n              Bb       C       F\nPai, Filho e Espírito Santo. Amém\n         Bb\nNossa oferta, na Trindade Santa\n                             F\nDe nossas vidas, talentos e bens\n      Dm               G\nOfereçamos em nome do Pai\n               C7              F\nDo Filho e do Espírito Santo. Amém\n\n[Estrofe 2]\n  F                Gm\nTemos que ser solidários\nC                  F\nSaber nossos bens partilhar\nDm                   Gm\nTal qual o amor Trinitário\nC                  F\nQue se doa no comunicar\n  Bb              F\nO Pai doou-se no Filho\n   Gm             F\nO Filho se deu a nós por amor\nBb              F                 Gm\nE ao Espírito Santo no Pai e no Filho\n     C               F\nPrestemos o nosso louvor"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Aceita, ó Pai, a nossa oferta",
+      "autor": "Ir. Maria de Fátima Ávila / Lindberg Pires",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Livro de Cantos 2011",
+      "fonte_url": "https://www.yumpu.com/pt/document/view/62208512/livrodecantos2011-110125142845-phpapp02/157",
+      "conteudo": "Tom: D\n\n[Refrão]\nD         Bm      G       A\nAceita, ó Pai, a nossa oferta\ntransforma tudo o que te damos\nF#m       Bm      A7      D\nPor Jesus Cristo te pedimos\npois é com Ele que contamos!\n\n[Estrofe 1]\nBm        G       A7      Bm\nOfertamos ao Senhor a nossa luta\npara um mundo mais fraterno construir\nG         Em      A7      D\nComeçando o trabalho em nossa casa\nna família pra depois se difundir\n\n[Refrão]\nD         Bm      G       A\nAceita, ó Pai, a nossa oferta\ntransforma tudo o que te damos\nF#m       Bm      A7      D\nPor Jesus Cristo te pedimos\npois é com Ele que contamos!\n\n[Estrofe 2]\nBm        G       A7      Bm\nOfertamos ao Senhor com alegria\nnossa vida em sacrifício e oblação\nG         Em      A7      D\nPor famílias e povos que não sabem\no que é ser fraterno, ser cristão\n\n[Refrão]\nD         Bm      G       A\nAceita, ó Pai, a nossa oferta\ntransforma tudo o que te damos\nF#m       Bm      A7      D\nPor Jesus Cristo te pedimos\npois é com Ele que contamos!"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "O Senhor é a minha luz e salvação",
+      "autor": "Católicas",
+      "tom": "F",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas-2/salmo-26-27-o-senhor-e-minha-luz-e-salvacao/imprimir.html",
+      "conteudo": "Tom: F\n\n[Refrão]\nF           Cm         Bb\nO Senhor é minha luz e salvação\nGm           C7         F    C7\nO Senhor é minha luz e salvação. (Bis)\n\n[Estrofe 1]\nDm                     Am\nO Senhor é minha luz e salvação\nBb              C  C#º\nDe quem eu terei medo?\nDm                        C/E\nO Senhor é a proteção da minha vida\nBb   Gm       C7\nPerante quem eu tremerei?\n\n[Refrão]\nF           Cm         Bb\nO Senhor é minha luz e salvação\nGm           C7         F\nO Senhor é minha luz e salvação\n\n[Estrofe 2]\nDm                      Am\nAo Senhor eu peço apenas uma coisa\nBb              C\nE é só isto que eu desejo\nDm                      Am\nHabitar no santuário do Senhor\nBb              C  C#º\nPor toda a minha vida\nDm                   C/E\nSaborear a suavidade do Senhor\nBb   Gm       C7\nE contemplá-lo no seu templo\n\n[Refrão]\nF           Cm         Bb\nO Senhor é minha luz e salvação\nGm           C7         F\nO Senhor é minha luz e salvação\n\n[Estrofe 3]\nDm                      Am\nSei que a bondade do Senhor eu hei de ver\nBb          C  C#º\nNa terra dos viventes\nDm                   C/E\nEspera no Senhor e tem coragem,\nBb   Gm       C7\nEspera no Senhor!\n\n[Refrão]\nF           Cm         Bb\nO Senhor é minha luz e salvação\nGm           C7         F    C7\nO Senhor é minha luz e salvação. (Bis)"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu sou o caminho, a verdade e a vida",
+      "autor": "José Acácio Santana",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=4Lfm9KJ-RA4",
+      "fonte": "Músicas para Missa",
+      "fonte_url": "https://musicasparamissa.com.br/musica/eu-sou-o-caminho-a-verdade-e-a-vida-jose-acacio/",
+      "conteudo": "Tom: F\n\n[Refrão]\nF   C7   Dm C7        F    Bb  C7\nEU SOU O  CAMI-NHO, A VERDADE E A VIDA!\nDm  C7  Bb          F Dm     C  F\nEU SOU O CAMINHO, A VERDADE E A VI-DA!\n\n[Estrofe 1]\nF                          C7  F\n1. NINGUÉM CHEGARÁ AO PAI, SE NÃO POR MIM,\nC   F C   F\nPORQUE EU SOU O CAMINHO.\n\n[Refrão]\nF   C7   Dm C7        F    Bb  C7\nEU SOU O  CAMI-NHO, A VERDADE E A VIDA!\nDm  C7  Bb          F Dm     C  F\nEU SOU O CAMINHO, A VERDADE E A VI-DA!\n\n[Estrofe 2]\nF                              C7  F\n2. AS PALAVRAS QUE EU PROCLAMO NÃO SÃO MI-NHAS,\nC        F        C   F\nSÃO DO PAI QUE HABITA EM MIM;\n\n[Refrão]\nF   C7   Dm C7        F    Bb  C7\nEU SOU O  CAMI-NHO, A VERDADE E A VIDA!\nDm  C7  Bb          F Dm     C  F\nEU SOU O CAMINHO, A VERDADE E A VI-DA!\n\n[Estrofe 3]\nF                    C7  F\n3. QUEM ME AMA GUARDARÁ MINHA PALA-VRA,\nC     F    C   F\nNELE O PAI FARÁ MORA-DA\n\n[Refrão]\nF   C7   Dm C7        F    Bb  C7\nEU SOU O  CAMI-NHO, A VERDADE E A VIDA!\nDm  C7  Bb          F Dm     C  F\nEU SOU O CAMINHO, A VERDADE E A VI-DA!\n\n[Estrofe 4]\nF                            C7  F\n4. EM MEU NOME O PAI ENVIARÁ O SANTO ESPÍRITO,\nC      F       C   F\nPARA VOS LEMBRAR DE TU-DO.\n\n[Refrão]\nF   C7   Dm C7        F    Bb  C7\nEU SOU O  CAMI-NHO, A VERDADE E A VIDA!\nDm  C7  Bb          F Dm     C  F\nEU SOU O CAMINHO, A VERDADE E A VI-DA!"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Vinde a mim",
+      "autor": "Ministério São João Paulo II",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/ministerio-sao-joao-paulo-ii/vinde-a-mim/",
+      "conteudo": "Tom: D\n\nD           A       G           A        D\nPreciso de ti Senhor, pois sem ti nada sou\nD      A     G                       A              D\nQuero ser curado, quero ser transformado pelo teu amor\nG                   A\nVinde a mim todos vós que estais cansados\nD        A         G\nsob o peso de vosso fardo\nA           D\nSou Jesus quero te fazer feliz, segue-me\nD                     A                G                 A\nTe darei o reino dos céus, porque és precioso aos olhos meus\nD                  A     G                  A\nSó a tua graça me basta, serás feliz se me seguir"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Santa Cruz",
+      "autor": "Irmã Kelly Patrícia",
+      "tom": "Em",
+      "youtube": "",
+      "fonte": "Música Católica",
+      "fonte_url": "https://www.musicacatolica.com.br/kellypatricia/cifra/kelly-patricia-santa-cruz/",
+      "conteudo": "Tom: Em\nIntro. ( Em D/E )\n\nEm                                              D/E\nClarão que resplandece a eterna Luz\nEm                              D/E\nArma da alma amante guerreira (2x)\n\nEm          D    Em         D   G       B\nÓ Bendita Cruz, adorável Cruz,\nEm          D              Em\nTe adoramos Santa Cruz\n\nEm                              D/E\nEste sinal santo estará\nEm                                  D/E\nNo céu quando o glorioso\nEm\nRei vier julgar.  (2x)\n\nEm          D    Em         D   G       B\nÓ Bendita Cruz, adorável Cruz,\nEm          D              Em\nTe adoramos Santa Cruz\n\n[Refrão]\nEm              C       D       Em\nÓ Santa Cruz adorável\nAm         Bm   Em\nDe onde a vida brotou\nC D             Em\nNós, por ti redimidos\nAm Bm      Em\nA ti cantamos louvor (2x)\n\n[Solo]\nEm, C, D, Em, Am, Bm, Em\n\nEm          D    Em         D   G       B\nÓ Bendita Cruz, adorável Cruz,\nEm          D              Em\nTe adoramos Santa Cruz\n\n[Refrão]\nEm              C       D       Em\nÓ Santa Cruz adorável\nAm         Bm   Em\nDe onde a vida brotou\nC D             Em\nNós, por ti redimidos\nAm Bm      Em\nA ti cantamos louvor"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Guardai-me, ó Deus",
+      "autor": "Comunidade Católica Shalom",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/comunidade-catolica-shalom/guardai-me-deus/",
+      "conteudo": "Tom: C\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!\n\n[Primeiro Verso]\nC        F      Dm    Em   F    Em\nÓ Senhor sois minha herança e minha taça, meu destino está\nDm     Em     (F G#º)\nSeguro em Vossas mãos\nAm     Em     F     G    G#º   Am   Em\nTenho sempre o Senhor ante meus olhos pois se o tenho ao meu\nAm     G#     G4    G\nLado, Não vacilo\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!\n\n[Segundo Verso]\nC        F      Dm    Em   F    Em   Dm\nEis porque meu coração está em festa, minha alma rejubila de\nEm\nAlegria\nF      Em     Dm    Em    (F G#º)\nE até meu corpo no repouso está tranquilo\nAm     Em     F     G    G#º   Am   Em\nPois não haveis de me deixar entregue à morte\nAm     G#     G4    G\nNem vosso amigo conhecer a corrupção\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!\n\n[Terceiro Verso]\nC        F      Dm    Em   F    Em\nVós me ensinais vosso caminho para vida, delícia eterna e\nDm     Em     (F G#º)\nAlegria ao vosso lado\nAm     Em     F     G    G#º   Am   Em   F\nJunto de vós felicidades sem limite, delícia eterna e alegria ao\nG#     G4    G\nVosso lado\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Perdão, Senhor",
+      "autor": "Pe. Zezinho",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/perdao-senhor/simplificada.html",
+      "conteudo": "Tom: C\n[Intro] F  G  C  Am\n         F  G  C\n\n[Primeira Parte]\nC           F      G   C\nPerdão, Senhor, tantos erros cometi\nC           Dm       G   C C7\nPerdão, Senhor, tantas vezes me omiti\nF          G           Em\nPerdão, Senhor, pelos males que causei\nAm           F           G             C    C7\nPelas coisas que falei, pelo irmão que eu julguei\nF          G           Em\nPerdão, Senhor, pelos males que causei\nAm           F           G             C    C7\nPelas coisas que falei, pelo irmão que eu julguei\n\n[Refrão]\nF        G          Em       Am\nPiedade, Senhor, tem piedade, Senhor,\nF          G            C   C7\nMeu pecado vem lavar com teu amor\nF        G           Em        Am\nPiedade, Senhor, tem piedade, Senhor,\nF           G            C\nE liberta minha alma para o amor\n\n[Segunda Parte]\nC           F       G      C\nPerdão, Senhor, por que sou tão pecador\nEm         F       G      C  C7\nPerdão, Senhor, sou pequeno e sem valor\nF         G\nMas mesmo assim tu me amas\nC           Am          F\nQuero então te entregar meu coração\nG            C   C7\nSuplicar o teu perdão\nF         G\nMas mesmo assim tu me amas\n( C  Am  F )\nQuero então te entregar meu coração\nG            C   C7\nSuplicar o teu perdão\n\n[Refrão]\nF        G           C        Am\nPiedade, Senhor, tem piedade, Senhor,\nF          G            C   C7\nMeu pecado vem lavar com teu amor\nF        G           C        Am\nPiedade, Senhor, tem piedade, Senhor,\nF           G            C\nE liberta minha alma para o amor\n\n[Final] C  F"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ó Mãe de bondade",
+      "autor": "Ministério Magnificat",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/ministerio-magnificat/o-mae-de-bondade/",
+      "conteudo": "Tom: D\n[Intro] Bm7  A2  G  D/F#  Em9\n         D/F#  C7M(13)  G/A  A7(9-)\n\nD2               D/F#  G\nÓ Mãe de bondade e misericórdia\nBm7            A2        G\nSanta Virgem Maria Mãe de Deus\nD2                    D/F#   G\nAssim como estivestes de pé junto à cruz\nBm7           A2     G\nDo vosso Amado Filho Jesus\n\nD2               D/F#  G\nÓ Mãe de bondade e misericórdia\nBm7            A2        G\nSanta Virgem Maria Mãe de Deus\nD2                    D/F#   G\nAssim como estivestes de pé junto à cruz\nBm7           A2     G\nDo vosso Amado Filho Jesus\n\nD2               D/F# G     A/G\nEu, pobre e indigno pecador, a vós recorro\nF#m11                      Bm11\nCom todo o afeto do meu coração, implorando a\nE7\nVossa santa piedade\nG               A2       D2\nImplorando a vossa Santa Piedade\n\nD2               D/F#  G\nÓ Mãe de bondade e misericórdia\nBm7            A2        G\nSanta Virgem Maria Mãe de Deus\nD2                    D/F#   G\nAssim como estivestes de pé junto à cruz\nBm7           A2     G\nDo vosso Amado Filho Jesus\n\nD2               D/F# G     A/G\nTambém vos digneis me assistir, não só a mim\nF#m11                      Bm11\nPobre pecador, como a todos os sacerdotes que\nE7\nHoje celebram\nG               A2       D2\nNa santa Igreja a Eucaristia Corpo do Senhor\nD2               D/F# G     A/G\nAuxiliados por vós, possamos oferecer ao Deus\nF#m11                      Bm11\nUno o trino a vítima do seu agrado, Amém\nE7\nAo Deus uno o trino a vítima do seu agrado, Amém"
+    },
+    {
+      "momento": "final",
+      "titulo": "Bendita sejais, Senhora das Dores",
+      "autor": "Tradicional",
+      "tom": "D",
+      "youtube": "",
+      "fonte": "Som e Liturgia",
+      "fonte_url": "https://www.someliturgia.com.br/som-e-liturgia/bendita-sejais-senhora-das-dores/1621/cifra",
+      "conteudo": "Tom: D\n\n[Estrofe 1]\nD      Bm7     Em      A7\nÓ mãe dolorosa, que aflita chorais\nEm     A       G       A       D\nRepleta de angústia, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores\n\n[Estrofe 2]\nD      Bm7     Em      A7\nA voz de Simeão no templo escutais\nEm     A       G       A       D\nCruéis profecias, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores\n\n[Estrofe 3]\nD      Bm7     Em      A7\nO Céu manda um Anjo dizer que fujais\nEm     A       G       A       D\nDa fúria de Herodes, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores\n\n[Estrofe 4]\nD      Bm7     Em      A7\nVoltando do templo, Jesus não achais\nEm     A       G       A       D\nQue susto sofrestes, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores\n\n[Estrofe 5]\nD      Bm7     Em      A7\nQue dor indizível, quando O encontrai\nEm     A       G       A       D\nCom a cruz às costas, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores\n\n[Estrofe 6]\nD      Bm7     Em      A7\nA dor ainda cresce quando contemplais\nEm     A       G       A       D\nJesus expirando, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores\n\n[Estrofe 7]\nD      Bm7     Em      A7\nNo vosso regaço, seu corpo abrigais\nEm     A       G       A       D\nCom ele abraçada, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores\n\n[Estrofe 8]\nD      Bm7     Em      A7\nSem filho e tal filho então suportais\nEm     A       G       A       D\nCruel solidão, Bendita sejais\n\n[Refrão]\nD      Bm7     Em      A7\nBendita sejais, Senhora das Dores\nEm     A       G       A       D\nOuvi nossos rogos, Mãe dos pecadores"
+    },
+    {
+      "momento": "final",
+      "titulo": "Senhora das Dores",
+      "autor": "Sebastião Nunes",
+      "tom": "A",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/sebastiao-nunes/senhora-das-dores/",
+      "conteudo": "Tom: A\n[Intro] Bm7  C#m\n         D  E  A\n         D  E  A  E\n\nA                             F#m                Bm7 F#\nNossa senhora das dores, contemplastes teu filho Jesus\nBm7          Bm/A    E      Bm7     E           A  E/G#\nQue foi condenado à morte, vindo a morrer numa cruz\nF#m            Bm7          D        Bm7         C#m\nPor isso nós te pedimos, nos coloca também em teu colo\nD         E        A E\nE nos conduz a Jesus\n\nA                 A7          D           Bm7                 C#m7\nMãe puríssima, virgem dolorosa, que sofrestes as dores com Cristo Jesus\nBm7                 C#m7    D     E          A  D   E\nAjuda também vossos filhos, a carregar nossa cruz\n\nA                              F#m           Bm7 F#\nAs sete dores por ti suportadas, traspassaram o teu coração\nBm7          Bm/A    E      Bm7     E           A  E/G#\nMas foi aos pés da cruz, que recebestes a missão\nF#m            Bm7          D        Bm7         C#m\nSer mãe da igreja e dos homens, Jesus te entregou todos nós\nD         E        A E\nConforme narra joão\n\nA                 A7          D           Bm7                 C#m7\nMãe puríssima, virgem dolorosa, que sofrestes as dores com Cristo Jesus\nBm7                 C#m7    D     E          A  D   E\nAjuda também vossos filhos, a carregar nossa cruz\n\nA                              F#m           Bm7 F#\nAgora pedimos copadroeira, interceda junto a Jesus\nBm7       Bm/A        E         Bm7        E         A  E/G#\nPor todos aqueles que sofrem, e padecem num mundo sem luz\nF#m        Bm7             D  Bm7       C#m\nNos encoraja também a lutar, abençoa teus filhos oh mãe\nD      E       A  E\nE nos leve a Jesus\n\nA                 A7          D           Bm7                 C#m7\nMãe puríssima, virgem dolorosa, que sofrestes as dores com Cristo Jesus\nBm7                 C#m7    D     E          A  D   E\nAjuda também vossos filhos, a carregar nossa cruz"
+    }
+  ]
+}

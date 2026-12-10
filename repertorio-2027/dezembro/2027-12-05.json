@@ -1,0 +1,211 @@
+{
+  "data": "2027-12-05",
+  "titulo": "2º Domingo do Advento",
+  "cor": "roxa",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Br 5,1-9 · Salmo: Sl 125(126) — refrão: Maravilhas fez conosco o Senhor, exultemos de alegria! · 2ª Leitura: Fl 1,4-6.8-11 · Evangelho: Lc 3,1-6",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Br 5,1-9",
+      "titulo": "Leitura do Livro do Profeta Baruc",
+      "texto": "1Despe, ó Jerusalém, a veste de luto e de aflição e reveste, para sempre, os adornos da glória vinda de Deus. 2Cobre-te com o manto da justiça que vem de Deus e põe na cabeça o diadema da glória do Eterno. 3Deus mostrará teu esplendor, ó Jerusalém, a todos os que estão debaixo do céu. 4Receberás de Deus este nome para sempre: “Paz da justiça e Glória da piedade”. 5Levanta-te, Jerusalém, põe-te no alto e olha para o oriente! Vê teus filhos reunidos pela voz do Santo, desde o poente até o levante, jubilosos por Deus ter-se lembrado deles. 6Saíram de ti, caminhando a pé, levados pelos inimigos. Deus os devolve a ti, conduzidos com honras, como príncipes reais. 7Deus ordenou que se abaixassem todos os altos montes e as colinas eternas e se enchessem os vales para aplainar a terra, a fim de que Israel caminhe com segurança, sob a glória de Deus. 8As florestas e todas as árvores odoríferas darão sombra a Israel, por ordem de Deus. 9Sim, Deus guiará Israel com alegria, à luz de sua glória, manifestando a misericórdia e a justiça que dele procedem."
+    },
+    "salmo": {
+      "referencia": "Sl 125(126)",
+      "refrao": "Maravilhas fez conosco o Senhor, exultemos de alegria!",
+      "texto": "— Quando o Senhor reconduziu nossos cativos, parecíamos sonhar; encheu-se de sorriso nossa boca, nossos lábios, de canções.\n— Entre os gentios se dizia: “Maravilhas fez com eles o Senhor!” Sim, maravilhas fez conosco o Senhor, exultemos de alegria!\n— Mudai a nossa sorte, ó Senhor, como torrentes no deserto. Os que lançam as sementes entre lágrimas ceifarão com alegria.\n— Chorando de tristeza, sairão, espalhando suas sementes; cantando de alegria, voltarão, carregando os seus feixes!"
+    },
+    "segunda_leitura": {
+      "referencia": "Fl 1,4-6.8-11",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "texto": "Irmãos, 4sempre, em todas as minhas orações, rezo por vós com alegria, 5por causa da vossa comunhão conosco na divulgação do evangelho, desde o primeiro dia até agora. 6Tenho a certeza de que aquele que começou em vós uma boa obra há de levá-la à perfeição até o dia de Cristo Jesus. 8Deus é testemunha de que tenho saudade de todos vós, com a ternura de Cristo Jesus. 9E isto eu peço a Deus: que o vosso amor cresça sempre mais, em todo o conhecimento e experiência, 10para discernirdes o que é o melhor. E assim ficareis puros e sem defeito para o dia de Cristo, 11cheios do fruto da justiça que nos vem por Jesus Cristo, para a glória e o louvor de Deus."
+    },
+    "evangelho": {
+      "referencia": "Lc 3,1-6",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "texto": "1No décimo quinto ano do império de Tibério César, quando Pôncio Pilatos era governador da Judeia, Herodes administrava a Galileia, seu irmão Filipe, as regiões da Itureia e Traconítide, e Lisânias a Abilene; 2quando Anás e Caifás eram sumos sacerdotes, foi então que a palavra de Deus foi dirigida a João, o filho de Zacarias, no deserto. 3E ele percorreu toda a região do Jordão, pregando um batismo de conversão para o perdão dos pecados, 4como está escrito no livro das palavras do profeta Isaías: “Esta é a voz daquele que grita no deserto: ‘preparai o caminho do Senhor, endireitai suas veredas. 5Todo vale será aterrado, toda montanha e colina serão rebaixadas; as passagens tortuosas ficarão retas e os caminhos acidentados serão aplainados. 6E todas as pessoas verão a salvação de Deus’”"
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Preparai o Caminho",
+      "autor": "Marcelo Oliveira",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=WAXPko97cZs",
+      "fonte": "Músicas para Missa",
+      "fonte_url": "https://musicasparamissa.com.br/musica/preparai-o-caminho-marcelo-oliveira/",
+      "conteudo": "Tom: G\n[Intro] Em D C  G/B\n       Am D/F# G G4 G\n\n[Estrofe 1]\n      Am                   D\n1. O ISAÍAS, PROFETA, ESCREVEU:\n          G     G/B      C\nEIS QUE ENVIO O MEU MENSAGEIRO;\n     Am                 D\nPREPARANDO, À FRENTE, CAMINHO\n       Em       D         C    D\nPARA O FILHO DO DEUS VERDADEIRO.\n\n[Refrão]\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am  Am/G      F   D/F#\nCLAMA A VOZ DO  PRECURSOR!\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am     D/F#  G  G4 G\nCLAMA A VOZ DO PRECURSOR!\n\n[Estrofe 2]\n        Am                  D\n2. NO DESERTO, O BATISTA SURGIU,\n      G     G/B      C\nO BATISMO ERA O QUE ELE PREGAVA;\n   Am                 D\nSEU BATISMO ERA DE CONVERSÃO\n     Em       D           C\nE PERDÃO PARA QUEM SE ACHEGAVA.\n\n[Refrão]\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am  Am/G      F   D/F#\nCLAMA A VOZ DO  PRECURSOR!\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am     D/F#  G  G4 G\nCLAMA A VOZ DO PRECURSOR!\n\n[Estrofe 3]\n        Am              D\n3. DA JUDEIA E DE JERUSALÉM,\n      G          G/B       C\nTODOS VINHAM PRA TER COM JOÃO;\n     Am                D\nCONFESSAVAM ALI SEUS PECADOS,\n    Em       D         C   D\nBATIZAVAM-SE LÁ NO JORDÃO.\n\n[Refrão]\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am  Am/G      F   D/F#\nCLAMA A VOZ DO  PRECURSOR!\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am     D/F#  G  G4 G\nCLAMA A VOZ DO PRECURSOR!\n\n[Estrofe 4]\n         Am                   D\n4. EU PROCLAMO QUE, DEPOIS DE MIM,\n     G     G/B      C\nOUTRO MAIS PODEROSO VIRÁ;\n   Am                D\nA CORREIA DE SUAS SANDÁLIAS\n        Em       D     C   D\nNÃO SOU DIGNO DE DESAMARRAR.\n\n[Refrão]\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am  Am/G      F   D/F#\nCLAMA A VOZ DO  PRECURSOR!\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am     D/F#  G  G4 G\nCLAMA A VOZ DO PRECURSOR!\n\n[Estrofe 5]\n      Am                D\n5. EU BATIZO APENAS COM ÁGUA,\n     G           G/B      C\nMAS AQUELE QUE ESTAIS ESPERANDO\n  Am               D\nÉ AQUELE QUE BATIZARÁ\n      Em       D      C    D\nTODOS VÓS NO ESPÍRITO SANTO.\n\n[Refrão]\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am  Am/G      F   D/F#\nCLAMA A VOZ DO  PRECURSOR!\nG    Em      C          D\nPREPARAI O CAMINHO DO SENHOR,\nD#º    Em     D      C    G/B\nENDIREITAI AS SUAS VEREDAS,\n        Am     D/F#  G  G4 G\nCLAMA A VOZ DO PRECURSOR!"
+    },
+    {
+      "autor": "Pe. José Raimundo Galvão",
+      "conteudo": "Tom: Bm\n\nBm                          G               Bm\nOuve-se na terra um grito / Do povo um grande clamor\n  G             A                 G         F#\nSenhor, abre os céus / Que as nuvens chovam o Salvador.\n\n   Bm                G          D\n1- É um só canto de amor e esperança\n G                  Em       Bm\nQue a terra mãe, germinando contém\nA7                 Bm\nA ti, Senhor, nós clamamos\nG     Em     F#    Bm\nVem, Senhor Jesus, vem.\n\nBm                          G               Bm\nOuve-se na terra um grito / Do povo um grande clamor\n  G             A                 G         F#\nSenhor, abre os céus / Que as nuvens chovam o Salvador.\n\n    Bm            G                 D\n2- Mesmo se as guerras destroem a terra\n G                Em       Bm\nPondo em perigo a paz e o bem\nA7                    Bm\nQue a nossa voz não se canse\nG     Em    F#     Bm\nVem, Senhor Jesus, vem.\n\nBm                          G               Bm\nOuve-se na terra um grito / Do povo um grande clamor\n  G             A                 G         F#\nSenhor, abre os céus / Que as nuvens chovam o Salvador.\n\n   Bm                G      D\n3- Vem reunir hoje as tuas Igrejas\nG           Em         Bm\nA tua prece rezamos, também\nA7                   Bm\nO nosso amor sempre espere\nG     Em    F#      Bm\nVem, Senhor Jesus, vem.\n\nBm                          G               Bm\nOuve-se na terra um grito / Do povo um grande clamor\n  G             A                 G         F#\nSenhor, abre os céus / Que as nuvens chovam o Salvador.",
+      "fonte": "Folheto de Cantos Cifrado — Missa 4º Domingo do Advento (O Canto na Missa — Blog do Jura)",
+      "fonte_url": "https://www.folhetosdecanto.com/2026/11/folheto-de-cantos-cifrado-missa-4.html",
+      "momento": "entrada",
+      "titulo": "Ouve-se na terra um grito",
+      "tom": "Bm",
+      "youtube": "https://www.youtube.com/watch?v=6G9WrCDzVtE"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Ó vem, Senhor, não tardes mais",
+      "autor": "Zé Vicente",
+      "tom": "Dm",
+      "youtube": "https://www.youtube.com/watch?v=jAIea2kDu2c",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/o-vem-senhor-nao-tardes-mais/",
+      "conteudo": "Tom: Dm\n[Refrão]\n   Dm                 A7   Dm\nÓ vem, Senhor, não tardes mais!\n Gm    Dm        A7       Dm\nVem saciar nossa sede de paz!\n\n[Primeira Parte]\n  Gm         C      Bb        F\nÓ vem, como chega a brisa do vento\n    Gm         Dm       E7          A7\nTrazendo aos pobres justiça e bom tempo!\n\n[Refrão]\n   Dm                 A7   Dm\nÓ vem, Senhor, não tardes mais!\n Gm    Dm        A7       Dm\nVem saciar nossa sede de paz!\n\n[Segunda Parte]\n   Gm          C        Bb        F\nÓ vem, como a chuva que chega no chão\n    Gm      Dm       E7        A7\nTrazendo fartura de vida e de pão!\n\n[Refrão]\n   Dm                 A7   Dm\nÓ vem, Senhor, não tardes mais!\n Gm    Dm        A7       Dm\nVem saciar nossa sede de paz!\n\n[Terceira Parte]\n   Gm         C      Bb        F\nÓ vem, como chega a luz que faltou\n    Gm    Dm        E7       A7\nSó Tua palavra nos salva, Senhor!\n\n[Refrão]\n   Dm                 A7   Dm\nÓ vem, Senhor, não tardes mais!\n Gm    Dm        A7       Dm\nVem saciar nossa sede de paz!\n\n[Quarta Parte]\n  Gm         C      Bb        F\nÓ vem, como chega a carta querida\n    Gm       Dm       E7      A7\nBendito carteiro do Reino da Vida!\n\n[Refrão]\n   Dm                 A7   Dm\nÓ vem, Senhor, não tardes mais!\n Gm    Dm        A7       Dm\nVem saciar nossa sede de paz!\n\n[Quinta Parte]\n  Gm         C      Bb        F\nÓ vem, como chega o filho esperado\n   Gm      Dm     E7       A7\nCaminha conosco, Jesus, Bem amado!\n\n[Refrão]\n   Dm                 A7   Dm\nÓ vem, senhor, não tardes mais!\n Gm    Dm        A7       Dm\nVem saciar nossa sede de paz!\n\n[Sexta Parte]\n  Gm         C      Bb     F\nÓ vem, como chega o libertador\n     Gm       Dm         E7     A7\nDas mãos do inimigo nos salva, Senhor"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "É Dom de Amor",
+      "autor": "João de Araújo (letra) / Ir. Míria T. Kolling (música)",
+      "tom": "Am",
+      "youtube": "https://www.youtube.com/watch?v=UR4RUO7ez-8",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/coral-palestrina/e-dom-de-amor/",
+      "conteudo": "Tom: Am\n\n[Intro] Dm  Am  E7  Am  A7\n\n      Am                  Dm\n1. Do céu vai descer o cordeiro!\n  E         E7        Am\nÉ dom, puro dom, salvação!\n     Am       A7        Dm\nNo altar do penhor verdadeiro\n   Am        E7      A   E7\nTambém vamos ser oblação\n\n[Refrão]\nA      F#m         C#m\nEis, Senhor, a tua vinha\nD                     A    A7\nFrutos mil te traz, Senhor\nDm                 A     F#m\nMas teu povo que caminha\n         Bm      E7      Am  E7 Am\nMais que fruto é dom de amor!\n\n      Am                   Dm\n2. Na terra já brota a esperança\n    E        E7         Am\nE a graça de deus vem dizer\n      Am      A7      Dm\nQue o povo da nova aliança\n   Am     E7        A    E7\nTambém oferenda vai ser\n\n[Refrão]\nA      F#m         C#m\nEis, Senhor, a tua vinha\nD                     A    A7\nFrutos mil te traz, Senhor\nDm                 A     F#m\nMas teu povo que caminha\n         Bm      E7      Am  E7 Am\nMais que fruto é dom de amor!\n\n     Am                  Dm\n3. Irmãos na fé viva exultante\n   E        E7         Am\nPartilham o pão sempre mais\n   Am        A7        Dm\nE campos já mais verdejantes\n   Am        E7        A    E7\nTambém já se tornam trigais!\n\n[Refrão]\nA       F#m         C#m\nEis, Senhor, a tua vinha\nD                     A    A7\nFrutos mil te traz, Senhor\nDm                 A     F#m\nMas teu povo que caminha\n         Bm      E7      Am\nMais que fruto é dom de amor!"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "A Nossa Oferta Apresentamos no Altar",
+      "autor": "Maria de Fátima de Oliveira / Frei Joel Postma",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=iTc7lodG44s",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cnbb/a-nossa-oferta-apresentamos-apresentacao-das-oferendas/imprimir.html",
+      "conteudo": "Tom: C\n\n[Intro] D#º  C/E  F  C  Dm  G4  C\n\n[Refrão]\nC        Em      F    G          Am\nA nossa oferta apresentamos no altar\n  Dm          Am            Dm G7 C  F G C\nE te pedimos vem senhor nos libertar\n\n     Dm   G        C\n1. A chuva molhou a terra\n   F         C/E     G4\nO homem plantou um grão\n    D#º       C/E     F C\nA planta deu flor e frutos\n     Dm      G7    C\nDo trigo se fez o pão\n\n[Refrão]\nC        Em      F    G          Am\nA nossa oferta apresentamos no altar\n  Dm          Am            Dm G7 C  F G C\nE te pedimos vem senhor nos libertar\n\n     Dm      G     C\n2. O homem plantou videiras\n     F         C/E     G\nCercou-as com seu carinho\n    D#º     C/E   F G\nDa vinha brotou a uva\n    Am     Dm    C\nDa uva se fez o vinho\n\n[Refrão]\nC        Em      F    G          Am\nA nossa oferta apresentamos no altar\n  Dm          Am            Dm G7 C  F G C\nE te pedimos vem senhor nos libertar\n\n     Dm      G      C\n3. Os frutos de nossa terra\n      F         C/E     G\nE as lutas dos filhos teus\n   D#º     C/E   F C\nSerão pela tua graça\n    Dm         G7    C\nPão vivo que vem do céu\n\n[Refrão]\nC        Em      F    G          Am\nA nossa oferta apresentamos no altar\n  Dm          Am            Dm G7 C  F G C\nE te pedimos vem senhor nos libertar\n\n    Dm         G      C\n4. Recebe, Pai nossas vidas\n   F       C/E    G\nUnidas ao pão e vinho\n   D#º     C/E      F C\nE vem conduzir teu povo\n   Dm        G7      C\nGuiando-o em teu caminho\n\n[Refrão]\nC        Em      F    G          Am\nA nossa oferta apresentamos no altar\n  Dm          Am            Dm G7 C  F G C\nE te pedimos vem senhor nos libertar"
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Pão e Vinho Apresentamos com Louvor",
+      "autor": "Pe. José Weber",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=JtKWIxq5VO8",
+      "fonte": "Músicas de Igreja",
+      "fonte_url": "https://musicasdeigreja.com.br/cifra/P%C3%A3o+e+vinho+apresentamos+com+louvor-1732/t=-1",
+      "conteudo": "Tom: C\n\n[Intro] C  F  G  C\n\n[Refrão] (2x)\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!\n\n     G            C       Am\n1. Pão e vinho, repartidos entre irmãos,\n   Dm       G       C     C7\nsão o laço da unidade do teu povo.\nF        G       C       Am\nNossas vidas são também pequenos grãos,\n   Dm       G       C\nque contigo vão formar o homem novo.\n\n[Refrão]\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!\n\n     G            C       Am\n2. Eis aqui a nossa luta, dia a dia,\n   Dm       G       C     C7\npra ganhar com o trabalho nosso pão.\nF        G       C       Am\nMas Tu és o alimento da alegria,\n   Dm       G       C\nque dos pobres fortalece o coração.\n\n[Refrão]\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!\n\n     G            C       Am\n3. Vem, Senhor, vem caminhar à nossa frente,\n   Dm       G       C     C7\nvem conosco toda a terra transformar.\nF        G       C       Am\nE no mundo libertado e transparente,\n   Dm       G       C\nos irmãos à mesma mesa vão sentar.\n\n[Refrão]\nC        Dm       G\nPão e vinho apresentamos com louvor\nF        G        C\nE pedimos o teu Reino: vem, Senhor!"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Vem, ó Senhor, com o Teu povo caminhar",
+      "autor": "Fátima de Oliveira e Pe. José Weber",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=owToYKM5if4",
+      "fonte": "Músicas de Missa — descrição do vídeo no YouTube",
+      "fonte_url": "https://www.youtube.com/watch?v=owToYKM5if4",
+      "conteudo": "Tom: G\n\nRefrão:\nG                   Em                     E7               Am\nVem, ó Senhor, com o teu povo caminhar\n                       D7                                                 G\nTeu corpo e sangue, vida e força vem nos dar (2x)\n\nEstrofe 1:\n            D7                                       G\nA boa nova proclamai com alegria\n                      Em                                          D7\nDeus vem a nós, ele nos salva e nos recria\n           Am                                   D7\nE o deserto vai florir e se alegrar\n                Am                 D7                    G\nDa terra seca, flores, frutos vão brotar (2x)\n\nRefrão:\nG                   Em                     E7               Am\nVem, ó Senhor, com o teu povo caminhar\n                       D7                                                 G\nTeu corpo e sangue, vida e força vem nos dar (2x)\n\nEstrofe 2:\n                    D7                                     G\nEis nosso Deus, e Ele vem para salvar\n                 Em                                         D7\nCom sua força vamos juntos caminhar\n            Am                                           D7\nE construir um mundo novo e libertado\n          Am                    D7                  G\ndo egoísmo, da injustiça e do pecado (2x)\n\nRefrão:\nG                   Em                     E7               Am\nVem, ó Senhor, com o teu povo caminhar\n                       D7                                                 G\nTeu corpo e sangue, vida e força vem nos dar (2x)\n\nEstrofe 3:\n                  D7                                        G\nUma voz clama no deserto com vigor:\n                 Em                                        D7\npreparai hoje os caminhos do Senhor\n                Am                                       D7\nTirai do mundo a violência e ambição\n                       Am                  D7                         G\nque não nos deixa ver no outro o nosso irmão (2x)\n\nRefrão:\nG                   Em                     E7               Am\nVem, ó Senhor, com o teu povo caminhar\n                       D7                                                 G\nTeu corpo e sangue, vida e força vem nos dar (2x)\n\nEstrofe 4:\n          D7                                                 G\nDistribuí os vossos bens com igualdade,\n                 Em                                   D7\nfazei na terra germinar fraternidade\n                   Am                                         D7\nO Deus da vida marchará com o seu povo\n                     Am              D7                       G\ne homens novos viverão um mundo novo (2x)\n\nRefrão:\nG                   Em                     E7               Am\nVem, ó Senhor, com o teu povo caminhar\n                       D7                                                 G\nTeu corpo e sangue, vida e força vem nos dar (2x)\n\nEstrofe 5:\n                    D7                                          G\nVem, ó Senhor, ouve o clamor de tua gente\n                  Em                                                 D7\nque luta e sofre, porém crê que estás presente\n                Am                                   D7\nNão abandones o teu povo Deus fiel\n                      Am                         D7                 G\nporque teu nome é Deus conosco, Emanuel (2x)\n\nRefrão:\nG                   Em                     E7               Am\nVem, ó Senhor, com o teu povo caminhar\n                       D7                                                 G\nTeu corpo e sangue, vida e força vem nos dar (2x)"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Vem Senhor Jesus",
+      "autor": "Pe. Rafael, Wenderson Marques e Andreza Marques (Banda Capella)",
+      "tom": "D",
+      "youtube": "https://www.youtube.com/watch?v=_yNSxQYbARE",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/banda-capella/vem-senhor-jesus-canto-comunhao/",
+      "conteudo": "Tom: D\n\n[Intro] D  A  Bm  A  G\n\nD        F#m     Bm                 D\nA espera aqui estou  Cheio de esperança\nG        D         E                    A\nO amor vence o mal  Se faz Eterna aliança\nG        D         Em    A           D\nO amor vence o mal  Se faz Eterna aliança\n\n[Refrão]\nD              A\nVem Senhor Jesus\nBm       A   G\nVem Oh Senhor Jesus\nEm                Bm\nNossa vida Iluminar\nE  A              G   A\nA eucaristia nos conduz\n\n[1º Domingo do Advento - Ano B]\nD        F#m     Bm                 A\nFicai atentos  Vigiai pois não sabeis\nG        D                E                          A\nA hora que o dono da casa vem Atento quer te encontrar\nG       D           Em        A                   D\nA hora que o dono da casa vem  Atento quer te encontrar\n\n[Refrão]\nD              A\nVem Senhor Jesus\nBm       A   G\nVem Oh Senhor Jesus\nEm                Bm\nNossa vida Iluminar\nE  A              G   A\nA eucaristia nos conduz\n\n[2º Domingo do Advento - Ano B]\nD     F#m              Bm              A\nJoão Batista é a voz que Clama no deserto\nG         D             E                        A\nPreparai o caminho do senhor  Endireitai suas veredas\nG       D                     Em    A               D\nPreparai o caminho do senhor  Endireitai suas veredas\n\n[Refrão]\nD              A\nVem Senhor Jesus\nBm       A   G\nVem Oh Senhor Jesus\nEm                Bm\nNossa vida Iluminar\nE  A              G   A\nA eucaristia nos conduz\n\n[3º Domingo do Advento - Ano B]\nD       F#m          Bm                D\nJoao enviado por Deus  Ele não era a luz\nG       D         E                     A\nMas veio para dar, sim testemunho da luz\nG       D            Em  A             D\nMas veio para dar, sim testemunho da luz\n\n[Refrão]\nD              A\nVem Senhor Jesus\nBm       A   G\nVem Oh Senhor Jesus\nEm                Bm\nNossa vida Iluminar\nE  A              G   A\nA eucaristia nos conduz\n\n[4º Domingo do Advento - Ano B]\nD         F#m           Bm                  A\nO anjo anuncia a Maria  De ti virá o Salvador\nG        D       E                        A\nSerá chamado de Jesus Deus conosco Emanuel\nG        D         Em      A           D    Am\nSerá chamado de Jesus Deus conosco Emanuel"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Em Vosso Meio Está Alguém",
+      "autor": "Pe. José Weber",
+      "tom": "Am",
+      "youtube": "https://www.youtube.com/watch?v=dlke0E3C-r4",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/1483-em-vosso-meio-esta-alguem-3-domingo-do-advento-ano-c",
+      "conteudo": "Tom: Am\n\nAm     F    Em\nEM VOSSO MEIO ESTÁ ALGUÉM\n      F            Em Am\nQUE VIRÁ DEPOIS DE MIM\n      F       Dm   G\nE QUE VÓS NÃO CONHECEIS.\n\n[Refrão]\nEm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\nAm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\n\n[Estrofe 1]\nAm     F    Em\nEM VOSSO MEIO ESTÁ ALGUÉM\n      F            Em Am\nQUE VIRÁ DEPOIS DE MIM\n      F       Dm   G\nE QUE VÓS NÃO CONHECEIS.\n\n[Refrão]\nEm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\nAm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\n\n[Estrofe 2]\nAm           Em             Am\nBENDIREI O SENHOR DEUS EM TODO O TEMPO,\n       Am         Em              Am\nSEU LOUVOR ESTARÁ SEMPRE EM MINHA BOCA.\n      Am         Em       Am\nMINHA ALMA SE GLORIA NO SENHOR;\n    F          G            Am\nQUE OUÇAM OS HUMILDES E SE ALEGREM!\n\n[Refrão]\nEm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\nAm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\n\n[Estrofe 3]\nAm           Em            Am\nCOMIGO ENGRANDECEI AO SENHOR DEUS,\n    Am          Em           Am\nEXALTEMOS TODOS JUNTOS O SEU NOME!\n         Am             Em              Am\nTODAS AS VEZES QUE O BUSQUEI, ELE ME OUVIU,\n     F          G          Am\nE DE TODOS OS TEMORES ME LIVROU.\n\n[Refrão]\nEm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\nAm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\n\n[Estrofe 4]\nAm         Em        Am\nCONTEMPLAI A SUA FACE E ALEGRAI-VOS,\n        Am           Em          Am\nE VOSSO ROSTO NÃO SE CUBRA DE VERGONHA!\n         Am           Em            Am\nESTE INFELIZ GRITOU A DEUS, E FOI OUVIDO,\n      F           G             Am\nE O SENHOR O LIBERTOU DE TODA ANGÚSTIA.\n\n[Refrão]\nEm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\nAm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\n\n[Estrofe 5]\nAm          Em        Am\nPROVAI E VEDE QUÃO SUAVE É O SENHOR!\n        Am            Em           Am\nFELIZ O HOMEM QUE TEM NELE O SEU REFÚGIO!\n   Am        Em             Am\nOS RICOS EMPOBRECEM, PASSAM FOME,\n            F          G              Am\nMAS AOS QUE BUSCAM O SENHOR NÃO FALTA NADA.\n\n         Am     F    Em\nEM VOSSO MEIO ESTÁ ALGUÉM\n      F            Em Am\nQUE VIRÁ DEPOIS DE MIM\n      F       Dm   G\nE QUE VÓS NÃO CONHECEIS.\n\n[Refrão]\nEm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS.\nAm        Am          Em\n  NÃO SOU DIGNO DE SERVI-LO\nAm      F     Dm    G\n  E DESATAR SUAS SANDÁLIAS."
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Obrigado, Senhor",
+      "autor": "Martin Valverde",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=tsap8J8mNzI",
+      "fonte": "Música Católica (musicacatolica.com.br)",
+      "fonte_url": "https://www.musicacatolica.com.br/martinvalverde/cifra/martin-valverde-obrigado-senhor/",
+      "conteudo": "Tom: G\nIntro: Am7  D7/9  Am7  D7/9\n\nAm7          D7/9 F7+         E7/9-  E7/9+\nCada dia que passa, em cada momento.\nAm7               D7/9     Bm7/5-    E7/9+\nSei que vai ao meu lado Senhor e que Tu me amas\nAm7                  D7/9 B7          Em7          D9 C9         G/B\nEm cada coisa que eu faço, em cada problema Senhor Tu vais aí\nAm7      G/B C9               C/D  D9 D/F#\nPerto de mim dando-me fortaleza.\n\nRefrão:\n    G9          B7            Em7          A7\nObrigado Senhor, cada dia obrigado meu Senhor.\n  Am7   G/B   C9 G/B       C/D  C/E Am7 C/D\nO sol cada manhã brilha mais.\n    G9          B7            Em7          A7\nObrigado Senhor, cada dia obrigado meu Senhor.\n  Am7   G/B   C9 C/D        ( G9  F7+  C9  C/D )\nO sol cada manhã brilha mais.\n\nAm7         D7/9 F7+      E7/9-    E7/9+\nTu és meu refúgio e minha rocha forte\nAm7      D7/9 Bm7/5-        E7/9+\nMe leva pela mão por todo este longo caminho\nAm7           D7/9 B7   Em7             D9          C9\nMesmo que não seja fácil seguir pela estrada Senhor\nG/B       Am7    G/B  C9                C/D D9 D/F#\nMe guiarás, me usarás como instrumento Teu\n\nRefrão:\n    G9\nObrigado Senhor...\n         Am7   G/B   C9 C/D       F7+  Cm7        G9\nO sol cada manhã brilha mais, brilha mais."
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Sempre Te Darei Graças",
+      "autor": "Coral Pequenos Cantores de Curitiba",
+      "tom": "B",
+      "youtube": "https://www.youtube.com/watch?v=UPKQKcmTKJI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/grupo-de-canto-dalbergia/sempre-te-darei-gracas/",
+      "conteudo": "Tom: B\n\n[Intro] B  F#  G#m\n        E  B  F#\n\nB                           F#         G°  G#m                D#m\nGraças, sempre te darei graças Senhor,   graças, pelo teu infinito amor\nE                         B      C#m            F#            B  B7\nGraças, pois nesta comunhão, és fonte de vida eterna e salvação\n\n   E                   F#          D#m      G#m\nJesus, estou em tua mesa de fraterna refeição\nC#m                  F#                    B  B7\nFonte de vida, esperança e presença de luz\n         E           F#   D#m         G#m\nQue me faz ficar contigo e com teu amor\n       C#m             F#                E  B/D#\nTransborda em meu coração tua paz, Jesus\n\nE                           F#         G°  G#m                D#m\nGraças, sempre te darei graças senhor,   graças, pelo teu infinito amor\n   E                     B        C#m            F#           B  F#\nGraças, pois nesta comunhão, és fonte de vida eterna e salvação\n\n[Solo] B  F#  G#m  E\n       B  F#  B7\n\n   E              F#         D#m             G#m\nJesus, eu te agradeço pela tua presença sagrada\n    C#m                F#                  B  B7\nTu és verdadeiro alimento no vinho e no pão\n       E                 F#            D#m           G#m\nTeu corpo e teu sangue saciam toda a sede e toda a fome\n      C#m              F#               E  B/D#\nTe louvo e te dou graças nesta comunhão\n\n  E                       B           G°  G#m                D#m\nGraças, sempre te darei graças senhor,   graças, pelo teu infinito amor\n    E                     B       F#                          B  F#\nGraças, pois nesta comunhão, és fonte de vida eterna e salvação\n\n[Solo] B  F#  G#m  E\n       B  F#  B\n\n  E                   F#         D#m                 G#m\nJesus, és pão vivo do céu, que desceu para a vida do mundo\n C#m           F#                 B       B7\nTeu Espírito Santo renova-me e traz a luz\n E                    F#        D#m          G#m\nLuz que ilumina os caminhos e conduz a tua igreja\n    C#m         F#                E   B/D#\nCom fé e confiança, te louvo, Jesus"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Sacramento da Comunhão",
+      "autor": "Diácono Nelsinho Corrêa (intérprete: Eliana Ribeiro)",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=1Tj3gzS76W4",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/eliana-ribeiro/sacramento-da-comunhao/",
+      "conteudo": "Tom: G\n\n[Intro] D  C  G  C\n        G  C  D\n\n  G               D            Em\nSenhor, quando te vejo no sacramento da comunhão\nC               D          G        G/B  C\nSinto o céu se abrir e uma luz a me atingir\n    Am                G       C             D4  D\nEsfriando minha cabeça  esquentando meu coração\n\n  G                D           Em\nSenhor graças e louvores sejam dados a todo momento\nC                  D         G         G/B  C\nQuero te louvar na dor na alegria e no sofrimento\n        Am            D4  D      G    G/B    C\nE se em meio a tribulação, eu me esquecer de ti\n    Am                        D4  D\nIlumina minhas trevas com tua luz\n\n   G  D               Em\nJesus, fonte de misericórdia que jorra do templo\n  Am     G          D  D/C  Bm C°    Em              C\nJesus, o filho da Rainha  Jesus,     rosto divino do homem\n  G   Em    D         G   C  D  G  G/B\nJesus,rosto humano de Deus\n\n   G  D               Em\nJesus, fonte de misericórdia que jorra do templo\n  Am     G          D  D/C  Bm  C°    Em              C\nJesus, o filho da Rainha  Jesus,     rosto divino do homem\n  G   Em    D         G   C  D  G  G/B\nJesus,rosto humano de Deus\n\nC                         D7\nChego muitas vezes em tua casa, meu senhor\nBm                     Em           Em/D\nTriste e abatido, precisando de amor\n      C               G/B     Am                G\nMas depois da comunhão    tua casa é meu coração\n       C                    D4    D\nEntão sinto o céu dentro de mim\nG/B        C                           D/C\n    Não comungo porque mereço, isso eu sei\n                  Bm                       E4  E\nOh, meu senhor, comungo, pois, preciso de ti\nAm                   Am/G       F             G\nQuando faltei na missa,   eu fugia de mim de ti\n     Am              C          D4       C/E  D\nMas agora eu voltei, por favor aceita-me"
+    },
+    {
+      "momento": "final",
+      "titulo": "Imaculada, Maria de Deus",
+      "autor": "Frei Fabreti — letra: José Thomaz Filho",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=McjfV4cizfA",
+      "fonte": "Cantemos a Missa",
+      "fonte_url": "https://www.cantemosamissa.com/musica/1034-imaculada-maria-de-deus",
+      "conteudo": "Tom: G\nIntro: G  C  D\n       G  C  G\n\nRefrão:\nG                  C\nImaculada Maria de Deus\n         D          C       G\nCoração pobre, acolhendo Jesus\n                    C\nImaculada Maria do povo\n           D           D7           G\nMãe dos aflitos que estão junto à cruz\n\nEstrofe 1:\n                               C\nUm coração que era sim para a vida\n        D                        G\nUm coração que era sim para o irmão\n        C                    G\nUm coração que era sim para Deus\n E7       Am7       D           G\nReino de Deus renovando este chão\n\nRefrão:\nG                  C\nImaculada Maria de Deus\n         D          C       G\nCoração pobre, acolhendo Jesus\n                    C\nImaculada Maria do povo\n           D           D7           G\nMãe dos aflitos que estão junto à cruz\n\nEstrofe 2:\n                           C\nOlhos abertos pra sede do povo\n           D                   G\nPasso bem firme que o medo desterra\n           C                     G\nMãos estendidas que os tronos renegam\n E7       Am7         D7        G\nReino de Deus que renova esta terra\n\nRefrão:\nG                  C\nImaculada Maria de Deus\n         D          C       G\nCoração pobre, acolhendo Jesus\n                    C\nImaculada Maria do povo\n           D           D7           G\nMãe dos aflitos que estão junto à cruz\n\nEstrofe 3:\n                                C\nFaça-se, ó Pai, vossa plena vontade\n               D                  G\nQue os nossos passos se tornem memória\n          C               G\nDo amor fiel que Maria gerou\n E7       Am7     D7          G\nReino de Deus atuando na História\n\nRefrão:\nG                  C\nImaculada Maria de Deus\n         D          C       G\nCoração pobre, acolhendo Jesus\n                    C\nImaculada Maria do povo\n           D           D7           G\nMãe dos aflitos que estão junto à cruz"
+    },
+    {
+      "momento": "final",
+      "titulo": "Magnificat",
+      "autor": "Cris Deziró",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/cris-deziro/magnificat/",
+      "conteudo": "Tom: C\n\nC             G        F\nA minh'alma engrandece ao Senhor\n        E            Am          F             G\nE se alegrou o meu espírito em Deus, meu Salvador\n         C          G           F\nPois Ele viu a pequenez de sua serva\n       E           Am                F            G\nDesde agora as gerações hão de chamar-me de bendita\n      E           E7      Am\nO poderoso fez em mim maravilhas\n  F              G\nE Santo é o seu nome!\n      E          E7           Am\nSeu amor, de geração em geração\n       F               G\nChega a todos que o respeitam\n       Em                 Am\nDemonstrou o poder de seu braço\n      F           G\nDispersou os orgulhosos\n     Em                       Am\nDerrubou os poderosos de seus tronos\n       F           G\nE os humildes exaltou\n    E      E7       Am\nDe bens saciou os famintos\n       F                 G\nE despediu, sem nada, os ricos\n    E      E7            Am\nAcolheu Israel, seu servidor\n F          G\nFiel ao seu amor\n       C        G               F\nComo havia prometido aos nossos pais\n     E         Am             F           G\nEm favor de Abraão e de seus filhos para sempre\nEm         Am  Em   Am    F              G\nGlória ao Pai e ao Filho e ao Espírito Santo\nEm   Am  Em     Am       F      G        C\nComo era no princípio, agora e sempre. Amém"
+    },
+    {
+      "momento": "final",
+      "titulo": "Salve Rainha",
+      "autor": "Iahweh",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=eRfQ6yzV_7E",
+      "fonte": "Música Católica (musicacatolica.com.br)",
+      "fonte_url": "https://www.musicacatolica.com.br/iahweh/cifra/iahweh-salve-rainha/",
+      "conteudo": "Tom: G\n\nIntro 3x: G  D  C  D\n\n G      D\nSalve Rainha\n C        D\nMãe de misericórdia\n G       D         C     D\nvida, doçura, esperança nossa, salve!\n   G       D             C        D\nA vós bradamos os degredados filhos de Eva.\n   G        D        C          D\nA vós suspiramos, gemendo e chorando\nEm     Bm      C    D\nneste vale de lágrimas.\nEm   Bm    C        D  G  D  C  D\nEia pois, advogada nossa,\nG            D            C           D\nesses vossos olhos misericordiosos a nós volvei,\n     G             D         C       D\ne depois deste desterro mostrai-nos Jesus,\n   Em    Bm    C        D\nbendito fruto do vosso ventre,\nEm    Bm\nó clemente, ó piedosa,\n   C              D      G  D  C  D\nó doce sempre Virgem Maria.\n       G  D  C  D\nAve Maria.\n         G  D  C  D\nSanta Maria.\nSolo: G  D  C  D\n( G  D  C  D )\n   G                  D\nRogais por nós Santa Mãe de Deus\n      C           D\nPara que sejamos dignos\n G                D                C  D\ndas promessas do teu filho Jesus Cristo.\n  G D  C  D\namém.      (4x)\n( G  D  C  D  G )"
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    }
+  ]
+}

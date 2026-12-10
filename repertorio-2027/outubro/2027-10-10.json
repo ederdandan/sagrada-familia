@@ -1,0 +1,221 @@
+{
+  "data": "2027-10-10",
+  "titulo": "28º Domingo do Tempo Comum",
+  "cor": "verde",
+  "horario": "19:00",
+  "leituras": "1ª Leitura: Sb 7,7-11 · Salmo: Sl 89 — refrão: Saciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria! · 2ª Leitura: Hb 4,12-13 · Evangelho: Mc 10,17-30",
+  "leituras_completas": {
+    "primeira_leitura": {
+      "referencia": "Sb 7,7-11",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "texto": "Orei, e foi-me dada a prudência; supliquei, e veio a mim o espírito da sabedoria. 8Preferi a Sabedoria aos cetros e tronos e, em comparação com ela, julguei sem valor a riqueza; 9a ela não igualei nenhuma pedra preciosa, pois, a seu lado, todo o ouro do mundo é um punhado de areia e, diante dela, a prata será como a lama. 10Amei-a mais que a saúde e a beleza, e quis possuí-la mais que a luz, pois o esplendor que dela irradia não se apaga. 11Todos os bens me vieram com ela, pois uma riqueza incalculável está em suas mãos."
+    },
+    "salmo": {
+      "referencia": "Sl 89",
+      "refrao": "Saciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria!",
+      "texto": "— Ensinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\n— Saciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Alegrai-nos pelos dias que sofremos, pelos anos que passamos na desgraça!\n— Manifestai a vossa obra a vossos servos, e a seus filhos revelai a vossa glória! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho"
+    },
+    "segunda_leitura": {
+      "referencia": "Hb 4,12-13",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "texto": "A Palavra de Deus é viva, eficaz e mais cortante do que qualquer espada de dois gumes. Penetra até dividir alma e espírito, articulações e medulas. Ela julga os pensamentos e as intenções do coração. 13E não há criatura que possa ocultar-se diante dela. Tudo está nu e descoberto aos seus olhos, e é a ela que devemos prestar contas."
+    },
+    "evangelho": {
+      "referencia": "Mc 10,17-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "texto": "Naquele tempo, 17quando Jesus saiu a caminhar, veio alguém correndo, ajoelhou-se diante dele, e perguntou: “Bom Mestre, que devo fazer para ganhar a vida eterna?”18Jesus disse: “Por que me chamas de bom? Só Deus é bom, e mais ninguém. 19Tu conheces os mandamentos: não matarás; não cometerás adultério; não roubarás; não levantarás falso testemunho; não prejudicarás ninguém; honra teu pai e tua mãe”. 20Ele respondeu: “Mestre, tudo isso tenho observado desde a minha juventude”.21Jesus olhou para ele com amor, e disse: “Só uma coisa te falta: vai, vende tudo o que tens e dá aos pobres, e terás um tesouro no céu. Depois vem e segue-me!”22Mas quando ele ouviu isso, ficou abatido e foi embora cheio de tristeza, porque era muito rico. 23Jesus então olhou ao redor e disse aos discípulos: “Como é difícil para os ricos entrar no Reino de Deus!”24Os discípulos se admiravam com estas palavras, mas ele disse de novo: “Meus filhos, como é difícil entrar no Reino de Deus! 25É mais fácil um camelo passar pelo buraco de uma agulha do que um rico entrar no Reino de Deus!” 26Eles ficaram muito espantados ao ouvirem isso, e perguntavam uns aos outros: “Então, quem pode ser salvo?”27Jesus olhou para eles e disse: “Para os homens isso é impossível, mas não para Deus. Para Deus tudo é possível”.28Pedro então começou a dizer-lhe: “Eis que nós deixamos tudo e te seguimos”.29Respondeu Jesus: “Em verdade vos digo, quem tiver deixado casa, irmãos, irmãs, mãe, pai, filhos, campos, por causa de mim e do Evangelho, 30receberá cem vezes mais agora, durante esta vida — casa, irmãos, irmãs, mães, filhos e campos, com perseguições — e, no mundo futuro, a vida eterna."
+    }
+  },
+  "musicas": [
+    {
+      "momento": "entrada",
+      "titulo": "Tua Palavra",
+      "autor": "Pe. Zezinho, SCJ",
+      "tom": "F",
+      "youtube": "https://www.youtube.com/watch?v=orXD8NT0SUE",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/liturgia-em-cancao/tua-palavra-senhor-eu-vim-para-escutar/imprimir.html",
+      "conteudo": "Tom: F\n\n   Dm       A   Dm\nEu vim para escutar\nD7    Gm     C     F      Bb    A          Dm\nTua palavra, tua palavra, tua palavra de amor.\nD7    Gm     C     F      Bb    A          Dm   A\nTua palavra, tua palavra, tua palavra de amor.\n\n   Dm       A   Dm\nEu gosto de escutar\nD7    Gm     C     F      Bb    A          Dm\nTua palavra, tua palavra, tua palavra de amor.\nD7    Gm     C     F      Bb    A          Dm   A\nTua palavra, tua palavra, tua palavra de amor.\n\n   Dm         A      Dm\nEu quero entender melhor\nD7    Gm     C     F      Bb    A          Dm\nTua palavra, tua palavra, tua palavra de amor.\nD7    Gm     C     F      Bb    A          Dm   A\nTua palavra, tua palavra, tua palavra de amor.\n\n   Dm          A     Dm\nO mundo ainda vai viver\nD7    Gm     C     F      Bb    A          Dm\nTua palavra, tua palavra, tua palavra de amor.\nD7    Gm     C     F      Bb    A          Dm\nTua palavra, tua palavra, tua palavra de amor."
+    },
+    {
+      "momento": "entrada",
+      "titulo": "O Senhor é minha luz e salvação",
+      "autor": "Católicas",
+      "tom": "F",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas-2/salmo-26-27-o-senhor-e-minha-luz-e-salvacao/imprimir.html",
+      "conteudo": "Tom: F\n\n     F           Cm         Bb\nO Senhor é minha luz e salvação\n     Gm           C7         F    C7\nO Senhor é minha luz e salvação. (Bis)\n\n     Dm                     Am\nO Senhor é minha luz e salvação\n   Bb              C  C#º\nDe quem eu terei medo?\n     Dm                        C/E\nO Senhor é a proteção da minha vida\n        Bb   Gm       C7\nPerante quem eu tremerei?\n\n     F           Cm         Bb\nO Senhor é minha luz e salvação\n     Gm           C7         F\nO Senhor é minha luz e salvação\n\n     Dm                      Am\nAo Senhor eu peço apenas uma coisa\n       Bb              C\nE é só isto que eu desejo\n  Dm                      Am\nHabitar no santuário do Senhor\n   Bb              C  C#º\nPor toda a minha vida\n     Dm                   C/E\nSaborear a suavidade do Senhor\n          Bb   Gm       C7\nE contemplá-lo no seu templo\n\n     F           Cm         Bb\nO Senhor é minha luz e salvação\n     Gm           C7         F\nO Senhor é minha luz e salvação\n\n              Dm                      Am\nSei que a bondade do Senhor eu hei de ver\n    Bb          C  C#º\nNa terra dos viventes\n     Dm                   C/E\nEspera no Senhor e tem coragem\n  Bb   Gm     C7\nEspera no Senhor!\n     F           Cm         Bb\nO Senhor é minha luz e salvação\n     Gm           C7         F    C7\nO Senhor é minha luz e salvação. (Bis)"
+    },
+    {
+      "momento": "entrada",
+      "titulo": "Vem e Segue-me",
+      "autor": "Gen Rosso",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=wejieTO2_kE",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/vem-e-segue-me/imprimir.html",
+      "conteudo": "Tom: G\n\nG           C                 G\nDeixa que o mundo siga pela sua estrada,\n         Bm           C           D/C\nDeixa que o Homem retorne a sua casa.\n        Em               C               G\nDeixa que os outros conservem a sua riqueza.\n      D   C          G         D  C          G\nMas tu, vem, vem e segue-me. Tuuu vem e segue-me.\n\n         G            C             G\nDeixa que o barco abra velas ao vento.\n         Bm7           C           D/C\nDeixa que encontre afeto quem segue o coração.\n        Em               C               G\nDeixa que da árvore caiam os frutos maduros.\n      D   C          G         D  C          G\nMas tu vem, vem e segue-me. Tuuu vem e segue-me.\n\nE                     A9       E               Bm    A9\nE serás luz para os homens, e serás como sal da terra,\nE                     A         E\nno mundo deserto abrirás uma nova estrada. ( bis)\n\nE           D/F#    E/G#     D/F#                  E\nE por esta estrada vai.... vai...., e não te voltes para trás,\nD/F#                  E/G#     D/F#                  E\ne não te voltes para trás, e não te voltes para trás."
+    },
+    {
+      "momento": "ato-penitencial",
+      "titulo": "Senhor, Tende Piedade de Nós",
+      "autor": "Irmã Míria T. Kolling",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=4U7QM8eclUU",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/10/senhor-tende-piedade-faixa-12-irma.html",
+      "conteudo": "Tom: C\nIntro: C  Am  Dm  G7  C\n\nC           Am           Dm\nSenhor, que viestes para salvar\n       G7            C   G7\nOs corações arrependidos:\n     C        Am      Dm      G7\nTende piedade de nós!\n     C        Am      Dm   G7   C   A7\nTende piedade de nós!\n\nD           Bm             Em\nCristo, que viestes chamar os\n       A7           D    A7\nPecadores humilhados:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D   A7\nTende piedade de nós!\n\nD           Bm               Em\nSenhor, que intercedeis por nós\n        A7                D    A7\nJunto a Deus, Pai que perdoa:\n     D        Bm      Em      A7\nTende piedade de nós!\n     D        Bm      Em   A7   D\nTende piedade de nós!"
+    },
+    {
+      "momento": "gloria",
+      "titulo": "Glória a Deus nas Alturas",
+      "autor": "Pe. Lindomar Lopes Silva",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=ToKDUSKmwY8",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2026/09/gloria-pe-lindomar-lopes-silva.html",
+      "conteudo": "Tom: G\n\nG             D/F#    Em     Bm C\nGlória a Deus nas alturas\n                         Bm  C\ne paz na terra aos homens por Ele amados\n                                       D7\n(bis)\n\nEm         Bm\nSenhor Deus, Rei dos céus,\n          Em             Bm\nDeus Pai todo-poderoso:\n             Em         Bm\nnós Vos louvamos,\n             Em         Bm\nnós Vos bendizemos,\n             Em         Bm\nnós Vos adoramos,\n             Em         Bm\nnós Vos glorificamos,\n             Em         Bm\nnós Vos damos graças,\n             Em         C\npor vossa imensa glória.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSenhor Jesus Cristo, Filho Unigênito,\nEm         Bm\nSenhor Deus, Cordeiro de Deus, Filho de Deus Pai:\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\ntende piedade de nós;\nEm         Bm\nVós que tirais o pecado do mundo,\nEm         Bm\nacolhei a nossa súplica;\nEm         Bm\nVós que estais sentado à direita do Pai,\nEm         C\ntende piedade de nós.\n                    D\nGlória a Deus nas alturas\ne paz na terra aos homens por Ele amados\n\nEm         Bm\nSó Vós sois o Santo,\nEm         Bm\nsó Vós, o Senhor,\nEm         Bm\nsó Vós, o Altíssimo, Jesus Cristo,\nEm         C\ncom o Espírito Santo,\n                    D\nna glória de Deus Pai.\n\nG\nAmém."
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Tudo é Teu, Senhor",
+      "autor": "Fr. Luiz Turra",
+      "tom": "G",
+      "youtube": "",
+      "fonte": "Hinário da Paróquia Catedral São João Batista",
+      "fonte_url": "https://cantos.psjb.org.br/home?pagina=4",
+      "conteudo": "Tom: G\n\nG        D        G\nCom o sinal do pão, com o sinal do vinho;\n        D        G\nvamos apresentar: conquistas do caminho.\nG7       C        D        G\nTudo é teu, Senhor, acolhe nosso amor. (2x)\n\nG        D        G\nConosco o mundo está, com seu progresso novo;\n        D        G\ncom sua dor também, e a vida do teu povo.\nG7       C        D        G\nTudo é teu, Senhor, acolhe nosso amor. (2x)"
+    },
+    {
+      "autor": "Willen Soares",
+      "conteudo": "Tom: G\n\n[Intro] G  D/F#  C  D4/7  D7\n\nG                    D/F#      Em  Em/D\nVenho, Senhor, minha vida oferecer\n C          G        Am7       D4/7  D7\nComo oferta de amor e sacrifício\nG            D/F#   Em       Em/D\nQuero, minha vida, a Ti entregar\n C          D             G   C  D7\nComo oferta viva em Teu altar\n\nG                    D/F#      Em  Em/D\nVenho, Senhor, minha vida oferecer\n C          G        Am7       D4/7  D7\nComo oferta de amor e sacrifício\nG            D/F#   Em       Em/D\nQuero, minha vida, a Ti entregar\n C          D             G   Dm7  G7\nComo oferta viva em Teu altar\n\n C      D/C      Bm     Em\nPois, pra Te adora____ar\nAm7    D         E  Em\nfoi que eu nasci___i\n Am                   C         G11/B\nCumpre em mim o Teu querer\nAm          D               G  Dm7  G7\nFaça o que está em Teu coração\nC            D/C\nE que, a cada dia\n    G      D/F#   Em\neu queira mais e mais\nAm7           D       G  Dm7  G7\nEstar ao Teu lado, Senhor\n\n C      D/C      Bm     Em\nPois, pra Te adora____ar\nAm7    D         E  Em\nfoi que eu nasci____i\n Am          Bm        C          G11/B\nCumpre em mim o Teu querer\nAm          D               G  Dm7  G7\nFaça o que está em Teu coração\nC            D/C\nE que, a cada dia\n    G      D/F#   Em\neu queira mais e mais\n   Am7       D      Am7        D\nEstar ao Teu lado, estar ao teu lado\nAm7         D7        G  C  G\nestar ao teu lado, Senhor",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolica-jovem/oferta-de-amor-venho-senhor-minha-vida-oferecer/imprimir.html",
+      "momento": "oferendas",
+      "titulo": "Oferta de Amor",
+      "tom": "G",
+      "youtube": ""
+    },
+    {
+      "momento": "oferendas",
+      "titulo": "Senhor, Aceita Nosso Vinho e Nosso Pão",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=IvqaG4xs3T4",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/12/senhor-aceita-nosso-vinho-e-nosso-pao.html",
+      "conteudo": "Tom: C\nIntro: C  G  F  C\n       Dm  G  C  F  C\n\n[Refrão]\n    C           G       F      C   Am\nSenhor, aceita nosso vinho e nosso pão\n    F             C       G7    C   G7  C\nQue eles mereçam teu amor e salvação\n    C           G       F      C   Am\nSenhor, aceita nosso vinho e nosso pão\n    F             C       G7    C   G7  C\nQue eles mereçam teu amor e salvação\n\n[Estrofe 1]\n    C              F       G7       C\nPai Eterno, as oferendas do teu povo\n    Em      (Am)    D7       G\nSua vida colocada em tuas mãos\n    C                 F\nQue por elas venha ao mundo\n    C\nUm tempo novo\n    C            G7             C   G7\nOnde todos sejam vistos como irmãos\n\n[Interlúdio]\nC  G  F  C  Dm\nG  C  F  C\n\n[Refrão]\n\n[Estrofe 2]\n    C              F       G7       C\nTu serás o bom pastor à nossa frente\n    Em       (Am)   D7       G\nDando rumo à caminhada dos irmãos\n    C            F             C\nQue teu reino seja verdadeiramente\n    C             G7              C   G7\nDe justiça, de verdade e salvação\n\n[Refrão]\n\n[Final]\nB  C"
+    },
+    {
+      "momento": "santo",
+      "titulo": "Santo, Senhor, Deus do Universo",
+      "autor": "José Acácio Santana",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=YwYrRI1upoY",
+      "fonte": "Universo Litúrgico",
+      "fonte_url": "https://www.universoliturgico.com.br/2010/11/santo-senhor-deus-do-universo-coral.html",
+      "conteudo": "Tom: C\n\nC        G7    C             G7            C\nSanto, Santo, Santo, Senhor, Deus do universo!\n       G                          Am    D\nCéus e a terra cantam seu imenso amor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!\n\nC        G7     C             G7       C\nE bendito seja Cristo Salvador,\n       G                     C   Am   D\nque em seu nome veio ser o redentor.\n     C     G   C   F   G  C          F   G   C\nHosana, Hosana, Hosana nas alturas!"
+    },
+    {
+      "momento": "cordeiro",
+      "titulo": "Cordeiro de Deus",
+      "autor": "Marcelo Oliveira — letra: Missal Romano",
+      "tom": "G",
+      "youtube": "https://www.youtube.com/watch?v=_TGGrAo7DPI",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/cordeiro-de-deus/missa/imprimir.html",
+      "conteudo": "Tom: G\nIntro: G  D\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7                C\nCordeiro de Deus que tirais o pecado do mundo\n          Am7       D        G    D\nTende piedade, piedade de nós\n\nG        Bm7               C\nCordeiro de Deus que tirais o pecado do mundo\n            Am7      D    G\nDai-nos a paz, a vossa paz"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Eu Vim Para Que Todos Tenham Vida",
+      "autor": "Pe. José Weber",
+      "tom": "Em",
+      "youtube": "https://www.youtube.com/watch?v=Cku2pdusoSE",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/eu-vim-para-que-todos-tenham-vida/",
+      "conteudo": "Tom: Em\n\n[Intro] Em  E7  Am9\n        F#m7(5-)  B7  Em\n\n[Refrão]\n    Em                        Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n                              Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n\n[Primeira Parte]\n        Em        C\nReconstrói a tua vida\n         Am7            F#m7(5-)\nEm comunhão com teu Senhor\n        B7\nReconstrói a tua vida\n         Em\nEm comunhão com teu irmão\n        E7         Am7\nOnde está o teu irmão\n      D7           G\nEu estou presente nele\n\n[Refrão]\n    Em                        Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n                              Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n\n[Segunda Parte]\n       Em            C\nEu passei fazendo o bem\n      Am7          F#m7(5-)\nEu curei todos os males\n     B7\nHoje és minha presença\n         Em\nJunto a todo sofredor\n      E7            Am7\nOnde sofre o teu irmão\n      D7           G\nEu estou sofrendo nele\n\n[Refrão]\n    Em                        Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n                              Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n\n[Terceira Parte]\n       Em          C\nEntreguei a minha vida\n       Am7         F#m7(5-)\nPela salvação de todos\n        B7\nReconstrói, protege a vida\n        Em\nDe indefesos e inocentes\n      E7            Am7\nOnde morre o teu irmão\n      D7           G\nEu estou morrendo nele\n\n[Refrão Final]\n    Em                        Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n                              Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n                              Am7\nEu vim para que todos tenham vida\n     B7                     Em\nQue todos tenham vida plenamente\n                              Am7\nEu vim para que todos tenham vida\n     B7                     Em   B7  Em\nQue todos tenham vida plenamente"
+    },
+    {
+      "momento": "comunhao",
+      "titulo": "Provai e vede quão suave é o Senhor",
+      "autor": "Flávio Cardoso Matias",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/flavio-cardoso-matias/provai-e-vede-quao-suave-e-o-senhor-salmo-33-34-melodia-flavio-cardoso/",
+      "conteudo": "Tom: C\n\n[Refrão]\n         C           F          C (C4 C)\nProvai e vede quão suave é o Senhor!\n         F            G          C F/G\nProvai e vede quão suave é o Senhor!\n\n[Estrofe 1]\n      C           C/E            F   (F4 F)\nBendirei o Senhor Deus em todo o tempo\n       C           F               G\nSeu louvor estará sempre em minha boca\n       F         E7       Am  Am/G\nMinha alma se gloria no Senhor\n    D7         C/E   D/F#   G7\nQue ouçam os humildes e se alegrem!\n( G/F  Em7  G/D )\n\n[Estrofe 2]\n  C            C/E           F  (F4 F)\nComigo engrandecei ao Senhor Deus\n     C           F           G\nExaltemos todos juntos o seu nome!\n          F              E7            Am Am/G\nTodas às vezes que o busquei, ele me ouviu\n     D7         C/E  D/F#   G7\nE de todos os temores me livrou\n( G/F  Em7  G/D )\n\n[Estrofe 3]\n       C         C/E       F    (F4 F)\nContemplai a sua face e alegrai-vos\n        C              F          G\nE vosso rosto não se cubra de vergonha!\n         F            E7            Am  Am/G\nEste infeliz gritou a Deus, e foi ouvido\n       D7         C/E    D/F#   G7\nE o Senhor o libertou de toda angústia\n( G/F  Em7  G/D )\n\n[Estrofe 4]\n  C         C/E           F (F4 F)\nO anjo do Senhor vem acampar\n     C              F         G\nAo redor dos que o temem, e os salva\n         F            E7         Am Am/G\nProvai e vede quão suave é o Senhor!\n        D7            C/E   D/F#  G7\nFeliz o homem que tem nele o seu refúgio!\n( G/F  Em7  G/D )"
+    },
+    {
+      "autor": "Cristiane e Marcos da Matta",
+      "conteudo": "Tom: E\n\n[Refrão]\n      E           F#m     B7          E\nQuem come a minha carne e bebe o meu sangue\nC#m         F#m   B7             E              F#m\nTem a vida eterna diz o Senhor: e Eu o ressuscitarei\n  B7             E      E7              A     B7       E\nE Eu o ressuscitarei, e Eu o ressuscitarei no último dia\n\n[Primeira Parte]\n    E           F#m      B7               E\nO Senhor é meu pastor,  nada pode me faltar\n   E   E7     A Am    E      B7       E\nEm verdes pastagens,  Ele me faz repousar\n\n[Segunda Parte]\n       E             F#m     B7                    E\nMe conduz às águas frescas, e minhas forças restaura\n    E     E7      A Am    E     B7         E\nMe guia a bons caminhos,  pelo amor de seu nome\n\n[Terceira Parte]\n     E              F#m   B7               E\nSe caminho em vale escuro, nada terei a temer\n        E      E7    A Am     E      B7           E\nPois estás sempre comigo,   tranquilizando o meu ser\n\n[Quarta Parte]\n      E            F#m   B7                  E\nUm banquete em tua mesa, preparas diante de mim\n     E      E7     A  Am E       B7          E\nE me unges com perfume,   a minha taça transborda\n\n[Quinta Parte]\n       E          F#m   B7                    E\nSua bondade e seu amor, sem fim vão me acompanhar\n     E   E7     A Am      E             B7       E\nE na casa do Senhor,     pra sempre eu irei habitar",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/marcos-da-matta-e-cristiane-da-matta/quem-come-a-minha-carne/",
+      "momento": "comunhao",
+      "titulo": "Quem Come a Minha Carne",
+      "tom": "E",
+      "youtube": ""
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Dai graças ao Senhor, porque Ele é bom",
+      "autor": "Músicas Católicas",
+      "tom": "E",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/dai-gracas-ao-senhor-porque-ele-e-bom/",
+      "conteudo": "Tom: E\n\n     A          E                   B\nDai graças ao Senhor, porque ele é bom!\nE   A9        B                    E\nDai graças ao senhor, porque ele é bom!\n A9        B         C#m    B\nEterna é a sua misericórdia!\nA9 E   B    A9           E\nA casa de Israel agora o diga\n F#m        B        C#m    B\nEterna é a sua misericórdia!\nE A9    B           E\nA mão direita do senhor\nA9  B   C#m    B\nFez maravilhas\nA9 E    B          A9           E\nA mão direita do Senhor me levantou\n        F#m         B           C#m    B\nA mão direita do senhor fez maravilhas!\nE        A9             B          E\nNão morrerei, mas ao contrário viverei\n        A9              B         C#m  B\nPara cantar as grandes obras do Senhor!\nA9   E       B               A9         E\nVós sois meu Deus, eu vos bendigo e agradeço!\n             F#m           B            C#m   B\nVós sois meu Deus, eu vos exalto com louvores!"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Crer em Ti",
+      "autor": "Canal da Graça",
+      "tom": "E",
+      "youtube": "https://www.youtube.com/watch?v=VD6dbCKVZts",
+      "fonte": "Música Católica",
+      "fonte_url": "https://www.musicacatolica.com.br/canaldagraca/cifra/canal-da-graca-crer-em-ti/",
+      "conteudo": "Tom: E\n\nIntro:  C#m7  B  A9\n\nE\t\t       A9\t \t\t B7\t         C#m7\nCreio em Ti, Senhor, mas aumentai a minha fé\nG#m7      \t       F#m7 \t\t B7\t               E\nCreio em Ti, Senhor, mas aumentai a minha fé (2x)\n\n        C9\t      D\t\t     E\t\t\t          C9            D\t\t           E\nSubmeto minha inteligência e todo o meu ser à Tua vontade, Pai (2x)\n\nE\t\t          A9\t \t    B7\t                   C#m7\nEspero em Ti, Senhor, mas aumentai minha esperança\nG#m7      \t       F#m7 \t\t     B7\t              \t           E\nEspero em Ti, Senhor, mas aumentai minha esperança (2x)\n\n        C9\t      D\t\t     E\t\t\t          C9            D\t\t           E\nSubmeto minha inteligência e todo o meu ser à Tua vontade, Pai (2x)\n\nE\t\tA9\t \t    B7\t             C#m7\nAmo-te, Senhor, mas aumentai o meu amor\nG#m7                     F#m7 \t\t      B7\t              \t       E\nAmo-te, Senhor, mas aumentai o meu amor (2x)"
+    },
+    {
+      "momento": "pos-comunhao",
+      "titulo": "Guardai-me, ó Deus",
+      "autor": "Comunidade Católica Shalom",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/comunidade-catolica-shalom/guardai-me-deus/",
+      "conteudo": "Tom: C\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!\n\n[Primeiro Verso]\nC        F      Dm    Em   F    Em\nÓ Senhor sois minha herança e minha taça, meu destino está\nDm     Em     (F G#º)\nSeguro em Vossas mãos\nAm     Em     F     G    G#º   Am   Em\nTenho sempre o Senhor ante meus olhos pois se o tenho ao meu\nAm     G#     G4    G\nLado, Não vacilo\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!\n\n[Segundo Verso]\nC        F      Dm    Em   F    Em   Dm\nEis porque meu coração está em festa, minha alma rejubila de\nEm\nAlegria\nF      Em     Dm    Em    (F G#º)\nE até meu corpo no repouso está tranquilo\nAm     Em     F     G    G#º   Am   Em\nPois não haveis de me deixar entregue à morte\nAm     G#     G4    G\nNem vosso amigo conhecer a corrupção\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!\n\n[Terceiro Verso]\nC        F      Dm    Em   F    Em\nVós me ensinais vosso caminho para vida, delícia eterna e\nDm     Em     (F G#º)\nAlegria ao vosso lado\nAm     Em     F     G    G#º   Am   Em   F\nJunto de vós felicidades sem limite, delícia eterna e alegria ao\nG#     G4    G\nVosso lado\n\n[Refrão]\nC      C7M     Bb7     F/A   Bº\nGuardai-me ó Deus porque em vós me refugio!\nC      C7M     Bb7     F/A\nGuardai-me ó Deus porque em vós me refugio!"
+    },
+    {
+      "momento": "final",
+      "titulo": "Ide por Todo o Mundo",
+      "autor": "Renato Caron",
+      "tom": "C",
+      "youtube": "",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/catolicas/ide-por-todo-o-mundo/",
+      "conteudo": "Tom: C\n[Estrofe 1]\n   C                 Em        Am          G\n1. Ide por todo o universo meu Reino anunciar\nC                Em           Am          F\nDizei a todos os povos que eu vim pra salvar\nF                  G                 C\nQuero que todos conheçam a luz da verdade\nDm                   G7             C\nPossam trilhar os caminhos da felicidade\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G         C\nEstarei convosco e serei vossa luz na missão\n\n[Estrofe 2]\n    C                 Em        Am            G\n2. Vós sois os meus mensageiros e meus missionários\nC               Em        Am        F\nIde salvar o meu povo de tantos calvários\nF               G                  C\nMinha verdade liberta e a vida promove\nDm              G7                   C\nMeu Evangelho ilumina e as trevas remove\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G       C\nEstarei convosco e serei vossa luz na missão\n\n[Estrofe 3]\n      C             Em        Am         G\n3. Eu anunciei o meu Reino na cruz e no templo\nC                 Em        Am          F\nDei minha vida por todos, deixei meu exemplo\nF                    G                C    Am\nQuem por amor der a vida, será meu amigo\nDm              G7               C\nE na riqueza do Pai terá parte comigo\n\n[Refrão]\nC7        F             G               C       C9\nIde anunciar minha paz, ide sem olhar para trás\nAm          Dm                  G       C\nEstarei convosco e serei vossa luz na missão"
+    },
+    {
+      "momento": "final",
+      "titulo": "Sal da Terra",
+      "autor": "Pe. Zezinho",
+      "tom": "C",
+      "youtube": "https://www.youtube.com/watch?v=O5b1d0mHy7E",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/padre-zezinho/sal-da-terra/imprimir.html",
+      "conteudo": "Tom: C\n\n[Solo] C  G  C  G  C\n       F  C  G  C\n       F  C  G  C\n\nC\nVós sois o sal da terra\nVós sois a luz do mundo\n                                                G\nNinguém mais quer o sal quando ele perde o seu sabor\n     C                                      G\nNinguém acende a luz para escondê-la logo após\n   C       C7      F             G          C\nO sal e a luz sou eu, eu sou do povo do Senhor\n   C       C7      F             G          C\nO sal e a luz sou eu, eu sou do povo do Senhor\n\n C\nVós sois o sal da terra\nVós sois a luz do mundo\n                                              G\nEu quero que esta vida tenha muito mais sabor\n     C                                      G\nEu quero que meu povo tenha muito mais amor\n\n C\nVós sois o sal da terra\nVós sois a luz do mundo\n                                         G\nHá muito prato insípido num mundo sem sabor\n     C                                      G\nHá muita escuridão cegando o mundo sem amor\n\n C\nVós sois o sal da terra\nVós sois a luz do mundo\n                                         G\nDa vida sem tempero muita gente sofre a dor\n   C                                      G\nExiste escuridão porque ninguém acende o amor"
+    },
+    {
+      "momento": "final",
+      "titulo": "Estrela da Manhã",
+      "autor": "Melissa e Mateus",
+      "tom": "A",
+      "youtube": "https://www.youtube.com/watch?v=nbymKQN3F7U",
+      "fonte": "Cifra Club",
+      "fonte_url": "https://www.cifraclub.com.br/melissa-e-mateus/estrela-da-manha/",
+      "conteudo": "Tom: A\nIntro: F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#  A\n       F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   (D  D/A)\n\nA      D(add9)  F#m  E     A Bm7 D(add9) E\nMãe do meu Senhor, Mãe do Amor\nA      D(add9)   F#m  E    A   Bm7 D(add9) E\nMãe Rainha do Céu, Mãe da Igreja\n       F#m7                  E\nEla é Maria, estrela da manhã\n     D(add9)          A  E/G#\nMaria, Virgem Mãe de Deus\n    F#m7            B7/F# A/C#\nEla é Maria, porta do Céu\n    D    E           A\nMaria, Mãe do Redentor\n\nPassagem:  F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   (D  D/A)\n\nA       D(add9)  F#m   E    A   Bm7   D(add9) E\nMãe, senhora da Paz, consolo dos pobres\nA       D(add9)    F#m   E    A   Bm7 D(add9) E\nMãe, primeiro sacrário, Ó Imaculada\n       F#m7                  E\nEla é Maria, estrela da manhã\n     D(add9)          A  E/G#\nMaria, Virgem Mãe de Deus\n    F#m7            B7/F# A/C#\nEla é Maria, porta do Céu\n    D    E           A\nMaria, Mãe do Redentor\n     E              D\nEm ti resplandece o Sol da Justiça\n    E              F#m  E   D  F#m E D\nBem-Aventurada pra sempre Maria, Maria\n       F#m7                  E\nEla é Maria, estrela da manhã\n     D(add9)          A  E/G#\nMaria, Virgem Mãe de Deus\n    F#m7            B7   A/C#\nEla é Maria, porta do Céu\n    D    E           A\nMaria, Mãe do Redentor\n\nPassagem:  F#m  E/G#  A(add9)  (B  A/C#)  /  F#m  E/G#   D    A"
+    }
+  ]
+}

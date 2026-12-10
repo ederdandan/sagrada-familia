@@ -1,0 +1,656 @@
+[
+  {
+    "titulo": "A Anunciação (4° Domingo do Advento)",
+    "autor": "Marcelo Oliveira",
+    "tom": "G",
+    "id": "3ecb84a4-5b2e-5936-8bda-d1a334d9f31a"
+  },
+  {
+    "titulo": "A Escolhida",
+    "autor": "Tradicional (DR)",
+    "tom": "D",
+    "id": "68880481-6769-5329-9945-b6a443edf46e"
+  },
+  {
+    "titulo": "A Festa dos Dons",
+    "autor": "João de Araújo (letra) / André J. Zamur (música)",
+    "tom": "C",
+    "id": "84958598-df46-50d0-8da7-60c4dcba3ace"
+  },
+  {
+    "titulo": "A Nossa Oferta Apresentamos no Altar",
+    "autor": "Maria de Fátima de Oliveira / Frei Joel Postma",
+    "tom": "C",
+    "id": "e17cf3db-05ab-5bc0-b15e-31f999da7d77"
+  },
+  {
+    "titulo": "Abençoa",
+    "autor": "Benedikt Enderle e Valerio Ciprì (Gen Rosso)",
+    "tom": "A",
+    "id": "cae6cf0b-3cfb-5248-bf6d-6e163334436e"
+  },
+  {
+    "titulo": "Abençoa, Senhor, a Minha Família",
+    "autor": "Vera Lúcia",
+    "tom": "C",
+    "id": "be60d47f-1b0d-5b7e-aec3-a3d0f5e710c3"
+  },
+  {
+    "titulo": "Alegrai-vos, Ele está bem perto",
+    "autor": "Joseph Gelineau",
+    "tom": "A",
+    "id": "767d90f6-719f-5b11-913b-fd871b0bc2df"
+  },
+  {
+    "titulo": "Alegres vamos à casa do Pai",
+    "autor": "Ir. Míria T. Kolling",
+    "tom": "D",
+    "id": "1a6db1db-bdf7-508d-82b7-6a68f98fb9a4"
+  },
+  {
+    "titulo": "Amar-Te Mais",
+    "autor": "Nicodemos Costa (intérprete: Davidson Silva)",
+    "tom": "G",
+    "id": "4af2d712-3ff0-57c7-8537-ead986df326d"
+  },
+  {
+    "titulo": "As Nossas Mãos Se Abrem",
+    "autor": "José Raimundo Galvão",
+    "tom": "D",
+    "id": "1a84d652-941d-52a7-8da4-d7255418fb09"
+  },
+  {
+    "titulo": "Ave Maria dos Noivos",
+    "autor": "Pe. Zezinho (Padre José Fernandes de Oliveira, SCJ)",
+    "tom": "G",
+    "id": "e1bb73f6-4099-54d9-ad26-99cb72c07a00"
+  },
+  {
+    "titulo": "Ação de Graças",
+    "autor": "Marquinho Rossi",
+    "tom": "D",
+    "id": "e4a6c18f-1dcd-5f4a-b20f-3b46db52c254"
+  },
+  {
+    "titulo": "Bate o Sino",
+    "autor": "James Lord Pierpont (música); versão brasileira de Evaldo Rui",
+    "tom": "D",
+    "id": "a6caf120-eb5d-5bff-a206-9e92f940f5ca"
+  },
+  {
+    "titulo": "Bendito Seja Deus Pai",
+    "autor": "Pe. José Cândido da Silva",
+    "tom": "E",
+    "id": "c204ba54-5ef4-5b6b-ad9c-6d8f21996bfd"
+  },
+  {
+    "titulo": "Bendito Sejais, Senhor",
+    "autor": "Hinário Litúrgico da CNBB (letra: Frei José Moacyr Cadenassi; música: Pe. Ney Brasil)",
+    "tom": "G",
+    "id": "51dfd2b5-f8be-59e8-b27e-c3af4184ea20"
+  },
+  {
+    "titulo": "Como o sol nasce da aurora",
+    "autor": "Letra: Armindo Trevisan / Música: Reginaldo Veloso",
+    "tom": "Em",
+    "id": "b364d60b-2d1a-54ff-9511-a1b7ab01ef0a"
+  },
+  {
+    "titulo": "Consagração a Nossa Senhora",
+    "autor": "Fátima Garibelli",
+    "tom": "A",
+    "id": "f04e1c58-1bba-5e53-aa38-2898cf64c971"
+  },
+  {
+    "titulo": "Cordeiro de Deus",
+    "autor": "Marcelo Oliveira — letra: Missal Romano",
+    "tom": "G",
+    "id": "9235f466-66c8-5d61-8dc7-5318913dfbc1"
+  },
+  {
+    "titulo": "Cordeiro de Deus",
+    "autor": "Marcelo Oliveira",
+    "tom": "G",
+    "id": "076db5d9-5bc1-5bd8-bdb1-e05b9b9182ca"
+  },
+  {
+    "titulo": "Cordeiro de Deus",
+    "autor": "Texto litúrgico (versão Cantos de Missa; gravação conhecida: Pe. Marcelo Rossi)",
+    "tom": "Dm",
+    "id": "afbe2cf5-0383-545c-9303-7f98988ba5de"
+  },
+  {
+    "titulo": "Cordeiro de Deus (Cordeiro-04)",
+    "autor": "Missal Romano (texto litúrgico)",
+    "tom": "G",
+    "id": "ba4f39ff-b76f-5851-9a96-043c2090ce82"
+  },
+  {
+    "titulo": "Cristãos, Vinde Todos (Adeste Fideles)",
+    "autor": "Melodia tradicional Adeste Fideles (séc. XVIII); adaptação da letra em português: Frei Emílio Scheid, OFM; versão cifrada: Eliana Ribeiro / Maikel Marques",
+    "tom": "G",
+    "id": "408412a1-4bc3-5bd5-9254-b61a1e189fd7"
+  },
+  {
+    "titulo": "Cântico de Simeão",
+    "autor": "Pe. Zezinho",
+    "tom": "D",
+    "id": "20f517ca-70c1-52d4-a67d-6ffe578cd32e"
+  },
+  {
+    "titulo": "Céus, deixai cair o orvalho",
+    "autor": "Ruzye (Cantando Antífonas)",
+    "tom": "C",
+    "id": "5b1f0693-0cfc-50bf-811a-c63e7dd3ea28"
+  },
+  {
+    "titulo": "Das alturas orvalhem os céus",
+    "autor": "Reginaldo Veloso",
+    "tom": "Am",
+    "id": "7b818130-37ed-5d27-9937-64a9fe1aa4e3"
+  },
+  {
+    "titulo": "Dizei, Gritai aos Corações Desanimados",
+    "autor": "Reginaldo Veloso",
+    "tom": "Bm",
+    "id": "f9f1b671-7ace-57d8-8892-3b0b5f0d93ce"
+  },
+  {
+    "titulo": "Eis o Cordeiro de Deus",
+    "autor": "Marcus Lima",
+    "tom": "D",
+    "id": "479434a6-1308-59b7-ae7d-41684918cd04"
+  },
+  {
+    "titulo": "Eis o Cordeiro de Deus",
+    "autor": "Marcus Vinícius Lima",
+    "tom": "D",
+    "id": "8f4b7fba-d86e-558e-88f1-edc3bb9105d8"
+  },
+  {
+    "titulo": "Em Procissão Vão o Pão e o Vinho",
+    "autor": "D. Carlos Alberto Navarro (Clamor Celeste)",
+    "tom": "F",
+    "id": "bfc43be4-6371-5990-b407-eed8aad78c38"
+  },
+  {
+    "titulo": "Em Vosso Meio Está Alguém",
+    "autor": "Pe. José Weber",
+    "tom": "Am",
+    "id": "6aaa227a-4394-5d02-9dc8-388f0f9c04fe"
+  },
+  {
+    "titulo": "Estar em Tuas Mãos",
+    "autor": "Comunidade Católica Shalom",
+    "tom": "F#m",
+    "id": "a43db165-b10c-56a3-a2bd-071754507af4"
+  },
+  {
+    "titulo": "Eu Não Sou Digno",
+    "autor": "Pe. Zezinho, SCJ",
+    "tom": "G",
+    "id": "6219c1f2-32b0-5c9a-abc7-3ba8ce837729"
+  },
+  {
+    "titulo": "Eu Sou o Pão da Vida",
+    "autor": "Padre Kleber Tostes",
+    "tom": "C",
+    "id": "d856c829-6158-52b7-8c10-7efe5e1a565b"
+  },
+  {
+    "titulo": "Família",
+    "autor": "Régis Danese",
+    "tom": "G",
+    "id": "d14cdcec-4884-548c-80d0-bbf44147134f"
+  },
+  {
+    "titulo": "Família",
+    "autor": "Ministério Restauração da Fé",
+    "tom": "G",
+    "id": "5a5b03b3-28e4-5b96-9dba-54902becd5f7"
+  },
+  {
+    "titulo": "Família de Nazaré",
+    "autor": "Marcelo Leite e Ana Cláudia Santos (intérprete: Bruna Marques)",
+    "tom": "E",
+    "id": "06d71783-f402-522d-8414-ea4d01eb0988"
+  },
+  {
+    "titulo": "Família, Santuário da Vida",
+    "autor": "Glaucio Luiz",
+    "tom": "Em",
+    "id": "ed908a94-896f-5f8c-939f-6c08d8723b8c"
+  },
+  {
+    "titulo": "Família, Vive Tua Missão (Sagrada Família de Nazaré)",
+    "autor": "Dom Pedro Brito Guimarães",
+    "tom": "G",
+    "id": "b93250e6-fa29-5323-ad3b-d1ca7ba1edf8"
+  },
+  {
+    "titulo": "Famílias",
+    "autor": "Jonny (Jonny Mendes)",
+    "tom": "D",
+    "id": "ff3fb684-ad77-5f3d-81d7-90d1f7b8057a"
+  },
+  {
+    "titulo": "Glória a Deus nas Alturas",
+    "autor": "Pe. Lindomar Lopes Silva",
+    "tom": "G",
+    "id": "87ba10dc-6a30-5456-9dfe-be5e92ea95fb"
+  },
+  {
+    "titulo": "Glória a Deus nos Altos Céus",
+    "autor": "Texto litúrgico (CNBB); melodia: Cristãos, Vinde Todos (Adeste Fidelis, séc. XVIII)",
+    "tom": "C",
+    "id": "e3ddd22c-e5a9-518d-94ca-91a88df03f9c"
+  },
+  {
+    "titulo": "Graças e Louvores",
+    "autor": "Tradicional (Músicas Católicas)",
+    "tom": "Em",
+    "id": "de780b50-e78f-5f38-883c-0c23000bf630"
+  },
+  {
+    "titulo": "Graças Te Dou",
+    "autor": "Kellen Cristine",
+    "tom": "E",
+    "id": "2eb07ed3-1036-5772-9322-64f0856b09f9"
+  },
+  {
+    "titulo": "Hoje a Luz visita o mundo",
+    "autor": "Fr. Telles Ramon, O. de M. (letra) / Daniel De Angeles (música)",
+    "tom": "D",
+    "id": "ff622940-666e-5e76-b676-3f36e48e1ee0"
+  },
+  {
+    "titulo": "Imaculada, Maria de Deus",
+    "autor": "Frei Fabreti — letra: José Thomaz Filho",
+    "tom": "G",
+    "id": "ae7a3f7a-48c2-5793-99d6-9851912f1e5c"
+  },
+  {
+    "titulo": "Imaculada, Maria de Deus",
+    "autor": "Música: Frei Fabreti; letra: José Thomaz Filho",
+    "tom": "G",
+    "id": "4861591d-7a29-564a-8135-0688e494f9bf"
+  },
+  {
+    "titulo": "Kyrie Eleison (Como a ovelha perdida)",
+    "autor": "Nicodemos Costa (Comunidade Católica Shalom)",
+    "tom": "G",
+    "id": "049effd7-940f-5fbc-ba6d-374979e4c733"
+  },
+  {
+    "titulo": "Magnificat",
+    "autor": "Cris Deziró",
+    "tom": "C",
+    "id": "b60b59ad-dba5-57e2-8a6a-cb0f7cf02cec"
+  },
+  {
+    "titulo": "Magnificat",
+    "autor": "Ministério Amor e Adoração",
+    "tom": "E",
+    "id": "301b28ee-b563-5c98-8874-3e46a29bd594"
+  },
+  {
+    "titulo": "Magnificat - Cântico de Maria",
+    "autor": "Marcelo Oliveira",
+    "tom": "D",
+    "id": "bb292b10-764d-5819-ac6c-d4f6fab686df"
+  },
+  {
+    "titulo": "Maria de Nazaré",
+    "autor": "Padre Zezinho",
+    "tom": "E",
+    "id": "4c9cb027-ab12-514e-bda3-26a6d322bec1"
+  },
+  {
+    "titulo": "Maria, Mãe dos Caminhantes",
+    "autor": "Pe. Geraldo Pennock",
+    "tom": "F",
+    "id": "80419c93-73e8-5e11-b3c8-5d11d72d4a85"
+  },
+  {
+    "titulo": "Muito Obrigado, Senhor",
+    "autor": "Pe. José Freitas Campos",
+    "tom": "G",
+    "id": "33be9652-cbce-53ef-a1dc-2b33fb68c9e5"
+  },
+  {
+    "titulo": "Muitos Grãos de Trigo",
+    "autor": "José Acácio Santana",
+    "tom": "C",
+    "id": "3d4abd73-1edf-5662-952f-1fdcd3da7aea"
+  },
+  {
+    "titulo": "Nas Terras do Oriente",
+    "autor": "Maria de Fátima de Oliveira e Pe. José Weber, SVD",
+    "tom": "E",
+    "id": "4869637c-b012-5626-a5a3-8ccc3446504c"
+  },
+  {
+    "titulo": "Nasceu o Salvador",
+    "autor": "Marcus Lima",
+    "tom": "F#",
+    "id": "a398f0d1-24b8-53d8-bfec-5e7669529230"
+  },
+  {
+    "titulo": "Nasceu o Salvador",
+    "autor": "Não confirmado",
+    "tom": "D",
+    "id": "cc7da70e-5549-5583-90c8-402b4e02bf36"
+  },
+  {
+    "titulo": "Nasceu o Salvador",
+    "autor": "Ernani Luís",
+    "tom": "G",
+    "id": "a0845d6c-2858-548f-8c3b-e908a5917771"
+  },
+  {
+    "titulo": "Nasceu-nos hoje um menino",
+    "autor": "Reginaldo Veloso (letra) / Silvio Milanez (música)",
+    "tom": "Bm",
+    "id": "732c3263-754f-584a-9d8a-31959e84e366"
+  },
+  {
+    "titulo": "Noite Feliz",
+    "autor": "Franz Xaver Gruber (música) / Joseph Mohr (letra); versão brasileira tradicional",
+    "tom": "G",
+    "id": "291b47e4-e5a7-50ad-8119-3057e55543e2"
+  },
+  {
+    "titulo": "Nossa Oferta de Amor",
+    "autor": "Ministério Missionário Shalom (Comunidade Católica Shalom)",
+    "tom": "D",
+    "id": "b0ae7af9-34b8-50c9-b3fb-55f462c6c157"
+  },
+  {
+    "titulo": "O Cântico de Maria",
+    "autor": "Walmir Alencar (Ministério Adoração e Vida)",
+    "tom": "F",
+    "id": "276a1d31-8c7b-5dc3-a306-d6c5c7bbc12b"
+  },
+  {
+    "titulo": "Obrigado, Senhor",
+    "autor": "Martin Valverde",
+    "tom": "G",
+    "id": "28e1cec2-a548-581b-8ffe-e340e7d573ad"
+  },
+  {
+    "titulo": "Obrigado, Senhor",
+    "autor": "Eugênio Jorge",
+    "tom": "C",
+    "id": "5ec7d1af-bd14-5475-bdd5-4bb025cc4aec"
+  },
+  {
+    "titulo": "Ofertas Singelas",
+    "autor": "Pe. Silvino Turco",
+    "tom": "D",
+    "id": "20a16134-9b16-512c-83a1-077d6faee2c8"
+  },
+  {
+    "titulo": "Olhando a Sagrada Família",
+    "autor": "José Acácio Santana",
+    "tom": "G",
+    "id": "a132f029-8772-5115-9c60-618e3317fa2c"
+  },
+  {
+    "titulo": "Oração pela Família",
+    "autor": "Pe. Zezinho",
+    "tom": "D",
+    "id": "3b657f66-01ab-55df-95b9-5b91756e47ee"
+  },
+  {
+    "titulo": "Ouve-se na terra um grito",
+    "autor": "Pe. José Raimundo Galvão",
+    "tom": "Bm",
+    "id": "3e00d429-8a0b-5154-9f7e-30c0400b6959"
+  },
+  {
+    "titulo": "Preparai o Caminho",
+    "autor": "Marcelo Oliveira",
+    "tom": "G",
+    "id": "34fbc187-0ef3-57c6-94fc-fb25c952ad3c"
+  },
+  {
+    "titulo": "Pão da Vida",
+    "autor": "Eliana Ribeiro",
+    "tom": "D",
+    "id": "6b3bab1d-5665-536b-96e3-a1b6b12795bd"
+  },
+  {
+    "titulo": "Pão da Vida",
+    "autor": "Não confirmado",
+    "tom": "G",
+    "id": "6cd9a794-c975-569a-aab1-d8c03a841822"
+  },
+  {
+    "titulo": "Pão da Vida",
+    "autor": "Ministério Príncipe da Paz",
+    "tom": "G",
+    "id": "17c2d987-662e-54fb-bf1c-046c35e1dbb2"
+  },
+  {
+    "titulo": "Pão e Vinho",
+    "autor": "Carlos Tocco e Thiago Tomé",
+    "tom": "A",
+    "id": "259ced2d-622f-5550-9738-1a394234dc49"
+  },
+  {
+    "titulo": "Pão e Vinho",
+    "autor": "Carlos Tocco e Thiago Tomé (Ministério Amor e Adoração)",
+    "tom": "A",
+    "id": "b6260334-b596-5e22-9bd7-fe78f9d43dfe"
+  },
+  {
+    "titulo": "Pão e Vinho Apresentamos com Louvor",
+    "autor": "Pe. José Weber",
+    "tom": "C",
+    "id": "269a3488-d480-5f49-9c0b-b79b210ef658"
+  },
+  {
+    "titulo": "Quando Teu Pai Revelou o Segredo a Maria",
+    "autor": "Letra: Dom Carlos Alberto Navarro; Música: Waldeci Farias",
+    "tom": "G",
+    "id": "04fe63a3-2507-5091-b54a-b57405920fac"
+  },
+  {
+    "titulo": "Quem Come a Minha Carne",
+    "autor": "Cristiane e Marcos da Matta",
+    "tom": "E",
+    "id": "c9a42c55-c8a4-527c-9d40-d659f702404c"
+  },
+  {
+    "titulo": "Quem Come a Minha Carne e Bebe o Meu Sangue",
+    "autor": "Frei Wanderson Luiz Freitas, O. Carm.",
+    "tom": "G",
+    "id": "d63efa9e-01da-586c-86bb-cd6a7ccb1684"
+  },
+  {
+    "titulo": "Recebe, Senhor, Nossa Vida",
+    "autor": "Eliana Ribeiro (Ofertório JMJ Rio 2013)",
+    "tom": "C",
+    "id": "d70878f2-cd5c-5b22-8695-c692b0ce0e1c"
+  },
+  {
+    "titulo": "Recebe, ó Pai",
+    "autor": "Logos7 (Waldete Alves de Oliveira)",
+    "tom": "G",
+    "id": "2dee340d-dc82-5eff-983d-4ac8d78bac63"
+  },
+  {
+    "titulo": "Sacramento da Comunhão",
+    "autor": "Diácono Nelsinho Corrêa (intérprete: Eliana Ribeiro)",
+    "tom": "G",
+    "id": "bd661ad9-0114-55ba-af0a-b57c178535f4"
+  },
+  {
+    "titulo": "Sacramento da Comunhão",
+    "autor": "Ana Lúcia, Dalvimar Gallo e Diácono Nelsinho Corrêa",
+    "tom": "D",
+    "id": "8a5f2575-d31e-5b3b-aac2-46e4b6ff8e08"
+  },
+  {
+    "titulo": "Sacrário Teu",
+    "autor": "Ministério Eterna Aliança (letra: Rita Cristine Volcan)",
+    "tom": "E",
+    "id": "22903931-8956-5475-bc22-00aee0f4ebae"
+  },
+  {
+    "titulo": "Sagrada Família",
+    "autor": "Rodrigo Ferreira e Daniel Stavarengo (Banda Louvor e Glória)",
+    "tom": "D",
+    "id": "9fee3655-7cbe-5626-b003-0c495fa21d3f"
+  },
+  {
+    "titulo": "Sagrada Família",
+    "autor": "Jonny (Jonny Mendes)",
+    "tom": "G",
+    "id": "d79cb9f5-03af-5684-9103-fb473c9179be"
+  },
+  {
+    "titulo": "Salve Rainha",
+    "autor": "Iahweh",
+    "tom": "G",
+    "id": "7105a91d-e416-579a-8bd7-d2fdc639ab6d"
+  },
+  {
+    "titulo": "Santa Maria, Eu Quero Te Agradecer (Ação de Graças)",
+    "autor": "Irmã Míria T. Kolling",
+    "tom": "A",
+    "id": "27d6268e-ee8c-5a5c-9e7c-f7c810e5a817"
+  },
+  {
+    "titulo": "Santo, Santo, Santo é o Senhor",
+    "autor": "Texto litúrgico (autoria da melodia desconhecida)",
+    "tom": "Am",
+    "id": "cef578bc-4c45-535a-9214-ed441b4a565c"
+  },
+  {
+    "titulo": "Santo, Santo, Santo, Senhor Deus do Universo",
+    "autor": "Missal Romano (texto litúrgico)",
+    "tom": "C",
+    "id": "ad344872-5a07-5991-a4a1-c927d24ace30"
+  },
+  {
+    "titulo": "Santo, Senhor Deus do Universo",
+    "autor": "Santa Missa Jovem",
+    "tom": "C",
+    "id": "54832505-e97b-5a69-af87-21c90819c85f"
+  },
+  {
+    "titulo": "Santo, Senhor, Deus do Universo",
+    "autor": "José Acácio Santana",
+    "tom": "C",
+    "id": "f8eb5750-4dd9-5422-a19a-65985bbcb6c5"
+  },
+  {
+    "titulo": "Sempre alegrai-vos no Senhor, sempre alegrai-vos!",
+    "autor": "CNBB",
+    "tom": "C",
+    "id": "ec3664d4-c2ac-58dc-81b9-9cf4eb151ff9"
+  },
+  {
+    "titulo": "Sempre Te Darei Graças",
+    "autor": "Coral Pequenos Cantores de Curitiba",
+    "tom": "B",
+    "id": "9f411dec-19f4-5beb-83ed-0d2598aa2b7f"
+  },
+  {
+    "titulo": "Senhor, Aceita Nosso Vinho e Nosso Pão",
+    "autor": "José Acácio Santana",
+    "tom": "C",
+    "id": "cfdfd6d5-e417-5654-b0d2-337e9453ad1e"
+  },
+  {
+    "titulo": "Senhor, Tende Piedade de Nós",
+    "autor": "Irmã Míria T. Kolling",
+    "tom": "C",
+    "id": "37425b2b-96eb-5c57-bc4b-070e4d7db9af"
+  },
+  {
+    "titulo": "Senhor, vem salvar teu povo",
+    "autor": "Pe. José Weber",
+    "tom": "Em",
+    "id": "b61cc5ca-9f13-57ca-ae65-123ea6116df6"
+  },
+  {
+    "titulo": "Te louvo, meu Senhor",
+    "autor": "J. Thomaz Filho e Fr. Fabreti",
+    "tom": "F",
+    "id": "7065b260-2d19-53da-a3f5-cfad05450dc2"
+  },
+  {
+    "titulo": "Tudo Posso",
+    "autor": "Celina Borges",
+    "tom": "G",
+    "id": "794e154a-5101-5c96-bd7c-e83c6d959db4"
+  },
+  {
+    "titulo": "Vem Senhor Jesus",
+    "autor": "Pe. Rafael, Wenderson Marques e Andreza Marques (Banda Capella)",
+    "tom": "D",
+    "id": "e5106bf5-89ff-5879-8137-05e76a644eb6"
+  },
+  {
+    "titulo": "Vem Senhor Jesus / Canto Comunhão (pot-pourri)",
+    "autor": "Pe. Rafael, Wenderson Marques e Andreza Marques (letra); Banda Capella (intérprete)",
+    "tom": "D",
+    "id": "7667c828-dcd8-54c4-942e-3ea4aa2d566e"
+  },
+  {
+    "titulo": "Vem, ó Senhor, com o Teu povo caminhar",
+    "autor": "Fátima de Oliveira e Pe. José Weber",
+    "tom": "G",
+    "id": "e4bcd5cd-bcec-54f8-995a-c5e85ae76d5c"
+  },
+  {
+    "titulo": "É Dom de Amor",
+    "autor": "João de Araújo (letra) / Ir. Míria T. Kolling (música)",
+    "tom": "Am",
+    "id": "b7bc4235-e87e-5db1-8b47-73c12e6ec79a"
+  },
+  {
+    "titulo": "É Natal",
+    "autor": "Renato Borges Neto (Comunidade Católica Shalom)",
+    "tom": "E",
+    "id": "48328afc-86c6-5f9b-a3f3-0421574b5e6d"
+  },
+  {
+    "titulo": "É Natal de Jesus",
+    "autor": "Pe. Sílvio Mori",
+    "tom": "D",
+    "id": "4925c505-d344-5ba4-ad31-a482b1f513aa"
+  },
+  {
+    "titulo": "É Prova de Amor",
+    "autor": "Frei Luiz Turra (Luiz Turra)",
+    "tom": "F",
+    "id": "9b9766fe-3a6e-5c55-ba28-81e6f15139e7"
+  },
+  {
+    "titulo": "És Tu o Messias",
+    "autor": "Pe. José Weber (José Henrique Weber)",
+    "tom": "Bm",
+    "id": "b0684339-9e6e-58c8-bc80-d1427ce6cb56"
+  },
+  {
+    "titulo": "Ó vem, Senhor, não tardes mais",
+    "autor": "Zé Vicente",
+    "tom": "Dm",
+    "id": "0c7813cc-eddd-5426-8a53-b3c04c59e047"
+  },
+  {
+    "titulo": "Ó vem, ó vem, Emanuel",
+    "autor": "D.R.",
+    "tom": "E",
+    "id": "6ec9da40-3d9a-580d-9ed6-87bcae393d33"
+  },
+  {
+    "titulo": "Ó Vinde, Adoremos",
+    "autor": "John Francis Wade (Adeste Fideles); versão em português tradicional",
+    "tom": "G",
+    "id": "cc73b1f9-f907-5b7f-97ff-7ba182b0fc6c"
+  }
+]
