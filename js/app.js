@@ -8,6 +8,7 @@ import { store, auth, podeEditar, eAdmin, modo } from './store.js';
 import { CONFIG } from './config.js';
 import { montarRosacea } from './fx.js';
 import { suportePush, eIOS, eInstalado, estadoPush, ativarLembretes, desativarLembretes, avisarBanda } from './push.js';
+import { montarSlides, letraHTML, AJUSTES_PADRAO, FATOR_TAMANHO, PE_OPCOES } from './slides.js';
 
 const view = $('#view');
 let cleanup = [];
@@ -134,6 +135,7 @@ const rotas = [
   [/^#\/momentos$/, telaMomentos],
   [/^#\/palco$/, telaPalcoEscolha],
   [/^#\/palco\/([^/]+)$/, telaPalco],
+  [/^#\/slides\/([^/]+)$/, telaSlides],
   [/^#\/conta$/, telaConta],
   [/^#\/admin$/, telaAdmin],
 ];
@@ -145,6 +147,7 @@ async function rotear() {
   cleanup = [];
   keepAwake(false);
   document.body.classList.remove('em-palco');
+  document.body.classList.remove('em-slides');
   // Impressão das cifras: só administradores imprimem; os demais veem o aviso no lugar.
   document.body.classList.toggle('sem-download', !eAdmin());
   const h = location.hash || '#/';
@@ -450,6 +453,7 @@ async function telaMissa(id) {
       ${m.observacoes ? `<p class="obs">${esc(m.observacoes)}</p>` : ''}
       <div class="acoes">
         <a class="btn primary" href="#/palco/${m.id}">${icon('stage')} Modo Palco</a>
+        <a class="btn ghost" href="#/slides/${m.id}">▦ Gerar slides</a>
         ${eAdmin() ? `<button class="btn ghost" data-act="pdf">${icon('pdf')} Baixar PDF</button>` : '<span class="dica pdf-so-admin">Download do PDF só para administradores</span>'}
         ${ed ? `<button class="btn ghost" data-act="clonar">${icon('copy')} Clonar</button>
         <button class="btn ghost" data-act="padroes">${icon('plus')} Músicas padrões</button>
@@ -1576,6 +1580,244 @@ async function telaPalco(id) {
   };
   addEventListener('keydown', keys);
   cleanup.push(() => removeEventListener('keydown', keys));
+}
+
+// ================================================================== SLIDES (data show)
+// HTML de uma tela do deck (espelha o esboço validado). `fator` é o ajuste de
+// tamanho do texto (normal 1.0, grande 1.15, extra 1.3).
+function slideHTML(slide, fator) {
+  if (slide.tipo === 'capa') {
+    return `<section class="slide capa">
+      <img class="logo-grande" src="assets/logo-sem-fundo.png" alt="Sagrada Família">
+      <p class="dia" style="font-size: ${4.2 * fator}cqw">${esc(slide.dia)}</p>
+      <p class="detalhe" style="font-size: ${3.2 * fator}cqw">${esc(slide.detalhe)}</p>
+    </section>`;
+  }
+  if (slide.tipo === 'preta') return '<section class="slide preta"><span>Tela preta</span></section>';
+  if (slide.tipo === 'img') return '<section class="slide img"><img src="assets/paroquia.png" alt="Paróquia Cristo Rei"></section>';
+  if (slide.tipo === 'amem') return `<section class="slide amem"><h2 style="font-size: ${slide.base}cqw">Amém</h2></section>`;
+  if (slide.tipo === 'musica') {
+    return `<section class="slide texto ${slide.kind}"><p class="letra" data-base="${slide.base}">${letraHTML(slide)}</p></section>`;
+  }
+  if (slide.tipo === 'resp' || slide.tipo === 'fieis') {
+    return `<section class="slide texto resp"><p class="letra" data-base="${slide.base}">${letraHTML(slide)}</p></section>`;
+  }
+  if (slide.tipo === 'prefacio') {
+    return `<section class="slide texto"><p class="letra" data-base="${slide.base}">${letraHTML(slide)}</p></section>`;
+  }
+  return '';
+}
+
+async function telaSlides(id) {
+  const m = await store.missa(id);
+  gcEvento('gerar-slides');
+  const lit = diaLiturgico(m.data);
+  aplicarCor(m.cor || lit.cor);
+  const extras = await store.momentosPersonalizados().catch(() => []);
+  const comMusica = (m.itens || []).filter((i) => i.musica);
+  document.body.classList.add('em-slides');
+  cleanup.push(() => document.body.classList.remove('em-slides'));
+  if (!comMusica.length) {
+    view.innerHTML = `<article class="slides"><div class="slides-top"><a class="voltar" href="#/missa/${m.id}">${icon('left')} Voltar à missa</a></div>
+      <section class="vazio"><h1>Esta missa ainda não tem cantos</h1><p>Adicione músicas ao repertório antes de gerar os slides.</p><a class="btn primary" href="#/missa/${m.id}">Voltar à missa</a></section></article>`;
+    return;
+  }
+  // Ajustes escolhidos antes de gerar (os padrões são os do formato validado).
+  const aj = { ...AJUSTES_PADRAO };
+  let preces = 'Pela Santa Igreja...\nPelos que sofrem...\nPor nossa comunidade...';
+  let limparDeck = null;
+  renderAjustes();
+
+  function renderAjustes() {
+    limparDeck?.();
+    limparDeck = null;
+    view.innerHTML = `<article class="slides">
+      <div class="slides-top">
+        <a class="voltar" href="#/missa/${m.id}">${icon('left')} Voltar à missa</a>
+        <h1>Gerar slides</h1>
+      </div>
+      <p class="slides-sub">${esc(m.titulo || lit.titulo)} · ${esc(fmt.long(m.data))}${m.horario ? ', ' + esc(m.horario) : ''}</p>
+      <form class="form ajustes-form" id="slides-form">
+        <label>Linhas por tela
+          <select name="linhas">
+            <option value="3"${aj.linhas === 3 ? ' selected' : ''}>3 (texto maior, mais telas)</option>
+            <option value="4"${aj.linhas === 4 ? ' selected' : ''}>4 (padrão)</option>
+            <option value="5"${aj.linhas === 5 ? ' selected' : ''}>5 (texto menor, menos telas)</option>
+          </select>
+        </label>
+        <label>Tamanho do texto
+          <select name="tamanho">
+            <option value="normal"${aj.tamanho === 'normal' ? ' selected' : ''}>Normal</option>
+            <option value="grande"${aj.tamanho === 'grande' ? ' selected' : ''}>Grande</option>
+            <option value="extra"${aj.tamanho === 'extra' ? ' selected' : ''}>Extra grande</option>
+          </select>
+        </label>
+        <label>Cor de fundo
+          <select name="fundo">
+            <option value="branco"${aj.fundo === 'branco' ? ' selected' : ''}>Branco</option>
+            <option value="pergaminho"${aj.fundo === 'pergaminho' ? ' selected' : ''}>Pergaminho</option>
+            <option value="escuro"${aj.fundo === 'escuro' ? ' selected' : ''}>Escuro (letra branca)</option>
+          </select>
+        </label>
+        <label>Oração Eucarística (Missal Romano atualizado)
+          <select name="pe">
+            ${PE_OPCOES.map(([v, l]) => `<option value="${esc(v)}"${aj.pe === v ? ' selected' : ''}>${esc(l)}</option>`).join('')}
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" name="fieis"${aj.fieis ? ' checked' : ''}> <span>Incluir a Oração dos Fiéis em um único slide<small>A projeção mostra só a resposta “Rezemos ao Senhor.” — as preces quem lê é o comentarista.</small></span></label>
+        <label>Preces (para o comentarista ler)
+          <textarea name="preces" rows="3">${esc(preces)}</textarea>
+          <small>Só aparecem aqui, para o comentarista — não vão para a projeção.</small>
+        </label>
+        <label class="check"><input type="checkbox" name="amem"${aj.amem ? ' checked' : ''}> <span>Slide do Amém da Oração Eucarística</span></label>
+        <label class="check"><input type="checkbox" name="pretas"${aj.pretas ? ' checked' : ''}> <span>Tela preta entre cada música</span></label>
+        <label class="check"><input type="checkbox" name="salmo"${aj.salmo ? ' checked' : ''}> <span>Incluir o Salmo Responsorial</span></label>
+        <button class="btn primary full" type="submit">▦ Gerar slides</button>
+        <p class="dica">O refrão repete no topo em negrito e as respostas da comunidade vão em negrito — é o formato do coral, não muda. A correção de uma tela (botão “Editar” no deck) vale só para esta exportação.</p>
+      </form>
+    </article>`;
+    const form = $('#slides-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      aj.linhas = Number(fd.get('linhas'));
+      aj.tamanho = fd.get('tamanho');
+      aj.fundo = fd.get('fundo');
+      aj.pe = fd.get('pe');
+      aj.fieis = fd.get('fieis') === 'on';
+      aj.amem = fd.get('amem') === 'on';
+      aj.pretas = fd.get('pretas') === 'on';
+      aj.salmo = fd.get('salmo') === 'on';
+      preces = fd.get('preces') || '';
+      renderDeck();
+    });
+  }
+
+  function renderDeck() {
+    const { slides, ordem } = montarSlides(m, extras, aj);
+    const fator = FATOR_TAMANHO[aj.tamanho] ?? 1;
+    keepAwake(true); // apresentação: a tela não pode apagar no meio da missa
+    view.innerHTML = `<article class="slides">
+      <div class="slides-top">
+        <a class="voltar" href="#/missa/${m.id}">${icon('left')} Voltar à missa</a>
+        <h1>Slides — ${esc(m.titulo || lit.titulo)}</h1>
+        <button class="btn ghost pequeno" id="slides-ajustes" type="button">Ajustes</button>
+      </div>
+      <div class="deck-bar">
+        <button class="btn" id="sl-ant" type="button">‹ Anterior</button>
+        <span class="contador" id="sl-cont"></span>
+        <button class="btn" id="sl-prox" type="button">Próximo ›</button>
+        <button class="btn" id="sl-grade" type="button">▦ Ver todas</button>
+        <button class="btn" id="sl-editar" type="button">✎ Editar</button>
+        <label>Cor de fundo
+          <select id="sl-bg">
+            <option value="branco"${aj.fundo === 'branco' ? ' selected' : ''}>Branco</option>
+            <option value="pergaminho"${aj.fundo === 'pergaminho' ? ' selected' : ''}>Pergaminho</option>
+            <option value="escuro"${aj.fundo === 'escuro' ? ' selected' : ''}>Escuro</option>
+          </select>
+        </label>
+      </div>
+      <p class="dica-edicao" id="sl-dica"><b>Modo edição:</b> toque no texto da tela para corrigir. A correção vale <b>só para esta exportação</b> — a música no Acervo não muda. Para corrigir a música de vez, edite no Acervo.</p>
+      <div class="deck" id="sl-deck" data-bg="${esc(aj.fundo)}">
+        ${slides.map((s) => slideHTML(s, fator)).join('\n')}
+      </div>
+      <div class="grade" id="sl-grade-el" data-bg="${esc(aj.fundo)}" style="display:none"></div>
+      <p class="legenda">${slides.length} telas, contando a capa e as telas pretas. Cada estrofe num slide, refrão no topo de cada tela (ou em tela própria quando é grande), só com a letra, sem título, sem cifras e sem cortes.</p>
+      <p class="lista-ordem">${ordem.map(({ momento, titulo }) => `<b>${esc(nomeMomento(momento, extras))}</b> — ${esc(titulo)}`).join('<br>')}</p>
+      <p class="lista-ordem">A Oração dos Fiéis entra depois da Aclamação, antes das Oferendas. A Oração Eucarística e o Amém entram depois do Santo, antes do Cordeiro.</p>
+    </article>`;
+
+    const deck = $('#sl-deck');
+    const grade = $('#sl-grade-el');
+    const gradeBtn = $('#sl-grade');
+    const editarBtn = $('#sl-editar');
+    const dica = $('#sl-dica');
+    const cont = $('#sl-cont');
+    const slidesEls = [...deck.querySelectorAll('.slide')];
+    let i = 0;
+    let editando = false;
+    // Ajuste automático: a letra encolhe até caber (só uma rede de segurança —
+    // a base já vem calculada para caber). Igual ao esboço validado.
+    function ajustar(el) {
+      const letra = el.querySelector('.letra');
+      if (!letra) return;
+      const baseCqw = parseFloat(letra.dataset.base || '4');
+      const minTam = Math.max(10, deck.clientWidth * 0.012);
+      let tam = baseCqw * deck.clientWidth / 100;
+      letra.style.fontSize = tam + 'px';
+      let n = 0;
+      while (el.scrollHeight > el.clientHeight + 2 && tam > minTam && n < 80) {
+        tam -= 1; n += 1;
+        letra.style.fontSize = tam + 'px';
+      }
+    }
+    function aplicarEdicao() {
+      slidesEls.forEach((s, k) => {
+        const letra = s.querySelector('.letra');
+        if (letra) letra.contentEditable = (editando && k === i) ? 'true' : 'false';
+      });
+      deck.classList.toggle('editando', editando);
+      dica.style.display = editando ? 'block' : 'none';
+      editarBtn.textContent = editando ? '✓ Concluir' : '✎ Editar';
+    }
+    function mostrar(n) {
+      i = (n + slidesEls.length) % slidesEls.length;
+      slidesEls.forEach((s, k) => s.classList.toggle('ativo', k === i));
+      cont.textContent = (i + 1) + ' / ' + slidesEls.length;
+      ajustar(slidesEls[i]);
+      aplicarEdicao();
+      grade.querySelectorAll('.mini').forEach((mm, k) => mm.classList.toggle('atual', k === i));
+    }
+    function montarGrade() {
+      // Reconstrói sempre, para a miniatura mostrar a correção feita no modo edição.
+      grade.innerHTML = '';
+      slidesEls.forEach((s, k) => {
+        const mini = document.createElement('div');
+        mini.className = 'mini';
+        const clone = s.cloneNode(true);
+        clone.classList.add('ativo');
+        clone.querySelectorAll('.letra').forEach((l) => { l.style.fontSize = ''; l.contentEditable = 'false'; });
+        const num = document.createElement('span');
+        num.className = 'num';
+        num.textContent = String(k + 1);
+        mini.appendChild(clone);
+        mini.appendChild(num);
+        mini.onclick = () => { mostrar(k); mostrarGrade(false); };
+        grade.appendChild(mini);
+      });
+    }
+    function mostrarGrade(sim) {
+      if (sim) montarGrade();
+      grade.style.display = sim ? 'grid' : 'none';
+      deck.style.display = sim ? 'none' : 'block';
+      gradeBtn.textContent = sim ? '‹ Voltar ao slide' : '▦ Ver todas';
+      if (!sim) ajustar(slidesEls[i]);
+    }
+    $('#sl-ant').onclick = () => mostrar(i - 1);
+    $('#sl-prox').onclick = () => mostrar(i + 1);
+    deck.onclick = () => { if (!editando) mostrar(i + 1); };
+    gradeBtn.onclick = () => mostrarGrade(grade.style.display === 'none');
+    editarBtn.onclick = () => {
+      editando = !editando;
+      aplicarEdicao();
+      if (editando) { const l = slidesEls[i].querySelector('.letra'); if (l) l.focus(); }
+    };
+    deck.addEventListener('input', () => ajustar(slidesEls[i]));
+    $('#sl-bg').onchange = (e) => { deck.dataset.bg = e.target.value; grade.dataset.bg = e.target.value; ajustar(slidesEls[i]); };
+    $('#slides-ajustes').onclick = () => renderAjustes();
+    const onResize = () => ajustar(slidesEls[i]);
+    addEventListener('resize', onResize);
+    const onKeys = (e) => {
+      if (e.target.matches('input,textarea,select') || e.target.isContentEditable) return;
+      if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); mostrar(i + 1); }
+      if (e.key === 'ArrowLeft') mostrar(i - 1);
+    };
+    addEventListener('keydown', onKeys);
+    limparDeck = () => { removeEventListener('resize', onResize); removeEventListener('keydown', onKeys); keepAwake(false); };
+    cleanup.push(limparDeck);
+    if (document.fonts?.ready) document.fonts.ready.then(() => ajustar(slidesEls[i]));
+    mostrar(0);
+  }
 }
 
 // ================================================================== CONTA, PREFERÊNCIAS, ADMIN
