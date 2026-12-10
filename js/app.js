@@ -619,20 +619,32 @@ const PADROES = [
 async function incluirPadroes(missa, { soFaltantes = false } = {}) {
   const lit = diaLiturgico(missa.data);
   let pos = Math.max(-1, ...missa.itens.map((i) => i.posicao)) + 1;
-  let n = 0, falhas = 0;
+  const alvos = [];
   for (const p of PADROES) {
     if (p.momento === 'gloria' && !lit.gloria) continue;
     if (soFaltantes && missa.itens.some((i) => i.momento === p.momento && i.musica)) continue;
-    const achadas = await store.musicas(p.titulo).catch(() => []);
-    const musica = achadas.find((x) => (x.autor || '').includes(p.autor)) || achadas[0];
-    if (!musica) continue;
-    // A lista é leve (sem conteudo): se o tom não veio, busca a cifra.
-    const tom = musica.tom || detectKey((await store.musica(musica.id).catch(() => ({}))).conteudo);
-    try {
-      await store.salvarItem({ missa_id: missa.id, momento: p.momento, posicao: pos++, musica_id: musica.id, tom, capo: 0, observacao: '' });
-      n++;
-    } catch { falhas++; }
+    alvos.push(p);
   }
+  if (!alvos.length) return { n: 0, falhas: 0 };
+  // Correção de performance (1 busca em vez de 4): o acervo inteiro era
+  // baixado uma vez por padrão. Agora baixa uma vez só e filtra na memória
+  // (slugify ignora acento/maiúscula, como a busca do acervo).
+  const todas = await store.musicas('').catch(() => []);
+  const escolhidos = alvos.map((p) => {
+    const achadas = todas.filter((x) => slugify(x.titulo || '').includes(slugify(p.titulo)));
+    return { p, musica: achadas.find((x) => (x.autor || '').includes(p.autor)) || achadas[0] };
+  }).filter((e) => e.musica);
+  // O tom pode exigir buscar a cifra de cada música: resolve todos os
+  // tons em paralelo antes de inserir.
+  const itens = await Promise.all(escolhidos.map(async ({ p, musica }, i) => {
+    const tom = musica.tom || detectKey((await store.musica(musica.id).catch(() => ({}))).conteudo);
+    return { missa_id: missa.id, momento: p.momento, posicao: pos + i, musica_id: musica.id, tom, capo: 0, observacao: '' };
+  }));
+  // Inserts em paralelo: antes era 1 ida à rede por padrão, em sequência.
+  // allSettled para um insert falhar não perder os outros.
+  const resultados = await Promise.allSettled(itens.map((it) => store.salvarItem(it)));
+  let n = 0, falhas = 0;
+  for (const r of resultados) { if (r.status === 'fulfilled') n++; else falhas++; }
   return { n, falhas };
 }
 
@@ -679,15 +691,19 @@ function editarMissa(m) {
       } else {
         msg = m.id ? 'Missa salva' : 'Missa marcada';
       }
-      if (!m.id && f.avisar) {
-        try {
-          const r = await avisarBanda(salvo.id);
-          msg += r?.avisadoAntes ? ' · A banda já tinha sido avisada desta missa' : ` · Banda avisada (${r?.enviados ?? 0} aparelho(s))`;
-        } catch (err) { msg += ' · Não consegui avisar a banda: ' + erroMsg(err); }
-      }
+      // Correção de performance: o aviso à banda esperava todos os
+      // pushes serem enviados (um por vez, no servidor) antes de
+      // confirmar — 2 a 5 s a mais. Agora a missa é confirmada na hora
+      // e o aviso roda em segundo plano; se falhar, um aviso discreto
+      // aparece depois, sem travar nada e sem fingir que avisou.
       toast(msg);
       location.hash = '#/missa/' + salvo.id;
       if (m.id) rotear();
+      if (!m.id && f.avisar) {
+        avisarBanda(salvo.id).then((r) => {
+          toast(r?.avisadoAntes ? 'A banda já tinha sido avisada desta missa' : `Banda avisada (${r?.enviados ?? 0} aparelho(s))`);
+        }).catch((err) => { toast('Não consegui avisar a banda: ' + erroMsg(err), 'erro'); });
+      }
     } catch (err) { toast(erroMsg(err), 'erro'); }
     finally { fim(); }
   });

@@ -171,13 +171,31 @@ const supa = {
   // duplicada). Devolve null quando não foi possível verificar (sem
   // internet e sem cópia offline) — nesse caso quem chama deixa salvar
   // e avisa, em vez de travar o cadastro.
+  // Performance: antes baixava o acervo todo (450 linhas) a cada save
+  // só para conferir. Agora pergunta ao banco pelo título — 1 chamada
+  // pequena — e confere título+tom normalizados no aparelho. O ilike
+  // ignora maiúscula, mas não acento; por isso o padrão troca cada
+  // vogal e cada "c" por "_" (curinga de 1 letra no LIKE): "cancao"
+  // vira "__n___" e casa tanto "Cancao" quanto "Canção". A conferência
+  // exata continua no aparelho, então o comportamento não muda.
   async duplicadasDe(titulo, tom, ignorarId) {
-    let todas;
-    try { todas = await this.musicas(''); }
-    catch { return null; }
     const t = normTituloDup(titulo), k = normTomDup(tom);
     if (!t) return [];
-    return todas.filter((x) => x.id !== ignorarId && normTituloDup(x.titulo) === t && normTomDup(x.tom) === k);
+    const confere = (lista) => (lista || []).filter((x) => x.id !== ignorarId && normTituloDup(x.titulo) === t && normTomDup(x.tom) === k);
+    try {
+      const c = await client();
+      const padrao = norm(String(titulo).trim())
+        .replace(/\\/g, '\\\\').replace(/%/g, '\\%').replace(/_/g, '\\_')
+        .replace(/[aeiouc]/g, '_');
+      const candidatas = ok(await c.from('musicas').select('id,titulo,autor,tom').ilike('titulo', padrao));
+      return confere(candidatas);
+    } catch {
+      // Sem internet: usa a cópia guardada no aparelho, que confere
+      // com acento ignorado, como antes.
+      const copia = recuperar('musicas:');
+      if (copia !== null) return confere(copia);
+      return null;
+    }
   },
   async salvarMusica(m) {
     const dups = await this.duplicadasDe(m.titulo, m.tom, m.id);
