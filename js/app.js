@@ -145,6 +145,8 @@ async function rotear() {
   cleanup = [];
   keepAwake(false);
   document.body.classList.remove('em-palco');
+  // Impressão das cifras: só administradores imprimem; os demais veem o aviso no lugar.
+  document.body.classList.toggle('sem-download', !eAdmin());
   const h = location.hash || '#/';
   const secao = h.startsWith('#/acervo') || h.startsWith('#/musica') ? 'acervo' : h.startsWith('#/palco') ? 'palco' : h.startsWith('#/conta') || h.startsWith('#/admin') ? 'conta' : 'missas';
   $$('.dock a').forEach((a) => a.setAttribute('aria-current', a.dataset.sec === secao ? 'page' : 'false'));
@@ -1764,6 +1766,7 @@ async function iniciar() {
   aplicarCor(diaLiturgico(isoDate()).cor);
   $('#menu-btn')?.addEventListener('click', dialogoAjustes);
   const atualizarConta = () => {
+    document.body.classList.toggle('sem-download', !eAdmin());
     const b = $('#conta-dock');
     b?.querySelector('span') && (b.querySelector('span').textContent = auth.perfil ? (auth.perfil.nome || 'Conta').split(' ')[0] : 'Entrar');
   };

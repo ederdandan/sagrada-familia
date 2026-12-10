@@ -632,6 +632,9 @@ body.em-palco #toast { bottom: calc(110px + env(safe-area-inset-bottom)); }
 @media print {
   .topo, .dock, .estola, .ferramentas, .acordes-faixa, .palco-ctl { display: none !important; }
   body { padding: 0; background: #fff; }
+  /* Quem não é administrador não imprime as cifras: o texto some e fica só o aviso. */
+  body.sem-download .cifra { display: none !important; }
+  body.sem-download::after { content: 'A impressão das cifras está disponível só para administradores.'; display: block; font-size: 14px; color: #555; margin-top: 16px; }
 }
 
 /* ajustes de celular: ferramentas numa linha rolável, controles do palco compactos */
