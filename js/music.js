@@ -166,6 +166,78 @@ export function chordsIn(content) {
   return [...seen];
 }
 
+// ------------------------------------------------------------------ nível de dificuldade da cifra
+// Critérios (combinados com o ministério): o que pesa é o nº de acordes
+// diferentes + pestanas + extensões/inversões. As notas de cada acorde
+// entram no cálculo (tríade = 3 notas, com 7ª ou 6ª = 4, com 9ª/11ª/13ª = 5).
+//   simples: até 5 acordes, só maiores/menores básicos, sem pestana,
+//     sem 7ª, sem extensão e sem inversão.
+//   intermediário: 6 a 8 acordes, ou poucos acordes com pestana e/ou 7ª.
+//   difícil: 12+ acordes, ou 6+ pestanas, ou 2+ extensões (9ª, 6ª, sus,
+//     dim, aug, add), ou 4+ inversões, ou mudança de tom — ou 9+ acordes
+//     combinados com complexidade (4+ pestanas, extensão ou 2+ inversões).
+// Ajuste registrado: os limites literais combinados no início (9+ acordes
+// OU 1 extensão OU 2 inversões, sozinhos) marcavam 55% do acervo como
+// difícil — uma única sus4 ou dois baixos de passagem (G/B, D/F#) não
+// tornam a música difícil. Sem acordes reconhecíveis, devolve null.
+const PESTANA_MAIOR = new Set(['F', 'F#', 'Gb', 'G#', 'Ab', 'Bb', 'B', 'Eb', 'Db', 'C#']);
+const PESTANA_MENOR = new Set(['Bm', 'F#m', 'Cm', 'C#m', 'G#m', 'D#m', 'Fm', 'Gm', 'A#m', 'Bbm', 'Ebm']);
+const EXT_DIFICIL = /(9|6|sus|dim|º|°|aug|add|11|13|\(b5\)|\(#5\)|\+)/;
+
+export function isBarre(token) {
+  const c = typeof token === 'string' ? parseChord(token) : token;
+  if (!c) return false;
+  const menor = /^m(?!aj)/.test(c.quality);
+  return menor ? PESTANA_MENOR.has(c.root + 'm') : PESTANA_MAIOR.has(c.root);
+}
+
+/** Nível da cifra: { nivel: 'simples'|'intermediario'|'dificil', ...detalhes } ou null. */
+export function nivelCifra(content) {
+  const tokens = chordsIn(content);
+  if (!tokens.length) return null;
+  const acordes = tokens.map((t) => parseChord(t)).filter(Boolean);
+  if (!acordes.length) return null;
+  let pestanas = 0, setimas = 0, extensoes = 0, inversoes = 0, notasMax = 3;
+  for (const c of acordes) {
+    const q = c.quality || '';
+    const tem7 = /7/.test(q);
+    if (EXT_DIFICIL.test(q)) extensoes++;
+    else if (tem7) setimas++;
+    if (isBarre(c)) pestanas++;
+    if (c.bass) inversoes++;
+    let notas = 3;
+    if (tem7 || /6/.test(q)) notas++;
+    if (/9|11|13/.test(q)) notas++;
+    notasMax = Math.max(notasMax, notas);
+  }
+  // Mudança de tom no meio da música: mais de um "Tom:" diferente na cifra.
+  const tons = new Set();
+  for (const l of String(content).split('\n')) {
+    const m = l.match(TOM_RE);
+    if (m) tons.add(m[1]);
+  }
+  const modulacao = tons.size > 1;
+  const motivos = [];
+  if (acordes.length >= 12) motivos.push(`${acordes.length} acordes diferentes`);
+  if (pestanas >= 6) motivos.push(`${pestanas} pestanas`);
+  if (extensoes >= 2) motivos.push(`${extensoes} extensões (9ª, 6ª, sus, dim…)`);
+  if (inversoes >= 4) motivos.push(`${inversoes} inversões`);
+  if (modulacao) motivos.push('mudança de tom');
+  // Muitos acordes + complexidade: 9+ acordes com 4+ pestanas, extensão ou 2+ inversões.
+  if (!motivos.length && acordes.length >= 9 && (pestanas >= 4 || extensoes >= 1 || inversoes >= 2)) {
+    motivos.push(`${acordes.length} acordes diferentes`);
+    if (pestanas >= 4) motivos.push(`${pestanas} pestanas`);
+    if (extensoes >= 1) motivos.push(`${extensoes} ${extensoes === 1 ? 'extensão' : 'extensões'} (9ª, 6ª, sus, dim…)`);
+    if (inversoes >= 2) motivos.push(`${inversoes} inversões`);
+  }
+  let nivel = 'intermediario';
+  if (motivos.length) nivel = 'dificil';
+  else if (acordes.length <= 5 && pestanas === 0 && setimas === 0 && extensoes === 0 && inversoes === 0) nivel = 'simples';
+  return { nivel, acordes: acordes.length, pestanas, setimas, extensoes, inversoes, notasMax, modulacao, motivos };
+}
+
+export const NIVEL_NOME = { simples: 'Simples', intermediario: 'Intermediária', dificil: 'Difícil' };
+
 const SECAO = /^\s*\[?\(?(refrão|refrao|estrofe|verso|ponte|final|intro|introdução|coro|solo|pré-refrão|\d+[ªº]?\s*(estrofe|parte))\b.*$/i;
 
 /** HTML da cifra: acordes clicáveis em <button>, linhas de letra escapadas. */

@@ -6,6 +6,7 @@
 
 import { CONFIG, SUPABASE_PRONTO } from './config.js';
 import { uid, isoDate, addDaysISO, emit } from './util.js';
+import { nivelCifra } from './music.js';
 
 const SUPABASE_ESM = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm';
 const OFF = 'sf:off:v1:';
@@ -184,9 +185,13 @@ const supa = {
     const c = await client();
     const salvo = ok(await c.from('musicas').upsert({ ...m, id: m.id || undefined, atualizado_em: new Date().toISOString() }).select().single());
     if (dups === null) salvo._semVerificacaoDup = true; // não é coluna do banco, só avisa na tela
+    try { localStorage.removeItem(OFF + 'niveis'); } catch { /* a cópia de níveis é refeita na próxima abertura do Acervo */ }
     return salvo;
   },
-  async excluirMusica(id) { ok(await (await client()).from('musicas').delete().eq('id', id)); },
+  async excluirMusica(id) {
+    ok(await (await client()).from('musicas').delete().eq('id', id));
+    try { localStorage.removeItem(OFF + 'niveis'); } catch { /* idem */ }
+  },
   async usosDaMusica(id) {
     return comCopia('usos:' + id, async () => ok(await (await client()).from('missa_itens').select('momento, tom, missa:missas(id,data,titulo)').eq('musica_id', id).limit(50)));
   },
@@ -205,6 +210,27 @@ const supa = {
         if (page.length < PAGE) break;
       }
       return todos;
+    });
+  },
+
+  // Nível de dificuldade de cada música, calculado da cifra (sem coluna no
+  // banco): uma única consulta de id+conteudo, com cópia offline. A lista
+  // do Acervo carrega os níveis em segundo plano e preenche as etiquetas.
+  // Devolve { id: { nivel, acordes, pestanas, setimas, extensoes,
+  // inversoes, notasMax, modulacao, motivos } }.
+  async niveis() {
+    return comCopia('niveis', async () => {
+      const c = await client();
+      const todas = [];
+      const PAGE = 1000;
+      for (;;) {
+        const page = ok(await c.from('musicas').select('id,conteudo').range(todas.length, todas.length + PAGE - 1));
+        todas.push(...page);
+        if (page.length < PAGE) break;
+      }
+      const mapa = {};
+      for (const m of todas) { const n = nivelCifra(m.conteudo); if (n) mapa[m.id] = n; }
+      return mapa;
     });
   },
 
@@ -354,6 +380,13 @@ const local = {
   async usosEmLote() {
     const d = db();
     return d.itens.filter((i) => i.musica_id).map((i) => ({ musica_id: i.musica_id, momento: i.momento, missa: d.missas.find((m) => m.id === i.missa_id) })).filter((u) => u.missa);
+  },
+  // Nível de dificuldade de cada música, calculado da cifra (sem coluna no
+  // banco). No modo demonstração o acervo é pequeno e o cálculo é direto.
+  async niveis() {
+    const mapa = {};
+    for (const m of db().musicas) { const n = nivelCifra(m.conteudo); if (n) mapa[m.id] = n; }
+    return mapa;
   },
   async salvarItem(it) {
     const d = db();

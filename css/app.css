@@ -407,6 +407,18 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .etiqueta.oficial { background: var(--lit); color: var(--on-lit); }
 .etiqueta.opcional { border: 1px solid var(--line-strong); color: var(--muted); }
 .etiqueta.origem { border: 1px solid var(--line-strong); color: var(--muted); }
+
+/* Etiqueta de nível da cifra (calculada da cifra, não cadastrada):
+   Simples verde, Intermediária dourada, Difícil na cor litúrgica.
+   Vazia, some — a lista do Acervo preenche as etiquetas em segundo plano. */
+.nivel { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 2px 8px; border-radius: 999px; white-space: nowrap; border: 1.5px solid; }
+.nivel:empty { display: none; }
+.nivel-simples { color: var(--ok); border-color: var(--ok); }
+.nivel-intermediario { color: var(--warn); border-color: var(--warn); }
+.nivel-dificil { color: var(--lit); border-color: var(--lit); }
+/* Na lista do Acervo, tom e nível ficam empilhados na coluna da direita. */
+.lista-acervo .tom-col { grid-row: 1 / 3; grid-column: 2; align-self: center; display: grid; gap: 4px; justify-items: center; }
+.lista-acervo .tom-col .tom { grid-row: auto; grid-column: auto; }
 .ferramentas {
   position: sticky; top: calc(var(--topo) + env(safe-area-inset-top)); z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;

@@ -2,7 +2,7 @@
 
 import { $, $$, esc, icon, fmt, isoDate, addDaysISO, fromISO, prefs, toast, sheet, confirmar, on, keepAwake, reducedMotion, slugify } from './util.js';
 import { diaLiturgico, solenidadeDoDia, santoDoDia, MOMENTOS, nomeMomento, momentosCompletos, ordemMomento, rubricas, buscarLiturgia, CORES } from './liturgy.js';
-import { renderSheet, detectKey, transposeKey, semisBetween, prefersFlat, chordsIn, ALL_KEYS, transposeText } from './music.js';
+import { renderSheet, detectKey, transposeKey, semisBetween, prefersFlat, chordsIn, ALL_KEYS, transposeText, nivelCifra, NIVEL_NOME } from './music.js';
 import { voicings, diagramSVG, playVoicing, INSTRUMENTOS } from './instruments.js';
 import { store, auth, podeEditar, eAdmin, modo } from './store.js';
 import { CONFIG } from './config.js';
@@ -781,6 +781,9 @@ async function telaCanto({ missaId, itemId, musicaId }) {
   }
   const original = musica.tom || detectKey(musica.conteudo) || 'C';
   const tomBanda = item?.tom || original;
+  // Nível de dificuldade calculado da cifra (não cadastrado): a etiqueta
+  // aparece ao lado da origem e muda sozinha quando a cifra é editada.
+  const nv = nivelCifra(musica.conteudo);
   const extras = await store.momentosPersonalizados().catch(() => []);
   const chaveLocal = 'sf:tom-local:' + (item?.id || musica.id);
   const st = {
@@ -801,6 +804,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
       <h1>${esc(musica.titulo)}</h1>
       ${musica.autor ? `<p class="autor">${esc(musica.autor)}</p>` : ''}
       ${musica.origem ? `<p><span class="etiqueta origem">${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[musica.origem] || musica.origem)}</span></p>` : ''}
+      ${nv ? `<p><span class="nivel nivel-${nv.nivel}" title="${esc(nv.motivos.join('; ') || `${nv.acordes} acordes diferentes`)}">Nível ${esc(NIVEL_NOME[nv.nivel])} · ${nv.acordes} acordes</span></p>` : ''}
       ${(musica.youtube_url || musica.fonte_url) ? `<p class="links-canto">
         ${musica.youtube_url ? `<a class="btn ghost" href="${esc(musica.youtube_url)}" target="_blank" rel="noopener">${icon('play')} Ouvir no YouTube</a>` : ''}
         ${musica.fonte_url ? `<a href="${esc(musica.fonte_url)}" target="_blank" rel="noopener">Fonte da cifra: ${esc(musica.fonte || 'ver fonte')}</a>` : (musica.fonte ? `<span>Fonte da cifra: ${esc(musica.fonte)}</span>` : '')}
@@ -1074,7 +1078,7 @@ async function telaEditorMusica(id) {
 // Renderiza uma lista longa em páginas de 60, com "Carregar mais".
 // Sem isso, o Acervo com milhares de músicas montava milhares de <li>
 // de uma vez e travava a rolagem no celular.
-function listarComMais(ul, items, renderItem, vazioHtml) {
+function listarComMais(ul, items, renderItem, vazioHtml, aposPagina) {
   const PAGE = 60;
   let n = 0;
   const mais = () => {
@@ -1083,6 +1087,7 @@ function listarComMais(ul, items, renderItem, vazioHtml) {
     const fatia = items.slice(n, n + PAGE);
     n += fatia.length;
     ul.insertAdjacentHTML('beforeend', fatia.map(renderItem).join(''));
+    aposPagina?.();
     if (n < items.length) {
       ul.insertAdjacentHTML('beforeend', `<li><button class="btn ghost" id="mais-itens" type="button">Carregar mais (${items.length - n} restantes)</button></li>`);
       ul.querySelector('#mais-itens').addEventListener('click', mais);
@@ -1147,6 +1152,21 @@ async function telaAcervo() {
   const f = { momento: '', tempo: '', video: false };
   const momentosPorMusica = new Map();
   const temposPorMusica = new Map();
+  // Níveis de dificuldade: carregam em segundo plano (uma consulta de
+  // id+conteudo) e preenchem as etiquetas da lista quando chegam. Se
+  // falhar (sem internet e sem cópia), a lista segue sem etiquetas.
+  let niveisMapa = null;
+  const aplicarNiveis = () => {
+    if (!niveisMapa) return;
+    lista.querySelectorAll('.nivel[data-nivel-id]:empty').forEach((el) => {
+      const n = niveisMapa[el.dataset.nivelId];
+      if (!n) return;
+      el.textContent = NIVEL_NOME[n.nivel];
+      el.classList.add('nivel-' + n.nivel);
+      el.title = n.motivos.length ? n.motivos.join('; ') : `${n.acordes} acordes diferentes`;
+    });
+  };
+  store.niveis().then((m) => { niveisMapa = m; aplicarNiveis(); }).catch(() => {});
   let aberto = '';
   let qAtual = '';
   const algumFiltro = () => f.momento || f.tempo || f.video;
@@ -1162,7 +1182,7 @@ async function telaAcervo() {
     if (erroBusca) { lista.innerHTML = '<li class="nada">Não foi possível buscar — verifique a conexão e tente de novo.</li>'; return; }
     const filtradas = ms.filter(passaFiltros);
     const nada = (q || algumFiltro()) ? 'Nenhuma música encontrada com essa busca e esses filtros.' : 'O acervo está vazio.';
-    listarComMais(lista, filtradas, (x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`, `<li class="nada">${nada}</li>`);
+    listarComMais(lista, filtradas, (x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small><span class="tom-col">${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}<span class="nivel" data-nivel-id="${x.id}"></span></span></a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`, `<li class="nada">${nada}</li>`, aplicarNiveis);
   };
   const valorColuna = (tipo) => {
     if (tipo === 'momento') return f.momento ? nomeMomento(f.momento, extras) : 'Todos';
