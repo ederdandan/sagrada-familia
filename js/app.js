@@ -14,6 +14,25 @@ let cleanup = [];
 let rosa = null;
 let litAtual = 'verde';
 
+// ================================================================== GoatCounter
+// Rastreamento de uso (https://sagrada-familia.goatcounter.com), sem dados
+// pessoais: só a rota visitada e o nome do evento — nunca título de música,
+// e-mail ou outro dado. O script é externo (gc.zgo.at) e não passa pelo
+// cache do service worker. Sem o script (offline ou bloqueador),
+// `window.goatcounter` não existe e nada aqui quebra nem conta.
+let ultimaRotaContada = '';
+function gcPageview() {
+  if (typeof window.goatcounter?.count !== 'function') return;
+  const rota = location.pathname + location.hash;
+  if (rota === ultimaRotaContada) return; // mesma tela: não conta de novo
+  ultimaRotaContada = rota;
+  try { window.goatcounter.count({ path: rota }); } catch { /* ignora */ }
+}
+function gcEvento(nome) {
+  if (typeof window.goatcounter?.count !== 'function') return;
+  try { window.goatcounter.count({ event: true, path: 'evento/' + nome }); } catch { /* ignora */ }
+}
+
 // ================================================================== tema e cor litúrgica
 const THEME_COLOR = { pergaminho: '#FAF6EE', presbiterio: '#000000', contraste: '#000000' };
 function aplicarTema(tema) {
@@ -113,6 +132,7 @@ async function rotear() {
         view.innerHTML = `<section class="vazio"><h1>Não foi possível abrir esta página</h1><p>${esc(e.message)}</p><a class="btn primary" href="#/">Voltar às missas</a></section>`;
       }
       if (minha !== geracaoRota) return;
+      gcPageview(); // conta a tela (uma vez por rota; veja o topo do arquivo)
       if (!reducedMotion() && window.gsap) window.gsap.fromTo(view, { opacity: 0 }, { opacity: 1, duration: 0.22, ease: 'none' });
       view.focus({ preventScroll: true });
       return;
@@ -378,6 +398,7 @@ async function abrirDia(iso, missas) {
 // ================================================================== MISSA
 async function telaMissa(id) {
   const m = await store.missa(id);
+  gcEvento('abrir-missa');
   const lit = diaLiturgico(m.data);
   aplicarCor(m.cor || lit.cor);
   const ed = podeEditar();
@@ -779,6 +800,7 @@ async function telaCanto({ missaId, itemId, musicaId }) {
   } else {
     musica = await store.musica(musicaId);
   }
+  gcEvento('abrir-cifra');
   const original = musica.tom || detectKey(musica.conteudo) || 'C';
   const tomBanda = item?.tom || original;
   // Nível de dificuldade calculado da cifra (não cadastrado): a etiqueta
@@ -1021,6 +1043,7 @@ async function telaEditorMusica(id) {
       if (f.origem) f.origem.value = 'pdf'; // importada por PDF (automático, com ou sem OCR)
       prev();
       set(r.usouOCR ? 'Pronto (com OCR). Confira os acordes.' : 'Pronto. Confira o alinhamento.', 1);
+      gcEvento('importar-pdf');
     } catch (err) {
       set('Não consegui ler este PDF: ' + err.message, 0);
     } finally {
@@ -1039,6 +1062,7 @@ async function telaEditorMusica(id) {
     const f = Object.fromEntries(new FormData(e.target));
     try {
       const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo, youtube_url: (f.youtube_url || '').trim() || null, fonte: (f.fonte || '').trim() || null, fonte_url: (f.fonte_url || '').trim() || null, origem: f.origem || null });
+      if (!id) gcEvento('nova-musica'); // só o cadastro novo, não a edição
       const avisoDup = salvo._semVerificacaoDup ? ' (sem internet: não foi possível verificar duplicadas)' : '';
       if (q.get('missa')) {
         try {
@@ -1156,6 +1180,7 @@ async function telaAcervo() {
   // id+conteudo) e preenchem as etiquetas da lista quando chegam. Se
   // falhar (sem internet e sem cópia), a lista segue sem etiquetas.
   let niveisMapa = null;
+  let ultimaBuscaContada = ''; // busca no Acervo: conta 1x por termo digitado
   const aplicarNiveis = () => {
     if (!niveisMapa) return;
     lista.querySelectorAll('.nivel[data-nivel-id]:empty').forEach((el) => {
@@ -1177,6 +1202,7 @@ async function telaAcervo() {
     return true;
   };
   const buscar = async (q) => {
+    if (q && q !== ultimaBuscaContada) { ultimaBuscaContada = q; gcEvento('buscar-acervo'); }
     let ms, erroBusca = false;
     try { ms = await store.musicas(q); } catch { ms = []; erroBusca = true; }
     if (erroBusca) { lista.innerHTML = '<li class="nada">Não foi possível buscar — verifique a conexão e tente de novo.</li>'; return; }
@@ -1220,8 +1246,11 @@ async function telaAcervo() {
   painel.addEventListener('click', (e) => {
     const b = e.target.closest('[data-v]');
     if (!b || !aberto) return;
+    const antes = aberto === 'video' ? String(f.video) : f[aberto];
     if (aberto === 'video') f.video = b.dataset.v === '1';
     else f[aberto] = b.dataset.v;
+    const depois = aberto === 'video' ? String(f.video) : f[aberto];
+    if (antes !== depois) gcEvento('filtro-acervo'); // só quando muda o filtro
     painel.hidden = true;
     aberto = '';
     atualizarFiltros();
@@ -1284,6 +1313,7 @@ async function telaPalcoEscolha() {
 
 async function telaPalco(id) {
   const m = await store.missa(id);
+  gcEvento('modo-palco');
   const lit = diaLiturgico(m.data);
   aplicarCor(m.cor || lit.cor);
   const extras = await store.momentosPersonalizados().catch(() => []);
@@ -1524,7 +1554,7 @@ async function telaConta() {
       <p class="dica">Instalado, o app abre em tela cheia e funciona sem internet com as missas e leituras que você já abriu.</p>
     </section>
   </article>`;
-  $('#entrar')?.addEventListener('click', async () => { try { await store.entrar(); if (modo === 'demo') { toast('Entrou em modo demonstração como administrador'); rotear(); } } catch (e) { toast(erroMsg(e), 'erro'); } });
+  $('#entrar')?.addEventListener('click', async () => { gcEvento('entrar-google'); try { await store.entrar(); if (modo === 'demo') { toast('Entrou em modo demonstração como administrador'); rotear(); } } catch (e) { toast(erroMsg(e), 'erro'); } });
   $('#sair')?.addEventListener('click', async () => {
     if (!(await confirmar('Sair da conta neste aparelho?', { ok: 'Sair' }))) return;
     try { await store.sair(); toast('Você saiu'); rotear(); }
