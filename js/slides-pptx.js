@@ -23,7 +23,11 @@ export const FUNDOS = {
   escuro: { bg: '1A1A1A', texto: 'FFFFFF', dia: 'D9B64A', detalhe: 'BBBBBB' },
 };
 
-export function cqwParaPt(base) { return Math.round(base * CQW_PARA_PT); }
+// Sem arredondar: 4.0cqw = 38.4pt (não 38) — o tamanho exato do deck.
+// O arredondamento deixava o PPTX até 1% menor que a visualização e
+// quebrava as linhas num ponto diferente do navegador (o deck quebrava
+// uma palavra antes). O PptxGenJS aceita decimal (grava em centésimos).
+export function cqwParaPt(base) { return base * CQW_PARA_PT; }
 
 const ENTIDADES = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'", '&nbsp;': ' ' };
 function decodificar(s) {
@@ -80,37 +84,63 @@ export function extrairLinhasDeHTML(html, boldPadrao = false) {
   return linhas;
 }
 
-// Altura estimada (em polegadas) das linhas na fonte base, contando as
-// quebras. Espelha alturaEstimada() de slides.js (largura útil 88cqw);
-// 1 cqw = 13.33/100 pol. Serve para centralizar o grupo refrão+estrofe.
-function alturaPol(linhas, base) {
-  let total = 0;
-  for (const ln of linhas) {
-    const cw = ln.bold ? 0.55 : 0.50;
-    const n = Math.max(1, Math.ceil(ln.text.length * cw * base / 88));
-    total += n * base * 1.5;
-  }
-  return (total * LARGURA_POL) / 100;
-}
-
 function lerCqwDoEstilo(el) {
   const st = el?.getAttribute?.('style') || '';
   const m = /font-size:\s*([\d.]+)\s*cqw/.exec(st);
   return m ? parseFloat(m[1]) : null;
 }
 
+// Mede o tamanho final do ajuste automático do deck para cada tela.
+// O deck só ajusta a tela visível (ajustar, em app.js: encolhe a letra
+// até caber); o PPTX usava a base nominal, por isso saía maior que a
+// visualização nas telas em que o ajuste atua. Aqui medimos todas as
+// telas, exibindo cada uma temporariamente (síncrono, sem repintura no
+// meio) e restaurando a ativa no fim. Devolve a base final em cqw por
+// tela (null quando a tela não tem .letra, ou quando o deck está oculto
+// — grade aberta — e não dá para medir: aí vale a base nominal).
+export function medirAutofit(deck) {
+  if (!deck || !deck.clientWidth) return null;
+  const els = [...deck.querySelectorAll('.slide')];
+  const ativoOriginal = deck.querySelector('.slide.ativo');
+  if (ativoOriginal) ativoOriginal.classList.remove('ativo');
+  const bases = [];
+  for (const el of els) {
+    const letra = el.querySelector('.letra');
+    if (!letra) { bases.push(null); continue; }
+    el.classList.add('ativo');
+    const baseCqw = parseFloat(letra.dataset.base || '4');
+    const minTam = Math.max(10, deck.clientWidth * 0.012);
+    let tam = baseCqw * deck.clientWidth / 100;
+    letra.style.fontSize = tam + 'px';
+    let n = 0;
+    while (el.scrollHeight > el.clientHeight + 2 && tam > minTam && n < 80) {
+      tam -= 1; n += 1;
+      letra.style.fontSize = tam + 'px';
+    }
+    bases.push(tam / deck.clientWidth * 100);
+    el.classList.remove('ativo');
+  }
+  if (ativoOriginal) ativoOriginal.classList.add('ativo');
+  return bases;
+}
+
 // Lê o deck atual (DOM) e devolve o modelo de exportação. `slides` é o
 // array de montarSlides (mesma ordem do DOM); `deck` é o elemento .deck.
 // Para as telas com letra, lê o .letra atual — com as correções do modo
-// edição. A capa e o Amém não são editáveis: usam o modelo.
+// edição — e usa a base do ajuste automático (o tamanho que o deck
+// realmente mostra), não a nominal. A capa e o Amém não são editáveis
+// nem têm ajuste automático: usam o modelo.
 export function extrairModeloDeck(slides, deck) {
   const els = [...deck.querySelectorAll('.slide')];
   const fundo = deck.dataset.bg || 'branco';
+  const basesAjustadas = medirAutofit(deck);
   const out = [];
   slides.forEach((s, k) => {
     const el = els[k];
     const letraEl = el?.querySelector('.letra');
-    const base = letraEl ? parseFloat(letraEl.dataset.base || '4') : (s.base ?? 4);
+    const base = (letraEl && basesAjustadas && basesAjustadas[k] != null)
+      ? basesAjustadas[k]
+      : (letraEl ? parseFloat(letraEl.dataset.base || '4') : (s.base ?? 4));
     if (s.tipo === 'capa') {
       const diaEl = el?.querySelector('.dia');
       const detEl = el?.querySelector('.detalhe');
@@ -179,22 +209,29 @@ export function montarApresentacao(PptxGenJS, modelo, imagens = {}) {
 
   const caixa = (slide, runs, opts) => {
     // runs: [{ text, bold, fontSize, breakLine, align? }] — o align é por
-    // caixa (o PptxGenJS não alinha trechos dentro da mesma caixa).
+    // parágrafo (o PptxGenJS aceita align por trecho e ele vence o align
+    // da forma), o que permite refrão centralizado e estrofe à esquerda
+    // na mesma caixa, sem sobreposição.
     slide.addText(runs.map((r, k) => ({
       text: r.text,
-      options: { bold: !!r.bold, fontSize: r.fontSize, breakLine: k < runs.length - 1 },
+      options: { bold: !!r.bold, fontSize: r.fontSize, breakLine: k < runs.length - 1, align: r.align || opts.align || 'left' },
     })), {
       x: opts.x, y: opts.y, w: opts.w, h: opts.h,
       align: opts.align || 'left', valign: opts.valign || 'middle',
       fontFace: FONTE, color: opts.cor || cores.texto,
-      lineSpacingMultiple: 1.5, margin: 0, isTextBox: true,
+      // O múltiplo é relativo ao espaçamento simples da fonte (1.20em no
+      // Atkinson, medido no LibreOffice). 1.25 × 1.20 = 1.5, igual ao
+      // line-height 1.5 do deck. Com 1.5 o PPTX ficava com 1.8em por linha
+      // e a última linha das telas cheias sumia cortada (ex.: 2027-12-25
+      // tela 62, "que vai chegar").
+      lineSpacingMultiple: 1.25, margin: 0, isTextBox: true,
     });
   };
   const textoSimples = (slide, texto, { x, y, w, h, align, fontSize, bold, italic, cor }) => {
     slide.addText(texto, {
       x, y, w, h, align: align || 'center', valign: 'middle',
       fontFace: FONTE, fontSize, bold: !!bold, italic: !!italic,
-      color: cor || cores.texto, margin: 0, isTextBox: true,
+      color: cor || cores.texto, lineSpacingMultiple: 1.25, margin: 0, isTextBox: true,
     });
   };
 
@@ -218,26 +255,28 @@ export function montarApresentacao(PptxGenJS, modelo, imagens = {}) {
       textoSimples(slide, 'Amém', { x: MARGEM_X, y: MARGEM_Y, w: LARGURA_POL - 2 * MARGEM_X, h: ALTURA_POL - 2 * MARGEM_Y, fontSize: cqwParaPt(s.base), bold: true });
       continue;
     }
-    if (s.tipo === 'musica' && s.kind === 'estrofe') {
-      // Refrão no topo (negrito, maior, centralizado) + estrofe. O
-      // PptxGenJS não alinha trechos dentro da mesma caixa, então são duas
-      // caixas — o grupo é centralizado pela altura estimada, como no deck.
+    if (s.tipo === 'musica' && s.linhas.some((l) => l.ref)) {
+      // Refrão no topo (negrito, maior, centralizado) + o resto, numa
+      // caixa só: o alinhamento é por parágrafo, o texto flui sem
+      // sobreposição e o grupo é centralizado de verdade (valign middle).
+      // Antes eram duas caixas e o resto começava na altura ESTIMADA do
+      // refrão — com refrão em maiúsculas o estimador errava (0.55em por
+      // caractere é pouco para versalete em negrito) e o resto imprimia
+      // por cima do refrão (ex.: 2027-07-18 tela 62, "O SENHOR É O
+      // PASTOR QUE ME CONDUZ;" sobre "ENCAMINHA."; 2027-02-21 tela 21,
+      // "SENHOR!" sobre "Este SACRIFÍCIO DE LOUVOR").
       const ref = s.linhas.filter((l) => l.ref);
-      const est = s.linhas.filter((l) => !l.ref);
-      const refBase = s.base * 1.15;
-      const refH = alturaPol(ref, refBase);
-      const estH = alturaPol(est, s.base);
-      const topo = MARGEM_Y + (ALTURA_POL - 2 * MARGEM_Y - (refH + estH)) / 2;
-      if (ref.length) {
-        caixa(slide, ref.map((l) => ({ text: l.text, bold: true, fontSize: cqwParaPt(refBase) })), {
-          x: MARGEM_X, y: Math.max(MARGEM_Y, topo), w: LARGURA_POL - 2 * MARGEM_X, h: Math.max(0.3, refH), align: 'center', valign: 'top',
-        });
-      }
-      if (est.length) {
-        caixa(slide, est.map((l) => ({ text: l.text, bold: l.bold, fontSize: cqwParaPt(s.base) })), {
-          x: MARGEM_X, y: Math.max(MARGEM_Y, topo + refH), w: LARGURA_POL - 2 * MARGEM_X, h: Math.max(0.3, estH), align: 'left', valign: 'top',
-        });
-      }
+      const resto = s.linhas.filter((l) => !l.ref);
+      const runs = [
+        ...ref.map((l) => ({ text: l.text, bold: true, fontSize: cqwParaPt(s.base * 1.15), align: 'center' })),
+        // Na estrofe o resto é à esquerda; no refrão repetido é
+        // centralizado (CSS .slide.refrao). O negrito vem do modelo
+        // (todo em negrito no refrão, só as repetidas na estrofe).
+        ...resto.map((l) => ({ text: l.text, bold: l.bold, fontSize: cqwParaPt(s.base), align: s.kind === 'estrofe' ? 'left' : 'center' })),
+      ];
+      caixa(slide, runs, {
+        x: MARGEM_X, y: MARGEM_Y, w: LARGURA_POL - 2 * MARGEM_X, h: ALTURA_POL - 2 * MARGEM_Y, align: 'left', valign: 'middle',
+      });
       continue;
     }
     // musica/refrao, resp, fieis, prefacio: uma caixa só.
