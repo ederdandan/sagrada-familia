@@ -477,6 +477,22 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .busca { position: relative; margin: 6px 0 10px; }
 .busca .ico { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); width: 20px; height: 20px; }
 .busca input { padding-left: 42px !important; border-radius: 999px !important; }
+
+/* ------------------------------------------------------------------ filtros do Acervo */
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 10px; }
+.filtros [hidden] { display: none; }
+.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line-strong); background: var(--vellum); color: var(--ink); font: inherit; font-weight: 700; font-size: .88rem; cursor: pointer; }
+.chip .ico { width: 16px; height: 16px; }
+.chip.ativo { background: var(--cafe); border-color: var(--cafe); color: var(--bg); }
+.chip:disabled { opacity: .5; cursor: default; }
+.chip.limpar { background: none; border-style: dashed; color: var(--muted); }
+.filtro-painel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 6px; margin: 0 0 12px; box-shadow: var(--shadow); max-height: 320px; overflow: auto; }
+.filtro-painel[hidden] { display: none; }
+.filtro-painel .opcao { display: block; width: 100%; text-align: left; padding: 10px 12px; border: 0; background: none; color: var(--ink); font: inherit; border-radius: 8px; cursor: pointer; }
+.filtro-painel .opcao:hover { background: var(--vellum); }
+.filtro-painel .opcao::before { content: '○  '; color: var(--muted); }
+.filtro-painel .opcao[aria-pressed="true"] { font-weight: 700; color: var(--cafe); }
+.filtro-painel .opcao[aria-pressed="true"]::before { content: '●  '; color: var(--cafe); }
 .lista-acervo { list-style: none; margin: 0; padding: 0; }
 .lista-acervo a, .lista-acervo button { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: 12px; width: 100%; text-align: left; padding: 12px 6px; border: 0; border-bottom: 1px solid var(--line); background: none; text-decoration: none; }
 .lista-acervo a:hover, .lista-acervo button:hover { background: var(--vellum); }

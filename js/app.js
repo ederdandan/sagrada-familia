@@ -1085,18 +1085,49 @@ function listarComMais(ul, items, renderItem, vazioHtml) {
   mais();
 }
 
+// Filtros do Acervo: Tom, Origem e Com vídeo usam os campos da música.
+// Momento e Tempo litúrgico derivam dos usos: a música vale para um momento
+// se já foi usada naquele momento em alguma missa, e para um tempo litúrgico
+// se já foi usada numa missa daquele tempo (diaLiturgico(missa.data).tempo).
+// Música nunca usada em missa só aparece com os filtros em "Todos".
+const TEMPOS_LITURGICOS = [
+  ['advento', 'Advento'], ['natal', 'Tempo do Natal'], ['quaresma', 'Quaresma'],
+  ['semana-santa', 'Semana Santa'], ['pascoa', 'Tempo Pascal'], ['comum', 'Tempo Comum'],
+];
+const ORIGENS_FILTRO = [['manual', 'Manual'], ['pdf', 'Automático · PDF'], ['web', 'Web']];
+const ORDEM_TONS = ['C', 'C#', 'Db', 'D', 'D#', 'Eb', 'E', 'F', 'F#', 'Gb', 'G', 'G#', 'Ab', 'A', 'A#', 'Bb', 'B'];
+const ordemTom = (a, b) => {
+  const ra = ORDEM_TONS.indexOf(a), rb = ORDEM_TONS.indexOf(b);
+  if (ra >= 0 && rb >= 0) return ra - rb;
+  if (ra >= 0) return -1;
+  if (rb >= 0) return 1;
+  return String(a).localeCompare(String(b));
+};
+
 async function telaAcervo() {
   const ed = podeEditar();
   const hoje = isoDate();
   const d = new Date();
   d.setMonth(d.getMonth() - CONFIG.mesesHistorico);
   aplicarCor(diaLiturgico(hoje).cor);
+  const extras = await store.momentosPersonalizados().catch(() => []);
+  const momentos = momentosCompletos(extras);
   view.innerHTML = `
   <article class="acervo">
     <header class="pag-head"><h1>Acervo</h1>
       ${ed ? `<div class="botoes"><a class="btn primary pequeno" href="#/musica/nova">Nova música</a><a class="btn ghost pequeno" href="#/musica/nova?pdf=1">Importar PDF</a><a class="btn ghost pequeno" href="#/momentos">Momentos</a></div>` : ''}
     </header>
     <div class="busca">${icon('search')}<input type="search" id="q" placeholder="Buscar por título ou autor" aria-label="Buscar música"></div>
+    <div class="filtros" id="filtros">
+      <button type="button" class="chip" data-filtro="momento">Momento ${icon('down')}</button>
+      <button type="button" class="chip" data-filtro="tom">Tom ${icon('down')}</button>
+      <button type="button" class="chip" data-filtro="tempo">Tempo ${icon('down')}</button>
+      <button type="button" class="chip" data-filtro="origem">Origem ${icon('down')}</button>
+      <button type="button" class="chip" id="f-video" aria-pressed="false">${icon('play')} Com vídeo</button>
+      <button type="button" class="chip limpar" id="f-limpar" hidden>Limpar filtros</button>
+    </div>
+    <div class="filtro-painel" id="painel" hidden></div>
+    <p class="dica" id="f-aviso" hidden></p>
     <ul class="lista-acervo" id="lista"></ul>
     <section class="historico">
       <h2>Missas dos últimos ${CONFIG.mesesHistorico} meses</h2>
@@ -1105,15 +1136,118 @@ async function telaAcervo() {
     </section>
   </article>`;
   const lista = $('#lista');
+  const painel = $('#painel');
+  const f = { momento: '', tom: '', tempo: '', origem: '', video: false };
+  const momentosPorMusica = new Map();
+  const temposPorMusica = new Map();
+  let tons = [];
+  let aberto = '';
+  let qAtual = '';
+  const algumFiltro = () => f.momento || f.tom || f.tempo || f.origem || f.video;
+  const passaFiltros = (x) => {
+    if (f.tom && x.tom !== f.tom) return false;
+    if (f.origem && x.origem !== f.origem) return false;
+    if (f.video && !x.youtube_url) return false;
+    if (f.momento && !(momentosPorMusica.get(x.id) || new Set()).has(f.momento)) return false;
+    if (f.tempo && !(temposPorMusica.get(x.id) || new Set()).has(f.tempo)) return false;
+    return true;
+  };
   const buscar = async (q) => {
     let ms, erroBusca = false;
     try { ms = await store.musicas(q); } catch { ms = []; erroBusca = true; }
     if (erroBusca) { lista.innerHTML = '<li class="nada">Não foi possível buscar — verifique a conexão e tente de novo.</li>'; return; }
-    listarComMais(lista, ms, (x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`, `<li class="nada">${q ? 'Nenhuma música encontrada.' : 'O acervo está vazio.'}</li>`);
+    const filtradas = ms.filter(passaFiltros);
+    const nada = (q || algumFiltro()) ? 'Nenhuma música encontrada com essa busca e esses filtros.' : 'O acervo está vazio.';
+    listarComMais(lista, filtradas, (x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`, `<li class="nada">${nada}</li>`);
   };
+  const rotulo = (tipo, valor) => {
+    if (!valor) return { momento: 'Momento', tom: 'Tom', tempo: 'Tempo', origem: 'Origem' }[tipo];
+    if (tipo === 'momento') return 'Momento: ' + nomeMomento(valor, extras);
+    if (tipo === 'tempo') return 'Tempo: ' + (TEMPOS_LITURGICOS.find(([id]) => id === valor) || ['', valor])[1];
+    if (tipo === 'origem') return 'Origem: ' + (ORIGENS_FILTRO.find(([id]) => id === valor) || ['', valor])[1];
+    return 'Tom: ' + valor;
+  };
+  const atualizarChips = () => {
+    for (const tipo of ['momento', 'tom', 'tempo', 'origem']) {
+      const chip = $(`[data-filtro="${tipo}"]`);
+      if (!chip) continue;
+      chip.innerHTML = `${esc(rotulo(tipo, f[tipo]))} ${icon('down')}`;
+      chip.classList.toggle('ativo', !!f[tipo]);
+      chip.setAttribute('aria-pressed', String(!!f[tipo]));
+    }
+    const v = $('#f-video');
+    v.classList.toggle('ativo', f.video);
+    v.setAttribute('aria-pressed', String(f.video));
+    $('#f-limpar').hidden = !algumFiltro();
+  };
+  const opcoesDe = (tipo) => {
+    if (tipo === 'momento') return [['', 'Todos os momentos'], ...momentos];
+    if (tipo === 'tom') return [['', 'Todos os tons'], ...tons.map((t) => [t, t])];
+    if (tipo === 'tempo') return [['', 'Todos os tempos'], ...TEMPOS_LITURGICOS];
+    if (tipo === 'origem') return [['', 'Todas as origens'], ...ORIGENS_FILTRO];
+    return [];
+  };
+  const abrirPainel = (tipo) => {
+    if (aberto === tipo) { painel.hidden = true; aberto = ''; return; }
+    aberto = tipo;
+    painel.innerHTML = opcoesDe(tipo).map(([v, nome]) => `<button type="button" class="opcao" data-v="${esc(v)}" aria-pressed="${String(f[tipo] === v)}">${esc(nome)}</button>`).join('');
+    painel.hidden = false;
+  };
+  painel.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-v]');
+    if (!b || !aberto) return;
+    f[aberto] = b.dataset.v;
+    painel.hidden = true;
+    aberto = '';
+    atualizarChips();
+    buscar(qAtual);
+  });
+  $('#filtros').addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-filtro]');
+    if (chip && !chip.disabled) { abrirPainel(chip.dataset.filtro); return; }
+    if (e.target.closest('#f-video')) {
+      f.video = !f.video;
+      atualizarChips();
+      buscar(qAtual);
+      return;
+    }
+    if (e.target.closest('#f-limpar')) {
+      Object.assign(f, { momento: '', tom: '', tempo: '', origem: '', video: false });
+      painel.hidden = true;
+      aberto = '';
+      atualizarChips();
+      buscar(qAtual);
+    }
+  });
   let tmr;
-  $('#q').addEventListener('input', (e) => { clearTimeout(tmr); tmr = setTimeout(() => buscar(e.target.value.trim()), 220); });
+  $('#q').addEventListener('input', (e) => { qAtual = e.target.value.trim(); clearTimeout(tmr); tmr = setTimeout(() => buscar(qAtual), 220); });
   buscar('');
+  // Tons presentes no acervo (opções do filtro de Tom).
+  store.musicas('').then((todas) => { tons = [...new Set(todas.map((x) => x.tom).filter(Boolean))].sort(ordemTom); }).catch(() => {});
+  // Usos em lote, uma só consulta: alimenta Momento e Tempo litúrgico.
+  store.usosEmLote().then((usos) => {
+    for (const u of usos) {
+      if (!u.musica_id) continue;
+      if (!momentosPorMusica.has(u.musica_id)) momentosPorMusica.set(u.musica_id, new Set());
+      momentosPorMusica.get(u.musica_id).add(u.momento);
+      const data = u.missa && u.missa.data;
+      if (data) {
+        if (!temposPorMusica.has(u.musica_id)) temposPorMusica.set(u.musica_id, new Set());
+        temposPorMusica.get(u.musica_id).add(diaLiturgico(data).tempo);
+      }
+    }
+    if (algumFiltro()) buscar(qAtual);
+  }).catch(() => {
+    // Sem os usos (offline na primeira vez): Momento e Tempo ficam
+    // indisponíveis; Tom, Origem e Com vídeo continuam funcionando.
+    for (const tipo of ['momento', 'tempo']) {
+      const chip = $(`[data-filtro="${tipo}"]`);
+      if (chip) { chip.disabled = true; chip.title = 'Precisa de internet na primeira vez'; }
+    }
+    const aviso = $('#f-aviso');
+    aviso.hidden = false;
+    aviso.textContent = 'Os filtros de Momento e Tempo precisam de internet na primeira vez — os demais filtros continuam funcionando.';
+  });
   const hist = await store.missas(isoDate(d), addDaysISO(hoje, -1)).catch(() => []);
   $('#hist').innerHTML = hist.length ? hist.reverse().map((x) => {
     const lit = diaLiturgico(x.data);

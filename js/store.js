@@ -168,6 +168,23 @@ const supa = {
     return comCopia('usos:' + id, async () => ok(await (await client()).from('missa_itens').select('momento, tom, missa:missas(id,data,titulo)').eq('musica_id', id).limit(50)));
   },
 
+  // Usos de todas as músicas em uma única consulta paginada (para os
+  // filtros de Momento e Tempo litúrgico do Acervo): de cada item, o
+  // momento e a data da missa. Sem isso seriam 449 consultas, uma por música.
+  async usosEmLote() {
+    return comCopia('usos-lote', async () => {
+      const c = await client();
+      const todos = [];
+      const PAGE = 1000;
+      for (;;) {
+        const page = ok(await c.from('missa_itens').select('musica_id,momento,missa:missas(data)').not('musica_id', 'is', null).range(todos.length, todos.length + PAGE - 1));
+        todos.push(...page);
+        if (page.length < PAGE) break;
+      }
+      return todos;
+    });
+  },
+
   async salvarItem(it) {
     const { musica, ...row } = it;
     return ok(await (await client()).from('missa_itens').upsert({ ...row, id: row.id || undefined }).select('*, musica:musicas(*)').single());
@@ -303,6 +320,10 @@ const local = {
   async usosDaMusica(id) {
     const d = db();
     return d.itens.filter((i) => i.musica_id === id).map((i) => ({ momento: i.momento, tom: i.tom, missa: d.missas.find((m) => m.id === i.missa_id) })).filter((u) => u.missa);
+  },
+  async usosEmLote() {
+    const d = db();
+    return d.itens.filter((i) => i.musica_id).map((i) => ({ musica_id: i.musica_id, momento: i.momento, missa: d.missas.find((m) => m.id === i.missa_id) })).filter((u) => u.missa);
   },
   async salvarItem(it) {
     const d = db();
