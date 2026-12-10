@@ -1035,20 +1035,28 @@ async function telaEditorMusica(id) {
     const f = Object.fromEntries(new FormData(e.target));
     try {
       const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo, youtube_url: (f.youtube_url || '').trim() || null, fonte: (f.fonte || '').trim() || null, fonte_url: (f.fonte_url || '').trim() || null, origem: f.origem || null });
+      const avisoDup = salvo._semVerificacaoDup ? ' (sem internet: não foi possível verificar duplicadas)' : '';
       if (q.get('missa')) {
         try {
           const m = await store.missa(q.get('missa'));
           const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
           const momentoVazio = !m.itens.some((i) => i.momento === q.get('momento') && i.musica);
           await store.salvarItem({ missa_id: m.id, momento: q.get('momento'), posicao: pos, musica_id: salvo.id, tom: salvo.tom, capo: 0, observacao: '', oficial: momentoVazio });
-          toast('Música salva e adicionada à missa');
+          toast('Música salva e adicionada à missa' + avisoDup);
           location.hash = '#/missa/' + m.id;
         } catch (err) {
           toast('Música salva no acervo, mas não entrou na missa: ' + erroMsg(err), 'erro');
           location.hash = '#/musica/' + salvo.id;
         }
-      } else { toast('Música salva'); location.hash = '#/musica/' + salvo.id; }
-    } catch (err) { toast(erroMsg(err), 'erro'); }
+      } else { toast('Música salva' + avisoDup); location.hash = '#/musica/' + salvo.id; }
+    } catch (err) {
+      // Título + tom já cadastrados: não salva e mostra quem já existe,
+      // com link para abrir cada uma.
+      if (err.duplicadas?.length) {
+        sheet(`<p class="aviso">Já existe música com esse nome e tom no acervo. Toque numa delas para conferir antes de cadastrar outra:</p>
+        <ul class="lista-acervo">${err.duplicadas.map((x) => `<li><a href="#/musica/${x.id}" data-close><b>${esc(x.titulo)}</b><small>${esc(x.autor || 'Sem autor')} · Tom ${esc(x.tom || 'sem tom')}</small></a></li>`).join('')}</ul>`, { title: 'Música já existe' });
+      } else toast(erroMsg(err), 'erro');
+    }
     finally { if (btn) btn.disabled = false; }
   });
   $('#excluir')?.addEventListener('click', async () => {

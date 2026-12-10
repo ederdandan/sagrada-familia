@@ -93,6 +93,12 @@ const ok = ({ data, error }) => { if (error) throw new Error(error.message); ret
 // O ilike do banco ignora maiúscula, mas não acento — por isso a busca é filtrada
 // aqui no aparelho, com o texto normalizado (NFD sem diacríticos).
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+// Comparação para duplicadas: título sem acento, sem maiúscula/minúscula
+// e sem espaços extras; tom em maiúscula sem espaços ("Em" = "em").
+// Tom vazio vale como "sem tom": dois "sem tom" com o mesmo título
+// também contam como duplicadas.
+const normTituloDup = (s) => norm(s).replace(/\s+/g, ' ').trim();
+const normTomDup = (s) => String(s || '').trim().toUpperCase().replace(/\s+/g, '');
 const casaBusca = (lista, busca) => {
   const b = norm(busca).trim();
   if (!b) return lista;
@@ -159,9 +165,26 @@ const supa = {
     });
   },
   async musica(id) { return comCopia('musica:' + id, async () => ok(await (await client()).from('musicas').select('*').eq('id', id).single())); },
+  // Músicas já no acervo com o mesmo título normalizado E o mesmo tom
+  // normalizado. Ignora o id passado (editar a própria música não é
+  // duplicada). Devolve null quando não foi possível verificar (sem
+  // internet e sem cópia offline) — nesse caso quem chama deixa salvar
+  // e avisa, em vez de travar o cadastro.
+  async duplicadasDe(titulo, tom, ignorarId) {
+    let todas;
+    try { todas = await this.musicas(''); }
+    catch { return null; }
+    const t = normTituloDup(titulo), k = normTomDup(tom);
+    if (!t) return [];
+    return todas.filter((x) => x.id !== ignorarId && normTituloDup(x.titulo) === t && normTomDup(x.tom) === k);
+  },
   async salvarMusica(m) {
+    const dups = await this.duplicadasDe(m.titulo, m.tom, m.id);
+    if (dups?.length) { const err = new Error('Já existe música com esse nome e tom no acervo'); err.duplicadas = dups; throw err; }
     const c = await client();
-    return ok(await c.from('musicas').upsert({ ...m, id: m.id || undefined, atualizado_em: new Date().toISOString() }).select().single());
+    const salvo = ok(await c.from('musicas').upsert({ ...m, id: m.id || undefined, atualizado_em: new Date().toISOString() }).select().single());
+    if (dups === null) salvo._semVerificacaoDup = true; // não é coluna do banco, só avisa na tela
+    return salvo;
   },
   async excluirMusica(id) { ok(await (await client()).from('musicas').delete().eq('id', id)); },
   async usosDaMusica(id) {
@@ -309,7 +332,14 @@ const local = {
     return casaBusca(db().musicas, busca).sort((a, b2) => a.titulo.localeCompare(b2.titulo));
   },
   async musica(id) { const s = db().musicas.find((x) => x.id === id); if (!s) throw new Error('Música não encontrada'); return s; },
+  async duplicadasDe(titulo, tom, ignorarId) {
+    const t = normTituloDup(titulo), k = normTomDup(tom);
+    if (!t) return [];
+    return db().musicas.filter((x) => x.id !== ignorarId && normTituloDup(x.titulo) === t && normTomDup(x.tom) === k);
+  },
   async salvarMusica(m) {
+    const dups = await this.duplicadasDe(m.titulo, m.tom, m.id);
+    if (dups?.length) { const err = new Error('Já existe música com esse nome e tom no acervo'); err.duplicadas = dups; throw err; }
     const d = db();
     const r = { ...m, id: m.id || uid(), atualizado_em: now() };
     d.musicas = d.musicas.filter((x) => x.id !== r.id).concat(r);
