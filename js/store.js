@@ -280,7 +280,7 @@ const supa = {
     const o = await this.missa(origemId);
     const nova = ok(await c.from('missas').insert({ data, horario: o.horario, titulo: null, cor: null, observacoes: o.observacoes }).select().single());
     try {
-      if (o.itens.length) ok(await c.from('missa_itens').insert(o.itens.map((i) => ({ missa_id: nova.id, momento: i.momento, posicao: i.posicao, musica_id: i.musica_id, tom: i.tom, capo: i.capo, observacao: i.observacao, oficial: i.oficial }))));
+      if (o.itens.length) ok(await c.from('missa_itens').insert(o.itens.map((i) => ({ missa_id: nova.id, momento: i.momento, posicao: i.posicao, musica_id: i.musica_id, tom: i.tom, capo: i.capo, observacao: i.observacao, oficial: i.oficial, apos_momento: i.apos_momento }))));
     } catch (e) {
       // Falha no meio não pode deixar uma missa clonada vazia no calendário.
       await c.from('missas').delete().eq('id', nova.id).catch(() => {});

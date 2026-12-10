@@ -78,6 +78,9 @@ create index if not exists missa_itens_musica_idx on public.missa_itens (musica_
 create index if not exists missa_itens_momento_idx on public.missa_itens (momento);
 -- Para bancos criados antes da coluna existir:
 alter table public.missa_itens add column if not exists oficial boolean not null default false;
+-- Ordem por missa (10/12/2026): depois de qual momento um canto de momento
+-- personalizado aparece naquela missa; NULL = segue o padrão da categoria.
+alter table public.missa_itens add column if not exists apos_momento text;
 
 -- Backfill da oficial (só momentos sem nenhuma oficial ainda; seguro
 -- rodar de novo): a primeira música de cada momento vira a oficial.

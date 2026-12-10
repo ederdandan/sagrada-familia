@@ -1,7 +1,7 @@
 // Ministério de Música Sagrada Família — aplicação (roteador + telas).
 
 import { $, $$, esc, icon, fmt, isoDate, addDaysISO, fromISO, prefs, toast, sheet, confirmar, on, keepAwake, reducedMotion, slugify } from './util.js';
-import { diaLiturgico, solenidadeDoDia, santoDoDia, MOMENTOS, nomeMomento, momentosCompletos, ordemMomento, rubricas, buscarLiturgia, CORES } from './liturgy.js';
+import { diaLiturgico, solenidadeDoDia, santoDoDia, MOMENTOS, nomeMomento, momentosCompletos, ordemItem, ordemEstacao, rubricas, buscarLiturgia, CORES } from './liturgy.js';
 import { renderSheet, detectKey, transposeKey, semisBetween, prefersFlat, chordsIn, ALL_KEYS, transposeText, nivelCifra, NIVEL_NOME } from './music.js';
 import { voicings, diagramSVG, playVoicing, INSTRUMENTOS } from './instruments.js';
 import { store, auth, podeEditar, eAdmin, modo } from './store.js';
@@ -436,6 +436,9 @@ async function telaMissa(id) {
   // Momentos fixos + personalizados (Entrada da Bíblia, Entrada da Vela...).
   const extras = await store.momentosPersonalizados().catch(() => []);
   const momentos = momentosCompletos(extras);
+  // Estações com ordem escolhida nesta missa vão para a posição escolhida
+  // (a numeração acompanha a ordem exibida).
+  momentos.sort((a, b) => ordemEstacao(a[0], m.itens, extras) - ordemEstacao(b[0], m.itens, extras));
 
   view.innerHTML = `
   <article class="missa">
@@ -736,8 +739,14 @@ function clonarDialogo(m) {
 
 async function adicionarCanto(m, momento) {
   const extras = await store.momentosPersonalizados().catch(() => []);
+  // Momentos personalizados: a pessoa escolhe onde o canto entra NESTA missa.
+  // O padrão é o da categoria; se escolher outro momento, vale só para a missa.
+  const cat = extras.find((x) => (x.slug || x[0]) === momento);
+  const padrao = cat?.apos_momento || 'entrada';
+  const opcoesOrdem = [...MOMENTOS, ...extras.map((x) => [x.slug, x.nome])].map(([id, nome]) => `<option value="${id}" ${id === padrao ? 'selected' : ''}>${esc(nome)}</option>`).join('');
   const s = sheet(`
     <div class="busca">${icon('search')}<input type="search" placeholder="Buscar no acervo" aria-label="Buscar no acervo" id="q"></div>
+    ${cat ? `<label class="ordem-missa">Nesta missa, aparece depois de <select id="apos" aria-label="Nesta missa, aparece depois de">${opcoesOrdem}</select></label>` : ''}
     <ul class="lista-acervo" id="res"></ul>
     <div class="botoes">
       <a class="btn ghost" href="#/musica/nova?missa=${m.id}&momento=${momento}" data-close>${icon('plus')} Nova música</a>
@@ -762,8 +771,11 @@ async function adicionarCanto(m, momento) {
     // Primeira música de um momento vazio já entra como oficial; as demais
     // entram como opcionais (o músico marca com a estrela as que vai tocar).
     const momentoVazio = !m.itens.some((i) => i.momento === momento && i.musica);
+    const aposSel = s.el.querySelector('#apos');
+    // Igual ao padrão da categoria = NULL (segue a categoria se o padrão mudar).
+    const apos_momento = cat && aposSel && aposSel.value !== padrao ? aposSel.value : null;
     try {
-      await store.salvarItem({ missa_id: m.id, momento, posicao: pos, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '', oficial: momentoVazio });
+      await store.salvarItem({ missa_id: m.id, momento, posicao: pos, musica_id: musica.id, tom: musica.tom || detectKey(musica.conteudo), capo: 0, observacao: '', oficial: momentoVazio, apos_momento });
       s.close();
       toast(`“${musica.titulo}” adicionada`);
       rotear();
@@ -1381,7 +1393,7 @@ async function telaPalco(id) {
   const lit = diaLiturgico(m.data);
   aplicarCor(m.cor || lit.cor);
   const extras = await store.momentosPersonalizados().catch(() => []);
-  const lista = m.itens.filter((i) => i.musica).sort((a, b) => ordemMomento(a.momento, extras) - ordemMomento(b.momento, extras) || a.posicao - b.posicao);
+  const lista = m.itens.filter((i) => i.musica).sort((a, b) => ordemItem(a, extras) - ordemItem(b, extras) || a.posicao - b.posicao);
   if (!lista.length) {
     view.innerHTML = `<section class="vazio"><h1>Esta missa ainda não tem cantos</h1><p>Adicione músicas ao repertório antes de abrir o Modo Palco.</p><a class="btn primary" href="#/missa/${m.id}">Voltar à missa</a></section>`;
     return;
@@ -1731,7 +1743,7 @@ function dialogoPDF(m, lit) {
     try {
       const { exportarMissaPDF } = await import('./pdf.js');
       const extras = await store.momentosPersonalizados().catch(() => []);
-      const itens = m.itens.filter((i) => i.musica).sort((a, b) => ordemMomento(a.momento, extras) - ordemMomento(b.momento, extras) || a.posicao - b.posicao).map((it) => {
+      const itens = m.itens.filter((i) => i.musica).sort((a, b) => ordemItem(a, extras) - ordemItem(b, extras) || a.posicao - b.posicao).map((it) => {
         const original = it.musica.tom || detectKey(it.musica.conteudo) || 'C';
         const banda = it.tom || original;
         const total = semisBetween(original, banda);

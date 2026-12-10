@@ -407,6 +407,9 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .ouvir svg { width: 16px; height: 16px; }
 .canto a.ouvir { flex: none; display: inline-flex; }
 .lista-acervo li { display: flex; align-items: center; gap: 8px; }
+/* Adicionar música de momento personalizado: onde o canto entra nesta missa. */
+.ordem-missa { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: .92rem; color: var(--muted); margin: 10px 0 2px; }
+.ordem-missa select { flex: 1 1 180px; min-width: 0; }
 .lista-acervo li > a:first-child { flex: 1; min-width: 0; }
 /* Momentos personalizados: o nome ocupa a largura livre e a lixeira fica à direita.
    O span precisa de min-width:0 + coluna minmax(0,1fr): sem isso, o grid sem

@@ -291,6 +291,32 @@ export const ordemMomento = (id, extras = []) => {
   const i = momentosCompletos(extras).findIndex(([mid]) => mid === id);
   return i < 0 ? 999 : i;
 };
+/** Chave de ordenação de um item da missa (para palco, PDF e slides).
+    Um item de momento personalizado pode ter `apos_momento` escolhido
+    naquela missa: ele fica logo depois de todos os cantos daquele
+    momento (índice + 0.5). Sem override, vale a posição do próprio momento. */
+export function ordemItem(item, extras = []) {
+  const lista = momentosCompletos(extras).map(([id]) => id);
+  if (item.apos_momento) {
+    const a = lista.indexOf(item.apos_momento);
+    if (a >= 0) return a + 0.5;
+  }
+  const b = lista.indexOf(item.momento);
+  return b < 0 ? 999 : b;
+}
+/** Chave de ordenação de uma estação na página da missa. Se algum item
+    da estação tiver `apos_momento` válido, a estação vai para lá (usa o
+    do item oficial, ou do primeiro, se não houver oficial). */
+export function ordemEstacao(mid, itens, extras = []) {
+  const lista = momentosCompletos(extras).map(([id]) => id);
+  const base = lista.indexOf(mid);
+  const com = (itens || []).filter((i) => i.momento === mid && i.apos_momento && lista.includes(i.apos_momento));
+  if (com.length) {
+    const oficial = com.find((i) => i.oficial) || com[0];
+    return lista.indexOf(oficial.apos_momento) + 0.5;
+  }
+  return base < 0 ? 999 : base;
+}
 
 /** Alertas de rubrica por momento: [{ nivel: 'proibido'|'atencao'|'dica', texto }] */
 export function rubricas(lit) {
