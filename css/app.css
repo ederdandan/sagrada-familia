@@ -175,6 +175,8 @@ main { max-width: 860px; margin: 0 auto; padding: 0 18px 0 22px; outline: none; 
 .btn.pequeno { min-height: 44px; padding: 0 14px; font-size: .82rem; }
 .btn.google { background: var(--surface); border-color: var(--line-strong); color: var(--ink); }
 .btn:disabled { opacity: .55; pointer-events: none; }
+.icon-btn:disabled { opacity: .55; pointer-events: none; }
+select:disabled { opacity: .55; }
 /* Linha de botões: lado a lado quando cabem; se não couber, cada botão
    ocupa a linha inteira — o texto nunca quebra dentro do botão. */
 .botoes { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -209,6 +211,19 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .aviso.demo { border-color: var(--lit); }
 .nada { color: var(--muted); font-style: italic; padding: 12px 0; list-style: none; }
 .carregando { color: var(--muted); font-style: italic; }
+/* Spinner de salvamento: gira dentro do botão ("Salvando…") e no
+   overlay de carregamento. Reaproveita a cor do texto/botão. */
+.giro { flex: none; width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid currentColor; border-top-color: transparent; animation: girar .8s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .giro { animation-duration: 2s; } }
+/* Overlay dos salvamentos longos (salvar missa/música, clonar, excluir):
+   cobre a tela com o fundo do app e o spinner, acima do formulário
+   (sheet, z-index 60) e abaixo do toast de confirmação (z-index 80). */
+.carregando-overlay { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; background: color-mix(in srgb, var(--bg) 88%, transparent); }
+.carregando-overlay[hidden] { display: none; }
+.carregando-caixa { display: grid; justify-items: center; gap: 14px; text-align: center; padding: 24px; }
+.carregando-caixa .giro { width: 34px; height: 34px; border-width: 3px; color: var(--lit); }
+.carregando-caixa p { font-weight: 700; color: var(--ink); margin: 0; }
 .voltar { display: inline-flex; align-items: center; gap: 4px; margin: 14px 0 6px -6px; min-height: 44px; padding: 10px 6px; text-decoration: none; color: var(--muted); font-weight: 600; font-size: .9rem; white-space: nowrap; }
 .voltar .ico { width: 18px; height: 18px; }
 .pag-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 26px 0 14px; }

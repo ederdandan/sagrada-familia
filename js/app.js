@@ -73,6 +73,34 @@ function mudarFonte(v) {
   if (range) range.value = Math.round(nv * 100);
   return nv;
 }
+
+// ------------------------------------------------------------------ feedback de salvamento
+// Salvar na rede pode demorar (internet lenta na igreja) e, sem nenhum
+// sinal, parece que o botão não funcionou — o usuário toca de novo e
+// cria duas missas/músicas. Por isso todo salvamento desabilita o botão
+// e mostra "Salvando…" com spinner; os fluxos longos mostram também o
+// overlay na tela. A função devolve o restaurador: chame SEMPRE no
+// finally (ou no catch, quando o sucesso navega para outra tela), para
+// o botão nunca ficar travado em "Salvando…".
+function salvarComeco(btn, { texto = 'Salvando…', tela = null } = {}) {
+  let restaurarBtn = null;
+  if (btn && !btn.disabled) {
+    const original = btn.innerHTML;
+    btn.disabled = true;
+    btn.innerHTML = `<span class="giro" aria-hidden="true"></span>${texto}`;
+    restaurarBtn = () => { btn.disabled = false; btn.innerHTML = original; };
+  }
+  if (tela) mostrarCarregando(tela);
+  return () => { restaurarBtn?.(); if (tela) esconderCarregando(); };
+}
+function mostrarCarregando(msg) {
+  const ov = $('#carregando');
+  if (!ov) return;
+  const txt = $('#carregando-txt');
+  if (txt) txt.textContent = msg;
+  ov.hidden = false;
+}
+function esconderCarregando() { const ov = $('#carregando'); if (ov) ov.hidden = true; }
 function dialogoAjustes() {
   const f = Math.min(FONTE_MAX, Math.max(FONTE_MIN, prefs.get('fonte')));
   const s = sheet(`
@@ -470,14 +498,14 @@ async function telaMissa(id) {
     if (t.dataset.principal) {
       const item = m.itens.find((i) => i.id === t.dataset.principal);
       if (item && !item.oficial) {
-        t.disabled = true;
+        const fim = salvarComeco(t, { texto: '' });
         try {
           const atual = m.itens.find((i) => i.momento === item.momento && i.musica && i.oficial);
           if (atual) await store.salvarItem({ ...atual, oficial: false });
           await store.salvarItem({ ...item, oficial: true });
           toast(`“${item.musica.titulo}” agora é a oficial`);
           rotear();
-        } catch (err) { t.disabled = false; toast(erroMsg(err), 'erro'); }
+        } catch (err) { fim(); toast(erroMsg(err), 'erro'); }
       }
       return;
     }
@@ -491,40 +519,46 @@ async function telaMissa(id) {
     if (t.dataset.add) return adicionarCanto(m, t.dataset.add);
     if (t.dataset.delItem) {
       if (await confirmar('Remover este canto da missa? A música continua no acervo.', { ok: 'Remover', perigo: true })) {
+        const fim = salvarComeco(t, { texto: '' });
         try {
           await store.excluirItem(t.dataset.delItem);
           toast('Canto removido');
           rotear();
-        } catch (err) { toast(erroMsg(err), 'erro'); }
+        } catch (err) { fim(); toast(erroMsg(err), 'erro'); }
       }
       return;
     }
     const act = t.dataset.act;
     if (act === 'avisar') {
       if (!(await confirmar('Avisar toda a banda desta missa agora?', { ok: 'Avisar a banda' }))) return;
+      const fim = salvarComeco(t, { texto: 'Avisando…', tela: 'Avisando a banda…' });
       try {
         const r = await avisarBanda(m.id);
         toast(r?.avisadoAntes ? 'A banda já tinha sido avisada desta missa' : `Banda avisada (${r?.enviados ?? 0} aparelho(s))`);
       } catch (err) { toast(erroMsg(err), 'erro'); }
+      finally { fim(); }
       return;
     }
     if (act === 'novo-momento') return dialogoNovoMomento();
     if (act === 'pdf') return dialogoPDF(m, lit);
     if (act === 'editar') return editarMissa(m);
     if (act === 'padroes') {
+      const fim = salvarComeco(t, { texto: 'Adicionando…', tela: 'Adicionando músicas padrões…' });
       try {
         const { n, falhas } = await incluirPadroes(m, { soFaltantes: true });
         toast(n ? `${n} música(s) padrão(ões) adicionada(s)${falhas ? ` — ${falhas} falharam (sem internet?)` : ''}` : 'As músicas padrões já estão nesta missa ou não foram encontradas no acervo');
         return rotear();
       } catch (err) { return toast(erroMsg(err), 'erro'); }
+      finally { fim(); }
     }
     if (act === 'clonar') return clonarDialogo(m);
     if (act === 'excluir' && (await confirmar('Excluir esta missa e o repertório dela? As músicas continuam no acervo.', { ok: 'Excluir', perigo: true }))) {
+      const fim = salvarComeco(t, { texto: '', tela: 'Excluindo missa…' });
       try {
         await store.excluirMissa(m.id);
         toast('Missa excluída');
         location.hash = '#/';
-      } catch (err) { toast(erroMsg(err), 'erro'); }
+      } catch (err) { fim(); toast(erroMsg(err), 'erro'); }
     }
   });
 
@@ -630,7 +664,10 @@ function editarMissa(m) {
   s.el.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = e.submitter || e.target.querySelector('.btn.primary');
-    if (btn) btn.disabled = true;
+    // Marcar a missa pode demorar: salva a missa, inclui as músicas
+    // padrões (várias idas à rede) e avisa a banda — tudo com o overlay
+    // na tela, para não parecer que nada aconteceu.
+    const fim = salvarComeco(btn, { texto: m.id ? 'Salvando…' : 'Marcando…', tela: m.id ? 'Salvando missa…' : 'Marcando missa…' });
     const f = Object.fromEntries(new FormData(e.target));
     try {
       const salvo = await store.salvarMissa({ ...(m.id ? { id: m.id } : {}), data: f.data, horario: f.horario || null, titulo: f.titulo.trim() || null, cor: f.cor || null, observacoes: f.observacoes.trim() || null });
@@ -652,7 +689,7 @@ function editarMissa(m) {
       location.hash = '#/missa/' + salvo.id;
       if (m.id) rotear();
     } catch (err) { toast(erroMsg(err), 'erro'); }
-    finally { if (btn) btn.disabled = false; }
+    finally { fim(); }
   });
 }
 
@@ -665,7 +702,7 @@ function clonarDialogo(m) {
   s.el.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = e.submitter || e.target.querySelector('.btn.primary');
-    if (btn) btn.disabled = true;
+    const fim = salvarComeco(btn, { texto: 'Clonando…', tela: 'Clonando repertório…' });
     try {
       const data = new FormData(e.target).get('data');
       const existentes = await store.missas(data, data).catch(() => []);
@@ -675,7 +712,7 @@ function clonarDialogo(m) {
       toast('Repertório clonado');
       location.hash = '#/missa/' + nova.id;
     } catch (err) { toast(erroMsg(err), 'erro'); }
-    finally { if (btn) btn.disabled = false; }
+    finally { fim(); }
   });
 }
 
@@ -701,7 +738,7 @@ async function adicionarCanto(m, momento) {
   res.addEventListener('click', async (e) => {
     const b = e.target.closest('[data-id]');
     if (!b || b.disabled) return;
-    b.disabled = true;
+    const fim = salvarComeco(b, { texto: '' });
     const musica = await store.musica(b.dataset.id);
     const pos = Math.max(-1, ...m.itens.map((i) => i.posicao)) + 1;
     // Primeira música de um momento vazio já entra como oficial; as demais
@@ -712,7 +749,7 @@ async function adicionarCanto(m, momento) {
       s.close();
       toast(`“${musica.titulo}” adicionada`);
       rotear();
-    } catch (err) { b.disabled = false; toast(erroMsg(err), 'erro'); }
+    } catch (err) { fim(); toast(erroMsg(err), 'erro'); }
   });
 }
 
@@ -734,14 +771,14 @@ async function dialogoNovoMomento() {
   s.el.querySelector('#f-mom').addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = e.submitter || e.target.querySelector('.btn.primary');
-    if (btn) btn.disabled = true;
+    const fim = salvarComeco(btn, { texto: 'Cadastrando…' });
     const f = Object.fromEntries(new FormData(e.target).entries());
     const nome = String(f.nome || '').trim();
     const slug = slugify(nome);
-    if (!nome) { if (btn) btn.disabled = false; return; }
+    if (!nome) { fim(); return; }
     if (MOMENTOS.some(([id]) => id === slug) || extras.some((x) => x.slug === slug)) {
       toast('Já existe uma categoria com esse nome', 'erro');
-      if (btn) btn.disabled = false;
+      fim();
       return;
     }
     try {
@@ -751,7 +788,7 @@ async function dialogoNovoMomento() {
       toast(`Categoria “${nome}” criada`);
       rotear();
     } catch (err) { toast(erroMsg(err), 'erro'); }
-    finally { if (btn) btn.disabled = false; }
+    finally { fim(); }
   });
 }
 
@@ -773,18 +810,21 @@ async function telaMomentos() {
   $('#novo-mom')?.addEventListener('click', dialogoNovoMomento);
   view.querySelector('article').addEventListener('click', async (e) => {
     const b = e.target.closest('[data-del-mom]');
-    if (!b) return;
+    if (!b || b.disabled) return;
+    const nomeCat = b.closest('li').querySelector('b').textContent;
+    const fim = salvarComeco(b, { texto: '' });
     let emUso;
     try { emUso = await store.usosDoMomento(b.dataset.slug); }
-    catch { return toast('Não consegui verificar se a categoria está em uso — tente de novo com internet', 'erro'); }
-    if (emUso > 0) return toast('Esta categoria já tem músicas em missas — remova-as antes de excluir', 'erro');
-    if (await confirmar(`Excluir a categoria “${b.closest('li').querySelector('b').textContent}”?`, { ok: 'Excluir', perigo: true })) {
+    catch { fim(); return toast('Não consegui verificar se a categoria está em uso — tente de novo com internet', 'erro'); }
+    if (emUso > 0) { fim(); return toast('Esta categoria já tem músicas em missas — remova-as antes de excluir', 'erro'); }
+    if (await confirmar(`Excluir a categoria “${nomeCat}”?`, { ok: 'Excluir', perigo: true })) {
       try {
         await store.excluirMomento(b.dataset.delMom);
         toast('Categoria excluída');
         rotear();
-      } catch (err) { toast(erroMsg(err), 'erro'); }
+      } catch (err) { fim(); toast(erroMsg(err), 'erro'); return; }
     }
+    fim();
   });
 }
 
@@ -904,12 +944,14 @@ async function telaCanto({ missaId, itemId, musicaId }) {
     if (t.id === 'rolar') { st.rolando = !st.rolando; t.innerHTML = icon(st.rolando ? 'pause' : 'play'); if (st.rolando) rolar(); }
     if (t.id === 'salvar-tom') {
       const c = calc();
+      const fim = salvarComeco(t, { texto: 'Salvando…' });
       try {
         await store.salvarItem({ ...item, tom: c.soa, capo: st.capo });
         localStorage.removeItem(chaveLocal);
         toast(`Tom ${c.soa} salvo para toda a banda`);
         return rotear();
       } catch (err) { return toast(erroMsg(err), 'erro'); }
+      finally { fim(); }
     }
     desenhar();
   });
@@ -1058,7 +1100,9 @@ async function telaEditorMusica(id) {
   $('#f-mus').addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = e.submitter || e.target.querySelector('.btn.primary');
-    if (btn) btn.disabled = true;
+    // Salvar música pode demorar: a verificação de duplicadas carrega o
+    // acervo e, vindo de uma missa, ainda adiciona o canto ao momento.
+    const fim = salvarComeco(btn, { texto: 'Salvando…', tela: 'Salvando música…' });
     const f = Object.fromEntries(new FormData(e.target));
     try {
       const salvo = await store.salvarMusica({ ...(id ? { id } : {}), titulo: f.titulo.trim(), autor: f.autor.trim() || null, tom: f.tom.trim() || detectKey(f.conteudo) || null, conteudo: f.conteudo, youtube_url: (f.youtube_url || '').trim() || null, fonte: (f.fonte || '').trim() || null, fonte_url: (f.fonte_url || '').trim() || null, origem: f.origem || null });
@@ -1085,15 +1129,17 @@ async function telaEditorMusica(id) {
         <ul class="lista-acervo">${err.duplicadas.map((x) => `<li><a href="#/musica/${x.id}" data-close><b>${esc(x.titulo)}</b><small>${esc(x.autor || 'Sem autor')} · Tom ${esc(x.tom || 'sem tom')}</small></a></li>`).join('')}</ul>`, { title: 'Música já existe' });
       } else toast(erroMsg(err), 'erro');
     }
-    finally { if (btn) btn.disabled = false; }
+    finally { fim(); }
   });
   $('#excluir')?.addEventListener('click', async () => {
     if (await confirmar('Excluir esta música do acervo? Ela some também das missas em que foi usada.', { ok: 'Excluir', perigo: true })) {
+      const btn = $('#excluir');
+      const fim = salvarComeco(btn, { texto: 'Excluindo…', tela: 'Excluindo música…' });
       try {
         await store.excluirMusica(id);
         toast('Música excluída');
         location.hash = '#/acervo';
-      } catch (err) { toast(erroMsg(err), 'erro'); }
+      } catch (err) { fim(); toast(erroMsg(err), 'erro'); }
     }
   });
 }
@@ -1554,11 +1600,18 @@ async function telaConta() {
       <p class="dica">Instalado, o app abre em tela cheia e funciona sem internet com as missas e leituras que você já abriu.</p>
     </section>
   </article>`;
-  $('#entrar')?.addEventListener('click', async () => { gcEvento('entrar-google'); try { await store.entrar(); if (modo === 'demo') { toast('Entrou em modo demonstração como administrador'); rotear(); } } catch (e) { toast(erroMsg(e), 'erro'); } });
+  $('#entrar')?.addEventListener('click', async () => {
+    gcEvento('entrar-google');
+    const btn = $('#entrar');
+    const fim = salvarComeco(btn, { texto: 'Entrando…' });
+    try { await store.entrar(); if (modo === 'demo') { toast('Entrou em modo demonstração como administrador'); rotear(); } } catch (e) { fim(); toast(erroMsg(e), 'erro'); }
+  });
   $('#sair')?.addEventListener('click', async () => {
     if (!(await confirmar('Sair da conta neste aparelho?', { ok: 'Sair' }))) return;
+    const btn = $('#sair');
+    const fim = salvarComeco(btn, { texto: 'Saindo…' });
     try { await store.sair(); toast('Você saiu'); rotear(); }
-    catch (err) { toast(erroMsg(err), 'erro'); }
+    catch (err) { fim(); toast(erroMsg(err), 'erro'); }
   });
   $$('[data-tema-btn]').forEach((b) => b.addEventListener('click', () => { prefs.set('tema', b.dataset.temaBtn); aplicarTema(b.dataset.temaBtn); }));
   // Lembretes push das missas.
@@ -1577,12 +1630,13 @@ async function telaConta() {
   };
   pushBtn?.addEventListener('click', async () => {
     pushBtn.disabled = true;
+    pushBtn.innerHTML = '<span class="giro" aria-hidden="true"></span>Aguarde…';
     try {
       const est = await estadoPush();
       if (est.inscrito) { await desativarLembretes(); toast('Lembretes desativados neste aparelho'); }
       else { await ativarLembretes(); toast('Lembretes ativados — você será avisado das próximas missas'); }
     } catch (e) { toast(erroMsg(e), 'erro'); }
-    await pintarPush();
+    await pintarPush(); // restaura o botão (texto e habilitado)
   });
   pintarPush();
   $('#inst').addEventListener('change', (e) => prefs.set('instrumento', e.target.value));
@@ -1597,8 +1651,10 @@ async function telaConta() {
   });
   $('#limpar').addEventListener('click', async () => {
     if (!(await confirmar('Apagar as cópias offline de missas, cifras e leituras deste aparelho? Nada é apagado da banda.', { ok: 'Apagar cópias' }))) return;
+    const fim = salvarComeco($('#limpar'), { texto: 'Apagando…' });
     Object.keys(localStorage).filter((k) => k.startsWith('sf:off:') || k.startsWith('sf:lit:') || k.startsWith('sf:tom-local:')).forEach((k) => localStorage.removeItem(k));
     if ('caches' in window) await Promise.all((await caches.keys()).filter((k) => k.startsWith('sf-dados')).map((k) => caches.delete(k)));
+    fim();
     toast('Cópias apagadas');
   });
 }
@@ -1630,10 +1686,12 @@ async function telaAdmin() {
       return;
     }
     try {
+      sel.disabled = true;
       await store.definirPapel(sel.dataset.id, sel.value);
       sel.closest('li').className = sel.value;
       toast(sel.value === 'pendente' ? 'Acesso de edição revogado' : 'Acesso atualizado');
     } catch (err) { sel.value = anterior; toast(erroMsg(err), 'erro'); }
+    finally { sel.disabled = false; }
   });
 }
 
@@ -1650,8 +1708,7 @@ function dialogoPDF(m, lit) {
     e.preventDefault();
     const f = new FormData(e.target);
     const btn = e.target.querySelector('button');
-    btn.disabled = true;
-    btn.textContent = 'Gerando…';
+    const fim = salvarComeco(btn, { texto: 'Gerando…' });
     try {
       const { exportarMissaPDF } = await import('./pdf.js');
       const extras = await store.momentosPersonalizados().catch(() => []);
@@ -1669,8 +1726,7 @@ function dialogoPDF(m, lit) {
       s.close();
       toast('PDF baixado');
     } catch (err) {
-      btn.disabled = false;
-      btn.textContent = 'Gerar PDF';
+      fim();
       toast('Não foi possível gerar o PDF: ' + err.message, 'erro');
     }
   });

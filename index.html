@@ -72,6 +72,9 @@
 
   <div id="sheet-root"></div>
   <div id="toast" role="status" aria-live="polite"></div>
+  <!-- Overlay dos salvamentos longos: o JS mostra com "Salvando missa…",
+       "Salvando música…" etc. e esconde quando termina (com erro ou não). -->
+  <div id="carregando" class="carregando-overlay" hidden role="status"><div class="carregando-caixa"><span class="giro" aria-hidden="true"></span><p id="carregando-txt">Salvando…</p></div></div>
   <noscript><p style="padding:2rem">Ative o JavaScript para usar o aplicativo do ministério.</p></noscript>
 </body>
 </html>
