@@ -113,7 +113,10 @@ export function linhasLyric(conteudo, autor, titulo = null) {
     if (eRotulo(s)) continue;
     if (isChordLine(s)) continue;
     let line = cleanLyric(s);
-    if (tituloNorm && !started && normTitulo(line) === tituloNorm) continue;
+    // Descarta só a 1ª ocorrência do título: marcar `started` ao descartar,
+    // senão a 1ª linha cantada some junto quando é igual ao título
+    // ("Que Santidade de Vida": título e "Que santidade de vida!").
+    if (tituloNorm && !started && normTitulo(line) === tituloNorm) { started = true; continue; }
     started = true;
     line = line.replace(new RegExp('\\s*' + REP_FIM.source, 'i'), '').trim();
     if (!line) continue;
@@ -139,6 +142,17 @@ export function parseBlocks(conteudo, autor, titulo = null, linhas = null) {
   };
   let started = false;
   const tituloNorm = titulo ? normTitulo(titulo) : null;
+  // A música já tem refrão explícito ([Refrão])? Se sim, um bloco marcado
+  // só pelo (2x) é seção repetida, não o refrão principal — não promove a
+  // refrão, senão ele é içado para o início e parte o bloco (em "Que
+  // Santidade de Vida", "Somos Senhor tua igreja" ficava separada de
+  // "Que aguarda e apressa..."). Mesma detecção de rótulo do laço abaixo.
+  const temRefraoExplicito = String(conteudo || '').split('\n').some((ln) => {
+    const s = ln.trim();
+    if (!eRotulo(s)) return false;
+    const lab = s.replace(/^[()[\]:]+|[()[\]:]+$/g, '').trim().toLowerCase();
+    return lab.includes('refr');
+  });
   for (const ln of String(conteudo || '').split('\n')) {
     const s = ln.trim();
     if (!s || SO_TRACOS.test(s)) continue;
@@ -156,7 +170,8 @@ export function parseBlocks(conteudo, autor, titulo = null, linhas = null) {
     }
     if (isChordLine(s)) continue;
     let line = cleanLyric(s);
-    if (tituloNorm && !started && normTitulo(line) === tituloNorm) continue; // primeira linha é o próprio título
+    // Descarta só a 1ª ocorrência do título (ver linhasLyric).
+    if (tituloNorm && !started && normTitulo(line) === tituloNorm) { started = true; continue; }
     started = true;
     const rep = REP_FIM.test(line);
     line = line.replace(new RegExp('\\s*' + REP_FIM.source, 'i'), '').trim();
@@ -166,14 +181,21 @@ export function parseBlocks(conteudo, autor, titulo = null, linhas = null) {
       // em "Tudo é Teu, Senhor" a linha do marcador é a resposta que volta a
       // cada estrofe, e as linhas antes dela são verso. Só separa a linha
       // quando ELA se repete na música e as linhas antes dela não (resposta
-      // recorrente); senão o bloco todo é o refrão.
-      if (curKind === 'estrofe' && cur.length
-        && (repetidasPre.get(line) || 0) >= 2
-        && cur.some((x) => (repetidasPre.get(x) || 0) < 2)) {
-        flush();
-        curKind = 'refrao';
-      } else {
-        curKind = 'refrao';
+      // recorrente); senão o bloco todo é o refrão. Com refrão explícito na
+      // música, o (2x) só promove a continuação do refrão (o bloco anterior
+      // é refrão) — senão o bloco é seção repetida, não o refrão principal,
+      // e não pode ser içado para o início (ver temRefraoExplicito acima).
+      const podePromover = !temRefraoExplicito
+        || (blocks.length > 0 && blocks[blocks.length - 1][0] === 'refrao');
+      if (podePromover) {
+        if (curKind === 'estrofe' && cur.length
+          && (repetidasPre.get(line) || 0) >= 2
+          && cur.some((x) => (repetidasPre.get(x) || 0) < 2)) {
+          flush();
+          curKind = 'refrao';
+        } else {
+          curKind = 'refrao';
+        }
       }
       cur.push(line);
       flush();
