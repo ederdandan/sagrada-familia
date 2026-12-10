@@ -478,14 +478,22 @@ input[type=range] { accent-color: var(--lit); width: 110px; }
 .busca .ico { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); width: 20px; height: 20px; }
 .busca input { padding-left: 42px !important; border-radius: 999px !important; }
 
-/* ------------------------------------------------------------------ filtros do Acervo */
-.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 10px; }
-.filtros [hidden] { display: none; }
-.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line-strong); background: var(--vellum); color: var(--ink); font: inherit; font-weight: 700; font-size: .88rem; cursor: pointer; }
-.chip .ico { width: 16px; height: 16px; }
-.chip.ativo { background: var(--cafe); border-color: var(--cafe); color: var(--bg); }
-.chip:disabled { opacity: .5; cursor: default; }
-.chip.limpar { background: none; border-style: dashed; color: var(--muted); }
+/* ------------------------------------------------------------------ filtros do Acervo (opção C) */
+/* Uma caixinha só, 3 seletores lado a lado numa única linha: nunca
+   quebram (nowrap) e as colunas encolhem (min-width: 0); valor longo
+   abrevia com reticências em vez de empurrar a coluna seguinte. */
+.filtros-caixa { display: flex; flex-wrap: nowrap; margin: 2px 0 10px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--r-md); overflow: hidden; }
+.filtro-col { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 8px; border: 0; border-radius: 0; background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.filtro-col + .filtro-col { border-left: 1px solid var(--line); }
+.filtro-col .rot { font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.filtro-col .val { display: flex; align-items: center; gap: 3px; width: 100%; min-width: 0; font-weight: 700; font-size: .88rem; }
+.filtro-col .val-txt { flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.filtro-col .val .ico { flex: none; width: 12px; height: 12px; color: var(--muted); }
+.filtro-col.ativo .val-txt { color: var(--cafe); }
+.filtro-col:disabled { opacity: .5; cursor: default; }
+.f-resumo { margin: 0 0 12px; color: var(--muted); font-size: .88rem; }
+.f-resumo[hidden] { display: none; }
+.f-limpar { border: 0; background: none; padding: 0; color: var(--cafe); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
 .filtro-painel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 6px; margin: 0 0 12px; box-shadow: var(--shadow); max-height: 320px; overflow: auto; }
 .filtro-painel[hidden] { display: none; }
 .filtro-painel .opcao { display: block; width: 100%; text-align: left; padding: 10px 12px; border: 0; background: none; color: var(--ink); font: inherit; border-radius: 8px; cursor: pointer; }

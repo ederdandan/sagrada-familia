@@ -1085,7 +1085,8 @@ function listarComMais(ul, items, renderItem, vazioHtml) {
   mais();
 }
 
-// Filtros do Acervo: Tom, Origem e Com vídeo usam os campos da música.
+// Filtros do Acervo (opção C): uma caixinha com 3 seletores lado a lado —
+// Momento, Tempo litúrgico e Vídeo — que nunca quebram de linha.
 // Momento e Tempo litúrgico derivam dos usos: a música vale para um momento
 // se já foi usada naquele momento em alguma missa, e para um tempo litúrgico
 // se já foi usada numa missa daquele tempo (diaLiturgico(missa.data).tempo).
@@ -1094,15 +1095,6 @@ const TEMPOS_LITURGICOS = [
   ['advento', 'Advento'], ['natal', 'Tempo do Natal'], ['quaresma', 'Quaresma'],
   ['semana-santa', 'Semana Santa'], ['pascoa', 'Tempo Pascal'], ['comum', 'Tempo Comum'],
 ];
-const ORIGENS_FILTRO = [['manual', 'Manual'], ['pdf', 'Automático · PDF'], ['web', 'Web']];
-const ORDEM_TONS = ['C', 'C#', 'Db', 'D', 'D#', 'Eb', 'E', 'F', 'F#', 'Gb', 'G', 'G#', 'Ab', 'A', 'A#', 'Bb', 'B'];
-const ordemTom = (a, b) => {
-  const ra = ORDEM_TONS.indexOf(a), rb = ORDEM_TONS.indexOf(b);
-  if (ra >= 0 && rb >= 0) return ra - rb;
-  if (ra >= 0) return -1;
-  if (rb >= 0) return 1;
-  return String(a).localeCompare(String(b));
-};
 
 async function telaAcervo() {
   const ed = podeEditar();
@@ -1118,14 +1110,21 @@ async function telaAcervo() {
       ${ed ? `<div class="botoes"><a class="btn primary pequeno" href="#/musica/nova">Nova música</a><a class="btn ghost pequeno" href="#/musica/nova?pdf=1">Importar PDF</a><a class="btn ghost pequeno" href="#/momentos">Momentos</a></div>` : ''}
     </header>
     <div class="busca">${icon('search')}<input type="search" id="q" placeholder="Buscar por título ou autor" aria-label="Buscar música"></div>
-    <div class="filtros" id="filtros">
-      <button type="button" class="chip" data-filtro="momento">Momento ${icon('down')}</button>
-      <button type="button" class="chip" data-filtro="tom">Tom ${icon('down')}</button>
-      <button type="button" class="chip" data-filtro="tempo">Tempo ${icon('down')}</button>
-      <button type="button" class="chip" data-filtro="origem">Origem ${icon('down')}</button>
-      <button type="button" class="chip" id="f-video" aria-pressed="false">${icon('play')} Com vídeo</button>
-      <button type="button" class="chip limpar" id="f-limpar" hidden>Limpar filtros</button>
+    <div class="filtros-caixa" id="filtros">
+      <button type="button" class="filtro-col" data-filtro="momento">
+        <span class="rot">Momento</span>
+        <span class="val"><span class="val-txt">Todos</span>${icon('down')}</span>
+      </button>
+      <button type="button" class="filtro-col" data-filtro="tempo">
+        <span class="rot">Tempo</span>
+        <span class="val"><span class="val-txt">Todos</span>${icon('down')}</span>
+      </button>
+      <button type="button" class="filtro-col" data-filtro="video">
+        <span class="rot">Vídeo</span>
+        <span class="val"><span class="val-txt">Todos</span>${icon('down')}</span>
+      </button>
     </div>
+    <p class="f-resumo" id="f-resumo" hidden><span id="f-contagem"></span> · <button type="button" class="f-limpar" id="f-limpar">Limpar</button></p>
     <div class="filtro-painel" id="painel" hidden></div>
     <p class="dica" id="f-aviso" hidden></p>
     <ul class="lista-acervo" id="lista"></ul>
@@ -1137,16 +1136,13 @@ async function telaAcervo() {
   </article>`;
   const lista = $('#lista');
   const painel = $('#painel');
-  const f = { momento: '', tom: '', tempo: '', origem: '', video: false };
+  const f = { momento: '', tempo: '', video: false };
   const momentosPorMusica = new Map();
   const temposPorMusica = new Map();
-  let tons = [];
   let aberto = '';
   let qAtual = '';
-  const algumFiltro = () => f.momento || f.tom || f.tempo || f.origem || f.video;
+  const algumFiltro = () => f.momento || f.tempo || f.video;
   const passaFiltros = (x) => {
-    if (f.tom && x.tom !== f.tom) return false;
-    if (f.origem && x.origem !== f.origem) return false;
     if (f.video && !x.youtube_url) return false;
     if (f.momento && !(momentosPorMusica.get(x.id) || new Set()).has(f.momento)) return false;
     if (f.tempo && !(temposPorMusica.get(x.id) || new Set()).has(f.tempo)) return false;
@@ -1160,70 +1156,63 @@ async function telaAcervo() {
     const nada = (q || algumFiltro()) ? 'Nenhuma música encontrada com essa busca e esses filtros.' : 'O acervo está vazio.';
     listarComMais(lista, filtradas, (x) => `<li><a href="#/musica/${x.id}"><b>${esc(x.titulo)}</b><small>${esc(x.autor || '')}${x.origem ? ` · ${esc({ manual: 'Manual', pdf: 'Automático · PDF', web: 'Web' }[x.origem] || x.origem)}` : ''}</small>${x.tom ? `<span class="tom">${esc(x.tom)}</span>` : ''}</a>${x.youtube_url ? `<a class="ouvir" href="${esc(x.youtube_url)}" target="_blank" rel="noopener" title="Ouvir no YouTube">${icon('play')} Ouvir</a>` : ''}</li>`, `<li class="nada">${nada}</li>`);
   };
-  const rotulo = (tipo, valor) => {
-    if (!valor) return { momento: 'Momento', tom: 'Tom', tempo: 'Tempo', origem: 'Origem' }[tipo];
-    if (tipo === 'momento') return 'Momento: ' + nomeMomento(valor, extras);
-    if (tipo === 'tempo') return 'Tempo: ' + (TEMPOS_LITURGICOS.find(([id]) => id === valor) || ['', valor])[1];
-    if (tipo === 'origem') return 'Origem: ' + (ORIGENS_FILTRO.find(([id]) => id === valor) || ['', valor])[1];
-    return 'Tom: ' + valor;
+  const valorColuna = (tipo) => {
+    if (tipo === 'momento') return f.momento ? nomeMomento(f.momento, extras) : 'Todos';
+    if (tipo === 'tempo') return f.tempo ? (TEMPOS_LITURGICOS.find(([id]) => id === f.tempo) || ['', f.tempo])[1] : 'Todos';
+    return f.video ? 'Com vídeo' : 'Todos';
   };
-  const atualizarChips = () => {
-    for (const tipo of ['momento', 'tom', 'tempo', 'origem']) {
-      const chip = $(`[data-filtro="${tipo}"]`);
-      if (!chip) continue;
-      chip.innerHTML = `${esc(rotulo(tipo, f[tipo]))} ${icon('down')}`;
-      chip.classList.toggle('ativo', !!f[tipo]);
-      chip.setAttribute('aria-pressed', String(!!f[tipo]));
+  const atualizarFiltros = () => {
+    for (const tipo of ['momento', 'tempo', 'video']) {
+      const col = $(`[data-filtro="${tipo}"]`);
+      if (!col) continue;
+      const ativo = tipo === 'video' ? f.video : !!f[tipo];
+      col.querySelector('.val-txt').textContent = valorColuna(tipo);
+      col.classList.toggle('ativo', ativo);
+      col.setAttribute('aria-pressed', String(ativo));
     }
-    const v = $('#f-video');
-    v.classList.toggle('ativo', f.video);
-    v.setAttribute('aria-pressed', String(f.video));
-    $('#f-limpar').hidden = !algumFiltro();
+    const n = (f.momento ? 1 : 0) + (f.tempo ? 1 : 0) + (f.video ? 1 : 0);
+    $('#f-resumo').hidden = n === 0;
+    $('#f-contagem').textContent = `${n} ${n === 1 ? 'filtro ativo' : 'filtros ativos'}`;
   };
   const opcoesDe = (tipo) => {
     if (tipo === 'momento') return [['', 'Todos os momentos'], ...momentos];
-    if (tipo === 'tom') return [['', 'Todos os tons'], ...tons.map((t) => [t, t])];
     if (tipo === 'tempo') return [['', 'Todos os tempos'], ...TEMPOS_LITURGICOS];
-    if (tipo === 'origem') return [['', 'Todas as origens'], ...ORIGENS_FILTRO];
+    if (tipo === 'video') return [['', 'Todos'], ['1', 'Com vídeo']];
     return [];
   };
   const abrirPainel = (tipo) => {
     if (aberto === tipo) { painel.hidden = true; aberto = ''; return; }
     aberto = tipo;
-    painel.innerHTML = opcoesDe(tipo).map(([v, nome]) => `<button type="button" class="opcao" data-v="${esc(v)}" aria-pressed="${String(f[tipo] === v)}">${esc(nome)}</button>`).join('');
+    painel.innerHTML = opcoesDe(tipo).map(([v, nome]) => {
+      const marcado = tipo === 'video' ? f.video === (v === '1') : f[tipo] === v;
+      return `<button type="button" class="opcao" data-v="${esc(v)}" aria-pressed="${String(marcado)}">${esc(nome)}</button>`;
+    }).join('');
     painel.hidden = false;
   };
   painel.addEventListener('click', (e) => {
     const b = e.target.closest('[data-v]');
     if (!b || !aberto) return;
-    f[aberto] = b.dataset.v;
+    if (aberto === 'video') f.video = b.dataset.v === '1';
+    else f[aberto] = b.dataset.v;
     painel.hidden = true;
     aberto = '';
-    atualizarChips();
+    atualizarFiltros();
     buscar(qAtual);
   });
   $('#filtros').addEventListener('click', (e) => {
-    const chip = e.target.closest('[data-filtro]');
-    if (chip && !chip.disabled) { abrirPainel(chip.dataset.filtro); return; }
-    if (e.target.closest('#f-video')) {
-      f.video = !f.video;
-      atualizarChips();
-      buscar(qAtual);
-      return;
-    }
-    if (e.target.closest('#f-limpar')) {
-      Object.assign(f, { momento: '', tom: '', tempo: '', origem: '', video: false });
-      painel.hidden = true;
-      aberto = '';
-      atualizarChips();
-      buscar(qAtual);
-    }
+    const col = e.target.closest('[data-filtro]');
+    if (col && !col.disabled) abrirPainel(col.dataset.filtro);
+  });
+  $('#f-limpar').addEventListener('click', () => {
+    Object.assign(f, { momento: '', tempo: '', video: false });
+    painel.hidden = true;
+    aberto = '';
+    atualizarFiltros();
+    buscar(qAtual);
   });
   let tmr;
   $('#q').addEventListener('input', (e) => { qAtual = e.target.value.trim(); clearTimeout(tmr); tmr = setTimeout(() => buscar(qAtual), 220); });
   buscar('');
-  // Tons presentes no acervo (opções do filtro de Tom).
-  store.musicas('').then((todas) => { tons = [...new Set(todas.map((x) => x.tom).filter(Boolean))].sort(ordemTom); }).catch(() => {});
   // Usos em lote, uma só consulta: alimenta Momento e Tempo litúrgico.
   store.usosEmLote().then((usos) => {
     for (const u of usos) {
@@ -1239,14 +1228,14 @@ async function telaAcervo() {
     if (algumFiltro()) buscar(qAtual);
   }).catch(() => {
     // Sem os usos (offline na primeira vez): Momento e Tempo ficam
-    // indisponíveis; Tom, Origem e Com vídeo continuam funcionando.
+    // indisponíveis; o filtro de Vídeo continua funcionando.
     for (const tipo of ['momento', 'tempo']) {
-      const chip = $(`[data-filtro="${tipo}"]`);
-      if (chip) { chip.disabled = true; chip.title = 'Precisa de internet na primeira vez'; }
+      const col = $(`[data-filtro="${tipo}"]`);
+      if (col) { col.disabled = true; col.title = 'Precisa de internet na primeira vez'; }
     }
     const aviso = $('#f-aviso');
     aviso.hidden = false;
-    aviso.textContent = 'Os filtros de Momento e Tempo precisam de internet na primeira vez — os demais filtros continuam funcionando.';
+    aviso.textContent = 'Os filtros de Momento e Tempo precisam de internet na primeira vez — o filtro de vídeo continua funcionando.';
   });
   const hist = await store.missas(isoDate(d), addDaysISO(hoje, -1)).catch(() => []);
   $('#hist').innerHTML = hist.length ? hist.reverse().map((x) => {
