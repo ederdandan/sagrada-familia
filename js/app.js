@@ -1709,6 +1709,7 @@ async function telaSlides(id) {
         <button class="btn" id="sl-prox" type="button">Próximo ›</button>
         <button class="btn" id="sl-grade" type="button">▦ Ver todas</button>
         <button class="btn" id="sl-editar" type="button">✎ Editar</button>
+        <button class="btn" id="sl-pptx" type="button" title="Baixa os slides em .pptx — abre no PowerPoint e no Google Slides (Arquivo → Importar)">⤓ Exportar PPTX</button>
         <label>Cor de fundo
           <select id="sl-bg">
             <option value="branco"${aj.fundo === 'branco' ? ' selected' : ''}>Branco</option>
@@ -1723,6 +1724,7 @@ async function telaSlides(id) {
       </div>
       <div class="grade" id="sl-grade-el" data-bg="${esc(aj.fundo)}" style="display:none"></div>
       <p class="legenda">${slides.length} telas, contando a capa e as telas pretas. Cada estrofe num slide, refrão no topo de cada tela (ou em tela própria quando é grande), só com a letra, sem título, sem cifras e sem cortes.</p>
+      <p class="dica">O PPTX usa a fonte Atkinson Hyperlegible (gratuita). Se o computador não tiver instalada, o PowerPoint ou o Google Slides substitui por outra fonte — o texto e o negrito continuam os mesmos. A exportação precisa de internet (o gerador de PPTX vem da internet, como o do PDF).</p>
       <p class="lista-ordem">${ordem.map(({ momento, titulo }) => `<b>${esc(nomeMomento(momento, extras))}</b> — ${esc(titulo)}`).join('<br>')}</p>
       <p class="lista-ordem">A Oração dos Fiéis entra depois da Aclamação, antes das Oferendas. A Oração Eucarística e o Amém entram depois do Santo, antes do Cordeiro.</p>
     </article>`;
@@ -1797,6 +1799,22 @@ async function telaSlides(id) {
     $('#sl-prox').onclick = () => mostrar(i + 1);
     deck.onclick = () => { if (!editando) mostrar(i + 1); };
     gradeBtn.onclick = () => mostrarGrade(grade.style.display === 'none');
+    $('#sl-pptx').onclick = async () => {
+      // Exporta o deck atual (com as correções do modo edição) para .pptx.
+      // Só letra, sem cifra — sem a restrição de admin do PDF de cifras.
+      const btn = $('#sl-pptx');
+      const fim = salvarComeco(btn, { texto: 'Gerando…' });
+      try {
+        const { exportarSlidesPPTX } = await import('./slides-pptx.js');
+        const nome = await exportarSlidesPPTX({ missa: m, slides, deck });
+        gcEvento('exportar-pptx');
+        fim();
+        toast(`PPTX baixado: ${nome}`);
+      } catch (e) {
+        fim();
+        toast(erroMsg(e), 'erro');
+      }
+    };
     editarBtn.onclick = () => {
       editando = !editando;
       aplicarEdicao();

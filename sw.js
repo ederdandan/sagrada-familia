@@ -11,7 +11,7 @@
 // Transição: quem já está com um service worker antigo só recebe o
 // service worker novo numa abertura e o código novo na seguinte —
 // isso vale para ESTA atualização; a correção vale para as próximas.
-const VERSAO = 'sf-v1.10.0';
+const VERSAO = 'sf-v1.10.1';
 const CASCA = `sf-casca-${VERSAO}`;
 const LIBS = 'sf-libs-v1';
 // Santos do dia: NUNCA pré-carregados; só a imagem do dia entra em cache,
@@ -26,7 +26,7 @@ const ARQUIVOS = [
   'manifest.webmanifest',
   'css/app.css',
   'js/app.js', 'js/util.js', 'js/config.js', 'js/liturgy.js', 'js/santos.js', 'js/music.js',
-  'js/instruments.js', 'js/store.js', 'js/fx.js', 'js/pdf.js', 'js/push.js', 'js/slides.js',
+  'js/instruments.js', 'js/store.js', 'js/fx.js', 'js/pdf.js', 'js/push.js', 'js/slides.js', 'js/slides-pptx.js',
   'assets/emblem-mask.png', 'assets/logo-mask.png', 'assets/logo.jpg',
   'assets/logo-sem-fundo.png', 'assets/paroquia.png',
   'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/maskable-512.png',
