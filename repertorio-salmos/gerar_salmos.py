@@ -113,8 +113,18 @@ def musica_id(titulo):
     return str(uuid.uuid5(DNS, 'musica:' + titulo + '|'))
 
 
+# Exceção dezembro/2026: as 4 missas importadas de dezembro/2026 (12, 13, 20
+# e 27/12) foram apagadas no app entre 21:04 e 23:31 de 09/12/2026 e a missa
+# de 13/12 foi recriada à mão no app (id c1184220, 18:30, 9 cantos oficiais
+# escolhidos à mão). Só 13/12 tem missa viva no banco; 20/12 e 27/12 estão
+# pendentes de decisão do Eder (ver README) e NÃO têm missa para receber o
+# salmo — os SQLs deles continuam apontando para as missas apagadas e não
+# podem ser importados como estão.
+MISSA_ID_VIVO = {'2026-12-13': 'c1184220-fae4-4b1a-b8d4-dd2782c8fcdc'}
+
+
 def missa_id(data):
-    return str(uuid.uuid5(DNS, 'missa:' + data))
+    return MISSA_ID_VIVO.get(data) or str(uuid.uuid5(DNS, 'missa:' + data))
 
 
 # --- confere os ids de missa contra os SQLs já importados -------------------
@@ -127,6 +137,8 @@ for f in glob.glob('supabase/import-*.sql'):
     ):
         _ids_sql[m.group(2)] = m.group(1)
 for d in DOMINGOS:
+    if d in MISSA_ID_VIVO:
+        continue  # id vivo difere de propósito do SQL importado (ver acima)
     assert _ids_sql.get(d) == missa_id(d), f'missa id divergente em {d}'
 
 # --- lê os salmos da API (respostas brutas salvas) --------------------------

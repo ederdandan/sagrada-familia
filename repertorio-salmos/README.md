@@ -142,3 +142,43 @@ select data from public.missas m where not exists
 **Atenção**: a importação depende das missas já existirem (FK
 `missa_itens.missa_id`). Se alguma missa não estiver no banco, o
 arquivo daquele domingo falha — importar a missa antes e rodar de novo.
+
+## Dezembro/2026 — correção (09/12/2026, Eder aprovou)
+
+**O que aconteceu com as missas de dezembro:** o repertório de
+dezembro/2026 foi importado em 09/12/2026 com 4 missas (13, 20, 25 e
+27/12), mas o backup de 09/12/2026 21:04 (-03) já mostrava só 13, 20 e
+27/12 — mais uma missa de 12/12 criada no app. Entre 21:04 e 23:31 do
+mesmo dia, as 4 missas foram apagadas no app (0 itens restantes para
+cada uma) e a missa de 13/12 foi recriada à mão no app: id
+`c1184220-fae4-4b1a-b8d4-dd2782c8fcdc`, horário 18:30, título NULL, 9
+cantos oficiais escolhidos à mão (posições 3–11). A exclusão parece
+intencional (missa refeita à mão para o domingo seguinte), mas nunca
+foi confirmada — por isso só 13/12 foi corrigido; 20/12 e 27/12 ficam
+pendentes de decisão do Eder (abaixo).
+
+**13/12 — corrigido:** os SQLs de 13/12 apontavam para a missa
+importada `99d9ce6a-03cf-5862-a4a8-c02b51152b99`, que não existe mais.
+O gerador (`gerar_salmos.py`, `MISSA_ID_VIVO`) agora aponta 13/12
+para a missa viva `c1184220-fae4-4b1a-b8d4-dd2782c8fcdc` e os itens
+ganharam ids novos derivados dela. A missa de 13/12 já tem uma
+aclamação OFICIAL ("O Espírito consagrou-me"); o salmo e a aclamação
+deste lote entram como opcionais, sem tocar nos 9 itens oficiais.
+
+**20/12 e 27/12 — PENDENTE, não importar os arquivos como estão:**
+os SQLs `import-salmos-2026-12-20.sql`, `import-salmos-2026-12-27.sql`
+(e os equivalentes de aclamação) apontam para missas que não existem
+mais e falham com FK. Opções para o Eder decidir:
+- (A) Recriar as missas com o repertório completo: rodar
+  `supabase/import-dezembro-2026-2026-12-20.sql` e
+  `supabase/import-dezembro-2026-2026-12-27.sql` (28 cantos cada) e
+  depois os salmos/aclamações desses domingos.
+- (B) Criar só a missa vazia (data, horário 19:00, título, cor) e
+  depois os salmos/aclamações.
+- (C) Deixar 20/12 e 27/12 sem salmo/aclamação por enquanto.
+
+Contagens esperadas ao fim (depois de importar só os 2 arquivos de
+13/12): `musicas` fonte 'Liturgia Diária (API)' = 51 (50 de 2027 + o
+Magnificat de 13/12; a 52ª seria a reutilizada do acervo, fonte
+'Cifra Club'); `missa_itens` momento 'salmo' = 53 (52 de 2027 + 1 de
+13/12). Com 20/12 e 27/12 resolvidos, salmo chegaria a 55.

@@ -164,3 +164,46 @@ select data from public.missas m where not exists
 **Atenção**: a importação depende das missas já existirem (FK
 `missa_itens.missa_id`). Se alguma missa não estiver no banco, o
 arquivo daquele domingo falha — importar a missa antes e rodar de novo.
+
+## Dezembro/2026 — correção (09/12/2026, Eder aprovou)
+
+**O que aconteceu com as missas de dezembro:** o repertório de
+dezembro/2026 foi importado em 09/12/2026 com 4 missas (13, 20, 25 e
+27/12), mas o backup de 09/12/2026 21:04 (-03) já mostrava só 13, 20 e
+27/12 — mais uma missa de 12/12 criada no app. Entre 21:04 e 23:31 do
+mesmo dia, as 4 missas foram apagadas no app (0 itens restantes para
+cada uma) e a missa de 13/12 foi recriada à mão no app: id
+`c1184220-fae4-4b1a-b8d4-dd2782c8fcdc`, horário 18:30, título NULL, 9
+cantos oficiais escolhidos à mão (posições 3–11). A exclusão parece
+intencional (missa refeita à mão para o domingo seguinte), mas nunca
+foi confirmada — por isso só 13/12 foi corrigido; 20/12 e 27/12 ficam
+pendentes de decisão do Eder (abaixo).
+
+**13/12 — corrigido:** os SQLs de 13/12 apontavam para a missa
+importada `99d9ce6a-03cf-5862-a4a8-c02b51152b99`, que não existe mais.
+O gerador (`gerar_aclamacao.py`, `MISSA_ID_VIVO`) agora aponta 13/12
+para a missa viva `c1184220-fae4-4b1a-b8d4-dd2782c8fcdc` e os itens
+ganharam ids novos derivados dela. A missa de 13/12 já tem uma
+aclamação OFICIAL ("O Espírito consagrou-me"); a aclamação deste lote
+entra como opcional, sem tocar nos 9 itens oficiais. A música
+("Aclamação — O Espírito do Senhor...") já existe no banco (veio no
+lote de 2027-12-12); o insert é `on conflict do update`, sem duplicar.
+
+**20/12 e 27/12 — PENDENTE, não importar os arquivos como estão:**
+os SQLs `import-aclamacao-2026-12-20.sql` e
+`import-aclamacao-2026-12-27.sql` apontam para missas que não existem
+mais e falham com FK. Opções para o Eder decidir:
+- (A) Recriar as missas com o repertório completo: rodar
+  `supabase/import-dezembro-2026-2026-12-20.sql` e
+  `supabase/import-dezembro-2026-2026-12-27.sql` (28 cantos cada) e
+  depois as aclamações desses domingos.
+- (B) Criar só a missa vazia (data, horário 19:00, título, cor) e
+  depois as aclamações.
+- (C) Deixar 20/12 e 27/12 sem aclamação por enquanto.
+
+Contagens esperadas ao fim (depois de importar só os 2 arquivos de
+13/12): `musicas` fonte 'Escola de Liturgia (CNBB)' continua 49 (a
+música de 13/12 já estava no banco); `missa_itens` momento
+'aclamacao' = 54 (53 atuais + 1 de 13/12; o item pré-existente de
+13/12 é o oficial "O Espírito consagrou-me"). Com 20/12 e 27/12
+resolvidos, aclamação chegaria a 56 (55 novos + 1 pré-existente).

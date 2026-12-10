@@ -24,6 +24,6 @@ A minha alma se alegra no meu Deus.
 
 [Estrofe 3]
 – De bens saciou os famintos e despediu, sem nada, os ricos. Acolheu Israel, seu servidor, fiel ao seu amor.', NULL, 'Liturgia Diária (API)', 'https://liturgia.up.railway.app/v2/?dia=13&mes=12&ano=2026', 'web') on conflict (id) do update set titulo = excluded.titulo, autor = excluded.autor, tom = excluded.tom, conteudo = excluded.conteudo, youtube_url = excluded.youtube_url, fonte = excluded.fonte, fonte_url = excluded.fonte_url, origem = excluded.origem;
-insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('0a22b4d6-a8c2-5535-a7fd-ec51d46841ee', '99d9ce6a-03cf-5862-a4a8-c02b51152b99', 'salmo', 0, '83774664-bebc-5794-aea7-ddc3ab5313bd', NULL, 0, 'Salmo do dia') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
+insert into public.missa_itens (id, missa_id, momento, posicao, musica_id, tom, capo, observacao) values ('c1940c1b-1d83-539d-a0ef-eb874c61f549', 'c1184220-fae4-4b1a-b8d4-dd2782c8fcdc', 'salmo', 0, '83774664-bebc-5794-aea7-ddc3ab5313bd', NULL, 0, 'Salmo do dia') on conflict (id) do update set momento = excluded.momento, posicao = excluded.posicao, musica_id = excluded.musica_id, tom = excluded.tom, observacao = excluded.observacao;
 commit;
--- verificação: select count(*) from public.missa_itens where missa_id = '99d9ce6a-03cf-5862-a4a8-c02b51152b99' and momento = 'salmo'; -- deve dar 1
+-- verificação: select count(*) from public.missa_itens where missa_id = 'c1184220-fae4-4b1a-b8d4-dd2782c8fcdc' and momento = 'salmo'; -- deve dar 1
